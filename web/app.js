@@ -1031,8 +1031,9 @@ function buildTooltipHtml(reg, fallbackName, fallbackWhoRegion = '') {
   }
   const st = STATUS_LABELS[reg.status]?.[state.lang] || reg.status;
   const men = getMentholBadgeInfo(reg)[state.lang];
+  const whoLabel = reg.who_region && reg.iso3 !== 'CHN' && reg.iso3 !== 'HKG' ? ` (${reg.who_region})` : '';
   return `
-    <strong>${escapeHtml(getJurisdictionName(reg))} (${reg.who_region})</strong><br/>
+    <strong>${escapeHtml(getJurisdictionName(reg))}${escapeHtml(whoLabel)}</strong><br/>
     <span>${escapeHtml(st)} · ${escapeHtml(men)}</span>
   `;
 }
