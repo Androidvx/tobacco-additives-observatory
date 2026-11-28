@@ -50,6 +50,7 @@ const I18N = {
     export_svg_title: 'Exportar gráfico vetorial SVG',
     zoom_in: 'Aproximar zoom',
     zoom_out: 'Afastar zoom',
+    legend_enacted_hatch: 'Promulgada, ainda não vigente',
     legend_litigation_hatch: 'Litígios / Liminares',
     toggle_sidebar_title: 'Mostrar/ocultar painel de filtros',
     drawer_close_aria: 'Fechar painel',
@@ -239,6 +240,7 @@ const I18N = {
     export_svg_title: 'Export vector SVG',
     zoom_in: 'Zoom in',
     zoom_out: 'Zoom out',
+    legend_enacted_hatch: 'Enacted, not yet operative',
     legend_litigation_hatch: 'Litigation / Injunctions',
     toggle_sidebar_title: 'Show/hide filters panel',
     drawer_close_aria: 'Close panel',
@@ -479,7 +481,6 @@ const LAYER_CONFIGS = {
       { key: 'sensorial_sales', color: '#0284c7', pt: 'Sensorial / Proibição de Venda', en: 'Sensorial / Sales Ban' },
       { key: 'health_only', color: '#d97706', pt: 'Riscos à Saúde', en: 'Health Concerns' },
       { key: 'packaging_only', color: '#ea580c', pt: 'Apenas Embalagem e Rotulagem', en: 'Packaging & Labelling Only' },
-      { key: 'pending', color: '#7c3aed', hatched: true, pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative' },
       { key: 'reversed', color: '#dc2626', pt: 'Política revogada', en: 'Reversed policy' },
     ],
   },
@@ -490,7 +491,7 @@ const LAYER_CONFIGS = {
       { key: 'banned', color: '#0f766e', pt: 'Mentol proibido nacionalmente / por bloco', en: 'Menthol banned nationally / bloc-wide' },
       { key: 'partial_or_product_specific', color: '#2563eb', pt: 'Parcial, subnacional ou por produto', en: 'Partial, subnational or product-specific' },
       { key: 'exempted', color: '#d97706', pt: 'Mentol isento / permitido', en: 'Menthol exempted / allowed' },
-      { key: 'not_applicable', color: '#7c3aed', hatched: true, pt: 'Proibição promulgada não vigente', en: 'Enacted ban not yet operative' },
+      { key: 'not_applicable', color: '#7c3aed', hatch: 'enacted', pt: 'Proibição promulgada não vigente', en: 'Enacted ban not yet operative' },
       { key: 'reversed', color: '#dc2626', pt: 'Regulação revogada', en: 'Regulation reversed' },
     ],
   },
@@ -499,8 +500,8 @@ const LAYER_CONFIGS = {
     title_en: 'Legal Status & Litigation',
     categories: [
       { key: 'in_force', color: '#0f766e', pt: 'Em vigor', en: 'In force' },
-      { key: 'in_force_litigation', color: '#d97706', hatched: true, pt: 'Litígios / Liminares', en: 'Litigation / Injunctions' },
-      { key: 'enacted_not_operative', color: '#7c3aed', hatched: true, pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative' },
+      { key: 'in_force_litigation', color: '#d97706', hatch: 'litigation', pt: 'Litígios / Liminares', en: 'Litigation / Injunctions' },
+      { key: 'enacted_not_operative', color: '#7c3aed', hatch: 'enacted', pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative' },
       { key: 'reversed', color: '#dc2626', pt: 'Revogada', en: 'Reversed' },
     ],
   },
@@ -509,7 +510,7 @@ const LAYER_CONFIGS = {
     title_en: 'Consolidated 2025–2026 Updates',
     categories: [
       { key: 'updated_active', color: '#0284c7', pt: 'Atualizada em 2025–2026', en: 'Updated 2025–2026' },
-      { key: 'updated_lit_pending', color: '#7c3aed', hatched: true, pt: 'Atualizada em 2025–2026 (litígio ou vigência futura)', en: 'Updated 2025–2026 (litigation or future date)' },
+      { key: 'updated_lit_pending', color: '#7c3aed', hatch: 'litigation', pt: 'Atualizada em 2025–2026 (litígio ou vigência futura)', en: 'Updated 2025–2026 (litigation or future date)' },
       { key: 'baseline_2024', color: '#64748b', pt: 'Mantida da linha de base de 2024', en: 'Unchanged from 2024 baseline' },
     ],
   },
@@ -546,7 +547,6 @@ function getJurisdictionName(j) {
 function getCategoryKeyForLayer(j, layer) {
   if (layer === 'taxonomy') {
     if (j.status === 'reversed') return 'reversed';
-    if (j.status === 'enacted_not_operative') return 'pending';
     const tx = j.taxonomy_2024;
     if (tx.design_functional) return 'functional';
     if (tx.design_sensorial && tx.design_health_concerns) return 'sensorial_health';
@@ -583,21 +583,33 @@ const HATCH_PALETTE_COLORS = [
   '#ea580c', '#7c3aed', '#dc2626', '#64748b', '#db2777',
 ];
 
-function isJurisdictionHatched(j) {
-  return !!j && (j.status === 'enacted_not_operative' || j.status === 'in_force_litigation');
+function getHatchTypeForJurisdiction(j) {
+  if (!j) return null;
+  if (j.status === 'enacted_not_operative') return 'enacted';
+  if (j.status === 'in_force_litigation') return 'litigation';
+  return null;
 }
 
 function getFillForJurisdiction(j) {
   const hex = getColorForJurisdiction(j);
-  if (isJurisdictionHatched(j) && HATCH_PALETTE_COLORS.includes(hex)) {
-    return `url(#hatch-${hex.slice(1)})`;
+  const hatch = getHatchTypeForJurisdiction(j);
+  if (hatch && HATCH_PALETTE_COLORS.includes(hex)) {
+    return hatch === 'enacted'
+      ? `url(#hatch-enacted-${hex.slice(1)})`
+      : `url(#hatch-lit-${hex.slice(1)})`;
   }
   return hex;
 }
 
-function buildSwatchCssStyle(hex, hatched) {
-  if (!hatched) return `background:${hex};`;
-  return `background:repeating-linear-gradient(-45deg, ${hex}, ${hex} 3px, rgba(255,255,255,0.75) 3px, rgba(255,255,255,0.75) 5px);`;
+function buildSwatchCssStyle(hex, hatchType) {
+  if (!hatchType) return `background:${hex};`;
+  const isNeutral = !hex;
+  const bg = isNeutral ? '#ffffff' : hex;
+  const line = isNeutral ? '#334155' : 'rgba(255,255,255,0.78)';
+  if (hatchType === 'enacted') {
+    return `background:repeating-linear-gradient(0deg, ${bg} 0px, ${bg} 2.5px, ${line} 2.5px, ${line} 4.3px);`;
+  }
+  return `background:repeating-linear-gradient(-45deg, ${bg} 0px, ${bg} 3px, ${line} 3px, ${line} 4.8px);`;
 }
 
 function matchesFilters(j) {
@@ -637,6 +649,8 @@ function matchesFilters(j) {
   if (state.legendFocus) {
     if (state.legendFocus === 'in_force_litigation') {
       if (j.status !== 'in_force_litigation') return false;
+    } else if (state.legendFocus === 'enacted_not_operative') {
+      if (j.status !== 'enacted_not_operative') return false;
     } else if (getCategoryKeyForLayer(j, state.layer) !== state.legendFocus) {
       return false;
     }
@@ -734,23 +748,70 @@ function populateMapDefs(defs) {
     .attr('flood-opacity', 0.13);
 
   for (const hex of HATCH_PALETTE_COLORS) {
-    const p = defs
+    const pLit = defs
       .append('pattern')
-      .attr('id', `hatch-${hex.slice(1)}`)
+      .attr('id', `hatch-lit-${hex.slice(1)}`)
       .attr('width', 7)
       .attr('height', 7)
       .attr('patternUnits', 'userSpaceOnUse')
       .attr('patternTransform', 'rotate(45)');
-    p.append('rect').attr('width', 7).attr('height', 7).attr('fill', hex);
-    p.append('line')
+    pLit.append('rect').attr('width', 7).attr('height', 7).attr('fill', hex);
+    pLit.append('line')
       .attr('x1', 0)
       .attr('y1', 0)
       .attr('x2', 0)
       .attr('y2', 7)
       .attr('stroke', '#ffffff')
       .attr('stroke-width', 2.2)
-      .attr('stroke-opacity', 0.65);
+      .attr('stroke-opacity', 0.72);
+
+    const pEnacted = defs
+      .append('pattern')
+      .attr('id', `hatch-enacted-${hex.slice(1)}`)
+      .attr('width', 6)
+      .attr('height', 6)
+      .attr('patternUnits', 'userSpaceOnUse');
+    pEnacted.append('rect').attr('width', 6).attr('height', 6).attr('fill', hex);
+    pEnacted.append('line')
+      .attr('x1', 0)
+      .attr('y1', 3)
+      .attr('x2', 6)
+      .attr('y2', 3)
+      .attr('stroke', '#ffffff')
+      .attr('stroke-width', 2)
+      .attr('stroke-opacity', 0.78);
   }
+
+  const pLegEnacted = defs
+    .append('pattern')
+    .attr('id', 'legend-hatch-enacted')
+    .attr('width', 6)
+    .attr('height', 4.5)
+    .attr('patternUnits', 'userSpaceOnUse');
+  pLegEnacted.append('rect').attr('width', 6).attr('height', 4.5).attr('fill', '#ffffff');
+  pLegEnacted.append('line')
+    .attr('x1', 0)
+    .attr('y1', 2.25)
+    .attr('x2', 6)
+    .attr('y2', 2.25)
+    .attr('stroke', '#334155')
+    .attr('stroke-width', 1.6);
+
+  const pLegLit = defs
+    .append('pattern')
+    .attr('id', 'legend-hatch-litigation')
+    .attr('width', 6)
+    .attr('height', 6)
+    .attr('patternUnits', 'userSpaceOnUse')
+    .attr('patternTransform', 'rotate(45)');
+  pLegLit.append('rect').attr('width', 6).attr('height', 6).attr('fill', '#ffffff');
+  pLegLit.append('line')
+    .attr('x1', 0)
+    .attr('y1', 0)
+    .attr('x2', 0)
+    .attr('y2', 6)
+    .attr('stroke', '#334155')
+    .attr('stroke-width', 1.6);
 }
 
 function getProjectionFactory(type) {
@@ -997,7 +1058,7 @@ function renderSidebarAndMap() {
   const listEl = document.getElementById('sidebar-country-list');
   listEl.innerHTML = sortedFiltered
     .map((j) => {
-      const swStyle = buildSwatchCssStyle(getColorForJurisdiction(j), isJurisdictionHatched(j));
+      const swStyle = buildSwatchCssStyle(getColorForJurisdiction(j), getHatchTypeForJurisdiction(j));
       return `
         <li class="country-quick-item" data-iso="${j.iso3}">
           <span>
@@ -1024,7 +1085,7 @@ function renderLegend() {
   const title = state.lang === 'pt' ? cfg.title_pt : cfg.title_en;
   const hint = state.lang === 'pt' ? 'clique para filtrar' : 'click to isolate';
   const el = document.getElementById('map-legend');
-  const showLitigationKey = state.layer === 'taxonomy';
+  const showOverlayKeys = state.layer === 'taxonomy';
 
   el.innerHTML = `
     <div class="legend-title">
@@ -1037,15 +1098,19 @@ function renderLegend() {
           const dimmed = state.legendFocus && state.legendFocus !== c.key ? 'dimmed' : '';
           return `
             <div class="legend-item ${dimmed}" data-key="${c.key}">
-              <span class="legend-swatch" style="${buildSwatchCssStyle(c.color, !!c.hatched)}"></span>
+              <span class="legend-swatch" style="${buildSwatchCssStyle(c.color, c.hatch || null)}"></span>
               <span>${escapeHtml(state.lang === 'pt' ? c.pt : c.en)}</span>
             </div>
           `;
         })
         .join('')}
-      ${showLitigationKey ? `
+      ${showOverlayKeys ? `
+        <div class="legend-item ${state.legendFocus && state.legendFocus !== 'enacted_not_operative' ? 'dimmed' : ''}" data-key="enacted_not_operative">
+          <span class="legend-swatch" style="${buildSwatchCssStyle(null, 'enacted')}"></span>
+          <span>${escapeHtml(t('legend_enacted_hatch'))}</span>
+        </div>
         <div class="legend-item ${state.legendFocus && state.legendFocus !== 'in_force_litigation' ? 'dimmed' : ''}" data-key="in_force_litigation">
-          <span class="legend-swatch" style="${buildSwatchCssStyle('#0f766e', true)}"></span>
+          <span class="legend-swatch" style="${buildSwatchCssStyle(null, 'litigation')}"></span>
           <span>${escapeHtml(t('legend_litigation_hatch'))}</span>
         </div>
       ` : ''}
@@ -1200,10 +1265,13 @@ function buildExportSvgString() {
   // Inline SVG legend card
   const legendItems = cfg.categories.map((c) => ({
     label: state.lang === 'pt' ? c.pt : c.en,
-    fill: c.hatched ? `url(#hatch-${c.color.slice(1)})` : c.color,
+    fill: c.hatch === 'enacted'
+      ? `url(#hatch-enacted-${c.color.slice(1)})`
+      : (c.hatch === 'litigation' ? `url(#hatch-lit-${c.color.slice(1)})` : c.color),
   }));
   if (state.layer === 'taxonomy') {
-    legendItems.push({ label: t('legend_litigation_hatch'), fill: 'url(#hatch-0f766e)' });
+    legendItems.push({ label: t('legend_enacted_hatch'), fill: 'url(#legend-hatch-enacted)' });
+    legendItems.push({ label: t('legend_litigation_hatch'), fill: 'url(#legend-hatch-litigation)' });
   }
   legendItems.push({ label: t('no_reg'), fill: '#eef2f6' });
 
