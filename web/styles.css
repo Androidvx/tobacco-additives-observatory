@@ -952,6 +952,54 @@ code {
   align-items: center;
 }
 
+.radar-card-country {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #f0f7ff;
+  border: 1px solid #bfdbfe;
+  border-left: 3px solid #0284c7;
+  font-size: 0.83rem;
+  color: #0f2942;
+}
+
+.radar-card-country-scope {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  border-left-color: #64748b;
+  color: #334155;
+}
+
+.radar-card-country-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.radar-card-country-label {
+  color: #475569;
+  font-weight: 600;
+}
+
+.radar-card-iso {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #0369a1;
+  background: #e0f2fe;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.radar-card-map-btn {
+  padding: 2px 7px;
+  font-size: 0.75rem;
+}
+
 .radar-card h4 {
   margin: 0;
   font-size: 0.94rem;
