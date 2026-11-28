@@ -2167,9 +2167,17 @@ function renderRadar() {
   const sinceBadgePt = `Desde ${escapeHtml(minYear)}`;
   const sinceBadgeEn = `Since ${escapeHtml(minYear)}`;
 
+  const coveragePillPt = meta.mapped_jurisdictions_with_news != null
+    ? `<span class="badge badge-blue">${meta.mapped_jurisdictions_with_news}/${meta.mapped_jurisdictions_total || 63} jurisdições mapeadas</span>`
+    : '';
+  const coveragePillEn = meta.mapped_jurisdictions_with_news != null
+    ? `<span class="badge badge-blue">${meta.mapped_jurisdictions_with_news}/${meta.mapped_jurisdictions_total || 63} mapped jurisdictions</span>`
+    : '';
+
   document.getElementById('radar-meta-pills').innerHTML = state.lang === 'pt'
     ? `
       <span class="badge badge-navy">${meta.languages_succeeded}/${meta.languages_configured} idiomas</span>
+      ${coveragePillPt}
       <span class="badge badge-blue">Modo: ${escapeHtml(modeLabel)}</span>
       <span class="badge badge-green">${meta.total_items} notícias</span>
       <span class="badge badge-amber">${newJurisdictionsPill}</span>
@@ -2179,6 +2187,7 @@ function renderRadar() {
     `
     : `
       <span class="badge badge-navy">${meta.languages_succeeded}/${meta.languages_configured} languages</span>
+      ${coveragePillEn}
       <span class="badge badge-blue">Mode: ${escapeHtml(modeLabel)}</span>
       <span class="badge badge-green">${meta.total_items} articles</span>
       <span class="badge badge-amber">${newJurisdictionsPill}</span>

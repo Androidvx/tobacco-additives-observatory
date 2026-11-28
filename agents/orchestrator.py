@@ -19,6 +19,7 @@ from pathlib import Path
 from typing import Any
 
 from agents.classifier_agent import RegulatoryClassifierAgent
+from agents.country_scouts import CountryScoutAgent, select_country_batch
 from agents.language_agents import LanguageScoutAgent
 from agents.languages_config import LANGUAGES_20
 
@@ -28,11 +29,15 @@ DEFAULT_OUTPUT_JSON = ROOT / "web" / "data" / "news_updates.json"
 DEFAULT_REPORT_MD = ROOT / "agents" / "output" / "regulatory_radar_latest.md"
 
 
-def load_known_isos() -> set[str]:
+def load_policies_jurisdictions() -> list[dict[str, Any]]:
     if not POLICIES_PATH.exists():
-        return set()
+        return []
     data = json.loads(POLICIES_PATH.read_text(encoding="utf-8"))
-    return {j["iso3"] for j in data.get("jurisdictions", [])}
+    return data.get("jurisdictions", [])
+
+
+def load_known_isos() -> set[str]:
+    return {j["iso3"] for j in load_policies_jurisdictions() if j.get("iso3")}
 
 
 def write_markdown_report(payload: dict[str, Any], out_path: Path) -> None:
@@ -46,7 +51,8 @@ def write_markdown_report(payload: dict[str, Any], out_path: Path) -> None:
         f"- **Classifier Mode:** `{meta['classifier_mode']}`",
         f"- **Taxonomy Baseline:** Oliveira da Silva & Bialous (*Tobacco Control* 2024; doi:10.1136/tc-2024-058622)",
         f"- **Active Language Scouts:** {meta['languages_succeeded']} / {meta['languages_configured']}",
-        f"- **Total Classified Items:** {meta['total_items']}",
+        f"- **Mapped Jurisdiction Coverage:** {meta.get('mapped_jurisdictions_with_news', 0)} / {meta.get('mapped_jurisdictions_total', 0)} (country scouts run: {meta.get('country_scouts_run', 0)})",
+        f"- **Total Classified Items:** {meta['total_items']} (merged history: {meta.get('history_merged_items', 0)})",
         f"- **Potential New Jurisdictions Flagged:** {meta['potential_new_jurisdictions_count']}",
         "",
         "## Coverage by Language (20 Scouts)",
@@ -194,6 +200,55 @@ def aggregate_monitoring_watchlist(
     return watchlist
 
 
+def _merge_with_history(
+    new_classified: list[dict[str, Any]],
+    existing_articles: list[dict[str, Any]],
+    min_date: str,
+    max_per_country: int = 8,
+) -> tuple[list[dict[str, Any]], int]:
+    """Merge new classified articles with historical articles, deduplicating and capping per country."""
+    combined: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    seen_titles: set[str] = set()
+
+    # Process new_classified first so fresh / Gemini-classified entries win over older entries
+    for src in (new_classified, existing_articles):
+        is_hist = src is existing_articles
+        for it in src:
+            pub_date = it.get("published_date") or ""
+            if min_date and pub_date < min_date:
+                continue
+            u = (it.get("url") or "").split("?")[0].strip()
+            t = re.sub(r"\W+", "", (it.get("title_original") or "").lower())[:65]
+            if (u and u in seen_urls) or (t and t in seen_titles):
+                continue
+            if u:
+                seen_urls.add(u)
+            if t:
+                seen_titles.add(t)
+            combined.append((it, is_hist))
+
+    combined.sort(
+        key=lambda pair: (pair[0].get("published_date", ""), int(pair[0].get("relevance_score", 0))),
+        reverse=True,
+    )
+
+    capped: list[dict[str, Any]] = []
+    per_iso_counts: Counter[str] = Counter()
+    hist_kept = 0
+    for art, is_hist in combined:
+        iso_bucket = art.get("country_iso3") or "GLOBAL"
+        limit = 30 if iso_bucket in ("GLOBAL", "EUR") else max(1, max_per_country)
+        if per_iso_counts[iso_bucket] >= limit:
+            continue
+        per_iso_counts[iso_bucket] += 1
+        capped.append(art)
+        if is_hist:
+            hist_kept += 1
+
+    return capped, hist_kept
+
+
 def run_radar(
     selected_langs: list[dict[str, Any]],
     max_per_lang: int = 6,
@@ -201,8 +256,15 @@ def run_radar(
     min_date: str = "2025-01-01",
     output_json: Path = DEFAULT_OUTPUT_JSON,
     report_md: Path = DEFAULT_REPORT_MD,
+    country_mode: str = "all",
+    country_batch_size: int = 16,
+    country_isos: list[str] | None = None,
+    max_per_country: int = 3,
+    merge_existing: bool = True,
+    max_history_per_country: int = 8,
 ) -> dict[str, Any]:
-    known_isos = load_known_isos()
+    jurisdictions = load_policies_jurisdictions()
+    known_isos = {j["iso3"] for j in jurisdictions if j.get("iso3")}
     raw_items: list[dict[str, Any]] = []
     lang_results: dict[str, dict[str, Any]] = {}
 
@@ -225,7 +287,27 @@ def run_radar(
             lang_results[cfg["code"]] = res
             raw_items.extend(res["items"])
 
-    # Global deduplication across languages by normalized URL & title + strict date floor
+    selected_countries = select_country_batch(
+        jurisdictions,
+        mode=country_mode,
+        batch_size=country_batch_size,
+        isos=country_isos,
+    )
+    country_scouts_run = len(selected_countries)
+    if selected_countries:
+        with ThreadPoolExecutor(max_workers=6) as cpool:
+            cfutures = {
+                cpool.submit(CountryScoutAgent(timeout=10, min_date=min_date).fetch_for_jurisdiction, j, max_per_country): j
+                for j in selected_countries
+            }
+            for fut in as_completed(cfutures):
+                try:
+                    cres = fut.result()
+                    raw_items.extend(cres.get("items", []))
+                except Exception:
+                    pass
+
+    # Global deduplication across languages/countries by normalized URL & title + strict date floor
     deduped: list[dict[str, Any]] = []
     seen_urls: set[str] = set()
     seen_titles: set[str] = set()
@@ -243,15 +325,41 @@ def run_radar(
         deduped.append(it)
 
     classifier = RegulatoryClassifierAgent(known_isos=known_isos, use_llm=use_llm)
-    classified = classifier.classify_all(deduped)
-    classified.sort(
-        key=lambda x: (x["published_date"], x["relevance_score"]),
-        reverse=True,
-    )
+    newly_classified = classifier.classify_all(deduped)
+
+    existing_articles: list[dict[str, Any]] = []
+    if merge_existing and output_json.exists():
+        try:
+            prev = json.loads(output_json.read_text(encoding="utf-8"))
+            existing_articles = prev.get("articles", [])
+        except Exception:
+            existing_articles = []
+
+    if merge_existing and existing_articles:
+        classified, history_merged_items = _merge_with_history(
+            newly_classified,
+            existing_articles,
+            min_date=min_date,
+            max_per_country=max_history_per_country,
+        )
+    else:
+        newly_classified.sort(
+            key=lambda x: (x["published_date"], x["relevance_score"]),
+            reverse=True,
+        )
+        classified = newly_classified
+        history_merged_items = 0
 
     per_lang_counts = Counter(a["language_code"] for a in classified)
     per_cat_counts = Counter(c for a in classified for c in a["policy_categories"])
     per_stage_counts = Counter(a["regulatory_stage"] for a in classified)
+    country_coverage = dict(
+        Counter(
+            a["country_iso3"]
+            for a in classified
+            if a.get("country_iso3") in known_isos
+        )
+    )
 
     language_stats = []
     for cfg in selected_langs:
@@ -285,6 +393,11 @@ def run_radar(
             "languages_configured": len(selected_langs),
             "languages_succeeded": sum(1 for s in language_stats if s["status"] != "error"),
             "languages_with_hits": sum(1 for s in language_stats if s["items_count"] > 0),
+            "country_scouts_run": country_scouts_run,
+            "mapped_jurisdictions_total": len(known_isos),
+            "mapped_jurisdictions_with_news": len(country_coverage),
+            "country_coverage": country_coverage,
+            "history_merged_items": history_merged_items,
             "total_items": len(classified),
             "monitoring_watchlist_count": len(monitoring_watchlist),
             "potential_new_jurisdictions_count": len(potential_new_only),
@@ -336,6 +449,40 @@ def main() -> None:
         help="Minimum publication date YYYY-MM-DD (default: 2025-01-01)",
     )
     parser.add_argument(
+        "--country-mode",
+        choices=["all", "batch", "none"],
+        default="all",
+        help="Country-targeted scout mode (default: all 63 mapped jurisdictions)",
+    )
+    parser.add_argument(
+        "--country-batch-size",
+        type=int,
+        default=16,
+        help="Batch size when --country-mode=batch (default: 16)",
+    )
+    parser.add_argument(
+        "--country-isos",
+        default="",
+        help="Optional comma-separated ISO3 list for targeted run (e.g., CAN,USA)",
+    )
+    parser.add_argument(
+        "--max-per-country",
+        type=int,
+        default=3,
+        help="Maximum new items fetched per country scout (default: 3)",
+    )
+    parser.add_argument(
+        "--no-merge-existing",
+        action="store_true",
+        help="Do not merge with historical items in existing news_updates.json",
+    )
+    parser.add_argument(
+        "--max-history-per-country",
+        type=int,
+        default=8,
+        help="Maximum retained historical articles per country (default: 8)",
+    )
+    parser.add_argument(
         "--output",
         type=Path,
         default=DEFAULT_OUTPUT_JSON,
@@ -349,19 +496,29 @@ def main() -> None:
         wanted = {x.strip().lower() for x in args.languages.split(",") if x.strip()}
         selected = [cfg for cfg in LANGUAGES_20 if cfg["code"] in wanted]
 
+    iso_list = [x.strip().upper() for x in args.country_isos.split(",") if x.strip()] or None
+
     payload = run_radar(
         selected_langs=selected,
         max_per_lang=args.max_per_lang,
         use_llm=args.use_llm,
         min_date=args.min_date,
         output_json=args.output,
+        country_mode=args.country_mode,
+        country_batch_size=args.country_batch_size,
+        country_isos=iso_list,
+        max_per_country=args.max_per_country,
+        merge_existing=not args.no_merge_existing,
+        max_history_per_country=args.max_history_per_country,
     )
     meta = payload["metadata"]
     print(
         f"20-Language Radar complete ({meta['classifier_mode']}):\n"
         f"  - Languages active: {meta['languages_succeeded']}/{meta['languages_configured']} "
         f"(with hits: {meta['languages_with_hits']})\n"
-        f"  - Total classified articles: {meta['total_items']}\n"
+        f"  - Mapped jurisdictions covered: {meta.get('mapped_jurisdictions_with_news', 0)}/{meta.get('mapped_jurisdictions_total', 0)} "
+        f"(country scouts run: {meta.get('country_scouts_run', 0)})\n"
+        f"  - Total classified articles: {meta['total_items']} (merged history: {meta.get('history_merged_items', 0)})\n"
         f"  - Known jurisdiction updates: {meta['known_jurisdiction_updates_count']} | "
         f"Potential new jurisdictions: {meta['potential_new_jurisdictions_count']}"
     )

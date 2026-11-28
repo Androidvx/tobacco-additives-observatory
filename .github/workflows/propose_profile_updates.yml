@@ -1,0 +1,89 @@
+name: Propose Regulatory Profile Updates (PR)
+
+on:
+  schedule:
+    - cron: '30 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      since_date:
+        description: 'Minimum article date YYYY-MM-DD (leave empty to use policies baseline_date)'
+        required: false
+        default: ''
+      apply_draft:
+        description: 'Write [DRAFT REVIEW] notes into web/data/policies.json on PR branch'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  propose-updates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Analyze Radar signals for profile updates
+        id: analyze
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INPUT_SINCE: ${{ github.event.inputs.since_date }}
+          INPUT_APPLY_DRAFT: ${{ github.event.inputs.apply_draft }}
+        run: |
+          ARGS=""
+          if [ -n "$INPUT_SINCE" ]; then
+            ARGS="$ARGS --since $INPUT_SINCE"
+          fi
+          if [ -n "$GEMINI_API_KEY" ]; then
+            ARGS="$ARGS --use-llm"
+          fi
+          if [ "$INPUT_APPLY_DRAFT" = "true" ]; then
+            ARGS="$ARGS --apply-draft"
+          fi
+          python -m agents.profile_updater $ARGS
+          COUNT=$(python -c "import json; print(json.load(open('agents/output/profile_update_proposals.json', encoding='utf-8'))['metadata']['proposals_count'])")
+          echo "proposals_count=$COUNT" >> "$GITHUB_OUTPUT"
+
+      - name: Create or update Review Pull Request
+        if: steps.analyze.outputs.proposals_count != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="radar/profile-updates"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add agents/output/profile_update_proposals.json agents/output/profile_update_pr_body.md
+          if [ -n "$(git status --porcelain web/data/policies.json)" ]; then
+            git add web/data/policies.json
+          fi
+          if git diff --staged --quiet; then
+            echo "No changes to commit on $BRANCH."
+            exit 0
+          fi
+          git commit -m "chore(radar): propose regulatory profile updates for review"
+          git push -f origin "$BRANCH"
+
+          EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --body-file agents/output/profile_update_pr_body.md
+          else
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "Radar: Proposed Regulatory Profile Updates (${{ steps.analyze.outputs.proposals_count }})" \
+              --body-file agents/output/profile_update_pr_body.md
+          fi

@@ -18,34 +18,55 @@ from agents.translator import TitleTranslator
 
 # Multilingual country/jurisdiction matcher -> (ISO3, EN, PT)
 COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
-    ("USA", "United States", "Estados Unidos", ["united states", "u.s.", "fda", "california", "massachusetts", "new york", "denver", "ohio", "oregon", "eua", "estados unidos", "ee.uu.", "états-unis", "сша", "アメリカ", "米国", "미국"]),
+    ("USA", "United States of America", "Estados Unidos da América", ["united states", "u.s.", "fda", "truth initiative", "california", "massachusetts", "new york", "denver", "ohio", "oregon", "rhode island", "eua", "estados unidos", "ee.uu.", "états-unis", "сша", "アメリカ", "米国", "미국"]),
     ("BRA", "Brazil", "Brasil", ["brazil", "brasil", "anvisa", "rdc 14", "stf", "бразилия", "ブラジル"]),
-    ("CAN", "Canada", "Canadá", ["canada", "canadá", "health canada", "ontario", "quebec", "alberta", "канада", "カナダ"]),
-    ("GBR", "United Kingdom", "Reino Unido", ["united kingdom", "u.k.", "uk ", "britain", "england", "scotland", "wales", "reino unido", "royaume-uni", "großbritannien", "великобритания", "イギリス", "영국"]),
-    ("AUS", "Australia", "Austrália", ["australia", "australi", "tga", "queensland", "victoria", "tasmania", "австралия", "オーストラリア", "호주"]),
+    ("CAN", "Canada", "Canadá", ["canada", "canadá", "health canada", "santé canada", "ontario", "quebec", "québec", "british columbia", "alberta", "nova scotia", "new brunswick", "manitoba", "saskatchewan", "nunavut", "канада", "カナダ"]),
+    ("GBR", "United Kingdom", "Reino Unido", ["united kingdom", "u.k.", "uk ", "britain", "england", "scotland", "wales", "tobacco and vapes bill", "reino unido", "royaume-uni", "großbritannien", "великобритания", "イギリス", "영국"]),
+    ("AUS", "Australia", "Austrália", ["australia", "australian", "tga", "queensland", "victoria", "tasmania", "new south wales", "австралия", "オーストラリア", "호주"]),
     ("CHN", "China", "China", ["china", "beijing", "中国", "国家烟草", "китай", "چین"]),
     ("HKG", "China (Hong Kong)", "China (Hong Kong)", ["hong kong", "香港"]),
-    ("EUR", "European Union", "União Europeia", ["european union", "eu ", "eutpd", "brussels", "european commission", "união europeia", "unión europea", "union européenne", "europäische union", "ес ", "евросоюз", "eu법"]),
+    ("EUR", "European Union", "União Europeia", ["european union", " eu ", "eutpd", "brussels", "european commission", "união europeia", "unión europea", "union européenne", "europäische union", "ес ", "евросоюз", "eu법"]),
+    ("ALB", "Albania", "Albânia", ["albania", "albânia", "shqipëria"]),
+    ("AUT", "Austria", "Áustria", ["austria", "áustria", "österreich"]),
+    ("BGR", "Bulgaria", "Bulgária", ["bulgaria", "bulgária", "българия"]),
+    ("HRV", "Croatia", "Croácia", ["croatia", "croácia", "hrvatska"]),
+    ("CYP", "Cyprus", "Chipre", [" cyprus ", "chipre", "κύπρος"]),
+    ("CZE", "Czechia", "Tchéquia", ["czechia", "czech republic", "tchéquia", "república tcheca"]),
     ("DEU", "Germany", "Alemanha", ["germany", "deutschland", "alemanha", "alemania", "allemagne", "германия", "ドイツ"]),
     ("FRA", "France", "França", ["france", "frança", "francia", "frankreich", "франция", "フランス"]),
+    ("GRC", "Greece", "Grécia", ["greece", "grécia", "ελλάδα"]),
+    ("HUN", "Hungary", "Hungria", ["hungary", "hungria", "magyarország"]),
     ("NLD", "Netherlands", "Países Baixos", ["netherlands", "dutch", "nederland", "países baixos", "holanda", "niederlande"]),
+    ("EST", "Estonia", "Estônia", ["estonia", "estônia", "eesti"]),
     ("FIN", "Finland", "Finlândia", ["finland", "finlândia", "finnish", "suomi", "finlande", "finnland"]),
-    ("DNK", "Denmark", "Dinamarca", ["denmark", "danish", "dinamarca", "danemark", "dänemark"]),
-    ("POL", "Poland", "Polônia", ["poland", "polish", "polônia", "polonia", "pologne", "polen", "польша"]),
+    ("DNK", "Denmark", "Dinamarca", ["denmark", "danish", "danmark", "dinamarca", "danemark", "dänemark"]),
+    ("LTU", "Lithuania", "Lituânia", ["lithuania", "lituânia", "lietuva"]),
+    ("POL", "Poland", "Polônia", ["poland", "polish", "polska", "polônia", "polonia", "pologne", "polen", "польша"]),
     ("LUX", "Luxembourg", "Luxemburgo", ["luxembourg", "luxemburgo", "luxemburg"]),
-    ("LVA", "Latvia", "Letônia", ["latvia", "letônia", "letonia", "lettland", "латвия"]),
-    ("BEL", "Belgium", "Bélgica", ["belgium", "bélgica", "belgique", "belgien"]),
+    ("MLT", "Malta", "Malta", [" malta "]),
+    ("LVA", "Latvia", "Letônia", ["latvia", "latvija", "letônia", "letonia", "lettland", "латвия"]),
+    ("BEL", "Belgium", "Bélgica", ["belgium", "bélgica", "belgique", "belgien", "belgië"]),
     ("ITA", "Italy", "Itália", ["italy", "italia", "itália", "italie", "italien", "италия"]),
     ("ESP", "Spain", "Espanha", ["spain", "españa", "espanha", "espagne", "spanien", "испания"]),
     ("PRT", "Portugal", "Portugal", ["portugal", "portugu"]),
-    ("SWE", "Sweden", "Suécia", ["sweden", "suécia", "suecia", "suède", "schweden", "швеция"]),
+    ("ROU", "Romania", "Romênia", ["romania", "romênia", "românia"]),
+    ("SVK", "Slovakia", "Eslováquia", ["slovakia", "eslováquia", "slovensko"]),
+    ("SVN", "Slovenia", "Eslovênia", ["slovenia", "eslovênia", "slovenija"]),
+    ("SWE", "Sweden", "Suécia", ["sweden", "sverige", "suécia", "suecia", "suède", "schweden", "швеция"]),
     ("IRL", "Ireland", "Irlanda", ["ireland", "irlanda", "irlande", "irland"]),
+    ("MDA", "Moldova", "Moldávia", ["moldova", "moldávia"]),
+    ("MNE", "Montenegro", "Montenegro", ["montenegro"]),
     ("TUR", "Türkiye", "Turquia", ["turkey", "türkiye", "turquia", "turquía", "turquie", "türkei", "турция"]),
     ("RUS", "Russia", "Rússia", ["russia", "россия", "россии", "госдум", "минздрав"]),
     ("UKR", "Ukraine", "Ucrânia", ["ukraine", "ucrânia", "ucrania", "украин"]),
     ("SAU", "Saudi Arabia", "Arábia Saudita", ["saudi", "sfda", "السعودية", "المملكة العربية السعودية"]),
-    ("ARE", "United Arab Emirates", "Emirados Árabes Unidos", ["uae", "dubai", "abu dhabi", "الإمارات"]),
+    ("ARE", "United Arab Emirates", "Emirados Árabes Unidos", ["united arab emirates", "uae", "dubai", "abu dhabi", "الإمارات"]),
+    ("BHR", "Bahrain", "Bahrein", ["bahrain", "bahrein", "البحرين"]),
+    ("KWT", "Kuwait", "Kuwait", ["kuwait", "الكويت"]),
+    ("OMN", "Oman", "Omã", [" oman ", "oman's", "sultanate of oman", "سلطنة عمان"]),
+    ("QAT", "Qatar", "Catar", ["qatar", "catar", "قطر"]),
     ("IND", "India", "Índia", ["india", "índia", "भारत", "ভারত", "индия"]),
+    ("LKA", "Sri Lanka", "Sri Lanka", ["sri lanka"]),
     ("IDN", "Indonesia", "Indonésia", ["indonesia", "indonésia", "bpom", "kemenkes"]),
     ("JPN", "Japan", "Japão", ["japan", "japão", "日本", "厚労省"]),
     ("KOR", "South Korea", "Coreia do Sul", ["korea", "한국", "식약처", "보건복지부", "coreia"]),
@@ -54,15 +75,28 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("PHL", "Philippines", "Filipinas", ["philippines", "filipinas"]),
     ("MYS", "Malaysia", "Malásia", ["malaysia", "malásia"]),
     ("SGP", "Singapore", "Singapura", ["singapore", "singapura", "hsa"]),
+    ("KIR", "Kiribati", "Kiribati", ["kiribati"]),
     ("NZL", "New Zealand", "Nova Zelândia", ["new zealand", "nova zelândia"]),
     ("MEX", "Mexico", "México", ["mexico", "méxico", "cofepris"]),
     ("ARG", "Argentina", "Argentina", ["argentina"]),
     ("CHL", "Chile", "Chile", ["chile"]),
     ("COL", "Colombia", "Colômbia", ["colombia", "colômbia"]),
+    ("ATG", "Antigua and Barbuda", "Antígua e Barbuda", ["antigua and barbuda", "antigua"]),
+    ("BMU", "Bermuda", "Bermudas", ["bermuda", "bermudas"]),
+    ("URY", "Uruguay", "Uruguai", ["uruguay", "uruguai"]),
+    ("CPV", "Cabo Verde", "Cabo Verde", ["cabo verde", "cape verde"]),
+    ("COG", "Congo", "República do Congo", ["republic of the congo", "congo-brazzaville", "república do congo"]),
+    ("ETH", "Ethiopia", "Etiópia", ["ethiopia", "etiópia"]),
+    ("MRT", "Mauritania", "Mauritânia", ["mauritania", "mauritânia"]),
+    ("MUS", "Mauritius", "Maurício", ["mauritius", "maurício"]),
+    ("NGA", "Nigeria", "Nigéria", ["nigeria", "nigéria"]),
+    ("NER", "Niger", "Níger", [" niger ", "niger's"]),
+    ("SEN", "Senegal", "Senegal", ["senegal", "sénégal"]),
+    ("SLE", "Sierra Leone", "Serra Leoa", ["sierra leone", "serra leoa"]),
+    ("UGA", "Uganda", "Uganda", ["uganda"]),
     ("KEN", "Kenya", "Quênia", ["kenya", "quênia"]),
     ("ZAF", "South Africa", "África do Sul", ["south africa", "áfrica do sul"]),
-    ("NGA", "Nigeria", "Nigéria", ["nigeria", "nigéria"]),
-    ("IRN", "Iran", "Irã", ["iran", "irã", "ایران", "تهران"]),
+    ("IRN", "Iran (Islamic Republic of)", "Irã (República Islâmica do)", [" iran ", "iran's", "iranian", "irã", "ایران", "تهران"]),
     ("PAK", "Pakistan", "Paquistão", ["pakistan", "پاکستان"]),
     ("BGD", "Bangladesh", "Bangladesh", ["bangladesh", "বাংলাদেশ"]),
     ("CHE", "Switzerland", "Suíça", ["switzerland", "schweiz", "suisse", "svizzera", "suíça"]),
@@ -81,7 +115,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("SRB", "Serbia", "Sérvia", ["serbia", "sérvia", "сербия"]),
     ("TZA", "Tanzania", "Tanzânia", ["tanzania", "tanzânia"]),
     ("GHA", "Ghana", "Gana", ["ghana", "gana"]),
-    ("TWN", "Taiwan", "Taiwan", ["taiwan", "台湾"]),
+    ("TWN", "China (Taiwan)", "China (Taiwan)", ["taiwan", "台湾"]),
 ]
 
 ISO_TO_PT: dict[str, str] = {iso: pt for iso, _, pt, _ in COUNTRY_PATTERNS}
@@ -155,6 +189,10 @@ class RegulatoryClassifierAgent:
         resolved_en = (title_en or item["title_original"]).strip()
         blob = f"{item['title_original']} {resolved_en} {item['snippet_original']}"
         iso3, country_en, country_pt = self._detect_country(blob)
+        if iso3 is None and item.get("target_iso3"):
+            iso3 = item["target_iso3"]
+            country_en = item.get("target_name_en") or iso3
+            country_pt = item.get("target_name_pt") or ISO_TO_PT.get(iso3, country_en)
 
         cats: list[str] = []
         if PACKAGING_CUES.search(blob):
@@ -276,7 +314,7 @@ class RegulatoryClassifierAgent:
                 continue
             if not llm.get("is_relevant", True):
                 continue
-            iso3 = llm.get("country_iso3")
+            iso3 = llm.get("country_iso3") or item.get("target_iso3")
             if iso3 is None or iso3 == "EUR":
                 delta = "regional_watch"
             elif iso3 in self.known_isos:
@@ -285,9 +323,14 @@ class RegulatoryClassifierAgent:
                 delta = "potential_new_jurisdiction"
 
             title_en = llm.get("title_en") or item["title_original"]
-            country_en = llm.get("country_name_en") or "Global / Regional"
+            country_en = (
+                llm.get("country_name_en")
+                if llm.get("country_iso3")
+                else (item.get("target_name_en") or llm.get("country_name_en") or "Global / Regional")
+            )
             country_pt = (
-                llm.get("country_name_pt")
+                (llm.get("country_name_pt") if llm.get("country_iso3") else None)
+                or item.get("target_name_pt")
                 or ISO_TO_PT.get(iso3 or "", "")
                 or country_en
             )
