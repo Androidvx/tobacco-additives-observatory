@@ -458,7 +458,8 @@ code {
   top: 12px;
   right: 12px;
   z-index: 800;
-  display: flex;
+  display: grid;
+  grid-template-columns: auto auto auto auto;
   align-items: center;
   gap: 6px;
 }
@@ -491,6 +492,11 @@ code {
 .map-tool-btn-cite:hover {
   background: #1e3a5f;
   border-color: #1e3a5f;
+}
+
+.map-tool-btn-reset {
+  grid-column: 2 / -1;
+  justify-self: start;
 }
 
 .map-attribution {
@@ -1234,6 +1240,7 @@ code {
     top: 10px;
     right: 8px;
     gap: 4px;
+    display: flex;
     flex-wrap: wrap;
     justify-content: flex-end;
     max-width: calc(100% - 130px);

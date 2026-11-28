@@ -49,6 +49,7 @@ const I18N = {
     export_png_title: 'Exportar imagem PNG em alta resolução',
     export_svg_title: 'Exportar gráfico vetorial SVG',
     btn_cite_this: 'Como citar',
+    reset_zoom_map: 'Redefinir zoom',
     cite_btn_title: 'Citar este observatório',
     cite_modal_title: 'Como citar',
     cite_modal_intro: 'Selecione o formato de citação desejado abaixo ou clique em Copiar.',
@@ -245,6 +246,7 @@ const I18N = {
     export_png_title: 'Export high-resolution PNG',
     export_svg_title: 'Export vector SVG',
     btn_cite_this: 'Cite this',
+    reset_zoom_map: 'Reset Zoom',
     cite_btn_title: 'Cite this observatory',
     cite_modal_title: 'Cite this',
     cite_modal_intro: 'Choose a citation format below or click Copy.',
@@ -2582,6 +2584,10 @@ function bindEvents() {
   });
 
   document.getElementById('btn-fit-results').addEventListener('click', () => {
+    resetMapView();
+  });
+
+  document.getElementById('btn-reset-zoom-map').addEventListener('click', () => {
     resetMapView();
   });
 
