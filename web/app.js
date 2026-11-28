@@ -65,7 +65,7 @@ const I18N = {
     about_methodology_intro: 'Este mapa baseia-se nos dados, na nomenclatura e na classificação apresentados em:',
     btn_all_references: 'Referências',
     report_title: 'Reportar Erro ou Atualização Regulatória',
-    report_intro: 'Encontrou uma imprecisão, link quebrado ou nova norma sobre aditivos/sabores? Preencha os campos abaixo e envie diretamente por GitHub Issue ou e-mail.',
+    report_intro: 'Encontrou uma imprecisão, link quebrado ou nova norma sobre aditivos/sabores? Preencha os campos abaixo e clique em Enviar para encaminhar por e-mail.',
     report_type_label: 'Tipo de envio',
     report_opt_error: 'Correção / Erro nos dados',
     report_opt_update: 'Atualização regulatória / Nova lei',
@@ -76,8 +76,7 @@ const I18N = {
     report_details_placeholder: 'Descreva o que deve ser corrigido ou atualizado (lei, data de vigência, produtos abrangidos)...',
     report_source_label: 'Fonte oficial ou link de referência (opcional)',
     report_source_placeholder: 'https://...',
-    report_btn_github: 'Enviar via GitHub Issue',
-    report_btn_email: 'Enviar por E-mail',
+    report_btn_submit: 'Enviar',
     report_err_required: 'Por favor, preencha a descrição antes de enviar.',
     drawer_report_btn: 'Reportar erro ou atualização para esta jurisdição',
     references_modal_title: 'Referências Utilizadas',
@@ -250,7 +249,7 @@ const I18N = {
     about_methodology_intro: 'This map is based on the data, nomenclature, and classification presented in:',
     btn_all_references: 'References',
     report_title: 'Report Error or Regulatory Update',
-    report_intro: 'Found an inaccuracy, broken link, or new additive/flavour regulation? Fill in the fields below and submit via GitHub Issue or email.',
+    report_intro: 'Found an inaccuracy, broken link, or new additive/flavour regulation? Fill in the fields below and click Send to submit by email.',
     report_type_label: 'Submission type',
     report_opt_error: 'Error / Data correction',
     report_opt_update: 'Regulatory update / New law',
@@ -261,8 +260,7 @@ const I18N = {
     report_details_placeholder: 'Describe what should be corrected or updated (law, effective date, covered products)...',
     report_source_label: 'Official source or reference URL (optional)',
     report_source_placeholder: 'https://...',
-    report_btn_github: 'Submit via GitHub Issue',
-    report_btn_email: 'Send via Email',
+    report_btn_submit: 'Send',
     report_err_required: 'Please enter a description before submitting.',
     drawer_report_btn: 'Report error or update for this jurisdiction',
     references_modal_title: 'References',
@@ -2411,12 +2409,11 @@ function bindEvents() {
     ];
     const body = bodyLines.join('\n');
     return {
-      githubUrl: `https://github.com/Androidvx/tobacco-additives-observatory/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`,
-      mailtoUrl: `mailto:andre.sp.ensp@gmail.com?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`,
+      mailtoUrl: `mailto:androidvx@gmail.com?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`,
       detailsVal,
     };
   };
-  const submitReport = (channel) => {
+  const submitReport = () => {
     const valEl = document.getElementById('report-validation');
     const built = window.buildReportUrls();
     if (!built.detailsVal) {
@@ -2425,11 +2422,7 @@ function bindEvents() {
       return;
     }
     if (valEl) valEl.textContent = '';
-    if (channel === 'github') {
-      window.open(built.githubUrl, '_blank', 'noopener');
-    } else {
-      window.location.href = built.mailtoUrl;
-    }
+    window.location.href = built.mailtoUrl;
   };
   document.getElementById('btn-authorship').addEventListener('click', openAuthorship);
   document.getElementById('authorship-close').addEventListener('click', closeAuthorship);
@@ -2441,8 +2434,7 @@ function bindEvents() {
   document.getElementById('references-search').addEventListener('input', renderAllReferencesModal);
   document.getElementById('btn-report').addEventListener('click', () => window.openReportModal());
   document.getElementById('report-close').addEventListener('click', closeReportModal);
-  document.getElementById('btn-report-github').addEventListener('click', () => submitReport('github'));
-  document.getElementById('btn-report-email').addEventListener('click', () => submitReport('email'));
+  document.getElementById('btn-report-submit').addEventListener('click', submitReport);
   authorshipModal.addEventListener('click', (e) => {
     if (e.target === authorshipModal) closeAuthorship();
   });
