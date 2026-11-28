@@ -1437,3 +1437,12 @@ code {
   overflow-x: auto;
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
+
+.cite-code code {
+  background: transparent;
+  color: #f8fafc;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+  font-family: inherit;
+}
