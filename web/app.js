@@ -477,7 +477,7 @@ const LAYER_CONFIGS = {
       { key: 'functional', color: '#0f766e', pt: 'Design Funcional', en: 'Functional Design' },
       { key: 'sensorial_health', color: '#2563eb', pt: 'Design Sensorial + Riscos à Saúde', en: 'Sensorial Design + Health Concerns' },
       { key: 'sensorial_sales', color: '#0284c7', pt: 'Sensorial / Proibição de Venda', en: 'Sensorial / Sales Ban' },
-      { key: 'health_only', color: '#d97706', pt: 'Apenas Riscos à Saúde / Lista Positiva', en: 'Health Concerns / Positive List Only' },
+      { key: 'health_only', color: '#d97706', pt: 'Riscos à Saúde', en: 'Health Concerns' },
       { key: 'packaging_only', color: '#ea580c', pt: 'Apenas Embalagem e Rotulagem', en: 'Packaging & Labelling Only' },
       { key: 'pending', color: '#7c3aed', hatched: true, pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative' },
       { key: 'reversed', color: '#dc2626', pt: 'Política revogada', en: 'Reversed policy' },
