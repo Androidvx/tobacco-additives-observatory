@@ -152,7 +152,7 @@ const I18N = {
     filter_status: 'Situação legal',
     opt_status_all: 'Todas',
     opt_status_in_force: 'Em vigor',
-    opt_status_litigation: 'Em vigor (com litígios/liminares)',
+    opt_status_litigation: 'Litígios / Liminares',
     opt_status_pending: 'Promulgada, ainda não vigente',
     opt_status_reversed: 'Revogada',
     only_updates_2025: 'Somente atualizações 2025–2026',
@@ -348,7 +348,7 @@ const I18N = {
     filter_status: 'Legal Status',
     opt_status_all: 'All',
     opt_status_in_force: 'In force',
-    opt_status_litigation: 'In force (litigation / injunctions)',
+    opt_status_litigation: 'Litigation / Injunctions',
     opt_status_pending: 'Enacted, not yet operative',
     opt_status_reversed: 'Reversed',
     only_updates_2025: '2025–2026 updates only',
@@ -448,7 +448,7 @@ const PRODUCT_LABELS = {
 
 const STATUS_LABELS = {
   in_force: { pt: 'Em vigor', en: 'In force', cls: 'badge-green' },
-  in_force_litigation: { pt: 'Em vigor (litígios/liminares)', en: 'In force (litigation)', cls: 'badge-amber' },
+  in_force_litigation: { pt: 'Litígios / Liminares', en: 'Litigation / Injunctions', cls: 'badge-amber' },
   enacted_not_operative: { pt: 'Promulgada (não vigente)', en: 'Enacted (not operative)', cls: 'badge-purple' },
   reversed: { pt: 'Revogada', en: 'Reversed', cls: 'badge-red' },
 };
