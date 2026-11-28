@@ -44,9 +44,9 @@
           "region": "EMR",
           "name_en": "Eastern Mediterranean Region (EMR)",
           "name_pt": "Mediterrâneo Oriental (EMR)",
-          "regulated": 6,
+          "regulated": 7,
           "total": 21,
-          "pct": 28.6
+          "pct": 33.3
         },
         {
           "region": "EUR",
@@ -54,7 +54,7 @@
           "name_pt": "Região Europeia (EUR)",
           "regulated": 34,
           "total": 53,
-          "pct": 64.6
+          "pct": 64.2
         },
         {
           "region": "AMR",
@@ -76,9 +76,9 @@
           "region": "WPR",
           "name_en": "Western Pacific Region (WPR)",
           "name_pt": "Pacífico Ocidental (WPR)",
-          "regulated": 4,
+          "regulated": 5,
           "total": 27,
-          "pct": 14.8
+          "pct": 18.5
         }
       ],
       "table_3_3_comparison": [

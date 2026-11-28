@@ -203,9 +203,8 @@ const I18N = {
     fw_who_title: 'Cobertura por Região da OMS',
     th_who_region: 'Região OMS',
     th_countries_in_region: 'Países na Região',
-    th_regulated_2024: 'Com Regulação (Artigo jul/2024)',
-    th_pct_2024: '% Base 2024',
-    th_mapped_2026: 'Jurisdições Mapeadas (nov/2026)',
+    th_mapped_current: 'Jurisdições Mapeadas',
+    th_pct_coverage: '% Cobertura',
     radar_title: 'Radar Regulatório Global — Agentes de Monitoramento',
     radar_sub: 'Superando a limitação multilíngue descrita em Oliveira da Silva & Bialous (2024), 20 agentes autônomos buscam atualizações sobre aditivos, sabores e mentol nas 20 principais línguas do mundo.',
     radar_langs_heading: 'Cobertura dos 20 Agentes Linguísticos',
@@ -400,9 +399,8 @@ const I18N = {
     fw_who_title: 'Coverage by WHO Region',
     th_who_region: 'WHO Region',
     th_countries_in_region: 'Countries in Region',
-    th_regulated_2024: 'With Policy (Jul 2024 Paper)',
-    th_pct_2024: '% 2024 Baseline',
-    th_mapped_2026: 'Mapped Jurisdictions (Nov 2026)',
+    th_mapped_current: 'Mapped Jurisdictions',
+    th_pct_coverage: '% Coverage',
     radar_title: 'Global Regulatory Radar — Monitoring Agents',
     radar_sub: 'Addressing the multilingual limitation noted in Oliveira da Silva & Bialous (2024), 20 autonomous scout agents monitor additive, flavour and menthol updates across the 20 most widely spoken languages.',
     radar_langs_heading: 'Coverage Across 20 Language Scouts',
@@ -1908,19 +1906,57 @@ function renderFramework() {
     byWho2026[j.who_region] = (byWho2026[j.who_region] || 0) + 1;
   }
 
-  document.getElementById('who-region-tbody').innerHTML = fw.who_region_stats_2024_baseline
-    .map(
-      (r) => `
+  const formatBaselineMonthYear = (isoDate, lang) => {
+    if (!isoDate) return '';
+    const parts = String(isoDate).split('-');
+    if (parts.length < 2) return isoDate;
+    const year = parts[0];
+    const monthIdx = Number(parts[1]) - 1;
+    const monthsEn = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const monthsPt = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+    if (monthIdx < 0 || monthIdx > 11) return isoDate;
+    return lang === 'pt' ? `${monthsPt[monthIdx]}/${year}` : `${monthsEn[monthIdx]} ${year}`;
+  };
+
+  const thMappedEl = document.getElementById('th-who-mapped');
+  if (thMappedEl) {
+    const monthYear = formatBaselineMonthYear(state.policies.metadata.baseline_date, state.lang);
+    thMappedEl.textContent = monthYear ? `${t('th_mapped_current')} (${monthYear})` : t('th_mapped_current');
+  }
+
+  const whoRows = fw.who_region_stats || fw.who_region_stats_2024_baseline || [];
+  let totalCountries = 0;
+  let totalMapped = 0;
+
+  const regionHtml = whoRows
+    .map((r) => {
+      const mapped = byWho2026[r.region] || 0;
+      const pct = r.total ? ((mapped / r.total) * 100).toFixed(1) : '0.0';
+      totalCountries += Number(r.total || 0);
+      totalMapped += mapped;
+      return `
       <tr>
         <td><strong>${escapeHtml(state.lang === 'pt' ? r.name_pt : r.name_en)}</strong></td>
         <td>${r.total}</td>
-        <td>${r.regulated}</td>
-        <td>${r.pct}%</td>
-        <td><strong>${byWho2026[r.region] || 0}</strong></td>
+        <td><strong>${mapped}</strong></td>
+        <td>${pct}%</td>
       </tr>
-    `
-    )
+    `;
+    })
     .join('');
+
+  const totalPct = totalCountries ? ((totalMapped / totalCountries) * 100).toFixed(1) : '0.0';
+  const totalLabel = state.lang === 'pt' ? 'Total' : 'Total';
+  const totalRowHtml = `
+    <tr>
+      <td><strong>${totalLabel}</strong></td>
+      <td><strong>${totalCountries}</strong></td>
+      <td><strong>${totalMapped}</strong></td>
+      <td><strong>${totalPct}%</strong></td>
+    </tr>
+  `;
+
+  document.getElementById('who-region-tbody').innerHTML = regionHtml + totalRowHtml;
 
   const fwAcronymsEl = document.getElementById('framework-acronyms-box');
   if (fwAcronymsEl) {
