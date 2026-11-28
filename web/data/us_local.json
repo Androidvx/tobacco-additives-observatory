@@ -1,0 +1,3326 @@
+{
+  "methodology_note_en": "US national, state, and local measures use distinct policy scopes and definitions. Surveillance counts (Truth Initiative (2026): 437 jurisdictions including 7 statewide; CTFK: >420 localities; ANRF: 336 municipalities total / 147 named without exemptions; PHLC) are non-comparable and must not be conflated as 437 comprehensive menthol bans. The 239 named local rows below represent the consolidated appendix inventory.",
+  "methodology_note_pt": "As medidas federais, estaduais e municipais nos EUA usam escopos e definições distintas. As contagens de monitoramento (Truth Initiative (2026): 437 jurisdições incluindo 7 estaduais; CTFK: >420 localidades; ANRF: 336 municípios no total / 147 sem exceções; PHLC) não são diretamente comparáveis nem equivalem a 437 proibições abrangentes de mentol. As 239 jurisdições locais abaixo compõem o apêndice nominal consolidado.",
+  "surveillance_totals": {
+    "truth_q2_2026_total": 437,
+    "truth_statewide": 7,
+    "ctfk_2026": ">420",
+    "anrf_total": 336,
+    "anrf_no_exemptions": 147,
+    "appendix_named_rows": 239,
+    "context_text": "2026 DATA CONTEXT: Truth Initiative (2026) counted 437 US jurisdictions with some flavour-sales restriction (7 statewide; plus county, city, town and village policies). Its 13-state jurisdiction count excludes Utah and DC from that particular per-state local list. These numbers are NOT synonymous with 437 comprehensive menthol bans. CTFK reported >420 localities under distinct criteria; ANRF listed 336 municipalities with some restriction, but its named no-exceptions inventory lists only 147. [80–83]"
+  },
+  "states": [
+    {
+      "state": "California",
+      "status_category": "statewide_comprehensive",
+      "truth_q2_2026_count": "159",
+      "summary": "Statewide comprehensive sale restriction (with defined exemptions for hookah and premium cigars); menthol cigarettes are restricted. Laws AB 3218 and SB 1230 took effect on 1 January 2025; the Unflavored Tobacco List was published on 31 December 2025. Local examples: Berkeley, Oakland, San Francisco, Los Angeles County, Alameda County, San Mateo County, and Sacramento. [80, 82, 84–85] (2026)",
+      "summary_pt": "Restrição estadual abrangente de vendas (com exceções definidas para narguilé e charutos premium); cigarros mentolados restritos. Leis AB 3218 e SB 1230 reforçadas a partir de 1º/01/2025; Lista de Tabaco sem Sabor publicada em 31/12/2025. Exemplos locais: Berkeley, Oakland, San Francisco, Condado de Los Angeles, Condado de Alameda, Condado de San Mateo e Sacramento. [80, 82, 84–85] (2026)",
+      "reference_ids": [
+        80,
+        82,
+        84,
+        85
+      ]
+    },
+    {
+      "state": "Colorado",
+      "status_category": "partial_or_local",
+      "truth_q2_2026_count": "15",
+      "summary": "No comprehensive statewide flavour-sales ban. Local rules differ: Aspen, Breckenridge, Carbondale, Dillon, Eagle, Edgewater, Frisco, Glenwood Springs, Golden, and Snowmass Village enforce broad restrictions; Denver Ordinance 24-1765 prohibits most flavoured tobacco/nicotine retail sales (including menthol, with a hookah exemption), enforced since 1 January 2026. Boulder and Keystone retain narrower exemptions. [80, 82, 86] (2026)",
+      "summary_pt": "Sem proibição estadual abrangente de venda de sabores. Regras locais variam: Aspen, Breckenridge, Carbondale, Dillon, Eagle, Edgewater, Frisco, Glenwood Springs, Golden e Snowmass Village adotam restrições amplas; a Portaria 24-1765 de Denver proíbe a maioria das vendas de tabaco/nicotina com sabor (incluindo mentol, com exceção para narguilé), com fiscalização desde 1º/01/2026. Boulder e Keystone têm exceções mais específicas. [80, 82, 86] (2026)",
+      "reference_ids": [
+        80,
+        82,
+        86
+      ]
+    },
+    {
+      "state": "Georgia",
+      "status_category": "partial_or_local",
+      "truth_q2_2026_count": "1",
+      "summary": "Local restriction reported in Watkinsville; menthol cigarette sales are not subject to a comprehensive ban. No broad statewide flavour prohibition. [80, 82] (2026)",
+      "summary_pt": "Restrição local registrada em Watkinsville; cigarros mentolados não são proibidos de forma abrangente. Sem proibição estadual ampla. [80, 82] (2026)",
+      "reference_ids": [
+        80,
+        82
+      ]
+    },
+    {
+      "state": "Illinois",
+      "status_category": "statewide_comprehensive",
+      "truth_q2_2026_count": "5",
+      "summary": "Local policies vary: Evanston has a comprehensive ban; Chicago prohibits flavoured e-cigarettes and restricts other flavoured tobacco sales near secondary schools (with retailer exemptions); Cook County, River Forest, and Skokie maintain limited or mixed-scope restrictions. No comprehensive statewide ban. [80, 82] (2026)",
+      "summary_pt": "Políticas locais variam: Evanston possui proibição abrangente; Chicago proíbe cigarros eletrônicos com sabor e restringe a venda de outros produtos saborizados perto de escolas secundárias (com exceções para varejistas); Condado de Cook, River Forest e Skokie adotam escopo limitado ou misto. Sem proibição estadual abrangente. [80, 82] (2026)",
+      "reference_ids": [
+        80,
+        82
+      ]
+    },
+    {
+      "state": "Maine",
+      "status_category": "statewide_partial",
+      "truth_q2_2026_count": "9",
+      "summary": "Statewide restriction covers flavoured non-premium cigars (premium cigars exempt); not a statewide all-products ban. Localities include Bangor, Bar Harbor, Brunswick, Falmouth, Hallowell, Portland, South Portland, and Rockland, with differing product and flavour coverage. [80, 82, 90] (2026)",
+      "summary_pt": "Restrição estadual abrange charutos não premium com sabor (charutos premium isentos); não é uma proibição estadual para todos os produtos. Localidades incluem Bangor, Bar Harbor, Brunswick, Falmouth, Hallowell, Portland, South Portland e Rockland, com escopos variados. [80, 82, 90] (2026)",
+      "reference_ids": [
+        80,
+        82,
+        90
+      ]
+    },
+    {
+      "state": "Maryland",
+      "status_category": "partial_or_local",
+      "truth_q2_2026_count": "1",
+      "summary": "No active statewide ban on all flavoured e-cigarettes (a 2020 enforcement priority against unauthorized flavoured products was not sustained). Local example: Montgomery County restricts sales within designated youth-oriented buffer zones, without a blanket countywide menthol-cigarette ban. [80, 82] (2026)",
+      "summary_pt": "Sem proibição estadual ativa para todos os cigarros eletrônicos com sabor (prioridade de fiscalização de 2020 não mantida). Exemplo local: Condado de Montgomery restringe vendas em zonas de proteção próximas a áreas frequentadas por jovens, sem proibição geral de mentol em todo o condado. [80, 82] (2026)",
+      "reference_ids": [
+        80,
+        82
+      ]
+    },
+    {
+      "state": "Massachusetts",
+      "status_category": "statewide_comprehensive",
+      "truth_q2_2026_count": "185",
+      "summary": "Statewide prohibition on the sale of most flavoured tobacco products, including menthol cigarettes, with a smoking-bar exception. Local examples: Amherst, Arlington, Brookline, Chelsea, Somerville, Revere, Needham, Newton, Winchester, and Wakefield; municipal nicotine-free-generation rules also apply in some cities. [80, 82] (2026)",
+      "summary_pt": "Proibição estadual da venda da maioria dos produtos de tabaco com sabor, incluindo cigarros mentolados, com exceção para bares de fumo (smoking bars). Exemplos locais: Amherst, Arlington, Brookline, Chelsea, Somerville, Revere, Needham, Newton, Winchester e Wakefield; regras municipais de geração livre de nicotina aplicam-se separadamente em algumas cidades. [80, 82] (2026)",
+      "reference_ids": [
+        80,
+        82
+      ]
+    },
+    {
+      "state": "Minnesota",
+      "status_category": "statewide_comprehensive",
+      "truth_q2_2026_count": "36",
+      "summary": "No comprehensive statewide ban. Local ordinances vary substantially: Bloomington, Edina, Golden Valley, Mendota Heights, Moorhead, Brown County, and Rice County maintain broad restrictions without exemptions; Minneapolis and St. Paul allow certain menthol sales in adult-only specialty shops; Duluth, Hennepin County, and Roseville have narrower retailer exemptions. [80, 82] (2026)",
+      "summary_pt": "Sem proibição estadual abrangente. Portarias municipais variam: Bloomington, Edina, Golden Valley, Mendota Heights, Moorhead, Condado de Brown e Condado de Rice adotam restrições amplas sem exceções; Minneapolis e St. Paul permitem certas vendas de mentol em lojas especializadas para adultos; Duluth, Condado de Hennepin e Roseville possuem outras exceções varejistas. [80, 82] (2026)",
+      "reference_ids": [
+        80,
+        82
+      ]
+    },
+    {
+      "state": "Montana",
+      "status_category": "statewide_comprehensive",
+      "truth_q2_2026_count": "Not counted",
+      "summary": "No comprehensive statewide flavour-sales ban. Missoula is listed in the ANRF no-exemptions municipal inventory, but is excluded from the 13-state consolidated jurisdiction count; verify local ordinance enforceability before combining sources. [81–82] (2026)",
+      "summary_pt": "Sem proibição estadual abrangente de venda de sabores. Missoula consta no inventário municipal sem exceções da ANRF, mas não integra a contagem estadual consolidada de 13 estados; verificar a vigência e aplicabilidade da portaria local antes de combinar as fontes. [81–82] (2026)",
+      "reference_ids": [
+        81,
+        82
+      ]
+    },
+    {
+      "state": "New Jersey",
+      "status_category": "statewide_partial",
+      "truth_q2_2026_count": "6",
+      "summary": "Statewide ban on flavoured vaping products, without a blanket statewide ban on menthol cigarettes. Municipalities include Hanover Township, Jersey City, Paterson, Vineland, and Westfield, with varying product and buffer-zone exemptions. [80, 82, 95] (2026)",
+      "summary_pt": "Proibição estadual de produtos de vaporização (vapes) com sabor, sem proibição geral estadual de cigarros mentolados. Municípios incluem Hanover Township, Jersey City, Paterson, Vineland e Westfield, com escopos e exceções distintas. [80, 82, 95] (2026)",
+      "reference_ids": [
+        80,
+        82,
+        95
+      ]
+    },
+    {
+      "state": "New York",
+      "status_category": "statewide_partial",
+      "truth_q2_2026_count": "6",
+      "summary": "Statewide restriction on flavoured e-cigarettes, exempting FDA marketing-authorized products; menthol cigarettes are not banned statewide. Localities include New York City, Babylon, Hempstead, Nassau County, and Yonkers, with additional school/park buffer-zone rules in several jurisdictions. [80, 82, 95] (2026)",
+      "summary_pt": "Restrição estadual a cigarros eletrônicos com sabor, com exceção para produtos autorizados pela FDA; cigarros mentolados não são proibidos em nível estadual. Localidades incluem a cidade de Nova York, Babylon, Hempstead, Condado de Nassau e Yonkers, com regras adicionais em áreas próximas a escolas/parques. [80, 82, 95] (2026)",
+      "reference_ids": [
+        80,
+        82,
+        95
+      ]
+    },
+    {
+      "state": "North Dakota",
+      "status_category": "statewide_comprehensive",
+      "truth_q2_2026_count": "2",
+      "summary": "Local restrictions reported in Cando and Linton; menthol cigarettes are generally exempted. No comprehensive statewide flavour ban. [80, 82] (2026)",
+      "summary_pt": "Restrições locais registradas em Cando e Linton; cigarros mentolados geralmente isentos. Sem proibição estadual abrangente de sabores. [80, 82] (2026)",
+      "reference_ids": [
+        80,
+        82
+      ]
+    },
+    {
+      "state": "Ohio",
+      "status_category": "litigation_or_pending",
+      "truth_q2_2026_count": "6",
+      "summary": "Local ordinances and Ohio's 2024 state-preemption law remain under litigation (Columbus v. State). The Ohio Supreme Court held a hearing on 27 October 2026, with a final merits decision still pending. Local examples include Columbus, Bexley, Grandview Heights, Toledo, and Worthington, with varying local scopes. [80, 82, 89] (2026)",
+      "summary_pt": "Leis locais e a lei estadual de preempção de 2024 seguem em litígio (Columbus v. State). A Suprema Corte de Ohio realizou audiência em 27/10/2026, com decisão final de mérito ainda pendente. Exemplos locais incluem Columbus, Bexley, Grandview Heights, Toledo e Worthington, com escopos variados. [80, 82, 89] (2026)",
+      "reference_ids": [
+        80,
+        82,
+        89
+      ]
+    },
+    {
+      "state": "Oregon",
+      "status_category": "litigation_or_pending",
+      "truth_q2_2026_count": "Not counted",
+      "summary": "Washington County Ordinance 878 was upheld by the Oregon Supreme Court on 7 May 2026 (enforcement timeline distinct from the ruling). Multnomah County Ordinance 1311 cleared litigation in October 2026, with its retail sales ban scheduled to take effect in 2027 (not yet operative as of Nov 2026). No statewide flavour ban. [80, 87–88] (2026)",
+      "summary_pt": "A Portaria 878 do Condado de Washington foi mantida pela Suprema Corte do Oregon em 07/05/2026 (com cronograma de fiscalização distinto da decisão). A Portaria 1311 do Condado de Multnomah superou o litígio em outubro de 2026, mas a proibição de venda está prevista apenas para 2027 (ainda não vigente em nov/2026). Sem proibição estadual. [80, 87–88] (2026)",
+      "reference_ids": [
+        80,
+        87,
+        88
+      ]
+    },
+    {
+      "state": "Rhode Island",
+      "status_category": "partial_or_local",
+      "truth_q2_2026_count": "4",
+      "summary": "Statewide restriction on flavoured ENDS/vaping products generally exempts menthol from the characterizing-flavour definition and does not ban menthol cigarettes statewide. Local examples include Central Falls, Johnston, Providence, and Barrington, with venue-based exemptions. [80, 82, 91] (2026)",
+      "summary_pt": "Restrição estadual a cigarros eletrônicos/ENDS com sabor, em geral isentando o sabor mentol da definição estadual de sabor característico; não proíbe cigarros mentolados em nível estadual. Exemplos locais: Central Falls, Johnston, Providence e Barrington, com exceções por tipo de estabelecimento. [80, 82, 91] (2026)",
+      "reference_ids": [
+        80,
+        82,
+        91
+      ]
+    },
+    {
+      "state": "Washington, DC",
+      "status_category": "district_comprehensive",
+      "truth_q2_2026_count": "1 (district)",
+      "summary": "District of Columbia maintains broad flavoured-tobacco sales restrictions covering menthol, with a defined hookah-bar exception and geographically specific provisions; counted separately from the 13-state municipal list. [80, 82] (2026)",
+      "summary_pt": "O Distrito de Colúmbia possui restrições amplas à venda de produtos de tabaco com sabor, incluindo mentol, com exceção definida para bares de narguilé e regras geográficas específicas; contabilizado separadamente da lista dos 13 estados. [80, 82] (2026)",
+      "reference_ids": [
+        80,
+        82
+      ]
+    },
+    {
+      "state": "Utah",
+      "status_category": "statewide_partial",
+      "truth_q2_2026_count": "1 (state)",
+      "summary": "State-level restrictions target flavoured e-cigarette products with exemptions; menthol vapes and menthol cigarettes are not subject to a comprehensive statewide ban (verify retail specialty-store and authorization exceptions under current statute). [80, 82, 95] (2026)",
+      "summary_pt": "Restrições estaduais direcionadas a cigarros eletrônicos com sabor, com exceções; produtos mentolados (vapes e cigarros) não estão sujeitos a proibição estadual abrangente (verificar exceções de lojas especializadas e autorizações na legislação vigente). [80, 82, 95] (2026)",
+      "reference_ids": [
+        80,
+        82,
+        95
+      ]
+    }
+  ],
+  "local_jurisdictions": [
+    {
+      "id": 1,
+      "state": "California",
+      "municipality": "Adelanto",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 2,
+      "state": "California",
+      "municipality": "Alameda",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 3,
+      "state": "California",
+      "municipality": "Alameda County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 4,
+      "state": "California",
+      "municipality": "Albany",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 5,
+      "state": "California",
+      "municipality": "Alhambra",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 6,
+      "state": "California",
+      "municipality": "Antioch",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 7,
+      "state": "California",
+      "municipality": "Baldwin Park",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 8,
+      "state": "California",
+      "municipality": "Benicia",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 9,
+      "state": "California",
+      "municipality": "Berkeley",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 10,
+      "state": "California",
+      "municipality": "Beverly Hills",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 11,
+      "state": "California",
+      "municipality": "Buena Park",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 12,
+      "state": "California",
+      "municipality": "Burlingame",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 13,
+      "state": "California",
+      "municipality": "Capitola",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 14,
+      "state": "California",
+      "municipality": "Carpinteria",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 15,
+      "state": "California",
+      "municipality": "Carson",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 16,
+      "state": "California",
+      "municipality": "Clovis",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 17,
+      "state": "California",
+      "municipality": "Contra Costa County",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 18,
+      "state": "California",
+      "municipality": "Corte Madera",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 19,
+      "state": "California",
+      "municipality": "Cudahy",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 20,
+      "state": "California",
+      "municipality": "Cupertino",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 21,
+      "state": "California",
+      "municipality": "Davis",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 22,
+      "state": "California",
+      "municipality": "Dublin",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 23,
+      "state": "California",
+      "municipality": "East Palo Alto",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 24,
+      "state": "California",
+      "municipality": "El Dorado County",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 25,
+      "state": "California",
+      "municipality": "El Monte",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 26,
+      "state": "California",
+      "municipality": "Emeryville",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 27,
+      "state": "California",
+      "municipality": "Fairfax",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 28,
+      "state": "California",
+      "municipality": "Fremont",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 29,
+      "state": "California",
+      "municipality": "Fresno",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 30,
+      "state": "California",
+      "municipality": "Goleta",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 31,
+      "state": "California",
+      "municipality": "Gonzales",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 32,
+      "state": "California",
+      "municipality": "Guadalupe",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 33,
+      "state": "California",
+      "municipality": "Half Moon Bay",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 34,
+      "state": "California",
+      "municipality": "Hayward",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 35,
+      "state": "California",
+      "municipality": "Hermosa Beach",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 36,
+      "state": "California",
+      "municipality": "Humboldt County",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 37,
+      "state": "California",
+      "municipality": "Imperial Beach",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 38,
+      "state": "California",
+      "municipality": "Lafayette",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 39,
+      "state": "California",
+      "municipality": "Larkspur",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 40,
+      "state": "California",
+      "municipality": "Livermore",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 41,
+      "state": "California",
+      "municipality": "Los Angeles County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 42,
+      "state": "California",
+      "municipality": "Los Gatos",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 43,
+      "state": "California",
+      "municipality": "Mammoth Lakes",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 44,
+      "state": "California",
+      "municipality": "Manhattan Beach",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 45,
+      "state": "California",
+      "municipality": "Marin County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 46,
+      "state": "California",
+      "municipality": "Maywood",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 47,
+      "state": "California",
+      "municipality": "Mendocino County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 48,
+      "state": "California",
+      "municipality": "Menlo Park",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 49,
+      "state": "California",
+      "municipality": "Mill Valley",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 50,
+      "state": "California",
+      "municipality": "Mono County",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 51,
+      "state": "California",
+      "municipality": "Monterey County",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 52,
+      "state": "California",
+      "municipality": "Moraga",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 53,
+      "state": "California",
+      "municipality": "Novato",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 54,
+      "state": "California",
+      "municipality": "Oakland",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 55,
+      "state": "California",
+      "municipality": "Orinda",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 56,
+      "state": "California",
+      "municipality": "Oroville",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 57,
+      "state": "California",
+      "municipality": "Oxnard",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 58,
+      "state": "California",
+      "municipality": "Pacific Grove",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 59,
+      "state": "California",
+      "municipality": "Palo Alto",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 60,
+      "state": "California",
+      "municipality": "Paradise",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 61,
+      "state": "California",
+      "municipality": "Pasadena",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 62,
+      "state": "California",
+      "municipality": "Petaluma",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 63,
+      "state": "California",
+      "municipality": "Pico Rivera",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 64,
+      "state": "California",
+      "municipality": "Piedmont",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 65,
+      "state": "California",
+      "municipality": "Pleasanton",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 66,
+      "state": "California",
+      "municipality": "Portola Valley",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 67,
+      "state": "California",
+      "municipality": "Redding",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 68,
+      "state": "California",
+      "municipality": "Richmond",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 69,
+      "state": "California",
+      "municipality": "Ross",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 70,
+      "state": "California",
+      "municipality": "Sacramento",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 71,
+      "state": "California",
+      "municipality": "Sacramento County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 72,
+      "state": "California",
+      "municipality": "San Anselmo",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 73,
+      "state": "California",
+      "municipality": "San Benito County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 74,
+      "state": "California",
+      "municipality": "San Carlos",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 75,
+      "state": "California",
+      "municipality": "San Francisco",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 76,
+      "state": "California",
+      "municipality": "San Leandro",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 77,
+      "state": "California",
+      "municipality": "San Mateo",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 78,
+      "state": "California",
+      "municipality": "San Mateo County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 79,
+      "state": "California",
+      "municipality": "San Pablo",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 80,
+      "state": "California",
+      "municipality": "San Rafael",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 81,
+      "state": "California",
+      "municipality": "Santa Ana",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 82,
+      "state": "California",
+      "municipality": "Santa Barbara County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 83,
+      "state": "California",
+      "municipality": "Santa Clara County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 84,
+      "state": "California",
+      "municipality": "Santa Cruz",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 85,
+      "state": "California",
+      "municipality": "Santa Cruz County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 86,
+      "state": "California",
+      "municipality": "Santa Maria",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 87,
+      "state": "California",
+      "municipality": "Santa Rosa",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 88,
+      "state": "California",
+      "municipality": "Saratoga",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 89,
+      "state": "California",
+      "municipality": "Sausalito",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 90,
+      "state": "California",
+      "municipality": "Scotts Valley",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 91,
+      "state": "California",
+      "municipality": "Sebastopol",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 92,
+      "state": "California",
+      "municipality": "Solana Beach",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 93,
+      "state": "California",
+      "municipality": "Soledad",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 94,
+      "state": "California",
+      "municipality": "Sonoma County",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 95,
+      "state": "California",
+      "municipality": "Stockton",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 96,
+      "state": "California",
+      "municipality": "Sunnyvale",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 97,
+      "state": "California",
+      "municipality": "Tiburon",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 98,
+      "state": "California",
+      "municipality": "Ukiah",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 99,
+      "state": "California",
+      "municipality": "Union City",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 100,
+      "state": "California",
+      "municipality": "Vallejo",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 101,
+      "state": "California",
+      "municipality": "Victorville",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 102,
+      "state": "California",
+      "municipality": "Walnut",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 103,
+      "state": "California",
+      "municipality": "Watsonville",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 104,
+      "state": "California",
+      "municipality": "West Sacramento",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 105,
+      "state": "California",
+      "municipality": "Willits",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 106,
+      "state": "California",
+      "municipality": "Windsor",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 107,
+      "state": "California",
+      "municipality": "Winters",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 108,
+      "state": "California",
+      "municipality": "Woodland",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 109,
+      "state": "California",
+      "municipality": "Yolo County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 110,
+      "state": "Colorado",
+      "municipality": "Aspen",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 111,
+      "state": "Colorado",
+      "municipality": "Boulder",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 112,
+      "state": "Colorado",
+      "municipality": "Breckenridge",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 113,
+      "state": "Colorado",
+      "municipality": "Carbondale",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 114,
+      "state": "Colorado",
+      "municipality": "Denver",
+      "category": "partial_exemptions",
+      "source": "Municipal Ordinance [86]",
+      "description": "Retail ban on flavoured tobacco/nicotine products including menthol and nicotine pouches; hookah tobacco is exempt (partial restriction). Enforcement began 1 Jan 2026. [86]",
+      "description_pt": "Proibição no varejo de produtos de tabaco/nicotina com sabor, incluindo mentol e sachês de nicotina, com exceção para tabaco de narguilé (restrição parcial). Fiscalização desde 1º/01/2026. [86]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        86
+      ]
+    },
+    {
+      "id": 115,
+      "state": "Colorado",
+      "municipality": "Dillon",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 116,
+      "state": "Colorado",
+      "municipality": "Eagle",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 117,
+      "state": "Colorado",
+      "municipality": "Edgewater",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 118,
+      "state": "Colorado",
+      "municipality": "Frisco",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 119,
+      "state": "Colorado",
+      "municipality": "Glenwood Springs",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 120,
+      "state": "Colorado",
+      "municipality": "Golden",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 121,
+      "state": "Colorado",
+      "municipality": "Keystone",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 122,
+      "state": "Colorado",
+      "municipality": "Pitkin County",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 123,
+      "state": "Colorado",
+      "municipality": "Silverthorne",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 124,
+      "state": "Colorado",
+      "municipality": "Snowmass Village",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 125,
+      "state": "Georgia",
+      "municipality": "Watkinsville",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 126,
+      "state": "Hawaii",
+      "municipality": "Hawaii County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 127,
+      "state": "Illinois",
+      "municipality": "Chicago",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 128,
+      "state": "Illinois",
+      "municipality": "Cook County",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 129,
+      "state": "Illinois",
+      "municipality": "Evanston",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 130,
+      "state": "Illinois",
+      "municipality": "River Forest",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 131,
+      "state": "Illinois",
+      "municipality": "Skokie",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 132,
+      "state": "Maine",
+      "municipality": "Bangor",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 133,
+      "state": "Maine",
+      "municipality": "Bar Harbor",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 134,
+      "state": "Maine",
+      "municipality": "Brunswick",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 135,
+      "state": "Maine",
+      "municipality": "Falmouth",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 136,
+      "state": "Maine",
+      "municipality": "Hallowell",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 137,
+      "state": "Maine",
+      "municipality": "Portland",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 138,
+      "state": "Maine",
+      "municipality": "Rockland",
+      "category": "partial_exemptions",
+      "source": "ANRF / Truth Initiative [81, 82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions apply (policy compendia differ on coverage; confirm primary ordinance). [81]; [82]",
+      "description_pt": "Restrição local parcial ou com exceções; aplicam-se isenções para mentol, tipo de varejista, produto ou área geográfica (compêndios divergem sobre a abrangência; confirmar portaria local). [81]; [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81,
+        82
+      ]
+    },
+    {
+      "id": 139,
+      "state": "Maine",
+      "municipality": "South Portland",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 140,
+      "state": "Maryland",
+      "municipality": "Montgomery County",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 141,
+      "state": "Massachusetts",
+      "municipality": "Amherst",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 142,
+      "state": "Massachusetts",
+      "municipality": "Arlington",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 143,
+      "state": "Massachusetts",
+      "municipality": "Ashfield",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 144,
+      "state": "Massachusetts",
+      "municipality": "Bedford",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 145,
+      "state": "Massachusetts",
+      "municipality": "Belchertown",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 146,
+      "state": "Massachusetts",
+      "municipality": "Brookline",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 147,
+      "state": "Massachusetts",
+      "municipality": "Chatham",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 148,
+      "state": "Massachusetts",
+      "municipality": "Chelsea",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 149,
+      "state": "Massachusetts",
+      "municipality": "Concord",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 150,
+      "state": "Massachusetts",
+      "municipality": "Conway",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 151,
+      "state": "Massachusetts",
+      "municipality": "Dedham",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 152,
+      "state": "Massachusetts",
+      "municipality": "East Longmeadow",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 153,
+      "state": "Massachusetts",
+      "municipality": "Falmouth",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 154,
+      "state": "Massachusetts",
+      "municipality": "Great Barrington",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 155,
+      "state": "Massachusetts",
+      "municipality": "Harwich",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 156,
+      "state": "Massachusetts",
+      "municipality": "Hopkinton",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 157,
+      "state": "Massachusetts",
+      "municipality": "Hudson",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 158,
+      "state": "Massachusetts",
+      "municipality": "Lee",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 159,
+      "state": "Massachusetts",
+      "municipality": "Lenox",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 160,
+      "state": "Massachusetts",
+      "municipality": "Leominster",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 161,
+      "state": "Massachusetts",
+      "municipality": "Leverett",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 162,
+      "state": "Massachusetts",
+      "municipality": "Lynn",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 163,
+      "state": "Massachusetts",
+      "municipality": "Malden",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 164,
+      "state": "Massachusetts",
+      "municipality": "Manchester-by-the-Sea",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 165,
+      "state": "Massachusetts",
+      "municipality": "Marion",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 166,
+      "state": "Massachusetts",
+      "municipality": "Melrose",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 167,
+      "state": "Massachusetts",
+      "municipality": "Needham",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 168,
+      "state": "Massachusetts",
+      "municipality": "Newton",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 169,
+      "state": "Massachusetts",
+      "municipality": "North Attleboro",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 170,
+      "state": "Massachusetts",
+      "municipality": "Norton",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 171,
+      "state": "Massachusetts",
+      "municipality": "Norwood",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 172,
+      "state": "Massachusetts",
+      "municipality": "Peabody",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 173,
+      "state": "Massachusetts",
+      "municipality": "Pelham",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 174,
+      "state": "Massachusetts",
+      "municipality": "Reading",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 175,
+      "state": "Massachusetts",
+      "municipality": "Revere",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 176,
+      "state": "Massachusetts",
+      "municipality": "Rochester",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 177,
+      "state": "Massachusetts",
+      "municipality": "Shelburne",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 178,
+      "state": "Massachusetts",
+      "municipality": "Sherborn",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 179,
+      "state": "Massachusetts",
+      "municipality": "Shrewsbury",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 180,
+      "state": "Massachusetts",
+      "municipality": "Somerville",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 181,
+      "state": "Massachusetts",
+      "municipality": "South Hadley",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 182,
+      "state": "Massachusetts",
+      "municipality": "Stockbridge",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 183,
+      "state": "Massachusetts",
+      "municipality": "Stoneham",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 184,
+      "state": "Massachusetts",
+      "municipality": "Swampscott",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 185,
+      "state": "Massachusetts",
+      "municipality": "Tewksbury",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 186,
+      "state": "Massachusetts",
+      "municipality": "Wakefield",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 187,
+      "state": "Massachusetts",
+      "municipality": "Westfield",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 188,
+      "state": "Massachusetts",
+      "municipality": "Williamstown",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 189,
+      "state": "Massachusetts",
+      "municipality": "Winchester",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 190,
+      "state": "Massachusetts",
+      "municipality": "Winthrop",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 191,
+      "state": "Massachusetts",
+      "municipality": "Yarmouth",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 192,
+      "state": "Minnesota",
+      "municipality": "Arden Hills",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 193,
+      "state": "Minnesota",
+      "municipality": "Big Stone County",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 194,
+      "state": "Minnesota",
+      "municipality": "Bloomington",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 195,
+      "state": "Minnesota",
+      "municipality": "Brown County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 196,
+      "state": "Minnesota",
+      "municipality": "Brown’s Valley",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 197,
+      "state": "Minnesota",
+      "municipality": "Clay County",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 198,
+      "state": "Minnesota",
+      "municipality": "Dilworth",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 199,
+      "state": "Minnesota",
+      "municipality": "Edina",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 200,
+      "state": "Minnesota",
+      "municipality": "Golden Valley",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 201,
+      "state": "Minnesota",
+      "municipality": "Lilydale",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 202,
+      "state": "Minnesota",
+      "municipality": "Mendota Heights",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 203,
+      "state": "Minnesota",
+      "municipality": "Moorhead",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 204,
+      "state": "Minnesota",
+      "municipality": "New Hope",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 205,
+      "state": "Minnesota",
+      "municipality": "Nobles County",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 206,
+      "state": "Minnesota",
+      "municipality": "Prior Lake",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 207,
+      "state": "Minnesota",
+      "municipality": "Rice County",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 208,
+      "state": "Minnesota",
+      "municipality": "Richfield",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 209,
+      "state": "Minnesota",
+      "municipality": "Robbinsdale",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 210,
+      "state": "Minnesota",
+      "municipality": "Shakopee",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 211,
+      "state": "Minnesota",
+      "municipality": "St. Louis Park",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 212,
+      "state": "Minnesota",
+      "municipality": "Traverse County",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 213,
+      "state": "Minnesota",
+      "municipality": "Vadnais Heights",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 214,
+      "state": "Minnesota",
+      "municipality": "Wheaton",
+      "category": "comprehensive_no_exemption",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Truth Initiative: classified as Level 6 (comprehensive local flavour restriction covering all products including menthol); confirm unincorporated-county scope, age-based provisions, and local enforcement. [82]",
+      "description_pt": "Truth Initiative: classificada no Nível 6 (restrição local abrangente de sabores para todos os produtos, incluindo mentol); verificar abrangência em áreas não incorporadas do condado, regras etárias e fiscalização. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 215,
+      "state": "Montana",
+      "municipality": "Missoula",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 216,
+      "state": "New Jersey",
+      "municipality": "Hanover Township",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 217,
+      "state": "New Jersey",
+      "municipality": "Jersey City",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 218,
+      "state": "New Jersey",
+      "municipality": "Paterson",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 219,
+      "state": "New Jersey",
+      "municipality": "Vineland",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 220,
+      "state": "New Jersey",
+      "municipality": "Westfield",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 221,
+      "state": "New York",
+      "municipality": "Babylon",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 222,
+      "state": "New York",
+      "municipality": "Hempstead",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 223,
+      "state": "New York",
+      "municipality": "Manheim",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81
+      ]
+    },
+    {
+      "id": 224,
+      "state": "New York",
+      "municipality": "Nassau County",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 225,
+      "state": "New York",
+      "municipality": "New York City",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 226,
+      "state": "New York",
+      "municipality": "Yonkers",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 227,
+      "state": "North Dakota",
+      "municipality": "Cando",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 228,
+      "state": "North Dakota",
+      "municipality": "Linton",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 229,
+      "state": "North Dakota",
+      "municipality": "Valley City",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 230,
+      "state": "Ohio",
+      "municipality": "Bexley",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81] Note: Municipal enforcement in Ohio is subject to ongoing 2024 state-preemption litigation (Columbus v. State; Ohio Supreme Court hearing 27 Oct 2026). [89]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81] Nota: A fiscalização municipal em Ohio está sujeita ao litígio contra a lei estadual de preempção de 2024 (Columbus v. State; audiência na Suprema Corte de Ohio em 27/10/2026). [89]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81,
+        89
+      ]
+    },
+    {
+      "id": 231,
+      "state": "Ohio",
+      "municipality": "Columbus",
+      "category": "litigation_contested",
+      "source": "Official / Court Record [89]",
+      "description": "Municipal flavoured-product restriction contested under Ohio 2024 state-preemption litigation (Columbus v. State); Ohio Supreme Court hearing held 27 Oct 2026 (final merits decision pending). [89]",
+      "description_pt": "Restrição municipal a produtos com sabor contestada no litígio contra a lei estadual de preempção de 2024 (Columbus v. State); audiência na Suprema Corte de Ohio em 27/10/2026 (decisão final pendente). [89]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        89
+      ]
+    },
+    {
+      "id": 232,
+      "state": "Ohio",
+      "municipality": "Grandview Heights",
+      "category": "comprehensive_no_exemption",
+      "source": "ANRF [81]",
+      "description": "ANRF inventory: comprehensive local ban on all flavoured tobacco product sales across all product categories without exemptions. [81] Note: Municipal enforcement in Ohio is subject to ongoing 2024 state-preemption litigation (Columbus v. State; Ohio Supreme Court hearing 27 Oct 2026). [89]",
+      "description_pt": "Inventário ANRF: proibição local abrangente da venda de todos os produtos de tabaco com sabor, em todas as categorias e sem exceções. [81] Nota: A fiscalização municipal em Ohio está sujeita ao litígio contra a lei estadual de preempção de 2024 (Columbus v. State; audiência na Suprema Corte de Ohio em 27/10/2026). [89]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        81,
+        89
+      ]
+    },
+    {
+      "id": 233,
+      "state": "Ohio",
+      "municipality": "Toledo",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82] Note: Municipal enforcement in Ohio is subject to ongoing 2024 state-preemption litigation (Columbus v. State; Ohio Supreme Court hearing 27 Oct 2026). [89]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82] Nota: A fiscalização municipal em Ohio está sujeita ao litígio contra a lei estadual de preempção de 2024 (Columbus v. State; audiência na Suprema Corte de Ohio em 27/10/2026). [89]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82,
+        89
+      ]
+    },
+    {
+      "id": 234,
+      "state": "Ohio",
+      "municipality": "Worthington",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82] Note: Municipal enforcement in Ohio is subject to ongoing 2024 state-preemption litigation (Columbus v. State; Ohio Supreme Court hearing 27 Oct 2026). [89]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82] Nota: A fiscalização municipal em Ohio está sujeita ao litígio contra a lei estadual de preempção de 2024 (Columbus v. State; audiência na Suprema Corte de Ohio em 27/10/2026). [89]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82,
+        89
+      ]
+    },
+    {
+      "id": 235,
+      "state": "Oregon",
+      "municipality": "Multnomah County",
+      "category": "enacted_not_operative",
+      "source": "Official / Court Record [88]",
+      "description": "Enacted Ordinance 1311 upheld after litigation in Oct 2026, but retail ban is scheduled to take effect only in 2027 (not yet operative in Nov 2026). [88]",
+      "description_pt": "Portaria 1311 promulgada e mantida após litígio em out/2026, porém a proibição de venda está prevista para entrar em vigor apenas em 2027 (ainda não vigente em nov/2026). [88]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        88
+      ]
+    },
+    {
+      "id": 236,
+      "state": "Oregon",
+      "municipality": "Washington County",
+      "category": "litigation_contested",
+      "source": "Official / Court Record [87]",
+      "description": "Local flavoured-product sales ban upheld by the Oregon Supreme Court on 7 May 2026 after litigation; verify county implementation and enforcement timeline. [87]",
+      "description_pt": "Proibição local de venda de produtos com sabor mantida pela Suprema Corte do Oregon em 07/05/2026 após litígio; verificar cronograma de implementação e fiscalização do condado. [87]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        87
+      ]
+    },
+    {
+      "id": 237,
+      "state": "Rhode Island",
+      "municipality": "Central Falls",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 238,
+      "state": "Rhode Island",
+      "municipality": "Johnston",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    },
+    {
+      "id": 239,
+      "state": "Rhode Island",
+      "municipality": "Providence",
+      "category": "partial_exemptions",
+      "source": "Truth Initiative (2026) [82]",
+      "description": "Partial or exemption-based local restriction; menthol, retailer, product, or geographic exemptions may apply. [82]",
+      "description_pt": "Restrição local parcial ou com exceções; podem aplicar-se isenções para mentol, tipo de varejista, produto ou área geográfica. [82]",
+      "national_context": "US federal 2009 restriction (menthol cigarettes federally exempt); state/local retail policies may be broader [79,82].",
+      "reference_ids": [
+        82
+      ]
+    }
+  ]
+}

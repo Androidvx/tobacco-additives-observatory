@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Tobacco &amp; Nicotine Additives Regulatory Observatory</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230284c7' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261127e" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="brand-badge" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+        </svg>
+      </div>
+      <div>
+        <h1 id="app-title">Global Tobacco &amp; Nicotine Additives Regulatory Observatory</h1>
+      </div>
+    </div>
+
+    <nav class="main-nav" data-i18n-aria="nav_aria" aria-label="Main navigation">
+      <button class="nav-btn active" data-view="map" data-i18n="nav_map">Interactive Map</button>
+      <button class="nav-btn" data-view="directory" data-i18n="nav_directory">Directory &amp; Search</button>
+      <button class="nav-btn" data-view="subnational" data-i18n="nav_subnational">Subnational</button>
+      <button class="nav-btn" data-view="framework" data-i18n="nav_framework">Classification</button>
+      <button class="nav-btn" data-view="radar" data-i18n="nav_radar">
+        Regulatory Radar <span id="nav-radar-badge" class="pill-count">0</span>
+      </button>
+    </nav>
+
+    <div class="topbar-actions">
+      <button id="btn-authorship" class="topbar-info-btn" type="button" data-i18n="btn_authorship">About</button>
+      <div class="lang-toggle" role="group" data-i18n-aria="lang_toggle_aria" aria-label="Interface language">
+        <button id="btn-lang-pt" class="lang-btn" type="button">PT</button>
+        <button id="btn-lang-en" class="lang-btn active" type="button">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="kpi-strip" id="kpi-strip">
+    <div class="kpi-card">
+      <span class="kpi-label" data-i18n="kpi_regulated">Mapped jurisdictions</span>
+      <strong class="kpi-value" id="kpi-total">63</strong>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label" data-i18n="kpi_in_force">Rules in force</span>
+      <strong class="kpi-value" id="kpi-in-force">60</strong>
+      <span class="kpi-foot" id="kpi-pending-note">2 enacted, not operative · 1 reversed</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label" data-i18n="kpi_menthol">Menthol banned (national)</span>
+      <strong class="kpi-value" id="kpi-menthol">43</strong>
+      <span class="kpi-foot" data-i18n="kpi_menthol_sub">National or regional bloc ban</span>
+    </div>
+    <div class="kpi-card kpi-accent">
+      <span class="kpi-label" data-i18n="kpi_radar">Regulatory Radar Alerts</span>
+      <strong class="kpi-value" id="kpi-radar-count">0</strong>
+      <span class="kpi-foot" id="kpi-radar-sub" data-i18n="kpi_radar_sub_default">Multilingual agents active</span>
+    </div>
+  </section>
+
+  <main class="main-container">
+    <!-- VIEW 1: INTERACTIVE MAP -->
+    <section id="view-map" class="view-section active">
+      <div class="map-layout">
+        <aside id="map-sidebar" class="map-sidebar">
+          <div class="sidebar-header">
+            <h2 data-i18n="filters_title">Search &amp; Filters</h2>
+            <button id="btn-reset-filters" class="btn-text" type="button" data-i18n="reset_filters">Reset all</button>
+          </div>
+
+          <div class="filter-block">
+            <label for="map-search-input" class="filter-label" data-i18n="search_label">Search country, additive, law or city</label>
+            <input
+              id="map-search-input"
+              type="search"
+              class="input-control"
+              data-i18n-placeholder="map_search_placeholder"
+              placeholder="e.g., Brazil, menthol, TRPM8, RDC 14, Denver..."
+            />
+          </div>
+
+          <div class="filter-block">
+            <label for="layer-select" class="filter-label" data-i18n="layer_label">Map colour layer</label>
+            <select id="layer-select" class="input-control">
+              <option value="taxonomy" data-i18n="opt_layer_taxonomy">Regulatory Profile</option>
+              <option value="menthol" data-i18n="opt_layer_menthol">Menthol Status</option>
+              <option value="status" data-i18n="opt_layer_status">Legal Status &amp; Litigation</option>
+              <option value="updates" data-i18n="opt_layer_updates">2025–2026 Updates</option>
+              <option value="who_region" data-i18n="opt_layer_who">WHO Region</option>
+            </select>
+          </div>
+
+          <div class="filter-block">
+            <span class="filter-label" data-i18n="filter_taxonomy">Type of Regulation</span>
+            <div class="checkbox-group" id="filter-taxonomy-group">
+              <label class="chk-item"><input type="checkbox" value="design_functional" /> <span data-i18n="cat_functional">Design — Functional</span></label>
+              <label class="chk-item"><input type="checkbox" value="design_sensorial" /> <span data-i18n="cat_sensorial">Design — Sensorial</span></label>
+              <label class="chk-item"><input type="checkbox" value="design_health_concerns" /> <span data-i18n="cat_health">Design — Health Concerns (CMR/Nicotine)</span></label>
+              <label class="chk-item"><input type="checkbox" value="sales_ban" /> <span data-i18n="cat_sales">Sales Ban</span></label>
+              <label class="chk-item"><input type="checkbox" value="packaging_labelling" /> <span data-i18n="cat_packaging">Packaging &amp; Labelling</span></label>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <label for="filter-menthol" class="filter-label" data-i18n="filter_menthol">Menthol Status</label>
+            <select id="filter-menthol" class="input-control">
+              <option value="all" data-i18n="opt_all">All</option>
+              <option value="banned" data-i18n="opt_menthol_banned">Banned nationally</option>
+              <option value="partial_or_product_specific" data-i18n="opt_menthol_partial">Partial / Subnational / Product-specific</option>
+              <option value="exempted" data-i18n="opt_menthol_exempted">Exempted / Allowed</option>
+              <option value="not_applicable" data-i18n="opt_menthol_pending">Not operative / Pending</option>
+            </select>
+          </div>
+
+          <div class="filter-block">
+            <label for="filter-who" class="filter-label" data-i18n="filter_who">WHO Region</label>
+            <select id="filter-who" class="input-control">
+              <option value="all" data-i18n="opt_who_all">All regions</option>
+              <option value="EUR" data-i18n="opt_who_EUR">EUR — European Region</option>
+              <option value="AFR" data-i18n="opt_who_AFR">AFR — African Region</option>
+              <option value="AMR" data-i18n="opt_who_AMR">AMR — Region of the Americas</option>
+              <option value="EMR" data-i18n="opt_who_EMR">EMR — Eastern Mediterranean</option>
+              <option value="WPR" data-i18n="opt_who_WPR">WPR — Western Pacific</option>
+              <option value="SEAR" data-i18n="opt_who_SEAR">SEAR — South-East Asia</option>
+            </select>
+          </div>
+
+          <div class="filter-block">
+            <label for="filter-product" class="filter-label" data-i18n="filter_product">Product Scope</label>
+            <select id="filter-product" class="input-control">
+              <option value="all" data-i18n="opt_prod_all">All products</option>
+              <option value="cigarettes" data-i18n="opt_prod_cigarettes">Conventional cigarettes</option>
+              <option value="e_cigarettes" data-i18n="opt_prod_e_cigarettes">E-cigarettes / Vapes</option>
+              <option value="htp" data-i18n="opt_prod_htp">Heated tobacco products (HTP)</option>
+              <option value="nicotine_pouches" data-i18n="opt_prod_nicotine_pouches">Nicotine pouches</option>
+              <option value="flavour_accessories" data-i18n="opt_prod_flavour_accessories">Flavour capsules / accessories</option>
+              <option value="ryo" data-i18n="opt_prod_ryo">Roll-your-own tobacco (RYO)</option>
+              <option value="cigars" data-i18n="opt_prod_cigars">Cigars / Little cigars</option>
+              <option value="shisha" data-i18n="opt_prod_shisha">Shisha / Waterpipe</option>
+              <option value="smokeless" data-i18n="opt_prod_smokeless">Smokeless tobacco</option>
+            </select>
+          </div>
+
+          <div class="filter-block">
+            <label for="filter-status" class="filter-label" data-i18n="filter_status">Legal Status</label>
+            <select id="filter-status" class="input-control">
+              <option value="all" data-i18n="opt_status_all">All</option>
+              <option value="in_force" data-i18n="opt_status_in_force">In force</option>
+              <option value="in_force_litigation" data-i18n="opt_status_litigation">In force (litigation / injunctions)</option>
+              <option value="enacted_not_operative" data-i18n="opt_status_pending">Enacted, not yet operative</option>
+              <option value="reversed" data-i18n="opt_status_reversed">Reversed</option>
+            </select>
+            <label class="chk-item mt-6">
+              <input type="checkbox" id="filter-only-2025" />
+              <span data-i18n="only_updates_2025">2025–2026 updates only</span>
+            </label>
+          </div>
+
+          <div class="filter-results-header">
+            <span id="sidebar-match-count">63 jurisdictions</span>
+            <button id="btn-fit-results" class="btn-text" type="button" data-i18n="reset_zoom">Reset zoom</button>
+          </div>
+          <ul id="sidebar-country-list" class="country-quick-list"></ul>
+        </aside>
+
+        <div class="map-stage">
+          <div class="map-zoom-controls">
+            <button id="btn-zoom-in" class="map-zoom-btn" type="button" data-i18n-title="zoom_in" data-i18n-aria="zoom_in" title="Zoom in" aria-label="Zoom in">+</button>
+            <button id="btn-zoom-out" class="map-zoom-btn" type="button" data-i18n-title="zoom_out" data-i18n-aria="zoom_out" title="Zoom out" aria-label="Zoom out">−</button>
+          </div>
+          <button id="btn-toggle-sidebar" class="sidebar-toggle-btn" type="button" data-i18n-title="toggle_sidebar_title" title="Show/hide filters panel">
+            ☰ <span data-i18n="filters_toggle">Filters</span>
+          </button>
+          <div class="map-toolbar">
+            <select id="proj-select" class="map-tool-select" data-i18n-aria="proj_aria" aria-label="Map projection">
+              <option value="equalEarth">Equal Earth</option>
+              <option value="naturalEarth1">Natural Earth</option>
+            </select>
+            <button id="btn-export-map-png" class="map-tool-btn" type="button" data-i18n-title="export_png_title" title="Export high-resolution PNG">PNG ↓</button>
+            <button id="btn-export-map-svg" class="map-tool-btn" type="button" data-i18n-title="export_svg_title" title="Export vector SVG">SVG ↓</button>
+          </div>
+          <div id="map" class="d3-map-canvas" data-i18n-aria="map_aria" aria-label="Interactive world map of additive regulations">
+            <svg id="d3-map-svg"></svg>
+          </div>
+          <div id="map-tooltip" class="map-tooltip" aria-hidden="true"></div>
+          <div id="map-legend" class="map-legend" aria-live="polite"></div>
+          <div class="map-attribution">Oliveira da Silva, 2026</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: DIRECTORY TABLE -->
+    <section id="view-directory" class="view-section">
+      <div class="page-panel">
+        <div class="panel-header">
+          <div>
+            <h2 data-i18n="dir_title">Global Directory &amp; Comparison Matrix (63 Jurisdictions)</h2>
+            <p class="panel-sub" data-i18n="dir_sub">
+              Consolidated November 2026 baseline aligned with Table 1 (Oliveira da Silva &amp; Bialous, 2024) and Table 3.2 (WHO TRS 1066).
+            </p>
+          </div>
+          <div class="panel-actions">
+            <input id="dir-search" type="search" class="input-control input-sm" data-i18n-placeholder="dir_search_placeholder" placeholder="Filter table..." />
+            <button id="btn-export-csv" class="btn-secondary" type="button" data-i18n="btn_export_csv">Export CSV</button>
+            <button id="btn-export-json" class="btn-secondary" type="button" data-i18n="btn_export_json">Export JSON</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="directory-table">
+            <thead>
+              <tr>
+                <th data-sort="name" data-i18n="th_jurisdiction">Jurisdiction</th>
+                <th data-sort="who_region" data-i18n="th_who">WHO</th>
+                <th data-sort="status" data-i18n="th_status">Status</th>
+                <th data-i18n="th_packaging">Packaging</th>
+                <th data-i18n="th_sales">Sales Ban</th>
+                <th data-i18n="th_sensorial">Sensorial</th>
+                <th data-i18n="th_functional">Functional</th>
+                <th data-i18n="th_health">Health Concerns</th>
+                <th data-sort="menthol_status" data-i18n="th_menthol">Menthol</th>
+                <th data-sort="last_update_year" data-i18n="th_year">Year</th>
+                <th data-i18n="th_action">Action</th>
+              </tr>
+            </thead>
+            <tbody id="directory-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: SUBNATIONAL EXPLORER -->
+    <section id="view-subnational" class="view-section">
+      <div class="page-panel">
+        <div class="panel-header">
+          <div>
+            <h2 data-i18n="sub_title">Subnational Explorer (USA, Canada &amp; Australia)</h2>
+            <p class="panel-sub" data-i18n="sub_sub">
+              State, provincial and municipal regulations
+            </p>
+          </div>
+          <div class="subtab-bar" role="tablist">
+            <button class="subtab-btn active" data-subtab="usa" data-i18n="subtab_usa">USA (17 States + 239 Local)</button>
+            <button class="subtab-btn" data-subtab="canada" data-i18n="subtab_canada">Canada (10 Provinces + 3 Territories)</button>
+            <button class="subtab-btn" data-subtab="australia" data-i18n="subtab_australia">Australia (6 States + 2 Territories)</button>
+          </div>
+        </div>
+
+        <!-- USA SUBTAB -->
+        <div id="subtab-usa" class="subtab-pane active">
+          <div class="alert-box alert-info" id="usa-methodology-alert"></div>
+          <div id="usa-acronyms-box" class="acronyms-box"></div>
+          <div class="us-stats-grid" id="usa-surveillance-cards"></div>
+
+          <h3 class="section-heading" data-i18n="usa_states_heading">Consolidated Summary by US State / District (2026)</h3>
+          <div class="cards-grid" id="usa-states-grid"></div>
+
+          <div class="panel-header mt-24">
+            <h3 class="section-heading" data-i18n="usa_local_heading">Named US Local Jurisdictions Appendix (239 Entries)</h3>
+            <div class="panel-actions">
+              <select id="usa-state-filter" class="input-control input-sm"></select>
+              <select id="usa-cat-filter" class="input-control input-sm">
+                <option value="all" data-i18n="opt_usa_cat_all">All categories</option>
+                <option value="comprehensive_no_exemption" data-i18n="opt_usa_cat_comp">Comprehensive / No exemptions (ANRF / Truth Initiative L6)</option>
+                <option value="partial_exemptions" data-i18n="opt_usa_cat_partial">Partial / With exemptions</option>
+                <option value="enacted_not_operative" data-i18n="opt_usa_cat_pending">Enacted, not yet operative</option>
+                <option value="litigation_contested" data-i18n="opt_usa_cat_lit">Litigation-contested</option>
+              </select>
+              <input id="usa-local-search" type="search" class="input-control input-sm" data-i18n-placeholder="usa_local_search_placeholder" placeholder="Search municipality..." />
+            </div>
+          </div>
+          <p class="muted-note" id="usa-local-count"></p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th data-i18n="th_state">State</th>
+                  <th data-i18n="th_municipality">Municipality / County</th>
+                  <th data-i18n="th_category">Category</th>
+                  <th data-i18n="th_source">Source</th>
+                  <th data-i18n="th_scope">Scope &amp; Notes</th>
+                </tr>
+              </thead>
+              <tbody id="usa-local-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- CANADA SUBTAB -->
+        <div id="subtab-canada" class="subtab-pane">
+          <div id="canada-sub-content"></div>
+        </div>
+
+        <!-- AUSTRALIA SUBTAB -->
+        <div id="subtab-australia" class="subtab-pane">
+          <div id="australia-sub-content"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: 2024 CLASSIFICATION FRAMEWORK -->
+    <section id="view-framework" class="view-section">
+      <div class="page-panel">
+        <div class="panel-header">
+          <div>
+            <h2 data-i18n="fw_title">Regulatory Classification Framework</h2>
+            <p class="panel-sub" data-i18n="fw_sub">
+              Taxonomy proposed by Oliveira da Silva &amp; Bialous (Tobacco Control, 2024) and adopted by the WHO Study Group (2025) to support WHO FCTC Articles 9 &amp; 10.
+            </p>
+          </div>
+        </div>
+
+        <div class="taxonomy-cards" id="framework-taxonomy-cards"></div>
+
+        <h3 class="section-heading mt-24" data-i18n="fw_t33_title">Advantages &amp; Disadvantages by Policy Type</h3>
+        <div class="table-wrap">
+          <table class="data-table" id="table-3-3">
+            <thead>
+              <tr>
+                <th data-i18n="th_policy_type">Policy Type</th>
+                <th data-i18n="th_target_audience">Target Audience</th>
+                <th data-i18n="th_pros">Advantages</th>
+                <th data-i18n="th_cons">Disadvantages</th>
+                <th data-i18n="th_comments">Comments &amp; Evidence</th>
+              </tr>
+            </thead>
+            <tbody id="table-3-3-tbody"></tbody>
+          </table>
+        </div>
+
+        <h3 class="section-heading mt-24" data-i18n="fw_who_title">Coverage by WHO Region</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th data-i18n="th_who_region">WHO Region</th>
+                <th data-i18n="th_countries_in_region">Countries in Region</th>
+                <th data-i18n="th_regulated_2024">With Policy (Jul 2024 Paper)</th>
+                <th data-i18n="th_pct_2024">% 2024 Baseline</th>
+                <th data-i18n="th_mapped_2026">Mapped Jurisdictions (Nov 2026)</th>
+              </tr>
+            </thead>
+            <tbody id="who-region-tbody"></tbody>
+          </table>
+        </div>
+
+        <div id="framework-acronyms-box" class="acronyms-box mt-24"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 5: 20-LANGUAGE NEWS & UPDATES RADAR -->
+    <section id="view-radar" class="view-section">
+      <div class="page-panel">
+        <div class="panel-header">
+          <div>
+            <h2 data-i18n="radar_title">Global Regulatory Radar — Monitoring Agents</h2>
+            <p class="panel-sub" data-i18n="radar_sub">
+              Addressing the multilingual limitation noted in Oliveira da Silva &amp; Bialous (2024), 20 autonomous scout agents monitor additive, flavour and menthol updates across the 20 most widely spoken languages.
+            </p>
+          </div>
+          <div class="radar-meta-pills" id="radar-meta-pills"></div>
+        </div>
+
+        <div class="alert-box alert-info" id="radar-cli-hint" data-i18n-html="radar_cli_hint">
+          <strong>Continuous updates:</strong> Run <code>python -m agents.orchestrator</code> locally (or via weekly GitHub Actions) to refresh feeds in real time. Set <code>GEMINI_API_KEY</code> and pass <code>--use-llm</code> for automatic translation and semantic extraction via Gemini.
+        </div>
+
+        <h3 class="section-heading mt-16" data-i18n="radar_langs_heading">Coverage Across 20 Language Scouts</h3>
+        <div class="lang-matrix" id="radar-lang-matrix"></div>
+
+        <div id="radar-watchlist-section" class="mt-24">
+          <div class="panel-header">
+            <div>
+              <h3 class="section-heading" data-i18n="radar_watchlist_heading">Monitoring Watchlist (Potential New Jurisdictions &amp; Legislative Changes)</h3>
+              <p class="panel-sub" data-i18n="radar_watchlist_sub">
+                Countries not yet mapped and mapped countries showing signals of potential legislative changes on additives (each country counted once).
+              </p>
+            </div>
+            <div class="panel-actions">
+              <select id="watchlist-type-filter" class="input-control input-sm">
+                <option value="all" data-i18n="opt_wl_all">All monitored</option>
+                <option value="new_jurisdiction" data-i18n="opt_wl_new">New jurisdictions (not yet mapped)</option>
+                <option value="potential_legislative_change" data-i18n="opt_wl_change">Potential legislative changes (already mapped)</option>
+              </select>
+              <button id="btn-export-watchlist" class="btn-secondary" type="button" data-i18n="btn_export_csv">Export CSV</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="radar-watchlist-table">
+              <thead>
+                <tr>
+                  <th data-i18n="th_country">Country</th>
+                  <th data-i18n="th_watch_type">Watch Status</th>
+                  <th data-i18n="th_mentions">Mentions / Languages</th>
+                  <th data-i18n="th_reg_type">Type of Regulation</th>
+                  <th data-i18n="th_products">Products</th>
+                  <th data-i18n="th_stage">Stage</th>
+                  <th data-i18n="th_latest_news">Latest Update</th>
+                  <th data-i18n="th_action">Action</th>
+                </tr>
+              </thead>
+              <tbody id="radar-watchlist-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="radar-filters-bar mt-24">
+          <input id="radar-search" type="search" class="input-control input-sm" data-i18n-placeholder="radar_search_placeholder" placeholder="Search title, source or country..." />
+          <select id="radar-cat-filter" class="input-control input-sm">
+            <option value="all" data-i18n="opt_radar_cat_all">All regulatory categories</option>
+            <option value="design_sensorial" data-i18n="cat_sensorial">Design — Sensorial</option>
+            <option value="design_functional" data-i18n="cat_functional">Design — Functional</option>
+            <option value="design_health_concerns" data-i18n="cat_health">Design — Health Concerns (CMR/Nicotine)</option>
+            <option value="sales_ban" data-i18n="cat_sales">Sales Ban</option>
+            <option value="packaging_labelling" data-i18n="cat_packaging">Packaging &amp; Labelling</option>
+          </select>
+          <select id="radar-stage-filter" class="input-control input-sm">
+            <option value="all" data-i18n="opt_stage_all">All stages</option>
+            <option value="enacted_in_force" data-i18n="opt_stage_enacted_in_force">Enacted rule / in force</option>
+            <option value="enacted_pending" data-i18n="opt_stage_enacted_pending">Enacted (future effective date)</option>
+            <option value="proposed_bill" data-i18n="opt_stage_proposed_bill">Proposed bill / draft</option>
+            <option value="litigation_challenge" data-i18n="opt_stage_litigation_challenge">Litigation / Court challenge</option>
+            <option value="reversed_repealed" data-i18n="opt_stage_reversed_repealed">Reversed / Withdrawn</option>
+            <option value="enforcement_update" data-i18n="opt_stage_enforcement_update">Enforcement / Update</option>
+          </select>
+          <select id="radar-delta-filter" class="input-control input-sm">
+            <option value="all" data-i18n="opt_delta_all">All</option>
+            <option value="potential_new_jurisdiction" data-i18n="opt_delta_new">Potential new jurisdiction (not yet mapped)</option>
+            <option value="known_jurisdiction_update" data-i18n="opt_delta_known">Already mapped jurisdiction</option>
+            <option value="regional_watch" data-i18n="opt_delta_regional">Regional / Global watch</option>
+          </select>
+        </div>
+
+        <p class="muted-note mt-8" id="radar-result-count"></p>
+        <div id="radar-active-country-bar"></div>
+        <div class="radar-cards-grid" id="radar-cards-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SLIDE-OVER COUNTRY DETAIL DRAWER -->
+  <aside id="country-drawer" class="country-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-badges" id="drawer-badges"></div>
+        <h2 id="drawer-title" data-i18n="th_jurisdiction">Jurisdiction</h2>
+      </div>
+      <button id="drawer-close" class="drawer-close-btn" type="button" data-i18n-aria="drawer_close_aria" aria-label="Close panel">✕</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <!-- SOBRE / ABOUT MODAL -->
+  <div id="authorship-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="authorship-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="authorship-modal-title" data-i18n="authorship_title">About</h2>
+        <button id="authorship-close" class="drawer-close-btn" type="button" data-i18n-aria="drawer_close_aria" aria-label="Close panel">✕</button>
+      </div>
+      <div class="modal-body modal-body-scroll">
+        <div class="author-section">
+          <h3 data-i18n="authorship_dev_heading">Author</h3>
+          <ul class="author-list">
+            <li><strong>André Luiz Oliveira da Silva, Ph.D.</strong></li>
+          </ul>
+        </div>
+        <div class="author-section">
+          <h3 data-i18n="authorship_contact_heading">Contact</h3>
+          <ul class="author-list">
+            <li><strong data-i18n="authorship_email">Email:</strong> <a href="mailto:andre.sp.ensp@gmail.com">andre.sp.ensp@gmail.com</a></li>
+            <li><strong data-i18n="authorship_lattes">Lattes CV (CNPq):</strong> <a href="https://lattes.cnpq.br/773185247965855" target="_blank" rel="noopener">https://lattes.cnpq.br/773185247965855</a></li>
+            <li><strong>ORCID iD:</strong> <a href="https://orcid.org/0000-0003-4768-959X" target="_blank" rel="noopener">https://orcid.org/0000-0003-4768-959X</a></li>
+          </ul>
+        </div>
+        <div class="author-section">
+          <h3 data-i18n="about_methodology_heading">Methodological Basis</h3>
+          <p class="about-citation-intro" data-i18n="about_methodology_intro">
+            This map is based on the data, nomenclature, and classification presented in:
+          </p>
+          <p class="about-citation-box">
+            Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies.
+            <em>Tob Control.</em> 2024 Oct 14:tc-2024-058622.
+            doi: <a href="https://doi.org/10.1136/tc-2024-058622" target="_blank" rel="noopener">10.1136/tc-2024-058622</a>.
+            PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/39401890/" target="_blank" rel="noopener">39401890</a>;
+            PMCID: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12116206/" target="_blank" rel="noopener">PMC12116206</a>.
+          </p>
+          <div class="mt-8">
+            <button id="btn-open-all-refs" class="btn-secondary" type="button" data-i18n="btn_all_references">
+              References
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REFERENCES MODAL -->
+  <div id="references-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="references-modal-title">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <h2 id="references-modal-title" data-i18n="references_modal_title">References</h2>
+        <button id="references-close" class="drawer-close-btn" type="button" data-i18n-aria="drawer_close_aria" aria-label="Close panel">✕</button>
+      </div>
+      <div class="modal-body modal-body-scroll">
+        <div class="refs-toolbar">
+          <input id="references-search" type="search" class="input-control input-sm" data-i18n-placeholder="references_search_placeholder" placeholder="Filter references by country, year, law or author..." />
+          <span id="references-count" class="muted-note"></span>
+        </div>
+        <div class="author-section">
+          <h3 data-i18n="references_core_heading">Core Methodological Reference</h3>
+          <ul id="references-core-list" class="author-list">
+            <li>Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies. <em>Tob Control.</em> 2024 Oct 14:tc-2024-058622. doi: <a href="https://doi.org/10.1136/tc-2024-058622" target="_blank" rel="noopener">10.1136/tc-2024-058622</a>. PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/39401890/" target="_blank" rel="noopener">39401890</a>; PMCID: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12116206/" target="_blank" rel="noopener">PMC12116206</a>.</li>
+          </ul>
+        </div>
+        <div class="author-section">
+          <h3 data-i18n="references_inventory_heading">References</h3>
+          <ol id="references-modal-list" class="all-refs-list"></ol>
+        </div>
+        <div class="author-section">
+          <h3 data-i18n="references_further_heading">Further Reading on Tobacco &amp; Nicotine Additives</h3>
+          <ol id="references-further-list" class="all-refs-list">
+            <li>World Health Organization. Information sheet: the role of flavours in increasing the appeal of tobacco, nicotine and related products [Internet]. Geneva: World Health Organization; 2025 [cited 2026 Nov 27]. Available from: <a href="https://www.who.int/publications/m/item/information-sheet--the-role-of-flavours-in-increasing-the-appeal-of-tobacco--nicotine-and-related-products" target="_blank" rel="noopener">https://www.who.int/publications/m/item/information-sheet--the-role-of-flavours-in-increasing-the-appeal-of-tobacco--nicotine-and-related-products</a></li>
+            <li>World Health Organization. WHO study group on tobacco product regulation: report on the scientific basis of tobacco product regulation: tenth report of a WHO study group [Internet]. Geneva: World Health Organization; 2025 [cited 2026 Nov 27]. (WHO Technical Report Series; No. 1066). Available from: <a href="https://www.who.int/publications/i/item/9789240117488" target="_blank" rel="noopener">https://www.who.int/publications/i/item/9789240117488</a></li>
+            <li>Huang LL, Baker HM, Meernik C, Ranney LM, Richardson A, Goldstein AO. Impact of non-menthol flavours in tobacco products on perceptions and use among youth, young adults and adults: a systematic review. <em>Tob Control.</em> 2017;26(6):709-19. doi: <a href="https://doi.org/10.1136/tobaccocontrol-2016-053196" target="_blank" rel="noopener">10.1136/tobaccocontrol-2016-053196</a> · PubMed: <a href="https://pubmed.ncbi.nlm.nih.gov/27872344/" target="_blank" rel="noopener">27872344</a></li>
+            <li>Villanti AC, Johnson AL, Glasser AM, Rose SW, Ambrose BK, Conway KP, et al. Association of flavored tobacco use with tobacco initiation and subsequent use among US youth and adults, 2013-2015. <em>JAMA Netw Open.</em> 2019;2(10):e1913804. doi: <a href="https://doi.org/10.1001/jamanetworkopen.2019.13804" target="_blank" rel="noopener">10.1001/jamanetworkopen.2019.13804</a> · Full text: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6820032/" target="_blank" rel="noopener">PMC6820032</a></li>
+            <li>Pepper JK, Ribisl KM, Brewer NT. Adolescents' interest in trying flavoured e-cigarettes. <em>Tob Control.</em> 2016;25(Suppl 2):ii62-6. doi: <a href="https://doi.org/10.1136/tobaccocontrol-2016-053174" target="_blank" rel="noopener">10.1136/tobaccocontrol-2016-053174</a> · Full text: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5125087/" target="_blank" rel="noopener">PMC5125087</a></li>
+            <li>Livingstone-Banks J, Travis N, Conde M, Chen YC, Zi P, Jarman H, et al. The impacts of e-cigarette flavours: an overview of systematic reviews. <em>Addiction.</em> 2025;120(7):1327-44. doi: <a href="https://doi.org/10.1111/add.70017" target="_blank" rel="noopener">10.1111/add.70017</a> · Full text: <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/add.70017" target="_blank" rel="noopener">Wiley Online Library</a></li>
+            <li>Oliveira da Silva AL, Lempert LK, Glantz SA. More than a "characterizing flavor": menthol at subliminal levels in tobacco products. <em>Drug Alcohol Depend.</em> 2024;261:111346. doi: <a href="https://doi.org/10.1016/j.drugalcdep.2024.111346" target="_blank" rel="noopener">10.1016/j.drugalcdep.2024.111346</a> · Full text: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11251543/" target="_blank" rel="noopener">PMC11251543</a></li>
+            <li>Villanti AC, Collins LK, Niaura RS, Gagosian SY, Abrams DB. Menthol cigarettes and the public health standard: a systematic review. <em>BMC Public Health.</em> 2017;17(1):983. doi: <a href="https://doi.org/10.1186/s12889-017-4987-z" target="_blank" rel="noopener">10.1186/s12889-017-4987-z</a> · Full text: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5747135/" target="_blank" rel="noopener">PMC5747135</a></li>
+            <li>Nonnemaker J, Hersey J, Homsi G, Busey A, Allen J, Vallone D. Initiation with menthol cigarettes and youth smoking uptake. <em>Addiction.</em> 2013;108(1):171-8. doi: <a href="https://doi.org/10.1111/j.1360-0443.2012.04045.x" target="_blank" rel="noopener">10.1111/j.1360-0443.2012.04045.x</a> · PubMed: <a href="https://pubmed.ncbi.nlm.nih.gov/22862154/" target="_blank" rel="noopener">22862154</a></li>
+            <li>Talhout R, Leventhal AM. Coolants, organic acids, flavourings and other additives that facilitate inhalation of tobacco and nicotine products: implications for regulation. <em>Tob Control.</em> 2026;35(1):110-6. doi: <a href="https://doi.org/10.1136/tc-2024-058738" target="_blank" rel="noopener">10.1136/tc-2024-058738</a> · Full text: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12911559/" target="_blank" rel="noopener">PMC12911559</a></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
+    crossorigin="anonymous"
+  ></script>
+  <script src="app.js?v=20261127t"></script>
+</body>
+</html>

@@ -1,0 +1,2356 @@
+/* Global Tobacco & Nicotine Additives Observatory — Interactive App */
+
+const state = {
+  lang: 'en',
+  view: 'map',
+  layer: 'taxonomy',
+  legendFocus: null,
+  policies: null,
+  usLocal: null,
+  referencesById: {},
+  referencesList: [],
+  worldGeo: null,
+  newsData: null,
+  filters: {
+    search: '',
+    taxonomy: new Set(),
+    menthol: 'all',
+    who: 'all',
+    product: 'all',
+    status: 'all',
+    only2025: false,
+  },
+  dirSort: { key: 'name', asc: true },
+  dirSearch: '',
+  radarLang: 'all',
+  radarCountryIso: null,
+  projectionType: 'equalEarth',
+  d3Svg: null,
+  d3RootG: null,
+  d3Zoom: null,
+  d3ZoomK: 1,
+  d3Projection: null,
+  d3Path: null,
+  d3Features: [],
+  featuresByIso: {},
+  d3Width: 1000,
+  d3Height: 640,
+  selectedIso: null,
+};
+
+const I18N = {
+  pt: {
+    doc_title: 'Observatório Global de Regulação de Aditivos em Tabaco e Nicotina',
+    app_title: 'Observatório Global de Aditivos em Tabaco e Nicotina',
+    nav_aria: 'Navegação principal',
+    lang_toggle_aria: 'Idioma da interface',
+    map_aria: 'Mapa mundial interativo de regulação de aditivos',
+    proj_aria: 'Projeção cartográfica',
+    export_png_title: 'Exportar imagem PNG em alta resolução',
+    export_svg_title: 'Exportar gráfico vetorial SVG',
+    zoom_in: 'Aproximar zoom',
+    zoom_out: 'Afastar zoom',
+    legend_litigation_hatch: 'Em vigor (com litígios / liminares)',
+    toggle_sidebar_title: 'Mostrar/ocultar painel de filtros',
+    drawer_close_aria: 'Fechar painel',
+    btn_authorship: 'Sobre',
+    btn_references: 'Referências',
+    authorship_title: 'Sobre',
+    authorship_dev_heading: 'Autor',
+    authorship_contact_heading: 'Contato',
+    authorship_email: 'E-mail:',
+    authorship_lattes: 'Currículo Lattes (CNPq):',
+    about_methodology_heading: 'Base Metodológica',
+    about_methodology_intro: 'Este mapa baseia-se nos dados, na nomenclatura e na classificação apresentados em:',
+    btn_all_references: 'Referências',
+    references_modal_title: 'Referências Utilizadas',
+    references_search_placeholder: 'Filtrar referências por país, ano, lei ou autor...',
+    references_core_heading: 'Referência Metodológica Principal',
+    references_inventory_heading: 'Referências',
+    references_further_heading: 'Para saber mais sobre aditivos',
+    nav_map: 'Mapa Interativo',
+    nav_directory: 'Diretório e Busca',
+    nav_subnational: 'Subnacional',
+    nav_framework: 'Classificação',
+    nav_radar: 'Radar Regulatório',
+    kpi_regulated: 'Jurisdições mapeadas',
+    kpi_in_force: 'Regras em vigor',
+    kpi_menthol: 'Mentol proibido (nível nacional)',
+    kpi_menthol_sub: 'Proibição nacional ou por bloco',
+    kpi_radar: 'Alertas do Radar Regulatório',
+    kpi_radar_sub_default: 'Agentes multilíngues ativos',
+    filters_title: 'Busca e Filtros',
+    reset_filters: 'Limpar tudo',
+    search_label: 'Pesquisar país, aditivo, lei ou cidade',
+    map_search_placeholder: 'Ex: Brasil, mentol, TRPM8, RDC 14, Denver...',
+    layer_label: 'Camada de cores do mapa',
+    opt_layer_taxonomy: 'Perfil Regulatório',
+    opt_layer_menthol: 'Status do Mentol',
+    opt_layer_status: 'Vigência e Litígios',
+    opt_layer_updates: 'Atualizações 2025–2026',
+    opt_layer_who: 'Região OMS',
+    filter_taxonomy: 'Tipo de Regulação',
+    cat_functional: 'Design — Funcional',
+    cat_sensorial: 'Design — Sensorial',
+    cat_health: 'Design — Riscos à Saúde (CMR/Nicotina)',
+    cat_sales: 'Proibição de Venda',
+    cat_packaging: 'Embalagem e Rotulagem',
+    filter_menthol: 'Status do Mentol',
+    opt_all: 'Todos',
+    opt_menthol_banned: 'Proibido nacionalmente',
+    opt_menthol_partial: 'Parcial / Subnacional / Por produto',
+    opt_menthol_exempted: 'Isento / Permitido',
+    opt_menthol_pending: 'Não vigente / Pendente',
+    filter_who: 'Região OMS',
+    opt_who_all: 'Todas as regiões',
+    opt_who_EUR: 'EUR — Europa',
+    opt_who_AFR: 'AFR — África',
+    opt_who_AMR: 'AMR — Américas',
+    opt_who_EMR: 'EMR — Mediterrâneo Oriental',
+    opt_who_WPR: 'WPR — Pacífico Ocidental',
+    opt_who_SEAR: 'SEAR — Sudeste Asiático',
+    filter_product: 'Produto abrangido',
+    opt_prod_all: 'Todos os produtos',
+    opt_prod_cigarettes: 'Cigarros convencionais',
+    opt_prod_e_cigarettes: 'Cigarros eletrônicos / Vapes',
+    opt_prod_htp: 'Tabaco aquecido (HTP)',
+    opt_prod_nicotine_pouches: 'Sachês de nicotina',
+    opt_prod_flavour_accessories: 'Cápsulas / Acessórios de sabor',
+    opt_prod_ryo: 'Tabaco para enrolar (RYO)',
+    opt_prod_cigars: 'Charutos / Cigarrilhas',
+    opt_prod_shisha: 'Narguilé / Shisha',
+    opt_prod_smokeless: 'Tabaco sem fumaça',
+    filter_status: 'Situação legal',
+    opt_status_all: 'Todas',
+    opt_status_in_force: 'Em vigor',
+    opt_status_litigation: 'Em vigor (com litígios/liminares)',
+    opt_status_pending: 'Promulgada, ainda não vigente',
+    opt_status_reversed: 'Revogada',
+    only_updates_2025: 'Somente atualizações 2025–2026',
+    reset_zoom: 'Redefinir zoom',
+    filters_toggle: 'Filtros',
+    dir_title: 'Diretório Global e Matriz Comparativa (63 Jurisdições)',
+    dir_sub: 'Base consolidada de novembro de 2026 alinhada à Tabela 1 (Oliveira da Silva & Bialous, 2024) e Tabela 3.2 (OMS TRS 1066).',
+    dir_search_placeholder: 'Filtrar tabela...',
+    btn_export_csv: 'Exportar CSV',
+    btn_export_json: 'Exportar JSON',
+    th_jurisdiction: 'Jurisdição',
+    th_who: 'OMS',
+    th_status: 'Vigência',
+    th_packaging: 'Embalagem',
+    th_sales: 'Venda',
+    th_sensorial: 'Sensorial',
+    th_functional: 'Funcional',
+    th_health: 'Riscos à Saúde',
+    th_menthol: 'Mentol',
+    th_year: 'Ano',
+    th_action: 'Ação',
+    sub_title: 'Explorador Subnacional (EUA, Canadá e Austrália)',
+    sub_sub: 'Regulações estaduais, provinciais e municipais',
+    subtab_usa: 'EUA (17 Estados + 239 Locais)',
+    subtab_canada: 'Canadá (10 Províncias + 3 Territórios)',
+    subtab_australia: 'Austrália (6 Estados + 2 Territórios)',
+    usa_states_heading: 'Resumo Consolidado por Estado / Distrito (2026)',
+    usa_local_heading: 'Apêndice Nominal de Jurisdições Locais dos EUA (239 Registros)',
+    opt_usa_cat_all: 'Todas as categorias',
+    opt_usa_cat_comp: 'Abrangente / Sem exceções (ANRF / Truth Initiative L6)',
+    opt_usa_cat_partial: 'Parcial / Com exceções',
+    opt_usa_cat_pending: 'Promulgada, ainda não vigente',
+    opt_usa_cat_lit: 'Em litígio / Contestada',
+    usa_local_search_placeholder: 'Buscar município...',
+    th_state: 'Estado',
+    th_municipality: 'Município / Condado',
+    th_category: 'Categoria',
+    th_source: 'Fonte',
+    th_scope: 'Escopo e Notas',
+    fw_title: 'Estrutura de Classificação Regulatória',
+    fw_sub: 'Taxonomia proposta por Oliveira da Silva & Bialous (Tobacco Control, 2024) e adotada pelo Grupo de Estudos da OMS (2025) para subsidiar os Artigos 9 e 10 da CQCT.',
+    fw_t33_title: 'Vantagens e Desvantagens por Tipo de Política',
+    th_policy_type: 'Tipo de Política',
+    th_target_audience: 'Público-Alvo',
+    th_pros: 'Vantagens',
+    th_cons: 'Desvantagens',
+    th_comments: 'Comentários e Evidências',
+    fw_who_title: 'Cobertura por Região da OMS',
+    th_who_region: 'Região OMS',
+    th_countries_in_region: 'Países na Região',
+    th_regulated_2024: 'Com Regulação (Artigo jul/2024)',
+    th_pct_2024: '% Base 2024',
+    th_mapped_2026: 'Jurisdições Mapeadas (nov/2026)',
+    radar_title: 'Radar Regulatório Global — Agentes de Monitoramento',
+    radar_sub: 'Superando a limitação multilíngue descrita em Oliveira da Silva & Bialous (2024), 20 agentes autônomos buscam atualizações sobre aditivos, sabores e mentol nas 20 principais línguas do mundo.',
+    radar_cli_hint: '<strong>Atualização contínua:</strong> Execute <code>python -m agents.orchestrator</code> localmente (ou via GitHub Actions semanal) para atualizar os feeds em tempo real. Defina <code>GEMINI_API_KEY</code> e use <code>--use-llm</code> para tradução automática e extração semântica via Gemini.',
+    radar_langs_heading: 'Cobertura dos 20 Agentes Linguísticos',
+    radar_watchlist_heading: 'Jurisdições em Monitoramento (Potenciais Novas Jurisdições e Mudanças Legislativas)',
+    radar_watchlist_sub: 'Países ainda não listados no mapa e países já mapeados com sinais de possível alteração legislativa sobre aditivos (cada país contabilizado uma única vez).',
+    opt_wl_all: 'Todos os monitorados',
+    opt_wl_new: 'Novas jurisdições (não listadas no mapa)',
+    opt_wl_change: 'Possíveis mudanças legislativas (já no mapa)',
+    th_country: 'País',
+    th_watch_type: 'Monitoramento',
+    th_mentions: 'Menções / Idiomas',
+    th_reg_type: 'Tipo de Regulação',
+    th_products: 'Produtos',
+    th_stage: 'Estágio',
+    th_latest_news: 'Última Atualização',
+    radar_search_placeholder: 'Buscar título, fonte ou país...',
+    opt_radar_cat_all: 'Todas as categorias regulatórias',
+    opt_stage_all: 'Todos os estágios',
+    opt_stage_enacted_in_force: 'Lei/Regra promulgada',
+    opt_stage_enacted_pending: 'Promulgada (vigência futura)',
+    opt_stage_proposed_bill: 'Projeto / Proposta',
+    opt_stage_litigation_challenge: 'Litígio / Judicialização',
+    opt_stage_reversed_repealed: 'Revogação / Retirada',
+    opt_stage_enforcement_update: 'Fiscalização / Atualização',
+    opt_delta_all: 'Todos',
+    opt_delta_new: 'Potencial nova jurisdição (não listada no mapa)',
+    opt_delta_known: 'Jurisdição já mapeada',
+    opt_delta_regional: 'Monitoramento regional/global',
+    no_reg: 'Sem regulação identificada',
+  },
+  en: {
+    doc_title: 'Global Tobacco & Nicotine Additives Regulatory Observatory',
+    app_title: 'Global Tobacco & Nicotine Additives Regulatory Observatory',
+    nav_aria: 'Main navigation',
+    lang_toggle_aria: 'Interface language',
+    map_aria: 'Interactive world map of additive regulations',
+    proj_aria: 'Map projection',
+    export_png_title: 'Export high-resolution PNG',
+    export_svg_title: 'Export vector SVG',
+    zoom_in: 'Zoom in',
+    zoom_out: 'Zoom out',
+    legend_litigation_hatch: 'In force (with litigation / injunctions)',
+    toggle_sidebar_title: 'Show/hide filters panel',
+    drawer_close_aria: 'Close panel',
+    btn_authorship: 'About',
+    btn_references: 'References',
+    authorship_title: 'About',
+    authorship_dev_heading: 'Author',
+    authorship_contact_heading: 'Contact',
+    authorship_email: 'Email:',
+    authorship_lattes: 'Lattes CV (CNPq):',
+    about_methodology_heading: 'Methodological Basis',
+    about_methodology_intro: 'This map is based on the data, nomenclature, and classification presented in:',
+    btn_all_references: 'References',
+    references_modal_title: 'References',
+    references_search_placeholder: 'Filter references by country, year, law or author...',
+    references_core_heading: 'Core Methodological Reference',
+    references_inventory_heading: 'References',
+    references_further_heading: 'Further Reading on Tobacco & Nicotine Additives',
+    nav_map: 'Interactive Map',
+    nav_directory: 'Directory & Search',
+    nav_subnational: 'Subnational',
+    nav_framework: 'Classification',
+    nav_radar: 'Regulatory Radar',
+    kpi_regulated: 'Mapped jurisdictions',
+    kpi_in_force: 'Rules in force',
+    kpi_menthol: 'Menthol banned (national)',
+    kpi_menthol_sub: 'National or regional bloc ban',
+    kpi_radar: 'Regulatory Radar Alerts',
+    kpi_radar_sub_default: 'Multilingual agents active',
+    filters_title: 'Search & Filters',
+    reset_filters: 'Reset all',
+    search_label: 'Search country, additive, law or city',
+    map_search_placeholder: 'e.g., Brazil, menthol, TRPM8, RDC 14, Denver...',
+    layer_label: 'Map colour layer',
+    opt_layer_taxonomy: 'Regulatory Profile',
+    opt_layer_menthol: 'Menthol Status',
+    opt_layer_status: 'Legal Status & Litigation',
+    opt_layer_updates: '2025–2026 Updates',
+    opt_layer_who: 'WHO Region',
+    filter_taxonomy: 'Type of Regulation',
+    cat_functional: 'Design — Functional',
+    cat_sensorial: 'Design — Sensorial',
+    cat_health: 'Design — Health Concerns (CMR/Nicotine)',
+    cat_sales: 'Sales Ban',
+    cat_packaging: 'Packaging & Labelling',
+    filter_menthol: 'Menthol Status',
+    opt_all: 'All',
+    opt_menthol_banned: 'Banned nationally',
+    opt_menthol_partial: 'Partial / Subnational / Product-specific',
+    opt_menthol_exempted: 'Exempted / Allowed',
+    opt_menthol_pending: 'Not operative / Pending',
+    filter_who: 'WHO Region',
+    opt_who_all: 'All regions',
+    opt_who_EUR: 'EUR — European Region',
+    opt_who_AFR: 'AFR — African Region',
+    opt_who_AMR: 'AMR — Region of the Americas',
+    opt_who_EMR: 'EMR — Eastern Mediterranean',
+    opt_who_WPR: 'WPR — Western Pacific',
+    opt_who_SEAR: 'SEAR — South-East Asia',
+    filter_product: 'Product Scope',
+    opt_prod_all: 'All products',
+    opt_prod_cigarettes: 'Conventional cigarettes',
+    opt_prod_e_cigarettes: 'E-cigarettes / Vapes',
+    opt_prod_htp: 'Heated tobacco products (HTP)',
+    opt_prod_nicotine_pouches: 'Nicotine pouches',
+    opt_prod_flavour_accessories: 'Flavour capsules / accessories',
+    opt_prod_ryo: 'Roll-your-own tobacco (RYO)',
+    opt_prod_cigars: 'Cigars / Little cigars',
+    opt_prod_shisha: 'Shisha / Waterpipe',
+    opt_prod_smokeless: 'Smokeless tobacco',
+    filter_status: 'Legal Status',
+    opt_status_all: 'All',
+    opt_status_in_force: 'In force',
+    opt_status_litigation: 'In force (litigation / injunctions)',
+    opt_status_pending: 'Enacted, not yet operative',
+    opt_status_reversed: 'Reversed',
+    only_updates_2025: '2025–2026 updates only',
+    reset_zoom: 'Reset zoom',
+    filters_toggle: 'Filters',
+    dir_title: 'Global Directory & Comparison Matrix (63 Jurisdictions)',
+    dir_sub: 'Consolidated November 2026 baseline aligned with Table 1 (Oliveira da Silva & Bialous, 2024) and Table 3.2 (WHO TRS 1066).',
+    dir_search_placeholder: 'Filter table...',
+    btn_export_csv: 'Export CSV',
+    btn_export_json: 'Export JSON',
+    th_jurisdiction: 'Jurisdiction',
+    th_who: 'WHO',
+    th_status: 'Status',
+    th_packaging: 'Packaging',
+    th_sales: 'Sales Ban',
+    th_sensorial: 'Sensorial',
+    th_functional: 'Functional',
+    th_health: 'Health Concerns',
+    th_menthol: 'Menthol',
+    th_year: 'Year',
+    th_action: 'Action',
+    sub_title: 'Subnational Explorer (USA, Canada & Australia)',
+    sub_sub: 'State, provincial and municipal regulations',
+    subtab_usa: 'USA (17 States + 239 Local)',
+    subtab_canada: 'Canada (10 Provinces + 3 Territories)',
+    subtab_australia: 'Australia (6 States + 2 Territories)',
+    usa_states_heading: 'Consolidated Summary by US State / District (2026)',
+    usa_local_heading: 'Named US Local Jurisdictions Appendix (239 Entries)',
+    opt_usa_cat_all: 'All categories',
+    opt_usa_cat_comp: 'Comprehensive / No exemptions (ANRF / Truth Initiative L6)',
+    opt_usa_cat_partial: 'Partial / With exemptions',
+    opt_usa_cat_pending: 'Enacted, not yet operative',
+    opt_usa_cat_lit: 'Litigation-contested',
+    usa_local_search_placeholder: 'Search municipality...',
+    th_state: 'State',
+    th_municipality: 'Municipality / County',
+    th_category: 'Category',
+    th_source: 'Source',
+    th_scope: 'Scope & Notes',
+    fw_title: 'Regulatory Classification Framework',
+    fw_sub: 'Taxonomy proposed by Oliveira da Silva & Bialous (Tobacco Control, 2024) and adopted by the WHO Study Group (2025) to support WHO FCTC Articles 9 & 10.',
+    fw_t33_title: 'Advantages & Disadvantages by Policy Type',
+    th_policy_type: 'Policy Type',
+    th_target_audience: 'Target Audience',
+    th_pros: 'Advantages',
+    th_cons: 'Disadvantages',
+    th_comments: 'Comments & Evidence',
+    fw_who_title: 'Coverage by WHO Region',
+    th_who_region: 'WHO Region',
+    th_countries_in_region: 'Countries in Region',
+    th_regulated_2024: 'With Policy (Jul 2024 Paper)',
+    th_pct_2024: '% 2024 Baseline',
+    th_mapped_2026: 'Mapped Jurisdictions (Nov 2026)',
+    radar_title: 'Global Regulatory Radar — Monitoring Agents',
+    radar_sub: 'Addressing the multilingual limitation noted in Oliveira da Silva & Bialous (2024), 20 autonomous scout agents monitor additive, flavour and menthol updates across the 20 most widely spoken languages.',
+    radar_cli_hint: '<strong>Continuous updates:</strong> Run <code>python -m agents.orchestrator</code> locally (or via weekly GitHub Actions) to refresh feeds in real time. Set <code>GEMINI_API_KEY</code> and pass <code>--use-llm</code> for automatic translation and semantic extraction via Gemini.',
+    radar_langs_heading: 'Coverage Across 20 Language Scouts',
+    radar_watchlist_heading: 'Monitoring Watchlist (Potential New Jurisdictions & Legislative Changes)',
+    radar_watchlist_sub: 'Countries not yet mapped and mapped countries showing signals of potential legislative changes on additives (each country counted once).',
+    opt_wl_all: 'All monitored',
+    opt_wl_new: 'New jurisdictions (not yet mapped)',
+    opt_wl_change: 'Potential legislative changes (already mapped)',
+    th_country: 'Country',
+    th_watch_type: 'Watch Status',
+    th_mentions: 'Mentions / Languages',
+    th_reg_type: 'Type of Regulation',
+    th_products: 'Products',
+    th_stage: 'Stage',
+    th_latest_news: 'Latest Update',
+    radar_search_placeholder: 'Search title, source or country...',
+    opt_radar_cat_all: 'All regulatory categories',
+    opt_stage_all: 'All stages',
+    opt_stage_enacted_in_force: 'Enacted rule / in force',
+    opt_stage_enacted_pending: 'Enacted (future effective date)',
+    opt_stage_proposed_bill: 'Proposed bill / draft',
+    opt_stage_litigation_challenge: 'Litigation / Court challenge',
+    opt_stage_reversed_repealed: 'Reversed / Withdrawn',
+    opt_stage_enforcement_update: 'Enforcement / Update',
+    opt_delta_all: 'All',
+    opt_delta_new: 'Potential new jurisdiction (not yet mapped)',
+    opt_delta_known: 'Already mapped jurisdiction',
+    opt_delta_regional: 'Regional / Global watch',
+    no_reg: 'No regulation identified',
+  },
+};
+
+const PRODUCT_LABELS = {
+  cigarettes: { pt: 'Cigarros', en: 'Cigarettes' },
+  ryo: { pt: 'Tabaco para enrolar', en: 'Roll-your-own' },
+  cigars: { pt: 'Charutos/Cigarrilhas', en: 'Cigars/Little cigars' },
+  e_cigarettes: { pt: 'Cigarros eletrônicos', en: 'E-cigarettes / Vapes' },
+  htp: { pt: 'Tabaco aquecido (HTP)', en: 'Heated tobacco (HTP)' },
+  nicotine_pouches: { pt: 'Sachês de nicotina', en: 'Nicotine pouches' },
+  flavour_accessories: { pt: 'Cápsulas/Acessórios', en: 'Flavour capsules/accessories' },
+  shisha: { pt: 'Narguilé / Shisha', en: 'Shisha / Waterpipe' },
+  smokeless: { pt: 'Tabaco sem fumaça', en: 'Smokeless tobacco' },
+  all_tobacco: { pt: 'Todos os produtos de tabaco', en: 'All tobacco products' },
+};
+
+const STATUS_LABELS = {
+  in_force: { pt: 'Em vigor', en: 'In force', cls: 'badge-green' },
+  in_force_litigation: { pt: 'Em vigor (litígios/liminares)', en: 'In force (litigation)', cls: 'badge-amber' },
+  enacted_not_operative: { pt: 'Promulgada (não vigente)', en: 'Enacted (not operative)', cls: 'badge-purple' },
+  reversed: { pt: 'Revogada', en: 'Reversed', cls: 'badge-red' },
+};
+
+const MENTHOL_LABELS = {
+  banned: { pt: 'Mentol proibido', en: 'Menthol banned', cls: 'badge-green' },
+  partial_or_product_specific: { pt: 'Parcial / Subnacional / Por produto', en: 'Partial / Subnational / Product-specific', cls: 'badge-blue' },
+  exempted: { pt: 'Mentol isento / permitido', en: 'Menthol exempted / allowed', cls: 'badge-amber' },
+  not_applicable: { pt: 'Não vigente / Pendente', en: 'Not operative / Pending', cls: 'badge-purple' },
+};
+
+const CATEGORY_SHORT_LABELS = {
+  packaging_labelling: { pt: 'Embalagem/Rotulagem', en: 'Packaging/Labelling' },
+  sales_ban: { pt: 'Proibição de venda', en: 'Sales ban' },
+  design_sensorial: { pt: 'Sensorial', en: 'Sensorial' },
+  design_functional: { pt: 'Funcional', en: 'Functional' },
+  design_health_concerns: { pt: 'Riscos à saúde', en: 'Health concerns' },
+};
+
+const STAGE_LABELS = {
+  enacted_in_force: { pt: 'Promulgada / em vigor', en: 'Enacted / in force' },
+  enacted_pending: { pt: 'Promulgada (vigência futura)', en: 'Enacted (pending)' },
+  proposed_bill: { pt: 'Projeto / proposta', en: 'Proposed bill' },
+  litigation_challenge: { pt: 'Litígio / judicialização', en: 'Litigation challenge' },
+  reversed_repealed: { pt: 'Revogação / retirada', en: 'Reversed / withdrawn' },
+  enforcement_update: { pt: 'Fiscalização / atualização', en: 'Enforcement / update' },
+};
+
+const MENTHOL_SIGNAL_LABELS = {
+  banned: { pt: 'proibido', en: 'banned' },
+  exempted: { pt: 'isento', en: 'exempted' },
+  mentioned: { pt: 'mencionado', en: 'mentioned' },
+};
+
+const LAYER_CONFIGS = {
+  taxonomy: {
+    title_pt: 'Perfil Regulatório',
+    title_en: 'Regulatory Profile',
+    categories: [
+      { key: 'functional', color: '#0f766e', pt: 'Design Funcional', en: 'Functional Design' },
+      { key: 'sensorial_health', color: '#2563eb', pt: 'Design Sensorial + Riscos à Saúde', en: 'Sensorial Design + Health Concerns' },
+      { key: 'sensorial_sales', color: '#0284c7', pt: 'Sensorial / Proibição de Venda', en: 'Sensorial / Sales Ban' },
+      { key: 'health_only', color: '#d97706', pt: 'Apenas Riscos à Saúde / Lista Positiva', en: 'Health Concerns / Positive List Only' },
+      { key: 'packaging_only', color: '#ea580c', pt: 'Apenas Embalagem e Rotulagem', en: 'Packaging & Labelling Only' },
+      { key: 'pending', color: '#7c3aed', hatched: true, pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative' },
+      { key: 'reversed', color: '#dc2626', pt: 'Política revogada', en: 'Reversed policy' },
+    ],
+  },
+  menthol: {
+    title_pt: 'Status do Mentol',
+    title_en: 'Menthol Regulation Status',
+    categories: [
+      { key: 'banned', color: '#0f766e', pt: 'Mentol proibido nacionalmente / por bloco', en: 'Menthol banned nationally / bloc-wide' },
+      { key: 'partial_or_product_specific', color: '#2563eb', pt: 'Parcial, subnacional ou por produto', en: 'Partial, subnational or product-specific' },
+      { key: 'exempted', color: '#d97706', pt: 'Mentol isento / permitido', en: 'Menthol exempted / allowed' },
+      { key: 'not_applicable', color: '#7c3aed', hatched: true, pt: 'Proibição promulgada não vigente', en: 'Enacted ban not yet operative' },
+      { key: 'reversed', color: '#dc2626', pt: 'Regulação revogada', en: 'Regulation reversed' },
+    ],
+  },
+  status: {
+    title_pt: 'Vigência Legal e Litígios',
+    title_en: 'Legal Status & Litigation',
+    categories: [
+      { key: 'in_force', color: '#0f766e', pt: 'Em vigor', en: 'In force' },
+      { key: 'in_force_litigation', color: '#d97706', hatched: true, pt: 'Em vigor com litígios / liminares', en: 'In force with litigation / injunctions' },
+      { key: 'enacted_not_operative', color: '#7c3aed', hatched: true, pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative' },
+      { key: 'reversed', color: '#dc2626', pt: 'Revogada', en: 'Reversed' },
+    ],
+  },
+  updates: {
+    title_pt: 'Atualizações Consolidadas 2025–2026',
+    title_en: 'Consolidated 2025–2026 Updates',
+    categories: [
+      { key: 'updated_active', color: '#0284c7', pt: 'Atualizada em 2025–2026', en: 'Updated 2025–2026' },
+      { key: 'updated_lit_pending', color: '#7c3aed', hatched: true, pt: 'Atualizada em 2025–2026 (litígio ou vigência futura)', en: 'Updated 2025–2026 (litigation or future date)' },
+      { key: 'baseline_2024', color: '#64748b', pt: 'Mantida da linha de base de 2024', en: 'Unchanged from 2024 baseline' },
+    ],
+  },
+  who_region: {
+    title_pt: 'Regiões da OMS',
+    title_en: 'WHO Regions',
+    categories: [
+      { key: 'EUR', color: '#2563eb', pt: 'EUR — Região Europeia', en: 'EUR — European Region' },
+      { key: 'AFR', color: '#0f766e', pt: 'AFR — Região Africana', en: 'AFR — African Region' },
+      { key: 'AMR', color: '#7c3aed', pt: 'AMR — Américas', en: 'AMR — Region of the Americas' },
+      { key: 'EMR', color: '#d97706', pt: 'EMR — Mediterrâneo Oriental', en: 'EMR — Eastern Mediterranean' },
+      { key: 'WPR', color: '#0284c7', pt: 'WPR — Pacífico Ocidental', en: 'WPR — Western Pacific' },
+      { key: 'SEAR', color: '#db2777', pt: 'SEAR — Sudeste Asiático', en: 'SEAR — South-East Asia' },
+    ],
+  },
+};
+
+function t(key) {
+  return (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || I18N.pt[key] || key;
+}
+
+function escapeHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function getJurisdictionName(j) {
+  return state.lang === 'pt' ? j.name_pt : j.name_en;
+}
+
+function getCategoryKeyForLayer(j, layer) {
+  if (layer === 'taxonomy') {
+    if (j.status === 'reversed') return 'reversed';
+    if (j.status === 'enacted_not_operative') return 'pending';
+    const tx = j.taxonomy_2024;
+    if (tx.design_functional) return 'functional';
+    if (tx.design_sensorial && tx.design_health_concerns) return 'sensorial_health';
+    if (tx.design_sensorial || tx.sales_ban) return 'sensorial_sales';
+    if (tx.design_health_concerns) return 'health_only';
+    return 'packaging_only';
+  }
+  if (layer === 'menthol') {
+    if (j.status === 'reversed') return 'reversed';
+    return j.menthol_status;
+  }
+  if (layer === 'status') {
+    return j.status;
+  }
+  if (layer === 'updates') {
+    if (!j.has_2025_2026_update) return 'baseline_2024';
+    return j.status === 'in_force' ? 'updated_active' : 'updated_lit_pending';
+  }
+  if (layer === 'who_region') {
+    return j.who_region;
+  }
+  return 'baseline_2024';
+}
+
+function getColorForJurisdiction(j) {
+  const cfg = LAYER_CONFIGS[state.layer];
+  const key = getCategoryKeyForLayer(j, state.layer);
+  const found = cfg.categories.find((c) => c.key === key);
+  return found ? found.color : '#64748b';
+}
+
+const HATCH_PALETTE_COLORS = [
+  '#0f766e', '#2563eb', '#0284c7', '#d97706',
+  '#ea580c', '#7c3aed', '#dc2626', '#64748b', '#db2777',
+];
+
+function isJurisdictionHatched(j) {
+  return !!j && (j.status === 'enacted_not_operative' || j.status === 'in_force_litigation');
+}
+
+function getFillForJurisdiction(j) {
+  const hex = getColorForJurisdiction(j);
+  if (isJurisdictionHatched(j) && HATCH_PALETTE_COLORS.includes(hex)) {
+    return `url(#hatch-${hex.slice(1)})`;
+  }
+  return hex;
+}
+
+function buildSwatchCssStyle(hex, hatched) {
+  if (!hatched) return `background:${hex};`;
+  return `background:repeating-linear-gradient(-45deg, ${hex}, ${hex} 3px, rgba(255,255,255,0.75) 3px, rgba(255,255,255,0.75) 5px);`;
+}
+
+function matchesFilters(j) {
+  const f = state.filters;
+  if (f.search) {
+    const q = f.search.toLowerCase();
+    const blob = [
+      j.iso3,
+      j.name_en,
+      j.name_pt,
+      j.who_region,
+      j.regional_bloc || '',
+      j.national_summary_en,
+      j.national_summary_pt,
+      j.menthol_note_en,
+      j.menthol_note_pt,
+      j.update_2025_2026_summary_en,
+      j.update_2025_2026_summary_pt,
+      j.legal_notes_en,
+      (j.subnational_entries || []).join(' '),
+      (j.products_covered || []).join(' '),
+    ]
+      .join(' ')
+      .toLowerCase();
+    if (!blob.includes(q)) return false;
+  }
+  if (f.taxonomy.size > 0) {
+    for (const cat of f.taxonomy) {
+      if (!j.taxonomy_2024[cat]) return false;
+    }
+  }
+  if (f.menthol !== 'all' && j.menthol_status !== f.menthol) return false;
+  if (f.who !== 'all' && j.who_region !== f.who) return false;
+  if (f.product !== 'all' && !(j.products_covered || []).includes(f.product)) return false;
+  if (f.status !== 'all' && j.status !== f.status) return false;
+  if (f.only2025 && !j.has_2025_2026_update) return false;
+  if (state.legendFocus && getCategoryKeyForLayer(j, state.layer) !== state.legendFocus) return false;
+  return true;
+}
+
+function getFilteredJurisdictions() {
+  if (!state.policies) return [];
+  return state.policies.jurisdictions.filter(matchesFilters);
+}
+
+/* INIT & DATA LOADING */
+async function bootstrap() {
+  const [policiesRes, usRes, refsRes, geoRes, newsRes] = await Promise.all([
+    fetch('data/policies.json'),
+    fetch('data/us_local.json'),
+    fetch('data/references.json'),
+    fetch('data/world.geojson'),
+    fetch('data/news_updates.json').catch(() => null),
+  ]);
+
+  state.policies = await policiesRes.json();
+  state.usLocal = await usRes.json();
+  const refs = await refsRes.json();
+  state.referencesList = [...refs].sort((a, b) => a.id - b.id);
+  state.referencesById = Object.fromEntries(refs.map((r) => [r.id, r]));
+  state.worldGeo = await geoRes.json();
+  if (newsRes && newsRes.ok) {
+    state.newsData = await newsRes.json();
+  }
+
+  bindEvents();
+  updateKpis();
+  initMap();
+  applyLanguage();
+  resetMapView(false);
+}
+
+function updateKpis() {
+  if (!state.policies) return;
+  const meta = state.policies.metadata;
+  document.getElementById('kpi-total').textContent = meta.total_mapped_jurisdictions;
+  document.getElementById('kpi-in-force').textContent = meta.in_force_count;
+  document.getElementById('kpi-menthol').textContent = meta.menthol_banned_count;
+
+  const pendingEl = document.getElementById('kpi-pending-note');
+  if (pendingEl) {
+    const pendN = meta.enacted_not_operative_count;
+    const revN = meta.reversed_count;
+    pendingEl.textContent =
+      state.lang === 'pt'
+        ? `${pendN} ${pendN === 1 ? 'promulgada não vigente' : 'promulgadas não vigentes'} · ${revN} ${revN === 1 ? 'revogada' : 'revogadas'}`
+        : `${pendN} enacted, not operative · ${revN} reversed`;
+  }
+
+  const radarCount = state.newsData ? state.newsData.metadata.total_items : 0;
+  document.getElementById('kpi-radar-count').textContent = radarCount;
+  document.getElementById('nav-radar-badge').textContent = radarCount;
+  if (state.newsData) {
+    const m = state.newsData.metadata;
+    document.getElementById('kpi-radar-sub').textContent =
+      state.lang === 'pt'
+        ? `${m.languages_with_hits}/${m.languages_configured} idiomas com resultados`
+        : `${m.languages_with_hits}/${m.languages_configured} languages with hits`;
+  } else {
+    document.getElementById('kpi-radar-sub').textContent = t('kpi_radar_sub_default');
+  }
+}
+
+/* D3-GEO CARTOGRAPHIC MAP */
+function populateMapDefs(defs) {
+  const oceanGrad = defs
+    .append('radialGradient')
+    .attr('id', 'ocean-grad')
+    .attr('cx', '45%')
+    .attr('cy', '42%')
+    .attr('r', '66%');
+  oceanGrad.append('stop').attr('offset', '0%').attr('stop-color', '#edf5fc');
+  oceanGrad.append('stop').attr('offset', '100%').attr('stop-color', '#cde0f2');
+
+  const shadow = defs
+    .append('filter')
+    .attr('id', 'land-shadow')
+    .attr('x', '-4%')
+    .attr('y', '-4%')
+    .attr('width', '108%')
+    .attr('height', '108%');
+  shadow
+    .append('feDropShadow')
+    .attr('dx', 0)
+    .attr('dy', 1.6)
+    .attr('stdDeviation', 1.8)
+    .attr('flood-color', '#0f2942')
+    .attr('flood-opacity', 0.13);
+
+  for (const hex of HATCH_PALETTE_COLORS) {
+    const p = defs
+      .append('pattern')
+      .attr('id', `hatch-${hex.slice(1)}`)
+      .attr('width', 7)
+      .attr('height', 7)
+      .attr('patternUnits', 'userSpaceOnUse')
+      .attr('patternTransform', 'rotate(45)');
+    p.append('rect').attr('width', 7).attr('height', 7).attr('fill', hex);
+    p.append('line')
+      .attr('x1', 0)
+      .attr('y1', 0)
+      .attr('x2', 0)
+      .attr('y2', 7)
+      .attr('stroke', '#ffffff')
+      .attr('stroke-width', 2.2)
+      .attr('stroke-opacity', 0.65);
+  }
+}
+
+function getProjectionFactory(type) {
+  return type === 'naturalEarth1' ? d3.geoNaturalEarth1 : d3.geoEqualEarth;
+}
+
+function computeProjection(width, height, rightPad, topPad = 48, bottomPad = 24) {
+  const factory = getProjectionFactory(state.projectionType);
+  const fc = { type: 'FeatureCollection', features: state.d3Features };
+  return factory()
+    .rotate([-10, 0])
+    .fitExtent([[18, topPad], [Math.max(width - rightPad, 340), Math.max(height - bottomPad, 220)]], fc);
+}
+
+function showMapTooltip(event, html) {
+  const tip = document.getElementById('map-tooltip');
+  const stage = document.querySelector('.map-stage');
+  if (!tip || !stage) return;
+  tip.innerHTML = html;
+  tip.style.display = 'block';
+  const rect = stage.getBoundingClientRect();
+  let left = event.clientX - rect.left + 14;
+  let top = event.clientY - rect.top - 12;
+  if (left + 250 > rect.width) left = event.clientX - rect.left - 255;
+  if (top + 80 > rect.height) top = rect.height - 86;
+  if (top < 8) top = 8;
+  tip.style.left = `${left}px`;
+  tip.style.top = `${top}px`;
+}
+
+function hideMapTooltip() {
+  const tip = document.getElementById('map-tooltip');
+  if (tip) tip.style.display = 'none';
+}
+
+function initMap() {
+  const mapEl = document.getElementById('map');
+  state.d3Width = mapEl.clientWidth || 1000;
+  state.d3Height = mapEl.clientHeight || 640;
+
+  state.d3Features = (state.worldGeo?.features || []).filter((f) => f.properties.iso3 !== 'ATA');
+  state.featuresByIso = Object.fromEntries(state.d3Features.map((f) => [f.properties.iso3, f]));
+
+  const svg = d3.select('#d3-map-svg')
+    .attr('viewBox', `0 0 ${state.d3Width} ${state.d3Height}`);
+  svg.selectAll('*').remove();
+
+  const defs = svg.append('defs');
+  populateMapDefs(defs);
+
+  const rootG = svg.append('g').attr('id', 'd3-zoom-group');
+  rootG.append('path').attr('class', 'ocean-sphere').attr('fill', 'url(#ocean-grad)').attr('stroke', '#93b4d4').attr('stroke-width', 1.2);
+  rootG.append('path').attr('class', 'map-graticule').attr('fill', 'none').attr('stroke', '#b8d0e6').attr('stroke-width', 0.45).attr('stroke-dasharray', '2,2');
+  const landG = rootG.append('g').attr('class', 'land-layer').attr('filter', 'url(#land-shadow)');
+  rootG.append('g').attr('class', 'marker-layer');
+
+  const zoom = d3.zoom()
+    .scaleExtent([1, 10])
+    .on('zoom', (event) => {
+      state.d3ZoomK = event.transform.k;
+      rootG.attr('transform', event.transform.toString());
+      const invSqrt = 1 / Math.pow(state.d3ZoomK, 0.55);
+      rootG.selectAll('.land-layer path').attr('stroke-width', function () {
+        const base = Number(this.getAttribute('data-base-sw') || 0.7);
+        return (base * invSqrt).toFixed(2);
+      });
+      rootG.selectAll('.marker-layer circle').attr('r', function () {
+        const base = Number(this.getAttribute('data-base-r') || 6);
+        return (base * invSqrt).toFixed(2);
+      }).attr('stroke-width', (1.6 * invSqrt).toFixed(2));
+    });
+
+  svg.call(zoom);
+  state.d3Svg = svg;
+  state.d3RootG = rootG;
+  state.d3Zoom = zoom;
+
+  const byIso = Object.fromEntries(state.policies.jurisdictions.map((j) => [j.iso3, j]));
+
+  landG.selectAll('path')
+    .data(state.d3Features)
+    .join('path')
+    .attr('class', (f) => `country-poly iso-${f.properties.iso3}`)
+    .attr('stroke-linejoin', 'round')
+    .style('cursor', (f) => (byIso[f.properties.iso3] ? 'pointer' : 'default'))
+    .on('mouseenter', function (event, f) {
+      const reg = byIso[f.properties.iso3];
+      d3.select(this).attr('stroke', '#0f2942').attr('stroke-width', (1.8 / Math.pow(state.d3ZoomK, 0.55)).toFixed(2)).raise();
+      const name = reg
+        ? getJurisdictionName(reg)
+        : (state.lang === 'pt' ? (f.properties.name_pt || f.properties.name_en) : f.properties.name_en);
+      showMapTooltip(event, buildTooltipHtml(reg, name));
+    })
+    .on('mousemove', (event, f) => {
+      const reg = byIso[f.properties.iso3];
+      const name = reg
+        ? getJurisdictionName(reg)
+        : (state.lang === 'pt' ? (f.properties.name_pt || f.properties.name_en) : f.properties.name_en);
+      showMapTooltip(event, buildTooltipHtml(reg, name));
+    })
+    .on('mouseleave', function (event, f) {
+      const reg = byIso[f.properties.iso3];
+      const active = reg ? matchesFilters(reg) : true;
+      const baseSw = Number(this.getAttribute('data-base-sw') || 0.7);
+      d3.select(this)
+        .attr('stroke', reg && active ? '#ffffff' : '#94a3b8')
+        .attr('stroke-width', (baseSw / Math.pow(state.d3ZoomK, 0.55)).toFixed(2));
+      hideMapTooltip();
+    })
+    .on('click', (event, f) => {
+      const reg = byIso[f.properties.iso3];
+      if (reg) openCountryDrawer(reg.iso3);
+    });
+
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(() => {
+      if (state.view === 'map') resizeMap();
+    }).observe(mapEl);
+  }
+}
+
+function resizeMap() {
+  if (!state.d3Svg || !state.d3Features.length) return;
+  const mapEl = document.getElementById('map');
+  const w = mapEl.clientWidth || state.d3Width || 1000;
+  const h = mapEl.clientHeight || state.d3Height || 640;
+  if (w < 100 || h < 100) return;
+
+  state.d3Width = w;
+  state.d3Height = h;
+  state.d3Svg.attr('viewBox', `0 0 ${w} ${h}`);
+
+  const legendEl = document.getElementById('map-legend');
+  const legendW = legendEl ? (legendEl.offsetWidth || 248) : 248;
+  const rightPad = w > 640 ? legendW + 28 : 16;
+
+  state.d3Projection = computeProjection(w, h, rightPad, 22, 20);
+  state.d3Path = d3.geoPath(state.d3Projection);
+
+  state.d3RootG.select('.ocean-sphere').datum({ type: 'Sphere' }).attr('d', state.d3Path);
+  state.d3RootG.select('.map-graticule').datum(d3.geoGraticule10()).attr('d', state.d3Path);
+  state.d3RootG.selectAll('.land-layer path').attr('d', state.d3Path);
+
+  state.d3RootG.selectAll('.marker-layer circle')
+    .attr('cx', (j) => (state.d3Projection([j.centroid[1], j.centroid[0]]) || [0, 0])[0])
+    .attr('cy', (j) => (state.d3Projection([j.centroid[1], j.centroid[0]]) || [0, 0])[1]);
+}
+
+function resetMapView(animate = true) {
+  if (!state.d3Svg || !state.d3Zoom) return;
+  resizeMap();
+  if (animate) {
+    state.d3Svg.transition().duration(320).call(state.d3Zoom.transform, d3.zoomIdentity);
+  } else {
+    state.d3Svg.call(state.d3Zoom.transform, d3.zoomIdentity);
+  }
+}
+
+function buildTooltipHtml(reg, fallbackName) {
+  if (!reg) {
+    return `<strong>${escapeHtml(fallbackName)}</strong><br/><span>${escapeHtml(t('no_reg'))}</span>`;
+  }
+  const st = STATUS_LABELS[reg.status]?.[state.lang] || reg.status;
+  const men = MENTHOL_LABELS[reg.menthol_status]?.[state.lang] || reg.menthol_status;
+  return `
+    <strong>${escapeHtml(getJurisdictionName(reg))} (${reg.who_region})</strong><br/>
+    <span>${escapeHtml(st)} · ${escapeHtml(men)}</span>
+  `;
+}
+
+function renderSidebarAndMap() {
+  if (!state.policies) return;
+  const filtered = getFilteredJurisdictions();
+  const byIso = Object.fromEntries(
+    state.policies.jurisdictions.map((j) => [j.iso3, j])
+  );
+
+  renderLegend();
+  resizeMap();
+
+  if (state.d3RootG) {
+    const invSqrt = 1 / Math.pow(state.d3ZoomK || 1, 0.55);
+    state.d3RootG.selectAll('.land-layer path')
+      .attr('fill', (f) => {
+        const reg = byIso[f.properties.iso3];
+        return reg ? getFillForJurisdiction(reg) : '#eef2f6';
+      })
+      .attr('fill-opacity', (f) => {
+        const reg = byIso[f.properties.iso3];
+        if (!reg) return 1;
+        return matchesFilters(reg) ? 0.96 : 0.22;
+      })
+      .attr('stroke', (f) => {
+        const reg = byIso[f.properties.iso3];
+        if (!reg) return '#cbd5e1';
+        return matchesFilters(reg) ? '#ffffff' : '#94a3b8';
+      })
+      .attr('data-base-sw', (f) => {
+        const reg = byIso[f.properties.iso3];
+        if (!reg) return 0.55;
+        return matchesFilters(reg) ? 0.85 : 0.55;
+      })
+      .attr('stroke-width', function () {
+        const base = Number(this.getAttribute('data-base-sw') || 0.6);
+        return (base * invSqrt).toFixed(2);
+      });
+
+    const markerData = state.policies.jurisdictions.filter((j) => j.needs_marker);
+    const markers = state.d3RootG.select('.marker-layer')
+      .selectAll('circle')
+      .data(markerData, (j) => j.iso3)
+      .join('circle')
+      .attr('class', (j) => `country-marker iso-marker-${j.iso3}`)
+      .style('cursor', 'pointer')
+      .on('mouseenter', function (event, j) {
+        showMapTooltip(event, buildTooltipHtml(j, getJurisdictionName(j)));
+      })
+      .on('mousemove', (event, j) => {
+        showMapTooltip(event, buildTooltipHtml(j, getJurisdictionName(j)));
+      })
+      .on('mouseleave', hideMapTooltip)
+      .on('click', (event, j) => openCountryDrawer(j.iso3));
+
+    markers
+      .attr('cx', (j) => (state.d3Projection([j.centroid[1], j.centroid[0]]) || [0, 0])[0])
+      .attr('cy', (j) => (state.d3Projection([j.centroid[1], j.centroid[0]]) || [0, 0])[1])
+      .attr('data-base-r', (j) => (matchesFilters(j) ? 5.6 : 4.2))
+      .attr('r', (j) => ((matchesFilters(j) ? 5.6 : 4.2) * invSqrt).toFixed(2))
+      .attr('fill', (j) => getFillForJurisdiction(j))
+      .attr('fill-opacity', (j) => (matchesFilters(j) ? 0.96 : 0.25))
+      .attr('stroke', '#ffffff')
+      .attr('stroke-width', (1.6 * invSqrt).toFixed(2));
+  }
+
+  document.getElementById('sidebar-match-count').textContent =
+    state.lang === 'pt'
+      ? `${filtered.length} de ${state.policies.jurisdictions.length} jurisdições`
+      : `${filtered.length} of ${state.policies.jurisdictions.length} jurisdictions`;
+
+  const sortedFiltered = [...filtered].sort((a, b) =>
+    getJurisdictionName(a).localeCompare(getJurisdictionName(b))
+  );
+  const listEl = document.getElementById('sidebar-country-list');
+  listEl.innerHTML = sortedFiltered
+    .map((j) => {
+      const swStyle = buildSwatchCssStyle(getColorForJurisdiction(j), isJurisdictionHatched(j));
+      return `
+        <li class="country-quick-item" data-iso="${j.iso3}">
+          <span>
+            <span class="legend-swatch" style="display:inline-block;width:10px;height:10px;${swStyle}margin-right:6px;vertical-align:middle;"></span>
+            <strong>${escapeHtml(getJurisdictionName(j))}</strong>
+          </span>
+          <span class="badge badge-slate">${j.who_region}</span>
+        </li>
+      `;
+    })
+    .join('');
+
+  listEl.querySelectorAll('.country-quick-item').forEach((el) => {
+    el.addEventListener('click', () => {
+      const iso = el.dataset.iso;
+      focusCountryOnMap(iso);
+      openCountryDrawer(iso);
+    });
+  });
+}
+
+function renderLegend() {
+  const cfg = LAYER_CONFIGS[state.layer];
+  const title = state.lang === 'pt' ? cfg.title_pt : cfg.title_en;
+  const hint = state.lang === 'pt' ? 'clique para filtrar' : 'click to isolate';
+  const el = document.getElementById('map-legend');
+  const showLitigationKey = state.layer === 'taxonomy';
+
+  el.innerHTML = `
+    <div class="legend-title">
+      <span>${escapeHtml(title)}</span>
+      <span class="legend-hint">${hint}</span>
+    </div>
+    <div class="legend-list">
+      ${cfg.categories
+        .map((c) => {
+          const dimmed = state.legendFocus && state.legendFocus !== c.key ? 'dimmed' : '';
+          return `
+            <div class="legend-item ${dimmed}" data-key="${c.key}">
+              <span class="legend-swatch" style="${buildSwatchCssStyle(c.color, !!c.hatched)}"></span>
+              <span>${escapeHtml(state.lang === 'pt' ? c.pt : c.en)}</span>
+            </div>
+          `;
+        })
+        .join('')}
+      ${showLitigationKey ? `
+        <div class="legend-item" data-info="litigation-hatch">
+          <span class="legend-swatch" style="${buildSwatchCssStyle('#0f766e', true)}"></span>
+          <span>${escapeHtml(t('legend_litigation_hatch'))}</span>
+        </div>
+      ` : ''}
+      <div class="legend-item">
+        <span class="legend-swatch" style="background:#eef2f6;"></span>
+        <span>${escapeHtml(t('no_reg'))}</span>
+      </div>
+    </div>
+  `;
+
+  el.querySelectorAll('.legend-item[data-key]').forEach((item) => {
+    item.addEventListener('click', () => {
+      const k = item.dataset.key;
+      state.legendFocus = state.legendFocus === k ? null : k;
+      renderSidebarAndMap();
+    });
+  });
+}
+
+function focusCountryOnMap(iso) {
+  const j = state.policies.jurisdictions.find((x) => x.iso3 === iso);
+  if (!j || !state.d3Svg || !state.d3Zoom || !state.d3Projection || !state.d3Path) return;
+
+  const legendEl = document.getElementById('map-legend');
+  const legendW = legendEl && state.d3Width > 640 ? (legendEl.offsetWidth || 248) : 0;
+  const clearCx = (state.d3Width - legendW) * 0.5;
+  const clearCy = state.d3Height * 0.5;
+
+  const feature = state.featuresByIso[iso];
+  let cx, cy, k;
+  if (feature && !j.needs_marker) {
+    const [[x0, y0], [x1, y1]] = state.d3Path.bounds(feature);
+    const dx = Math.abs(x1 - x0);
+    const dy = Math.abs(y1 - y0);
+    // Use centroid for trans-antimeridian / scattered overseas polygons (e.g., USA, FRA, RUS, NOR)
+    if (dx < state.d3Width * 0.45 && dy < state.d3Height * 0.65 && dx > 1 && dy > 1) {
+      cx = (x0 + x1) / 2;
+      cy = (y0 + y1) / 2;
+      k = Math.min(5, Math.max(2.2, 0.52 / Math.max(dx / state.d3Width, dy / state.d3Height)));
+    } else {
+      [cx, cy] = state.d3Projection([j.centroid[1], j.centroid[0]]) || [clearCx, clearCy];
+      k = 2.6;
+    }
+  } else {
+    [cx, cy] = state.d3Projection([j.centroid[1], j.centroid[0]]) || [clearCx, clearCy];
+    k = j.needs_marker ? 5.2 : 3.2;
+  }
+
+  const transform = d3.zoomIdentity.translate(clearCx - k * cx, clearCy - k * cy).scale(k);
+  state.d3Svg.transition().duration(420).call(state.d3Zoom.transform, transform);
+}
+
+function buildExportSvgString() {
+  const W = 1600;
+  const H = 900;
+  const byIso = Object.fromEntries(state.policies.jurisdictions.map((j) => [j.iso3, j]));
+  const cfg = LAYER_CONFIGS[state.layer];
+  const layerTitle = state.lang === 'pt' ? cfg.title_pt : cfg.title_en;
+  const appTitle = t('app_title');
+  const projLabel = state.projectionType === 'naturalEarth1' ? 'Natural Earth' : 'Equal Earth';
+
+  const proj = getProjectionFactory(state.projectionType)()
+    .rotate([-10, 0])
+    .fitExtent([[28, 86], [1305, 864]], { type: 'FeatureCollection', features: state.d3Features });
+  const pathGen = d3.geoPath(proj);
+
+  const svg = d3.create('svg')
+    .attr('xmlns', 'http://www.w3.org/2000/svg')
+    .attr('width', W)
+    .attr('height', H)
+    .attr('viewBox', `0 0 ${W} ${H}`)
+    .style('font-family', "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif");
+
+  const defs = svg.append('defs');
+  populateMapDefs(defs);
+
+  // Canvas background
+  svg.append('rect').attr('width', W).attr('height', H).attr('fill', '#eef5fc');
+
+  // Ocean sphere + graticules
+  svg.append('path')
+    .datum({ type: 'Sphere' })
+    .attr('d', pathGen)
+    .attr('fill', 'url(#ocean-grad)')
+    .attr('stroke', '#93b4d4')
+    .attr('stroke-width', 1.4);
+
+  svg.append('path')
+    .datum(d3.geoGraticule10())
+    .attr('d', pathGen)
+    .attr('fill', 'none')
+    .attr('stroke', '#b8d0e6')
+    .attr('stroke-width', 0.55)
+    .attr('stroke-dasharray', '2,2');
+
+  // Countries
+  svg.append('g')
+    .attr('filter', 'url(#land-shadow)')
+    .selectAll('path')
+    .data(state.d3Features)
+    .join('path')
+    .attr('d', pathGen)
+    .attr('fill', (f) => {
+      const reg = byIso[f.properties.iso3];
+      return reg ? getFillForJurisdiction(reg) : '#eef2f6';
+    })
+    .attr('fill-opacity', (f) => {
+      const reg = byIso[f.properties.iso3];
+      return reg && !matchesFilters(reg) ? 0.22 : 1;
+    })
+    .attr('stroke', (f) => (byIso[f.properties.iso3] ? '#ffffff' : '#cbd5e1'))
+    .attr('stroke-width', (f) => (byIso[f.properties.iso3] ? 0.95 : 0.6));
+
+  // Microstates
+  const markerG = svg.append('g');
+  for (const j of state.policies.jurisdictions) {
+    if (!j.needs_marker) continue;
+    const pt = proj([j.centroid[1], j.centroid[0]]);
+    if (!pt) continue;
+    markerG.append('circle')
+      .attr('cx', pt[0])
+      .attr('cy', pt[1])
+      .attr('r', 5.8)
+      .attr('fill', getFillForJurisdiction(j))
+      .attr('fill-opacity', matchesFilters(j) ? 1 : 0.25)
+      .attr('stroke', '#ffffff')
+      .attr('stroke-width', 1.8);
+  }
+
+  // Title banner
+  const headerG = svg.append('g').attr('transform', 'translate(26, 20)');
+  headerG.append('rect')
+    .attr('width', 680)
+    .attr('height', 54)
+    .attr('rx', 10)
+    .attr('fill', '#0f2942')
+    .attr('fill-opacity', 0.93);
+  headerG.append('text')
+    .attr('x', 16)
+    .attr('y', 23)
+    .attr('fill', '#ffffff')
+    .attr('font-size', 15)
+    .attr('font-weight', 700)
+    .text(appTitle);
+  headerG.append('text')
+    .attr('x', 16)
+    .attr('y', 42)
+    .attr('fill', '#cbd5e1')
+    .attr('font-size', 12)
+    .text(state.lang === 'pt' ? `${layerTitle} · Projeção ${projLabel}` : `${layerTitle} · ${projLabel} Projection`);
+
+  // Inline SVG legend card
+  const legendItems = cfg.categories.map((c) => ({
+    label: state.lang === 'pt' ? c.pt : c.en,
+    fill: c.hatched ? `url(#hatch-${c.color.slice(1)})` : c.color,
+  }));
+  if (state.layer === 'taxonomy') {
+    legendItems.push({ label: t('legend_litigation_hatch'), fill: 'url(#hatch-0f766e)' });
+  }
+  legendItems.push({ label: t('no_reg'), fill: '#eef2f6' });
+
+  const legW = 290;
+  const legH = 44 + legendItems.length * 24;
+  const legX = W - legW - 24;
+  const legY = H - legH - 24;
+  const legG = svg.append('g').attr('transform', `translate(${legX}, ${legY})`);
+  legG.append('rect')
+    .attr('width', legW)
+    .attr('height', legH)
+    .attr('rx', 10)
+    .attr('fill', '#ffffff')
+    .attr('fill-opacity', 0.96)
+    .attr('stroke', '#cbd5e1')
+    .attr('stroke-width', 1.2);
+  legG.append('text')
+    .attr('x', 14)
+    .attr('y', 24)
+    .attr('fill', '#0f2942')
+    .attr('font-size', 13.5)
+    .attr('font-weight', 700)
+    .text(layerTitle);
+
+  legendItems.forEach((item, idx) => {
+    const y = 38 + idx * 24;
+    legG.append('rect')
+      .attr('x', 14)
+      .attr('y', y)
+      .attr('width', 14)
+      .attr('height', 14)
+      .attr('rx', 3)
+      .attr('fill', item.fill)
+      .attr('stroke', '#94a3b8')
+      .attr('stroke-width', 0.8);
+    legG.append('text')
+      .attr('x', 36)
+      .attr('y', y + 11.5)
+      .attr('fill', '#1e293b')
+      .attr('font-size', 11.5)
+      .text(item.label);
+  });
+
+  // Attribution footer
+  svg.append('text')
+    .attr('x', 28)
+    .attr('y', H - 14)
+    .attr('fill', '#475569')
+    .attr('font-size', 11)
+    .text('Oliveira da Silva, 2026');
+
+  return new XMLSerializer().serializeToString(svg.node());
+}
+
+function triggerFileDownload(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function exportMapSvg() {
+  if (!state.policies || !state.d3Features.length) return;
+  const svgStr = '<?xml version="1.0" encoding="UTF-8"?>\n' + buildExportSvgString();
+  const blob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+  triggerFileDownload(blob, `tobacco_additives_map_${state.layer}_${state.lang}.svg`);
+}
+
+function exportMapPng() {
+  if (!state.policies || !state.d3Features.length) return;
+  const svgStr = buildExportSvgString();
+  const svgBlob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+  const svgUrl = URL.createObjectURL(svgBlob);
+  const img = new Image();
+  img.onload = () => {
+    const canvas = document.createElement('canvas');
+    canvas.width = 3200;
+    canvas.height = 1800;
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#eef5fc';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    URL.revokeObjectURL(svgUrl);
+    canvas.toBlob((pngBlob) => {
+      if (pngBlob) {
+        triggerFileDownload(pngBlob, `tobacco_additives_map_${state.layer}_${state.lang}.png`);
+      }
+    }, 'image/png');
+  };
+  img.src = svgUrl;
+}
+
+/* COUNTRY DETAIL DRAWER */
+function openCountryDrawer(iso) {
+  const j = state.policies.jurisdictions.find((x) => x.iso3 === iso);
+  if (!j) return;
+  state.selectedIso = iso;
+
+  const stInfo = STATUS_LABELS[j.status] || { pt: j.status, en: j.status, cls: 'badge-slate' };
+  const menInfo = MENTHOL_LABELS[j.menthol_status] || { pt: j.menthol_status, en: j.menthol_status, cls: 'badge-slate' };
+  const updateBadgeText = state.lang === 'pt' ? 'Atualização 2025–2026' : '2025–2026 Update';
+  const blocLabel = j.regional_bloc === 'EU' && state.lang === 'pt' ? 'UE' : j.regional_bloc;
+
+  document.getElementById('drawer-title').textContent = `${getJurisdictionName(j)} (${j.iso3})`;
+  document.getElementById('drawer-badges').innerHTML = `
+    <span class="badge badge-navy">${j.who_region}</span>
+    ${blocLabel ? `<span class="badge badge-blue">${blocLabel}</span>` : ''}
+    <span class="badge ${stInfo.cls}">${escapeHtml(stInfo[state.lang])}</span>
+    ${j.has_2025_2026_update ? `<span class="badge badge-amber">${updateBadgeText}</span>` : ''}
+  `;
+
+  const tx = j.taxonomy_2024;
+  const taxItems = [
+    ['design_functional', state.lang === 'pt' ? 'Design Funcional' : 'Functional Design'],
+    ['design_sensorial', state.lang === 'pt' ? 'Design Sensorial' : 'Sensorial Design'],
+    ['design_health_concerns', state.lang === 'pt' ? 'Riscos à Saúde' : 'Health Concerns'],
+    ['sales_ban', state.lang === 'pt' ? 'Proibição de Venda' : 'Sales Ban'],
+    ['packaging_labelling', state.lang === 'pt' ? 'Embalagem/Rotulagem' : 'Packaging/Labelling'],
+  ];
+
+  const productsHtml = (j.products_covered || [])
+    .map((p) => `<span class="badge badge-slate">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
+    .join(' ');
+
+  const matchingNews = (state.newsData?.articles || []).filter(
+    (a) => a.country_iso3 === j.iso3 || (j.regional_bloc === 'EU' && a.country_iso3 === 'EUR')
+  );
+
+  const sourceWord = state.lang === 'pt' ? 'Fonte' : 'Source';
+  const refsHtml = (j.reference_ids || [])
+    .map((rid) => {
+      const r = state.referencesById[rid];
+      if (!r) return '';
+      const link = r.url ? ` <a href="${escapeHtml(r.url)}" target="_blank" rel="noopener">[link]</a>` : '';
+      return `<li><strong>[${r.id}]</strong> ${escapeHtml(r.citation)}${link}</li>`;
+    })
+    .join('');
+
+  const subEntries = (state.lang === 'pt' && j.subnational_entries_pt && j.subnational_entries_pt.length)
+    ? j.subnational_entries_pt
+    : (j.subnational_entries || []);
+  const formatEntryHtml = (raw) =>
+    String(raw || '')
+      .split(/\n+/)
+      .map((line) => escapeHtml(line).replace(/^(\d{4}(?:[–-]\d{4})?(?:\s*\/\s*\d{4})?:)/, '<strong>$1</strong>'))
+      .join('<br/>');
+  const subSectionHtml = subEntries.length
+    ? `
+      <div class="drawer-section">
+        <h3>${state.lang === 'pt' ? 'Nível Subnacional' : 'Subnational Level'} (${subEntries.length})</h3>
+        <ul class="ref-list">
+          ${subEntries.slice(0, 6).map((s) => `<li>${formatEntryHtml(s)}</li>`).join('')}
+        </ul>
+        <button class="btn-secondary mt-8" type="button" onclick="jumpToSubnational('${j.iso3}')">
+          ${state.lang === 'pt' ? 'Abrir no Explorador Subnacional →' : 'Open in Subnational Explorer →'}
+        </button>
+      </div>
+    `
+    : '';
+
+  const legalNote = state.lang === 'pt' ? (j.legal_notes_pt || j.legal_notes_en) : j.legal_notes_en;
+  const healthDetail = state.lang === 'pt' ? (tx.health_concerns_detail_pt || tx.health_concerns_detail) : tx.health_concerns_detail;
+  const regionalBase = state.lang === 'pt' ? (j.regional_baseline_pt || j.regional_baseline_en) : j.regional_baseline_en;
+
+  document.getElementById('drawer-body').innerHTML = `
+    ${legalNote ? `<div class="alert-box alert-warn"><strong>${state.lang === 'pt' ? 'Nota Jurídica / Vigência:' : 'Legal / Enforcement Note:'}</strong> ${escapeHtml(legalNote)}</div>` : ''}
+
+    ${j.has_2025_2026_update ? `
+      <div class="alert-box alert-info">
+        <strong>${state.lang === 'pt' ? 'Atualização 2025–2026:' : '2025–2026 Update:'}</strong>
+        ${escapeHtml(state.lang === 'pt' ? j.update_2025_2026_summary_pt : j.update_2025_2026_summary_en)}
+      </div>
+    ` : ''}
+
+    <div class="drawer-section">
+      <h3>${state.lang === 'pt' ? 'Classificação 2024 (Oliveira da Silva & Bialous)' : '2024 Taxonomy (Oliveira da Silva & Bialous)'}</h3>
+      <div class="tax-grid">
+        ${taxItems
+          .map(([k, lbl]) => `<div class="tax-pill ${tx[k] ? 'active' : ''}">${tx[k] ? '✓ ' : '— '}${escapeHtml(lbl)}</div>`)
+          .join('')}
+      </div>
+      ${healthDetail ? `<p class="muted-note mt-8"><strong>${state.lang === 'pt' ? 'Foco de Risco à Saúde:' : 'Health Concern Focus:'}</strong> ${escapeHtml(healthDetail)}</p>` : ''}
+    </div>
+
+    <div class="drawer-section">
+      <h3>${state.lang === 'pt' ? 'Status do Mentol' : 'Menthol Status'}</h3>
+      <span class="badge ${menInfo.cls}">${escapeHtml(menInfo[state.lang])}</span>
+      <p class="mt-8" style="font-size:0.86rem;">${escapeHtml(state.lang === 'pt' ? j.menthol_note_pt : j.menthol_note_en)}</p>
+    </div>
+
+    <div class="drawer-section">
+      <h3>${state.lang === 'pt' ? 'Regulação Nacional' : 'National Regulation'} (${j.year_first_implemented === j.last_update_year ? j.year_first_implemented : `${j.year_first_implemented}–${j.last_update_year}`})</h3>
+      <p style="font-size:0.87rem;">${escapeHtml(state.lang === 'pt' ? j.national_summary_pt : j.national_summary_en)}</p>
+      ${regionalBase ? `<p class="muted-note mt-8"><strong>${state.lang === 'pt' ? 'Base Regional:' : 'Regional Baseline:'}</strong> ${escapeHtml(regionalBase)}</p>` : ''}
+    </div>
+
+    <div class="drawer-section">
+      <h3>${state.lang === 'pt' ? 'Produtos Abrangidos' : 'Products Covered'}</h3>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">${productsHtml}</div>
+    </div>
+
+    ${subSectionHtml}
+
+    ${matchingNews.length ? `
+      <div class="drawer-section">
+        <h3>${state.lang === 'pt' ? 'Alertas Recentes do Radar Regulatório' : 'Recent Regulatory Radar Alerts'}</h3>
+        <ul class="ref-list">
+          ${matchingNews.slice(0, 5).map((n) => {
+            const showOriginalPrimary = n.language_code === 'en' || (state.lang === 'pt' && n.language_code === 'pt');
+            const title = showOriginalPrimary
+              ? n.title_original
+              : (n.title_en || n.title_original);
+            return `<li><strong>[${n.language_code.toUpperCase()}]</strong> ${escapeHtml(title)} (${n.published_date}) — <a href="${escapeHtml(n.url)}" target="_blank" rel="noopener">${sourceWord}</a></li>`;
+          }).join('')}
+        </ul>
+      </div>
+    ` : ''}
+
+    <div class="drawer-section" style="border-bottom:none;">
+      <h3>${state.lang === 'pt' ? 'Referências Bibliográficas' : 'References'}</h3>
+      <ol class="ref-list">${refsHtml}</ol>
+    </div>
+  `;
+
+  document.getElementById('country-drawer').classList.add('open');
+  document.getElementById('country-drawer').setAttribute('aria-hidden', 'false');
+}
+
+function closeCountryDrawer() {
+  document.getElementById('country-drawer').classList.remove('open');
+  document.getElementById('country-drawer').setAttribute('aria-hidden', 'true');
+}
+
+window.jumpToSubnational = function (iso) {
+  closeCountryDrawer();
+  switchView('subnational');
+  const mapSub = { USA: 'usa', CAN: 'canada', AUS: 'australia' };
+  activateSubtab(mapSub[iso] || 'usa');
+};
+
+/* DIRECTORY */
+function renderDirectory() {
+  if (!state.policies) return;
+  const q = state.dirSearch.toLowerCase();
+  let rows = [...state.policies.jurisdictions].filter((j) => {
+    if (!q) return true;
+    return `${j.iso3} ${j.name_en} ${j.name_pt} ${j.who_region} ${j.national_summary_pt} ${j.national_summary_en}`
+      .toLowerCase()
+      .includes(q);
+  });
+
+  const { key, asc } = state.dirSort;
+  rows.sort((a, b) => {
+    const va = key === 'name' ? getJurisdictionName(a) : a[key];
+    const vb = key === 'name' ? getJurisdictionName(b) : b[key];
+    if (typeof va === 'string' && typeof vb === 'string') {
+      return asc ? va.localeCompare(vb) : vb.localeCompare(va);
+    }
+    if (va < vb) return asc ? -1 : 1;
+    if (va > vb) return asc ? 1 : -1;
+    return 0;
+  });
+
+  const yesTxt = state.lang === 'pt' ? 'Sim' : 'Yes';
+  const detailsTxt = state.lang === 'pt' ? 'Detalhes' : 'Details';
+  const mark = (v) => (v ? `<span class="badge badge-green">${yesTxt}</span>` : '<span style="color:#94a3b8">—</span>');
+  const tbody = document.getElementById('directory-tbody');
+  tbody.innerHTML = rows
+    .map((j) => {
+      const tx = j.taxonomy_2024;
+      const st = STATUS_LABELS[j.status] || { pt: j.status, en: j.status, cls: 'badge-slate' };
+      const men = MENTHOL_LABELS[j.menthol_status] || { pt: j.menthol_status, en: j.menthol_status, cls: 'badge-slate' };
+      const blocLabel = j.regional_bloc === 'EU' && state.lang === 'pt' ? 'UE' : j.regional_bloc;
+      return `
+        <tr>
+          <td><strong>${escapeHtml(getJurisdictionName(j))}</strong><br/><span class="muted-note">${j.iso3}${blocLabel ? ' · ' + blocLabel : ''}</span></td>
+          <td>${j.who_region}</td>
+          <td><span class="badge ${st.cls}">${escapeHtml(st[state.lang])}</span></td>
+          <td>${mark(tx.packaging_labelling)}</td>
+          <td>${mark(tx.sales_ban)}</td>
+          <td>${mark(tx.design_sensorial)}</td>
+          <td>${mark(tx.design_functional)}</td>
+          <td>${mark(tx.design_health_concerns)}</td>
+          <td><span class="badge ${men.cls}">${escapeHtml(men[state.lang])}</span></td>
+          <td>${j.last_update_year}</td>
+          <td><button class="btn-text" type="button" onclick="inspectFromDirectory('${j.iso3}')">${detailsTxt}</button></td>
+        </tr>
+      `;
+    })
+    .join('');
+}
+
+window.inspectFromDirectory = function (iso) {
+  switchView('map');
+  setTimeout(() => {
+    resizeMap();
+    focusCountryOnMap(iso);
+    openCountryDrawer(iso);
+  }, 60);
+};
+
+function exportDirectory(format) {
+  const rows = state.policies.jurisdictions;
+  let blob, filename;
+  if (format === 'json') {
+    blob = new Blob([JSON.stringify(rows, null, 2)], { type: 'application/json' });
+    filename = 'tobacco_additives_policies_2026.json';
+  } else {
+    const header = ['iso3', 'name_en', 'name_pt', 'who_region', 'regional_bloc', 'status', 'packaging', 'sales_ban', 'sensorial', 'functional', 'health_concerns', 'menthol_status', 'last_update_year'];
+    const lines = [header.join(',')];
+    for (const j of rows) {
+      const tx = j.taxonomy_2024;
+      lines.push([
+        j.iso3,
+        `"${j.name_en}"`,
+        `"${j.name_pt}"`,
+        j.who_region,
+        j.regional_bloc || '',
+        j.status,
+        tx.packaging_labelling,
+        tx.sales_ban,
+        tx.design_sensorial,
+        tx.design_functional,
+        tx.design_health_concerns,
+        j.menthol_status,
+        j.last_update_year,
+      ].join(','));
+    }
+    blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+    filename = 'tobacco_additives_policies_2026.csv';
+  }
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+/* SUBNATIONAL */
+function renderSubnational() {
+  if (!state.usLocal || !state.policies) return;
+  const us = state.usLocal;
+  document.getElementById('usa-methodology-alert').innerHTML =
+    `<strong>${state.lang === 'pt' ? 'Nota Metodológica:' : 'Methodological Note:'}</strong> ` +
+    escapeHtml(state.lang === 'pt' ? us.methodology_note_pt : us.methodology_note_en);
+
+  const st = us.surveillance_totals;
+  document.getElementById('usa-acronyms-box').innerHTML = state.lang === 'pt'
+    ? `
+      <div class="acronyms-title">Significado das Siglas</div>
+      <div class="acronyms-grid">
+        <div><strong>CTFK:</strong> Campaign for Tobacco-Free Kids</div>
+        <div><strong>ANRF:</strong> American Nonsmokers' Rights Foundation</div>
+        <div><strong>PHLC:</strong> Public Health Law Center</div>
+        <div><strong>Truth L6:</strong> Truth Initiative — Nível 6 (restrição abrangente de sabores)</div>
+        <div><strong>FDA:</strong> U.S. Food and Drug Administration</div>
+        <div><strong>ENDS:</strong> Electronic Nicotine Delivery Systems (cigarros eletrônicos / vapes)</div>
+        <div><strong>SLATI:</strong> State Legislated Actions on Tobacco Issues (American Lung Association)</div>
+      </div>
+    `
+    : `
+      <div class="acronyms-title">Acronyms &amp; Abbreviations</div>
+      <div class="acronyms-grid">
+        <div><strong>CTFK:</strong> Campaign for Tobacco-Free Kids</div>
+        <div><strong>ANRF:</strong> American Nonsmokers' Rights Foundation</div>
+        <div><strong>PHLC:</strong> Public Health Law Center</div>
+        <div><strong>Truth L6:</strong> Truth Initiative — Level 6 (comprehensive flavour restriction)</div>
+        <div><strong>FDA:</strong> U.S. Food and Drug Administration</div>
+        <div><strong>ENDS:</strong> Electronic Nicotine Delivery Systems (e-cigarettes / vapes)</div>
+        <div><strong>SLATI:</strong> State Legislated Actions on Tobacco Issues (American Lung Association)</div>
+      </div>
+    `;
+
+  document.getElementById('usa-surveillance-cards').innerHTML = state.lang === 'pt'
+    ? `
+      <div class="kpi-card"><span class="kpi-label">Truth Initiative (2026)</span><strong class="kpi-value">${st.truth_q2_2026_total}</strong><span class="kpi-foot">${st.truth_statewide} estaduais + locais</span></div>
+      <div class="kpi-card"><span class="kpi-label">CTFK — Campaign for Tobacco-Free Kids (mai/2026)</span><strong class="kpi-value">${st.ctfk_2026}</strong><span class="kpi-foot">Critérios distintos</span></div>
+      <div class="kpi-card"><span class="kpi-label">ANRF — American Nonsmokers' Rights Foundation (jul/2026)</span><strong class="kpi-value">${st.anrf_total}</strong><span class="kpi-foot">${st.anrf_no_exemptions} sem exceções</span></div>
+      <div class="kpi-card"><span class="kpi-label">Apêndice Nominal</span><strong class="kpi-value">${st.appendix_named_rows}</strong><span class="kpi-foot">Registros na tabela abaixo</span></div>
+    `
+    : `
+      <div class="kpi-card"><span class="kpi-label">Truth Initiative (2026)</span><strong class="kpi-value">${st.truth_q2_2026_total}</strong><span class="kpi-foot">${st.truth_statewide} statewide + local</span></div>
+      <div class="kpi-card"><span class="kpi-label">CTFK — Campaign for Tobacco-Free Kids (May 2026)</span><strong class="kpi-value">${st.ctfk_2026}</strong><span class="kpi-foot">Distinct criteria</span></div>
+      <div class="kpi-card"><span class="kpi-label">ANRF — American Nonsmokers' Rights Foundation (Jul 2026)</span><strong class="kpi-value">${st.anrf_total}</strong><span class="kpi-foot">${st.anrf_no_exemptions} no exemptions</span></div>
+      <div class="kpi-card"><span class="kpi-label">Named Appendix</span><strong class="kpi-value">${st.appendix_named_rows}</strong><span class="kpi-foot">Entries in table below</span></div>
+    `;
+
+  const cleanUsSummary = (txt) =>
+    String(txt || '')
+      .replace(/^(?:2026 CONSOLIDATED STATUS|STATUS CONSOLIDADO 2026):\s*/i, '')
+      .replace(/\s*\(see methodology;\s*non-comparable to 2024 baseline and ANRF\)\.?/gi, '')
+      .replace(/\s*Truth Initiative Q2 2026 jurisdiction count:\s*[^.\n]+(?:\[[^\]]+\])?/gi, '')
+      .replace(/\s+\./g, '.')
+      .trim();
+
+  document.getElementById('usa-states-grid').innerHTML = us.states
+    .map(
+      (s) => `
+      <div class="info-card">
+        <h4><span>${escapeHtml(s.state)}</span></h4>
+        <p>${escapeHtml(state.lang === 'pt' ? (s.summary_pt || cleanUsSummary(s.summary)) : cleanUsSummary(s.summary))}</p>
+      </div>
+    `
+    )
+    .join('');
+
+  const statesList = [...new Set(us.local_jurisdictions.map((r) => r.state))].sort();
+  const stateSelect = document.getElementById('usa-state-filter');
+  const prevState = stateSelect.value || 'all';
+  const allStatesLabel = state.lang === 'pt'
+    ? `Todos os estados (${statesList.length})`
+    : `All states (${statesList.length})`;
+  stateSelect.innerHTML = `<option value="all">${allStatesLabel}</option>` +
+    statesList.map((stName) => `<option value="${escapeHtml(stName)}">${escapeHtml(stName)}</option>`).join('');
+  stateSelect.value = statesList.includes(prevState) ? prevState : 'all';
+
+  renderUsaLocalTable();
+
+  const can = state.policies.jurisdictions.find((j) => j.iso3 === 'CAN');
+  const aus = state.policies.jurisdictions.find((j) => j.iso3 === 'AUS');
+
+  const renderYearParagraphs = (body) =>
+    String(body || '')
+      .split(/\n+/)
+      .filter((p) => p.trim())
+      .map((para) => {
+        const safe = escapeHtml(para.trim());
+        const withBoldYear = safe.replace(
+          /^(\d{4}(?:[–-]\d{4})?(?:\s*\/\s*\d{4})?:)/,
+          '<strong>$1</strong>'
+        );
+        return `<p class="sub-year-para">${withBoldYear}</p>`;
+      })
+      .join('');
+
+  const renderSubCard = (entry) => {
+    const sepIdx = entry.indexOf(' — ');
+    if (sepIdx !== -1) {
+      const title = entry.slice(0, sepIdx);
+      const body = entry.slice(sepIdx + 3);
+      return `<div class="info-card"><h4><span>${escapeHtml(title)}</span></h4>${renderYearParagraphs(body)}</div>`;
+    }
+    return `<div class="info-card">${renderYearParagraphs(entry)}</div>`;
+  };
+
+  const canEntries = (state.lang === 'pt' && can.subnational_entries_pt && can.subnational_entries_pt.length)
+    ? can.subnational_entries_pt
+    : can.subnational_entries;
+  const ausEntries = (state.lang === 'pt' && aus.subnational_entries_pt && aus.subnational_entries_pt.length)
+    ? aus.subnational_entries_pt
+    : aus.subnational_entries;
+
+  document.getElementById('canada-sub-content').innerHTML = `
+    <div class="alert-box alert-info">${escapeHtml(state.lang === 'pt' ? can.update_2025_2026_summary_pt : can.update_2025_2026_summary_en)}</div>
+    <div class="cards-grid">
+      ${canEntries.map(renderSubCard).join('')}
+    </div>
+  `;
+
+  document.getElementById('australia-sub-content').innerHTML = `
+    <div class="alert-box alert-info">${escapeHtml(state.lang === 'pt' ? aus.update_2025_2026_summary_pt : aus.update_2025_2026_summary_en)}</div>
+    <div class="cards-grid">
+      ${ausEntries.map(renderSubCard).join('')}
+    </div>
+  `;
+}
+
+function renderUsaLocalTable() {
+  const stFilter = document.getElementById('usa-state-filter').value;
+  const catFilter = document.getElementById('usa-cat-filter').value;
+  const q = document.getElementById('usa-local-search').value.toLowerCase();
+
+  const catLabels = {
+    comprehensive_no_exemption: { pt: 'Abrangente / Sem exceções', en: 'Comprehensive / No exemptions', cls: 'badge-green' },
+    partial_exemptions: { pt: 'Parcial / Exceções', en: 'Partial / Exemptions', cls: 'badge-amber' },
+    enacted_not_operative: { pt: 'Promulgada (2027)', en: 'Enacted (2027)', cls: 'badge-purple' },
+    litigation_contested: { pt: 'Em litígio', en: 'Litigation-contested', cls: 'badge-red' },
+  };
+
+  const rows = state.usLocal.local_jurisdictions.filter((r) => {
+    if (stFilter !== 'all' && r.state !== stFilter) return false;
+    if (catFilter !== 'all' && r.category !== catFilter) return false;
+    if (q && !`${r.state} ${r.municipality} ${r.description} ${r.description_pt || ''}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  document.getElementById('usa-local-count').textContent =
+    state.lang === 'pt'
+      ? `Exibindo ${rows.length} de ${state.usLocal.local_jurisdictions.length} jurisdições locais`
+      : `Showing ${rows.length} of ${state.usLocal.local_jurisdictions.length} local jurisdictions`;
+
+  document.getElementById('usa-local-tbody').innerHTML = rows
+    .map((r) => {
+      const catInfo = catLabels[r.category] || { pt: r.category, en: r.category, cls: 'badge-slate' };
+      const descText = state.lang === 'pt' ? (r.description_pt || r.description) : r.description;
+      return `
+        <tr>
+          <td>${r.id}</td>
+          <td><strong>${escapeHtml(r.state)}</strong></td>
+          <td>${escapeHtml(r.municipality)}</td>
+          <td><span class="badge ${catInfo.cls}">${escapeHtml(catInfo[state.lang])}</span></td>
+          <td>${escapeHtml(r.source)}</td>
+          <td>${escapeHtml(descText)}</td>
+        </tr>
+      `;
+    })
+    .join('');
+}
+
+function activateSubtab(tabId) {
+  document.querySelectorAll('.subtab-btn').forEach((b) => b.classList.toggle('active', b.dataset.subtab === tabId));
+  document.querySelectorAll('.subtab-pane').forEach((p) => p.classList.toggle('active', p.id === `subtab-${tabId}`));
+}
+
+/* FRAMEWORK (2024 ARTICLE + WHO TRS 1066) */
+function renderFramework() {
+  if (!state.policies) return;
+  const fw = state.policies.metadata.framework;
+  const cards = [
+    {
+      badge_pt: '1 · Embalagem e Rotulagem',
+      badge_en: '1 · Packaging & Labelling',
+      title_pt: 'Embalagem e Rotulagem',
+      title_en: 'Packaging & Labelling',
+      desc_pt: 'Proíbe menção ou imagens de sabores/alimentos na embalagem sem vetar o aditivo no produto.',
+      desc_en: 'Prohibits text or imagery referencing flavours/foods on packaging without banning the internal additive.',
+    },
+    {
+      badge_pt: '2 · Proibições de Venda',
+      badge_en: '2 · Sales Bans',
+      title_pt: 'Proibições de Venda',
+      title_en: 'Sales Bans',
+      desc_pt: 'Veda a comercialização no varejo de produtos com sabores característicos.',
+      desc_en: 'Prohibits retail outlets from selling products with characterizing flavours.',
+    },
+    {
+      badge_pt: '3A · Design (Funcional)',
+      badge_en: '3A · Product Design (Functional)',
+      title_pt: 'Design do Produto — Funcional',
+      title_en: 'Product Design — Functional',
+      desc_pt: 'Proíbe aditivos pela função aromatizante/atrativa em qualquer concentração, inclusive subliminar.',
+      desc_en: 'Bans additives by function regardless of concentration, closing subliminal loopholes.',
+    },
+    {
+      badge_pt: '3B · Design (Sensorial)',
+      badge_en: '3B · Product Design (Sensorial)',
+      title_pt: 'Design do Produto — Sensorial',
+      title_en: 'Product Design — Sensorial',
+      desc_pt: 'Veda odor ou sabor característico claramente perceptível diferente de tabaco.',
+      desc_en: 'Prohibits clearly noticeable smell or taste other than tobacco.',
+    },
+    {
+      badge_pt: '3C · Design (Riscos à Saúde)',
+      badge_en: '3C · Product Design (Health)',
+      title_pt: 'Design do Produto — Riscos à Saúde',
+      title_en: 'Product Design — Health Concerns',
+      desc_pt: 'Restringe compostos CMR, facilitadores da absorção de nicotina (como amônia), corantes de emissão e estimulantes.',
+      desc_en: 'Restricts CMR additives, nicotine-uptake enhancers (such as ammonia), emission colourants, and stimulants.',
+    },
+  ];
+
+  document.getElementById('framework-taxonomy-cards').innerHTML = cards
+    .map(
+      (c) => `
+      <div class="info-card">
+        <span class="badge badge-navy">${escapeHtml(state.lang === 'pt' ? c.badge_pt : c.badge_en)}</span>
+        <h4 class="mt-8">${escapeHtml(state.lang === 'pt' ? c.title_pt : c.title_en)}</h4>
+        <p>${escapeHtml(state.lang === 'pt' ? c.desc_pt : c.desc_en)}</p>
+      </div>
+    `
+    )
+    .join('');
+
+  document.getElementById('table-3-3-tbody').innerHTML = fw.table_3_3_comparison
+    .map((row) => {
+      const pros = state.lang === 'pt' ? row.pros_pt : row.pros_en;
+      const cons = state.lang === 'pt' ? row.cons_pt : row.cons_en;
+      const targetText = state.lang === 'pt'
+        ? (row.target_pt || row.target || '')
+        : (row.target_en || row.target || '');
+      return `
+        <tr>
+          <td><strong>${escapeHtml(state.lang === 'pt' ? row.policy_type_pt : row.policy_type_en)}</strong></td>
+          <td>${escapeHtml(targetText)}</td>
+          <td><ul class="ref-list">${pros.map((x) => `<li>${escapeHtml(x)}</li>`).join('')}</ul></td>
+          <td><ul class="ref-list">${cons.map((x) => `<li>${escapeHtml(x)}</li>`).join('')}</ul></td>
+          <td>${escapeHtml(state.lang === 'pt' ? row.comments_pt : row.comments_en)}</td>
+        </tr>
+      `;
+    })
+    .join('');
+
+  const byWho2026 = {};
+  for (const j of state.policies.jurisdictions) {
+    byWho2026[j.who_region] = (byWho2026[j.who_region] || 0) + 1;
+  }
+
+  document.getElementById('who-region-tbody').innerHTML = fw.who_region_stats_2024_baseline
+    .map(
+      (r) => `
+      <tr>
+        <td><strong>${escapeHtml(state.lang === 'pt' ? r.name_pt : r.name_en)}</strong></td>
+        <td>${r.total}</td>
+        <td>${r.regulated}</td>
+        <td>${r.pct}%</td>
+        <td><strong>${byWho2026[r.region] || 0}</strong></td>
+      </tr>
+    `
+    )
+    .join('');
+
+  const fwAcronymsEl = document.getElementById('framework-acronyms-box');
+  if (fwAcronymsEl) {
+    fwAcronymsEl.innerHTML = state.lang === 'pt'
+      ? `
+        <div class="acronyms-title">Glossário de Siglas</div>
+        <div class="acronyms-grid">
+          <div><strong>CMR:</strong> Substâncias Carcinogênicas, Mutagênicas e Tóxicas à Reprodução</div>
+          <div><strong>CQCT / FCTC:</strong> Convenção-Quadro para o Controle do Tabaco da OMS</div>
+          <div><strong>EUTPD:</strong> European Union Tobacco Products Directive (Diretiva 2014/40/UE)</div>
+          <div><strong>GCC / GSO:</strong> Conselho de Cooperação do Golfo / Organização de Padronização do Golfo</div>
+          <div><strong>HTP:</strong> Heated Tobacco Products (Produtos de Tabaco Aquecido)</div>
+          <div><strong>RYO:</strong> Roll-Your-Own (Tabaco para enrolar)</div>
+          <div><strong>TRPM8:</strong> Receptor sensorial de frio (alvo de agentes refrigerantes sintéticos)</div>
+          <div><strong>CTFK / ANRF / PHLC:</strong> Campaign for Tobacco-Free Kids / American Nonsmokers' Rights Foundation / Public Health Law Center</div>
+          <div><strong>ENDS:</strong> Electronic Nicotine Delivery Systems (cigarros eletrônicos / vapes)</div>
+        </div>
+      `
+      : `
+        <div class="acronyms-title">Glossary of Acronyms</div>
+        <div class="acronyms-grid">
+          <div><strong>CMR:</strong> Carcinogenic, Mutagenic and Reprotoxic substances</div>
+          <div><strong>FCTC:</strong> WHO Framework Convention on Tobacco Control</div>
+          <div><strong>EUTPD:</strong> European Union Tobacco Products Directive (2014/40/EU)</div>
+          <div><strong>GCC / GSO:</strong> Gulf Cooperation Council / GCC Standardization Organization</div>
+          <div><strong>HTP:</strong> Heated Tobacco Products</div>
+          <div><strong>RYO:</strong> Roll-Your-Own tobacco</div>
+          <div><strong>TRPM8:</strong> Cold-sensing receptor (targeted by synthetic cooling agents)</div>
+          <div><strong>CTFK / ANRF / PHLC:</strong> Campaign for Tobacco-Free Kids / American Nonsmokers' Rights Foundation / Public Health Law Center</div>
+          <div><strong>ENDS:</strong> Electronic Nicotine Delivery Systems (e-cigarettes / vapes)</div>
+        </div>
+      `;
+  }
+}
+
+/* 20-LANGUAGE RADAR */
+function getMonitoringWatchlist() {
+  if (!state.newsData) return [];
+  if (Array.isArray(state.newsData.monitoring_watchlist)) {
+    return state.newsData.monitoring_watchlist;
+  }
+  if (Array.isArray(state.newsData.potential_new_jurisdictions)) {
+    return state.newsData.potential_new_jurisdictions.map((w) => ({
+      ...w,
+      watch_type: w.watch_type || 'new_jurisdiction',
+    }));
+  }
+  return [];
+}
+
+function getFilteredWatchlist() {
+  const wl = getMonitoringWatchlist();
+  const typeFilter = document.getElementById('watchlist-type-filter')?.value || 'all';
+  if (typeFilter === 'all') return wl;
+  return wl.filter((w) => w.watch_type === typeFilter);
+}
+
+function renderWatchlistTable() {
+  const tbody = document.getElementById('radar-watchlist-tbody');
+  if (!tbody) return;
+  const filteredWl = getFilteredWatchlist();
+  if (!filteredWl.length) {
+    tbody.innerHTML = `<tr><td colspan="8" class="muted-note">${state.lang === 'pt' ? 'Nenhuma jurisdição encontrada para este filtro.' : 'No jurisdictions found for this filter.'}</td></tr>`;
+    return;
+  }
+
+  const mentionsUnit = (n) => (state.lang === 'pt' ? (n === 1 ? '1 notícia' : `${n} notícias`) : (n === 1 ? '1 article' : `${n} articles`));
+  const viewBtnLabel = state.lang === 'pt' ? 'Ver notícias' : 'View articles';
+  const sourceTxt = state.lang === 'pt' ? 'Fonte' : 'Source';
+  const watchLabels = {
+    new_jurisdiction: { pt: 'Nova (fora do mapa)', en: 'New (not yet mapped)', cls: 'badge-amber' },
+    potential_legislative_change: { pt: 'Possível mudança legislativa', en: 'Potential legislative change', cls: 'badge-purple' },
+  };
+
+  tbody.innerHTML = filteredWl
+    .map((w) => {
+      const countryName = state.lang === 'pt' ? (w.country_name_pt || w.country_name_en) : (w.country_name_en || w.country_name_pt);
+      const wInfo = watchLabels[w.watch_type] || { pt: w.watch_type, en: w.watch_type, cls: 'badge-slate' };
+      const langs = (w.languages || [])
+        .map((c) => `<span class="badge badge-navy">${escapeHtml(c.toUpperCase())}</span>`)
+        .join(' ');
+      const cats = (w.policy_categories || [])
+        .map((c) => `<span class="badge badge-blue">${escapeHtml(CATEGORY_SHORT_LABELS[c]?.[state.lang] || c)}</span>`)
+        .join(' ');
+      const prods = (w.products || [])
+        .slice(0, 3)
+        .map((p) => `<span class="badge badge-slate">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
+        .join(' ');
+      const stages = (w.stages || [])
+        .map((s) => `<span class="badge badge-amber">${escapeHtml(STAGE_LABELS[s]?.[state.lang] || s)}</span>`)
+        .join(' ');
+      const isSelected = state.radarCountryIso === w.iso3;
+
+      return `
+        <tr>
+          <td><strong>${escapeHtml(countryName)}</strong><br/><span class="muted-note">${escapeHtml(w.iso3)}</span></td>
+          <td><span class="badge ${wInfo.cls}">${escapeHtml(wInfo[state.lang])}</span></td>
+          <td><strong>${mentionsUnit(w.articles_count)}</strong><div class="mt-6" style="display:flex;gap:4px;flex-wrap:wrap;">${langs}</div></td>
+          <td><div style="display:flex;gap:4px;flex-wrap:wrap;">${cats}</div></td>
+          <td><div style="display:flex;gap:4px;flex-wrap:wrap;">${prods}</div></td>
+          <td><div style="display:flex;gap:4px;flex-wrap:wrap;">${stages}</div></td>
+          <td>
+            <div style="font-weight:600;color:var(--navy);">${escapeHtml(w.top_headline_en || w.top_headline_original)}</div>
+            <div class="muted-note">${escapeHtml(w.latest_date)} · ${escapeHtml(w.top_source || '')}${w.top_url ? ` · <a href="${escapeHtml(w.top_url)}" target="_blank" rel="noopener">${sourceTxt} ↗</a>` : ''}</div>
+          </td>
+          <td>
+            <button class="btn-secondary" type="button" onclick="filterRadarByCountry('${escapeHtml(w.iso3)}')">
+              ${isSelected ? (state.lang === 'pt' ? 'Filtrando ✓' : 'Filtering ✓') : viewBtnLabel}
+            </button>
+          </td>
+        </tr>
+      `;
+    })
+    .join('');
+}
+
+window.filterRadarByCountry = function (iso) {
+  state.radarCountryIso = state.radarCountryIso === iso ? null : iso;
+  renderRadar();
+  if (state.radarCountryIso) {
+    document.getElementById('radar-result-count')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+};
+
+function exportWatchlistCsv() {
+  const watchlist = getFilteredWatchlist();
+  const header = ['iso3', 'country_en', 'country_pt', 'watch_type', 'articles_count', 'languages', 'policy_categories', 'products', 'stages', 'latest_date', 'top_headline_en', 'top_url'];
+  const lines = [header.join(',')];
+  for (const w of watchlist) {
+    lines.push([
+      w.iso3,
+      `"${(w.country_name_en || '').replace(/"/g, '""')}"`,
+      `"${(w.country_name_pt || '').replace(/"/g, '""')}"`,
+      w.watch_type || 'new_jurisdiction',
+      w.articles_count,
+      `"${(w.languages || []).join(';')}"`,
+      `"${(w.policy_categories || []).join(';')}"`,
+      `"${(w.products || []).join(';')}"`,
+      `"${(w.stages || []).join(';')}"`,
+      w.latest_date,
+      `"${(w.top_headline_en || '').replace(/"/g, '""')}"`,
+      `"${w.top_url || ''}"`,
+    ].join(','));
+  }
+  const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'regulatory_monitoring_watchlist.csv';
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function renderRadar() {
+  if (!state.newsData) {
+    document.getElementById('radar-cards-grid').innerHTML =
+      state.lang === 'pt'
+        ? '<p class="muted-note">Execute <code>python -m agents.orchestrator</code> para gerar <code>web/data/news_updates.json</code>.</p>'
+        : '<p class="muted-note">Run <code>python -m agents.orchestrator</code> to generate <code>web/data/news_updates.json</code>.</p>';
+    return;
+  }
+  const meta = state.newsData.metadata;
+  const watchlist = getMonitoringWatchlist();
+  const uniqueNewCount = watchlist.filter((w) => w.watch_type === 'new_jurisdiction').length;
+  const uniqueChangesCount = watchlist.filter((w) => w.watch_type === 'potential_legislative_change').length;
+  const modeLabel =
+    meta.classifier_mode === 'gemini_llm'
+      ? 'Gemini LLM'
+      : state.lang === 'pt'
+      ? 'Léxico multilíngue'
+      : 'Multilingual lexicon';
+  const newJurisdictionsPill = state.lang === 'pt'
+    ? (uniqueNewCount === 1 ? '1 potencial nova jurisdição' : `${uniqueNewCount} potenciais novas jurisdições`)
+    : (uniqueNewCount === 1 ? '1 potential new jurisdiction' : `${uniqueNewCount} potential new jurisdictions`);
+  const changesPill = state.lang === 'pt'
+    ? (uniqueChangesCount === 1 ? '1 possível mudança legislativa' : `${uniqueChangesCount} possíveis mudanças legislativas`)
+    : (uniqueChangesCount === 1 ? '1 potential legislative change' : `${uniqueChangesCount} potential legislative changes`);
+
+  const minYear = (meta.min_date || '2025-01-01').slice(0, 4);
+  const sinceBadgePt = `Desde ${escapeHtml(minYear)}`;
+  const sinceBadgeEn = `Since ${escapeHtml(minYear)}`;
+
+  document.getElementById('radar-meta-pills').innerHTML = state.lang === 'pt'
+    ? `
+      <span class="badge badge-navy">${meta.languages_succeeded}/${meta.languages_configured} idiomas</span>
+      <span class="badge badge-blue">Modo: ${escapeHtml(modeLabel)}</span>
+      <span class="badge badge-green">${meta.total_items} notícias</span>
+      <span class="badge badge-amber">${newJurisdictionsPill}</span>
+      <span class="badge badge-purple">${changesPill}</span>
+      <span class="badge badge-slate">${sinceBadgePt}</span>
+      <span class="badge badge-slate">UTC: ${escapeHtml(meta.generated_at_utc.slice(0, 16))}</span>
+    `
+    : `
+      <span class="badge badge-navy">${meta.languages_succeeded}/${meta.languages_configured} languages</span>
+      <span class="badge badge-blue">Mode: ${escapeHtml(modeLabel)}</span>
+      <span class="badge badge-green">${meta.total_items} articles</span>
+      <span class="badge badge-amber">${newJurisdictionsPill}</span>
+      <span class="badge badge-purple">${changesPill}</span>
+      <span class="badge badge-slate">${sinceBadgeEn}</span>
+      <span class="badge badge-slate">UTC: ${escapeHtml(meta.generated_at_utc.slice(0, 16))}</span>
+    `;
+
+  const allTitle = state.lang === 'pt' ? 'Todos (20)' : 'All (20)';
+  const allSub = state.lang === 'pt' ? 'Visão global' : 'Global view';
+  const matrix = document.getElementById('radar-lang-matrix');
+  matrix.innerHTML =
+    `<button class="lang-chip ${state.radarLang === 'all' ? 'active' : ''}" data-code="all" type="button">
+       <span><strong>${allTitle}</strong><br/><span class="muted-note">${allSub}</span></span>
+       <span class="badge badge-navy">${meta.total_items}</span>
+     </button>` +
+    state.newsData.language_stats
+      .map(
+        (ls) => `
+        <button class="lang-chip ${state.radarLang === ls.code ? 'active' : ''}" data-code="${ls.code}" type="button">
+          <span><strong>${escapeHtml(ls.native_name)}</strong><br/><span class="muted-note">${escapeHtml(state.lang === 'pt' ? ls.name_pt : ls.name_en)} (${ls.code.toUpperCase()})</span></span>
+          <span class="badge ${ls.items_count > 0 ? 'badge-blue' : 'badge-slate'}">${ls.items_count}</span>
+        </button>
+      `
+      )
+      .join('');
+
+  matrix.querySelectorAll('.lang-chip').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.radarLang = btn.dataset.code;
+      renderRadar();
+    });
+  });
+
+  renderWatchlistTable(watchlist);
+  renderRadarCards();
+}
+
+function renderRadarCards() {
+  if (!state.newsData) return;
+  const q = document.getElementById('radar-search').value.toLowerCase();
+  const cat = document.getElementById('radar-cat-filter').value;
+  const stage = document.getElementById('radar-stage-filter').value;
+  const delta = document.getElementById('radar-delta-filter').value;
+
+  const items = state.newsData.articles.filter((a) => {
+    if (state.radarLang !== 'all' && a.language_code !== state.radarLang) return false;
+    if (state.radarCountryIso && a.country_iso3 !== state.radarCountryIso) return false;
+    if (cat !== 'all' && !(a.policy_categories || []).includes(cat)) return false;
+    if (stage !== 'all' && a.regulatory_stage !== stage) return false;
+    if (delta !== 'all' && a.baseline_delta !== delta) return false;
+    if (q) {
+      const blob = `${a.title_original} ${a.title_en} ${a.title_pt} ${a.source} ${a.country_name_en} ${a.country_name_pt}`.toLowerCase();
+      if (!blob.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const activeBar = document.getElementById('radar-active-country-bar');
+  if (activeBar) {
+    if (state.radarCountryIso) {
+      const wlMatch = getMonitoringWatchlist().find((w) => w.iso3 === state.radarCountryIso);
+      const jurMatch = (state.policies?.jurisdictions || []).find((j) => j.iso3 === state.radarCountryIso);
+      const countryDisplay = wlMatch
+        ? (state.lang === 'pt' ? (wlMatch.country_name_pt || wlMatch.country_name_en) : (wlMatch.country_name_en || wlMatch.country_name_pt))
+        : (jurMatch ? getJurisdictionName(jurMatch) : state.radarCountryIso);
+      const fullCountryLabel = countryDisplay && countryDisplay !== state.radarCountryIso
+        ? `${countryDisplay} (${state.radarCountryIso})`
+        : state.radarCountryIso;
+      const label = state.lang === 'pt'
+        ? `Filtrando notícias do país: ${fullCountryLabel}`
+        : `Filtering articles by country: ${fullCountryLabel}`;
+      const clearTxt = state.lang === 'pt' ? 'Limpar filtro de país' : 'Clear country filter';
+      activeBar.innerHTML = `<div class="alert-box alert-info mt-8" style="display:flex;justify-content:space-between;align-items:center;"><span><strong>${escapeHtml(label)}</strong></span><button class="btn-text" type="button" onclick="filterRadarByCountry('${escapeHtml(state.radarCountryIso)}')">${clearTxt}</button></div>`;
+    } else {
+      activeBar.innerHTML = '';
+    }
+  }
+
+  document.getElementById('radar-result-count').textContent =
+    state.lang === 'pt'
+      ? `Exibindo ${items.length} de ${state.newsData.articles.length} atualizações classificadas`
+      : `Showing ${items.length} of ${state.newsData.articles.length} classified updates`;
+
+  const deltaBadges = {
+    potential_new_jurisdiction: { pt: 'Potencial Nova Jurisdição', en: 'Potential New Jurisdiction', cls: 'badge-amber' },
+    known_jurisdiction_update: { pt: 'Jurisdição Mapeada', en: 'Mapped Jurisdiction', cls: 'badge-green' },
+    regional_watch: { pt: 'Monitoramento Regional', en: 'Regional Watch', cls: 'badge-slate' },
+  };
+
+  const stagePrefix = state.lang === 'pt' ? 'Estágio' : 'Stage';
+  const mentholPrefix = state.lang === 'pt' ? 'Mentol' : 'Menthol';
+  const scorePrefix = state.lang === 'pt' ? 'Relevância' : 'Score';
+  const openLinkText = state.lang === 'pt' ? 'Abrir notícia ↗' : 'Open article ↗';
+
+  document.getElementById('radar-cards-grid').innerHTML = items
+    .map((a) => {
+      const dInfo = deltaBadges[a.baseline_delta] || { pt: a.baseline_delta, en: a.baseline_delta, cls: 'badge-slate' };
+      const cats = (a.policy_categories || [])
+        .map((c) => `<span class="badge badge-blue">${escapeHtml(CATEGORY_SHORT_LABELS[c]?.[state.lang] || c)}</span>`)
+        .join(' ');
+      const prods = (a.products || [])
+        .slice(0, 3)
+        .map((p) => `<span class="badge badge-slate">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
+        .join(' ');
+      const countryLabel = state.lang === 'pt'
+        ? (a.country_name_pt || a.country_name_en)
+        : (a.country_name_en || a.country_name_pt);
+      const stageLabel = STAGE_LABELS[a.regulatory_stage]?.[state.lang] || a.regulatory_stage;
+      const mentholLabel = MENTHOL_SIGNAL_LABELS[a.menthol_signal]?.[state.lang] || a.menthol_signal;
+      const showOriginalPrimary = a.language_code === 'en' || (state.lang === 'pt' && a.language_code === 'pt');
+      const hasEnTranslation = !showOriginalPrimary && a.title_en && a.title_en.trim() !== a.title_original.trim();
+      const headline = hasEnTranslation ? a.title_en : a.title_original;
+      const originalLine = hasEnTranslation
+        ? `<p class="muted-note"><strong>Original (${a.language_code.toUpperCase()}):</strong> ${escapeHtml(a.title_original)}</p>`
+        : '';
+
+      return `
+        <article class="radar-card">
+          <div class="radar-card-top">
+            <div>
+              <span class="badge badge-navy">${a.language_code.toUpperCase()} · ${escapeHtml(a.language_native)}</span>
+              <span class="badge ${dInfo.cls}">${escapeHtml(dInfo[state.lang])}</span>
+            </div>
+            <span class="badge badge-slate">${scorePrefix} ${a.relevance_score}</span>
+          </div>
+          <h4>${escapeHtml(headline)}</h4>
+          ${originalLine}
+          <p>${escapeHtml(countryLabel)} · ${stagePrefix}: <code>${escapeHtml(stageLabel)}</code>${a.menthol_signal !== 'none' ? ` · ${mentholPrefix}: <code>${escapeHtml(mentholLabel)}</code>` : ''}</p>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;">${cats} ${prods}</div>
+          <div class="radar-card-footer">
+            <span>${escapeHtml(a.source)} · ${escapeHtml(a.published_date)}</span>
+            <a href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${openLinkText}</a>
+          </div>
+        </article>
+      `;
+    })
+    .join('');
+}
+
+/* UI EVENTS & LANGUAGE */
+function switchView(viewId) {
+  state.view = viewId;
+  document.querySelectorAll('.nav-btn').forEach((b) => b.classList.toggle('active', b.dataset.view === viewId));
+  document.querySelectorAll('.view-section').forEach((s) => s.classList.toggle('active', s.id === `view-${viewId}`));
+  if (viewId === 'map') {
+    setTimeout(() => resizeMap(), 60);
+  }
+}
+
+function applyLanguage() {
+  document.documentElement.lang = state.lang === 'pt' ? 'pt-BR' : 'en';
+  document.title = t('doc_title');
+  document.getElementById('app-title').textContent = t('app_title');
+
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    const key = el.dataset.i18n;
+    if (key === 'nav_radar') {
+      const badge = document.getElementById('nav-radar-badge');
+      el.childNodes[0].textContent = t('nav_radar') + ' ';
+      if (badge) el.appendChild(badge);
+    } else {
+      el.textContent = t(key);
+    }
+  });
+
+  document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+    el.placeholder = t(el.dataset.i18nPlaceholder);
+  });
+
+  document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+    el.innerHTML = t(el.dataset.i18nHtml);
+  });
+
+  document.querySelectorAll('[data-i18n-title]').forEach((el) => {
+    el.title = t(el.dataset.i18nTitle);
+  });
+
+  document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
+    el.setAttribute('aria-label', t(el.dataset.i18nAria));
+  });
+
+  document.getElementById('btn-lang-pt').classList.toggle('active', state.lang === 'pt');
+  document.getElementById('btn-lang-en').classList.toggle('active', state.lang === 'en');
+
+  updateKpis();
+  renderSidebarAndMap();
+  renderDirectory();
+  renderSubnational();
+  renderFramework();
+  renderRadar();
+  renderAllReferencesModal();
+  if (state.selectedIso && document.getElementById('country-drawer').classList.contains('open')) {
+    openCountryDrawer(state.selectedIso);
+  }
+}
+
+function renderAllReferencesModal() {
+  const listEl = document.getElementById('references-modal-list');
+  const countEl = document.getElementById('references-count');
+  if (!listEl) return;
+  const q = (document.getElementById('references-search')?.value || '').trim().toLowerCase();
+  const filtered = state.referencesList.filter((r) => {
+    if (!q) return true;
+    return `${r.id} ${r.citation || ''} ${r.url || ''}`.toLowerCase().includes(q);
+  });
+
+  if (countEl) {
+    countEl.textContent =
+      state.lang === 'pt'
+        ? `${filtered.length} de ${state.referencesList.length} referências`
+        : `${filtered.length} of ${state.referencesList.length} references`;
+  }
+
+  if (!filtered.length) {
+    listEl.innerHTML = `<li class="muted-note">${state.lang === 'pt' ? 'Nenhuma referência encontrada para este filtro.' : 'No references found for this filter.'}</li>`;
+    return;
+  }
+
+  listEl.innerHTML = filtered
+    .map((r) => {
+      const link = r.url ? `<a href="${escapeHtml(r.url)}" target="_blank" rel="noopener">[link]</a>` : '';
+      return `<li value="${r.id}">${escapeHtml(r.citation)}${link}</li>`;
+    })
+    .join('');
+}
+
+function bindEvents() {
+  document.querySelectorAll('.nav-btn').forEach((btn) => {
+    btn.addEventListener('click', () => switchView(btn.dataset.view));
+  });
+
+  document.getElementById('btn-lang-pt').addEventListener('click', () => {
+    state.lang = 'pt';
+    applyLanguage();
+  });
+  document.getElementById('btn-lang-en').addEventListener('click', () => {
+    state.lang = 'en';
+    applyLanguage();
+  });
+
+  document.getElementById('btn-toggle-sidebar').addEventListener('click', () => {
+    document.getElementById('map-sidebar').classList.toggle('collapsed');
+    setTimeout(() => resizeMap(), 230);
+  });
+
+  document.getElementById('btn-zoom-in').addEventListener('click', () => {
+    if (state.d3Svg && state.d3Zoom) state.d3Svg.transition().duration(220).call(state.d3Zoom.scaleBy, 1.45);
+  });
+  document.getElementById('btn-zoom-out').addEventListener('click', () => {
+    if (state.d3Svg && state.d3Zoom) state.d3Svg.transition().duration(220).call(state.d3Zoom.scaleBy, 1 / 1.45);
+  });
+  document.getElementById('proj-select').addEventListener('change', (e) => {
+    state.projectionType = e.target.value;
+    resetMapView(false);
+  });
+  document.getElementById('btn-export-map-png').addEventListener('click', exportMapPng);
+  document.getElementById('btn-export-map-svg').addEventListener('click', exportMapSvg);
+
+  document.getElementById('map-search-input').addEventListener('input', (e) => {
+    state.filters.search = e.target.value.trim();
+    renderSidebarAndMap();
+  });
+
+  document.getElementById('layer-select').addEventListener('change', (e) => {
+    state.layer = e.target.value;
+    state.legendFocus = null;
+    renderSidebarAndMap();
+  });
+
+  document.querySelectorAll('#filter-taxonomy-group input').forEach((chk) => {
+    chk.addEventListener('change', () => {
+      if (chk.checked) state.filters.taxonomy.add(chk.value);
+      else state.filters.taxonomy.delete(chk.value);
+      renderSidebarAndMap();
+    });
+  });
+
+  document.getElementById('filter-menthol').addEventListener('change', (e) => {
+    state.filters.menthol = e.target.value;
+    renderSidebarAndMap();
+  });
+  document.getElementById('filter-who').addEventListener('change', (e) => {
+    state.filters.who = e.target.value;
+    renderSidebarAndMap();
+  });
+  document.getElementById('filter-product').addEventListener('change', (e) => {
+    state.filters.product = e.target.value;
+    renderSidebarAndMap();
+  });
+  document.getElementById('filter-status').addEventListener('change', (e) => {
+    state.filters.status = e.target.value;
+    renderSidebarAndMap();
+  });
+  document.getElementById('filter-only-2025').addEventListener('change', (e) => {
+    state.filters.only2025 = e.target.checked;
+    renderSidebarAndMap();
+  });
+
+  document.getElementById('btn-reset-filters').addEventListener('click', () => {
+    state.filters = { search: '', taxonomy: new Set(), menthol: 'all', who: 'all', product: 'all', status: 'all', only2025: false };
+    state.legendFocus = null;
+    document.getElementById('map-search-input').value = '';
+    document.querySelectorAll('#filter-taxonomy-group input').forEach((c) => (c.checked = false));
+    document.getElementById('filter-menthol').value = 'all';
+    document.getElementById('filter-who').value = 'all';
+    document.getElementById('filter-product').value = 'all';
+    document.getElementById('filter-status').value = 'all';
+    document.getElementById('filter-only-2025').checked = false;
+    renderSidebarAndMap();
+  });
+
+  document.getElementById('btn-fit-results').addEventListener('click', () => {
+    resetMapView();
+  });
+
+  document.getElementById('drawer-close').addEventListener('click', closeCountryDrawer);
+
+  document.getElementById('dir-search').addEventListener('input', (e) => {
+    state.dirSearch = e.target.value;
+    renderDirectory();
+  });
+  document.querySelectorAll('#directory-table th[data-sort]').forEach((th) => {
+    th.addEventListener('click', () => {
+      const k = th.dataset.sort;
+      state.dirSort = { key: k, asc: state.dirSort.key === k ? !state.dirSort.asc : true };
+      renderDirectory();
+    });
+  });
+  document.getElementById('btn-export-csv').addEventListener('click', () => exportDirectory('csv'));
+  document.getElementById('btn-export-json').addEventListener('click', () => exportDirectory('json'));
+
+  document.querySelectorAll('.subtab-btn').forEach((btn) => {
+    btn.addEventListener('click', () => activateSubtab(btn.dataset.subtab));
+  });
+  document.getElementById('usa-state-filter').addEventListener('change', renderUsaLocalTable);
+  document.getElementById('usa-cat-filter').addEventListener('change', renderUsaLocalTable);
+  document.getElementById('usa-local-search').addEventListener('input', renderUsaLocalTable);
+
+  document.getElementById('radar-search').addEventListener('input', renderRadarCards);
+  document.getElementById('radar-cat-filter').addEventListener('change', renderRadarCards);
+  document.getElementById('radar-stage-filter').addEventListener('change', renderRadarCards);
+  document.getElementById('radar-delta-filter').addEventListener('change', renderRadarCards);
+  document.getElementById('watchlist-type-filter').addEventListener('change', () => renderWatchlistTable());
+  document.getElementById('btn-export-watchlist').addEventListener('click', exportWatchlistCsv);
+
+  const authorshipModal = document.getElementById('authorship-modal');
+  const referencesModal = document.getElementById('references-modal');
+  const openAuthorship = () => {
+    authorshipModal.classList.add('open');
+    authorshipModal.setAttribute('aria-hidden', 'false');
+  };
+  const closeAuthorship = () => {
+    authorshipModal.classList.remove('open');
+    authorshipModal.setAttribute('aria-hidden', 'true');
+  };
+  const openReferences = () => {
+    renderAllReferencesModal();
+    referencesModal.classList.add('open');
+    referencesModal.setAttribute('aria-hidden', 'false');
+  };
+  const closeReferences = () => {
+    referencesModal.classList.remove('open');
+    referencesModal.setAttribute('aria-hidden', 'true');
+  };
+  document.getElementById('btn-authorship').addEventListener('click', openAuthorship);
+  document.getElementById('authorship-close').addEventListener('click', closeAuthorship);
+  document.getElementById('btn-open-all-refs').addEventListener('click', () => {
+    closeAuthorship();
+    openReferences();
+  });
+  document.getElementById('references-close').addEventListener('click', closeReferences);
+  document.getElementById('references-search').addEventListener('input', renderAllReferencesModal);
+  authorshipModal.addEventListener('click', (e) => {
+    if (e.target === authorshipModal) closeAuthorship();
+  });
+  referencesModal.addEventListener('click', (e) => {
+    if (e.target === referencesModal) closeReferences();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (referencesModal.classList.contains('open')) closeReferences();
+      if (authorshipModal.classList.contains('open')) closeAuthorship();
+    }
+  });
+}
+
+document.addEventListener('DOMContentLoaded', bootstrap);
