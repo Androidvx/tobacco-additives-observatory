@@ -474,8 +474,8 @@ const LAYER_CONFIGS = {
     title_pt: 'Perfil Regulatório',
     title_en: 'Regulatory Profile',
     categories: [
-      { key: 'functional', color: '#0f766e', pt: 'Design Funcional', en: 'Functional Design' },
-      { key: 'sensorial_health', color: '#2563eb', pt: 'Design Sensorial + Riscos à Saúde', en: 'Sensorial Design + Health Concerns' },
+      { key: 'functional', color: '#0f766e', pt: 'Funcional', en: 'Functional' },
+      { key: 'sensorial_health', color: '#2563eb', pt: 'Sensorial + Riscos à Saúde', en: 'Sensorial + Health Concerns' },
       { key: 'sensorial_sales', color: '#0284c7', pt: 'Sensorial / Proibição de Venda', en: 'Sensorial / Sales Ban' },
       { key: 'health_only', color: '#d97706', pt: 'Riscos à Saúde', en: 'Health Concerns' },
       { key: 'packaging_only', color: '#ea580c', pt: 'Apenas Embalagem e Rotulagem', en: 'Packaging & Labelling Only' },
