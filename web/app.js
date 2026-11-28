@@ -127,9 +127,9 @@ const I18N = {
     filter_menthol: 'Status do Mentol',
     opt_all: 'Todos',
     opt_menthol_banned: 'Proibido nacionalmente',
-    opt_menthol_partial: 'Parcial / Subnacional / Por produto',
+    opt_menthol_partial: 'Parcial (cigarros eletrônicos / subnacional)',
     opt_menthol_exempted: 'Isento / Permitido',
-    opt_menthol_pending: 'Não vigente / Pendente',
+    opt_menthol_pending: 'Promulgada, ainda não vigente',
     filter_who: 'Região OMS',
     opt_who_all: 'Todas as regiões',
     opt_who_EUR: 'EUR — Europa',
@@ -324,9 +324,9 @@ const I18N = {
     filter_menthol: 'Menthol Status',
     opt_all: 'All',
     opt_menthol_banned: 'Banned nationally',
-    opt_menthol_partial: 'Partial / Subnational / Product-specific',
+    opt_menthol_partial: 'Partial (e-cigarettes / subnational)',
     opt_menthol_exempted: 'Exempted / Allowed',
-    opt_menthol_pending: 'Not operative / Pending',
+    opt_menthol_pending: 'Enacted, not yet operative',
     filter_who: 'WHO Region',
     opt_who_all: 'All regions',
     opt_who_EUR: 'EUR — European Region',
@@ -457,10 +457,25 @@ const STATUS_LABELS = {
 
 const MENTHOL_LABELS = {
   banned: { pt: 'Mentol proibido', en: 'Menthol banned', cls: 'badge-green' },
-  partial_or_product_specific: { pt: 'Parcial / Subnacional / Por produto', en: 'Partial / Subnational / Product-specific', cls: 'badge-blue' },
+  partial_or_product_specific: { pt: 'Parcial (produto / subnacional)', en: 'Partial (product / subnational)', cls: 'badge-blue' },
   exempted: { pt: 'Mentol isento / permitido', en: 'Menthol exempted / allowed', cls: 'badge-amber' },
-  not_applicable: { pt: 'Não vigente / Pendente', en: 'Not operative / Pending', cls: 'badge-purple' },
+  not_applicable: { pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative', cls: 'badge-purple' },
 };
+
+function getMentholBadgeInfo(j) {
+  if (j.status === 'reversed') {
+    return { pt: 'Revogada', en: 'Reversed', cls: 'badge-red' };
+  }
+  if (j.menthol_status === 'partial_or_product_specific') {
+    if (j.iso3 === 'CHN') {
+      return { pt: 'Apenas cigarros eletrônicos', en: 'E-cigarettes only', cls: 'badge-blue' };
+    }
+    if (j.iso3 === 'USA') {
+      return { pt: 'Apenas subnacional', en: 'Subnational only', cls: 'badge-blue' };
+    }
+  }
+  return MENTHOL_LABELS[j.menthol_status] || { pt: j.menthol_status, en: j.menthol_status, cls: 'badge-slate' };
+}
 
 const CATEGORY_SHORT_LABELS = {
   packaging_labelling: { pt: 'Embalagem/Rotulagem', en: 'Packaging/Labelling' },
@@ -503,9 +518,9 @@ const LAYER_CONFIGS = {
     title_en: 'Menthol Regulation Status',
     categories: [
       { key: 'banned', color: '#0f766e', pt: 'Mentol proibido nacionalmente / por bloco', en: 'Menthol banned nationally / bloc-wide' },
-      { key: 'partial_or_product_specific', color: '#2563eb', pt: 'Parcial, subnacional ou por produto', en: 'Partial, subnational or product-specific' },
+      { key: 'partial_or_product_specific', color: '#2563eb', pt: 'Parcial (cigarros eletrônicos / subnacional)', en: 'Partial (e-cigarettes / subnational)' },
       { key: 'exempted', color: '#d97706', pt: 'Mentol isento / permitido', en: 'Menthol exempted / allowed' },
-      { key: 'not_applicable', color: '#7c3aed', hatch: 'enacted', pt: 'Proibição promulgada não vigente', en: 'Enacted ban not yet operative' },
+      { key: 'not_applicable', color: '#7c3aed', hatch: 'enacted', pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative' },
       { key: 'reversed', color: '#dc2626', pt: 'Regulação revogada', en: 'Regulation reversed' },
     ],
   },
@@ -990,7 +1005,7 @@ function buildTooltipHtml(reg, fallbackName) {
     return `<strong>${escapeHtml(fallbackName)}</strong><br/><span>${escapeHtml(t('no_reg'))}</span>`;
   }
   const st = STATUS_LABELS[reg.status]?.[state.lang] || reg.status;
-  const men = MENTHOL_LABELS[reg.menthol_status]?.[state.lang] || reg.menthol_status;
+  const men = getMentholBadgeInfo(reg)[state.lang];
   return `
     <strong>${escapeHtml(getJurisdictionName(reg))} (${reg.who_region})</strong><br/>
     <span>${escapeHtml(st)} · ${escapeHtml(men)}</span>
@@ -1389,7 +1404,7 @@ function openCountryDrawer(iso) {
   state.selectedIso = iso;
 
   const stInfo = STATUS_LABELS[j.status] || { pt: j.status, en: j.status, cls: 'badge-slate' };
-  const menInfo = MENTHOL_LABELS[j.menthol_status] || { pt: j.menthol_status, en: j.menthol_status, cls: 'badge-slate' };
+  const menInfo = getMentholBadgeInfo(j);
   const updateBadgeText = state.lang === 'pt' ? 'Atualização 2025–2026' : '2025–2026 Update';
   const blocLabel = j.regional_bloc === 'EU' && state.lang === 'pt' ? 'UE' : j.regional_bloc;
 
@@ -1566,7 +1581,7 @@ function renderDirectory() {
     .map((j) => {
       const tx = j.taxonomy_2024;
       const st = STATUS_LABELS[j.status] || { pt: j.status, en: j.status, cls: 'badge-slate' };
-      const men = MENTHOL_LABELS[j.menthol_status] || { pt: j.menthol_status, en: j.menthol_status, cls: 'badge-slate' };
+      const men = getMentholBadgeInfo(j);
       const blocLabel = j.regional_bloc === 'EU' && state.lang === 'pt' ? 'UE' : j.regional_bloc;
       return `
         <tr>

@@ -9,7 +9,7 @@
     "in_force_count": 60,
     "enacted_not_operative_count": 2,
     "reversed_count": 1,
-    "menthol_banned_count": 44,
+    "menthol_banned_count": 47,
     "updated_2025_2026_count": 10,
     "framework": {
       "sources": [
@@ -315,7 +315,7 @@
         "health_concerns_detail_pt": "",
         "primary_category": "sales_and_design_sensorial"
       },
-      "menthol_status": "partial_or_product_specific",
+      "menthol_status": "banned",
       "menthol_note_en": "Menthol banned in flavour-altering accessories/cigarettes under 2024–2025 federal provisions, but therapeutic vaping substances allow tobacco, mint or menthol (TGA July 2025).",
       "menthol_note_pt": "Mentol proibido em acessórios e cigarros pelas regras federais de 2024–2025, mas vapes terapêuticos permitem tabaco, menta ou mentol (TGA jul/2025).",
       "products_covered": [
@@ -1146,7 +1146,7 @@
         "health_concerns_detail_pt": "CMR e absorção de nicotina",
         "primary_category": "design_sensorial_and_health"
       },
-      "menthol_status": "partial_or_product_specific",
+      "menthol_status": "banned",
       "menthol_note_en": "Menthol banned in cigarettes/RYO/HTPs (EUTPD), but permitted as one of two allowed flavours (tobacco/menthol) in nicotine pouches under Act 1669/2024.",
       "menthol_note_pt": "Mentol proibido em cigarros/RYO/HTP (EUTPD), mas permitido (junto a tabaco) em sachês de nicotina pela Lei 1669/2024.",
       "products_covered": [
@@ -1303,7 +1303,7 @@
         "health_concerns_detail_pt": "CMR e absorção de nicotina",
         "primary_category": "design_sensorial_and_health"
       },
-      "menthol_status": "partial_or_product_specific",
+      "menthol_status": "banned",
       "menthol_note_en": "Menthol banned in cigarettes, RYO and HTPs (EUTPD) and non-mint/menthol e-liquids; allowed in nicotine pouches under Act 251/2025.",
       "menthol_note_pt": "Mentol proibido em cigarros, tabaco de enrolar e HTP (EUTPD) e e-líquidos; permitido em sachês de nicotina pela Lei 251/2025.",
       "products_covered": [
