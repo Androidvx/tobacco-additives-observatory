@@ -48,6 +48,12 @@ const I18N = {
     proj_aria: 'Projeção cartográfica',
     export_png_title: 'Exportar imagem PNG em alta resolução',
     export_svg_title: 'Exportar gráfico vetorial SVG',
+    btn_cite_this: 'Como citar',
+    cite_btn_title: 'Citar este observatório',
+    cite_modal_title: 'Como citar',
+    cite_modal_intro: 'Selecione o formato de citação desejado abaixo ou clique em Copiar.',
+    cite_copy: 'Copiar',
+    cite_copied: 'Copiado!',
     zoom_in: 'Aproximar zoom',
     zoom_out: 'Afastar zoom',
     legend_enacted_hatch: 'Promulgada, ainda não vigente',
@@ -238,6 +244,12 @@ const I18N = {
     proj_aria: 'Map projection',
     export_png_title: 'Export high-resolution PNG',
     export_svg_title: 'Export vector SVG',
+    btn_cite_this: 'Cite this',
+    cite_btn_title: 'Cite this observatory',
+    cite_modal_title: 'Cite this',
+    cite_modal_intro: 'Choose a citation format below or click Copy.',
+    cite_copy: 'Copy',
+    cite_copied: 'Copied!',
     zoom_in: 'Zoom in',
     zoom_out: 'Zoom out',
     legend_enacted_hatch: 'Enacted, not yet operative',
@@ -2278,6 +2290,7 @@ function applyLanguage() {
   renderFramework();
   renderRadar();
   renderAllReferencesModal();
+  renderCiteModal();
   if (state.selectedIso && document.getElementById('country-drawer').classList.contains('open')) {
     openCountryDrawer(state.selectedIso);
   }
@@ -2311,6 +2324,176 @@ function renderAllReferencesModal() {
       return `<li value="${r.id}">${escapeHtml(r.citation)}${link}</li>`;
     })
     .join('');
+}
+
+const OBSERVATORY_URL = 'https://androidvx.github.io/tobacco-additives-observatory/';
+
+function getCitationFormats(lang) {
+  const urlLink = `<a href="${OBSERVATORY_URL}" target="_blank" rel="noopener">${OBSERVATORY_URL}</a>`;
+  if (lang === 'pt') {
+    const bibtexPt = [
+      '@misc{oliveiradasilva2026_tobacco_observatory,',
+      "  author       = {{Oliveira da Silva}, Andr{\\'e} Luiz},",
+      "  title        = {Observat{\\'o}rio Global de Aditivos em Produtos de Tabaco e de Nicotina},",
+      '  year         = {2026},',
+      '  month        = nov,',
+      '  howpublished = {\\url{' + OBSERVATORY_URL + '}},',
+      '  note         = {Publicado em: 27 nov. 2026; Acesso em: [data]}',
+      '}',
+    ].join('\n');
+    return [
+      {
+        style: 'APA (7ª edição)',
+        plain: `Oliveira da Silva, A. L. (2026, 27 de novembro). Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina. ${OBSERVATORY_URL}`,
+        html: `Oliveira da Silva, A. L. (2026, 27 de novembro). <em>Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina</em>. ${urlLink}`,
+      },
+      {
+        style: 'Vancouver (Saúde Pública / Medicina)',
+        plain: `Oliveira da Silva AL. Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina [Internet]. 27 nov. 2026 [citado em data]. Disponível em: ${OBSERVATORY_URL}`,
+        html: `Oliveira da Silva AL. Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina [Internet]. 27 nov. 2026 [citado em data]. Disponível em: ${urlLink}`,
+      },
+      {
+        style: 'AMA (11ª edição)',
+        plain: `Oliveira da Silva AL. Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina. Publicado em 27 de novembro de 2026. Acesso em [data]. ${OBSERVATORY_URL}`,
+        html: `Oliveira da Silva AL. Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina. Publicado em 27 de novembro de 2026. Acesso em [data]. ${urlLink}`,
+      },
+      {
+        style: 'Chicago (Autor-Data, 17ª edição)',
+        plain: `Oliveira da Silva, André Luiz. 2026. "Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina." 27 de novembro de 2026. ${OBSERVATORY_URL}.`,
+        html: `Oliveira da Silva, André Luiz. 2026. &ldquo;Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina.&rdquo; 27 de novembro de 2026. ${urlLink}.`,
+      },
+      {
+        style: 'MLA (9ª edição)',
+        plain: `Oliveira da Silva, André Luiz. Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina. 27 nov. 2026, androidvx.github.io/tobacco-additives-observatory/. Acesso em [data].`,
+        html: `Oliveira da Silva, André Luiz. <em>Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina</em>. 27 nov. 2026, androidvx.github.io/tobacco-additives-observatory/. Acesso em [data].`,
+      },
+      {
+        style: 'IEEE',
+        plain: `A. L. Oliveira da Silva, "Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina," 27 nov. 2026. [Online]. Disponível em: ${OBSERVATORY_URL}. [Acesso em: data].`,
+        html: `A. L. Oliveira da Silva, &ldquo;Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina,&rdquo; 27 nov. 2026. [Online]. Disponível em: ${urlLink}. [Acesso em: data].`,
+      },
+      {
+        style: 'BibTeX',
+        plain: bibtexPt,
+        isCode: true,
+      },
+    ];
+  }
+
+  const bibtexEn = [
+    '@misc{oliveiradasilva2026_tobacco_observatory,',
+    "  author       = {{Oliveira da Silva}, Andr{\\'e} Luiz},",
+    '  title        = {Global Observatory on Additives in Tobacco and Nicotine Products},',
+    '  year         = {2026},',
+    '  month        = nov,',
+    '  howpublished = {\\url{' + OBSERVATORY_URL + '}},',
+    '  note         = {Published: Nov. 27, 2026; Accessed: [date]}',
+    '}',
+  ].join('\n');
+  return [
+    {
+      style: 'APA (7th edition)',
+      plain: `Oliveira da Silva, A. L. (2026, November 27). Global Observatory on Additives in Tobacco and Nicotine Products. ${OBSERVATORY_URL}`,
+      html: `Oliveira da Silva, A. L. (2026, November 27). <em>Global Observatory on Additives in Tobacco and Nicotine Products</em>. ${urlLink}`,
+    },
+    {
+      style: 'Vancouver (Public Health / Medicine)',
+      plain: `Oliveira da Silva AL. Global Observatory on Additives in Tobacco and Nicotine Products [Internet]. 2026 Nov 27 [cited date]. Available from: ${OBSERVATORY_URL}`,
+      html: `Oliveira da Silva AL. Global Observatory on Additives in Tobacco and Nicotine Products [Internet]. 2026 Nov 27 [cited date]. Available from: ${urlLink}`,
+    },
+    {
+      style: 'AMA (11th edition)',
+      plain: `Oliveira da Silva AL. Global Observatory on Additives in Tobacco and Nicotine Products. Published November 27, 2026. Accessed [date]. ${OBSERVATORY_URL}`,
+      html: `Oliveira da Silva AL. Global Observatory on Additives in Tobacco and Nicotine Products. Published November 27, 2026. Accessed [date]. ${urlLink}`,
+    },
+    {
+      style: 'Chicago (Author-Date, 17th edition)',
+      plain: `Oliveira da Silva, André Luiz. 2026. "Global Observatory on Additives in Tobacco and Nicotine Products." November 27, 2026. ${OBSERVATORY_URL}.`,
+      html: `Oliveira da Silva, André Luiz. 2026. &ldquo;Global Observatory on Additives in Tobacco and Nicotine Products.&rdquo; November 27, 2026. ${urlLink}.`,
+    },
+    {
+      style: 'MLA (9th edition)',
+      plain: `Oliveira da Silva, André Luiz. Global Observatory on Additives in Tobacco and Nicotine Products. 27 Nov. 2026, androidvx.github.io/tobacco-additives-observatory/. Accessed [date].`,
+      html: `Oliveira da Silva, André Luiz. <em>Global Observatory on Additives in Tobacco and Nicotine Products</em>. 27 Nov. 2026, androidvx.github.io/tobacco-additives-observatory/. Accessed [date].`,
+    },
+    {
+      style: 'IEEE',
+      plain: `A. L. Oliveira da Silva, "Global Observatory on Additives in Tobacco and Nicotine Products," Nov. 27, 2026. [Online]. Available: ${OBSERVATORY_URL}. [Accessed: date].`,
+      html: `A. L. Oliveira da Silva, &ldquo;Global Observatory on Additives in Tobacco and Nicotine Products,&rdquo; Nov. 27, 2026. [Online]. Available: ${urlLink}. [Accessed: date].`,
+    },
+    {
+      style: 'BibTeX',
+      plain: bibtexEn,
+      isCode: true,
+    },
+  ];
+}
+
+function copyCitationText(text, btn) {
+  const markCopied = () => {
+    if (!btn) return;
+    btn.classList.add('copied');
+    btn.textContent = t('cite_copied');
+    if (btn._copyTimer) clearTimeout(btn._copyTimer);
+    btn._copyTimer = setTimeout(() => {
+      btn.classList.remove('copied');
+      btn.textContent = t('cite_copy');
+    }, 1800);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied).catch(() => {
+      fallbackCopyText(text);
+      markCopied();
+    });
+  } else {
+    fallbackCopyText(text);
+    markCopied();
+  }
+}
+
+function fallbackCopyText(text) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly', '');
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try {
+    document.execCommand('copy');
+  } catch (_e) {
+    /* ignore */
+  }
+  document.body.removeChild(ta);
+}
+
+function renderCiteModal() {
+  const listEl = document.getElementById('cite-formats-list');
+  if (!listEl) return;
+  const formats = getCitationFormats(state.lang);
+  listEl.innerHTML = formats
+    .map((f, idx) => {
+      const body = f.isCode
+        ? `<pre class="cite-code"><code>${escapeHtml(f.plain)}</code></pre>`
+        : `<p class="cite-text">${f.html}</p>`;
+      return `
+        <div class="cite-card">
+          <div class="cite-card-header">
+            <span class="cite-style-name">${escapeHtml(f.style)}</span>
+            <button type="button" class="cite-copy-btn" data-cite-idx="${idx}">${escapeHtml(t('cite_copy'))}</button>
+          </div>
+          ${body}
+        </div>
+      `;
+    })
+    .join('');
+
+  listEl.querySelectorAll('.cite-copy-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const item = formats[Number(btn.dataset.citeIdx)];
+      if (item) copyCitationText(item.plain, btn);
+    });
+  });
 }
 
 function bindEvents() {
@@ -2435,6 +2618,7 @@ function bindEvents() {
   const authorshipModal = document.getElementById('authorship-modal');
   const referencesModal = document.getElementById('references-modal');
   const reportModal = document.getElementById('report-modal');
+  const citeModal = document.getElementById('cite-modal');
   const openAuthorship = () => {
     authorshipModal.classList.add('open');
     authorshipModal.setAttribute('aria-hidden', 'false');
@@ -2455,6 +2639,15 @@ function bindEvents() {
   const closeReportModal = () => {
     reportModal.classList.remove('open');
     reportModal.setAttribute('aria-hidden', 'true');
+  };
+  const openCiteModal = () => {
+    renderCiteModal();
+    citeModal.classList.add('open');
+    citeModal.setAttribute('aria-hidden', 'false');
+  };
+  const closeCiteModal = () => {
+    citeModal.classList.remove('open');
+    citeModal.setAttribute('aria-hidden', 'true');
   };
   const setReportStatus = (msg, kind = '') => {
     const stEl = document.getElementById('report-status');
@@ -2554,6 +2747,8 @@ function bindEvents() {
   document.getElementById('btn-report').addEventListener('click', () => window.openReportModal());
   document.getElementById('report-close').addEventListener('click', closeReportModal);
   document.getElementById('btn-report-submit').addEventListener('click', submitReport);
+  document.getElementById('btn-cite-map').addEventListener('click', openCiteModal);
+  document.getElementById('cite-close').addEventListener('click', closeCiteModal);
   authorshipModal.addEventListener('click', (e) => {
     if (e.target === authorshipModal) closeAuthorship();
   });
@@ -2563,11 +2758,15 @@ function bindEvents() {
   reportModal.addEventListener('click', (e) => {
     if (e.target === reportModal) closeReportModal();
   });
+  citeModal.addEventListener('click', (e) => {
+    if (e.target === citeModal) closeCiteModal();
+  });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       if (referencesModal.classList.contains('open')) closeReferences();
       if (authorshipModal.classList.contains('open')) closeAuthorship();
       if (reportModal.classList.contains('open')) closeReportModal();
+      if (citeModal.classList.contains('open')) closeCiteModal();
     }
   });
 }

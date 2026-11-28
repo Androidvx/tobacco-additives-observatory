@@ -482,6 +482,17 @@ code {
   background: #f1f5f9;
 }
 
+.map-tool-btn-cite {
+  background: #0f2942;
+  color: #ffffff;
+  border-color: #0f2942;
+}
+
+.map-tool-btn-cite:hover {
+  background: #1e3a5f;
+  border-color: #1e3a5f;
+}
+
 .map-attribution {
   position: absolute;
   bottom: 8px;
@@ -1223,6 +1234,9 @@ code {
     top: 10px;
     right: 8px;
     gap: 4px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    max-width: calc(100% - 130px);
   }
   .map-tool-select,
   .map-tool-btn {
@@ -1339,4 +1353,80 @@ code {
 
 .report-status.is-success {
   color: #047857;
+}
+
+.cite-formats-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cite-card {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.cite-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.cite-style-name {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.cite-copy-btn {
+  padding: 3px 9px;
+  font-size: 0.74rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--navy);
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.cite-copy-btn:hover {
+  background: #f1f5f9;
+  border-color: var(--accent);
+}
+
+.cite-copy-btn.copied {
+  background: #ecfdf5;
+  border-color: #10b981;
+  color: #047857;
+}
+
+.cite-text {
+  margin: 0;
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.cite-text a {
+  color: #0369a1;
+  text-decoration: underline;
+}
+
+.cite-code {
+  margin: 0;
+  padding: 8px 10px;
+  background: #0f172a;
+  color: #f1f5f9;
+  border-radius: 6px;
+  font-size: 0.76rem;
+  line-height: 1.45;
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
