@@ -375,6 +375,30 @@ code {
   background: #f0f9ff;
 }
 
+.country-quick-item.selected {
+  border-color: #d97706;
+  background: #fffbeb;
+  box-shadow: inset 3px 0 0 #f59e0b;
+}
+
+@keyframes selectionBeaconPulse {
+  0%, 100% {
+    opacity: 0.95;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.16);
+  }
+}
+
+.selection-pulse-ring,
+.selection-beacon-outer {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: selectionBeaconPulse 1.8s ease-in-out infinite;
+}
+
 .map-stage {
   flex: 1;
   position: relative;

@@ -935,6 +935,7 @@ function initMap() {
   rootG.append('path').attr('class', 'map-graticule').attr('fill', 'none').attr('stroke', '#b8d0e6').attr('stroke-width', 0.45).attr('stroke-dasharray', '2,2');
   const landG = rootG.append('g').attr('class', 'land-layer').attr('filter', 'url(#land-shadow)');
   rootG.append('g').attr('class', 'marker-layer');
+  rootG.append('g').attr('class', 'selection-layer').attr('pointer-events', 'none');
 
   const zoom = d3.zoom()
     .scaleExtent([1, 10])
@@ -949,7 +950,25 @@ function initMap() {
       rootG.selectAll('.marker-layer circle').attr('r', function () {
         const base = Number(this.getAttribute('data-base-r') || 6);
         return (base * invSqrt).toFixed(2);
-      }).attr('stroke-width', (1.6 * invSqrt).toFixed(2));
+      }).attr('stroke-width', function () {
+        const baseSw = Number(this.getAttribute('data-base-sw') || 1.6);
+        return (baseSw * invSqrt).toFixed(2);
+      });
+      rootG.selectAll('.selection-layer path').attr('stroke-width', function () {
+        const baseSw = Number(this.getAttribute('data-base-sw') || 2.5);
+        return (baseSw * invSqrt).toFixed(2);
+      });
+      rootG.selectAll('.selection-layer circle')
+        .attr('r', function () {
+          const baseR = Number(this.getAttribute('data-base-r') || 14);
+          return (baseR * invSqrt).toFixed(2);
+        })
+        .attr('stroke-width', function () {
+          const baseSw = Number(this.getAttribute('data-base-sw') || 2);
+          return (baseSw * invSqrt).toFixed(2);
+        });
+      rootG.selectAll('.selection-layer .selection-beacon-outer')
+        .attr('stroke-dasharray', `${(4 * invSqrt).toFixed(2)},${(3 * invSqrt).toFixed(2)}`);
     });
 
   svg.call(zoom);
@@ -959,6 +978,20 @@ function initMap() {
 
   const byIso = Object.fromEntries(state.policies.jurisdictions.map((j) => [j.iso3, j]));
 
+  function resetRestingLandStrokes() {
+    const invSqrt = 1 / Math.pow(state.d3ZoomK || 1, 0.55);
+    landG.selectAll('path')
+      .attr('stroke', (pf) => {
+        const pr = byIso[pf.properties.iso3];
+        if (!pr) return '#cbd5e1';
+        return matchesFilters(pr) ? '#ffffff' : '#94a3b8';
+      })
+      .attr('stroke-width', function () {
+        const baseSw = Number(this.getAttribute('data-base-sw') || 0.7);
+        return (baseSw * invSqrt).toFixed(2);
+      });
+  }
+
   landG.selectAll('path')
     .data(state.d3Features)
     .join('path')
@@ -966,6 +999,7 @@ function initMap() {
     .attr('stroke-linejoin', 'round')
     .style('cursor', (f) => (byIso[f.properties.iso3] ? 'pointer' : 'default'))
     .on('mouseenter', function (event, f) {
+      resetRestingLandStrokes();
       const reg = byIso[f.properties.iso3];
       d3.select(this).attr('stroke', '#0f2942').attr('stroke-width', (1.8 / Math.pow(state.d3ZoomK, 0.55)).toFixed(2)).raise();
       const name = reg
@@ -980,13 +1014,8 @@ function initMap() {
         : (state.lang === 'pt' ? (f.properties.name_pt || f.properties.name_en) : f.properties.name_en);
       showMapTooltip(event, buildTooltipHtml(reg, name, f.properties.who_region || ''));
     })
-    .on('mouseleave', function (event, f) {
-      const reg = byIso[f.properties.iso3];
-      const active = reg ? matchesFilters(reg) : true;
-      const baseSw = Number(this.getAttribute('data-base-sw') || 0.7);
-      d3.select(this)
-        .attr('stroke', reg && active ? '#ffffff' : '#94a3b8')
-        .attr('stroke-width', (baseSw / Math.pow(state.d3ZoomK, 0.55)).toFixed(2));
+    .on('mouseleave', function () {
+      resetRestingLandStrokes();
       hideMapTooltip();
     })
     .on('click', (event, f) => {
@@ -1027,6 +1056,8 @@ function resizeMap() {
   state.d3RootG.selectAll('.marker-layer circle')
     .attr('cx', (j) => (state.d3Projection([j.centroid[1], j.centroid[0]]) || [0, 0])[0])
     .attr('cy', (j) => (state.d3Projection([j.centroid[1], j.centroid[0]]) || [0, 0])[1]);
+
+  updateMapSelectionHighlight();
 }
 
 function resetMapView(animate = true) {
@@ -1128,7 +1159,7 @@ function renderSidebarAndMap() {
     .map((j) => {
       const swStyle = buildSwatchCssStyle(getColorForJurisdiction(j), getHatchTypeForJurisdiction(j));
       return `
-        <li class="country-quick-item" data-iso="${j.iso3}">
+        <li class="country-quick-item${j.iso3 === state.selectedIso ? ' selected' : ''}" data-iso="${j.iso3}">
           <span>
             <span class="legend-swatch" style="display:inline-block;width:10px;height:10px;${swStyle}margin-right:6px;vertical-align:middle;"></span>
             <strong>${escapeHtml(getJurisdictionName(j))}</strong>
@@ -1146,6 +1177,8 @@ function renderSidebarAndMap() {
       openCountryDrawer(iso);
     });
   });
+
+  updateMapSelectionHighlight();
 }
 
 function renderLegend() {
@@ -1204,7 +1237,9 @@ function focusCountryOnMap(iso) {
 
   const legendEl = document.getElementById('map-legend');
   const legendW = legendEl && window.innerWidth > 768 && state.d3Width > 640 ? (legendEl.offsetWidth || 248) : 0;
-  const clearCx = (state.d3Width - legendW) * 0.5;
+  const drawerW = window.innerWidth > 768 ? Math.min(500, Math.round(window.innerWidth * 0.42)) : 0;
+  const rightPad = Math.max(legendW, drawerW);
+  const clearCx = Math.max(90, (state.d3Width - rightPad) * 0.5);
   const clearCy = state.d3Height * 0.5;
 
   const feature = state.featuresByIso[iso];
@@ -1229,6 +1264,140 @@ function focusCountryOnMap(iso) {
 
   const transform = d3.zoomIdentity.translate(clearCx - k * cx, clearCy - k * cy).scale(k);
   state.d3Svg.transition().duration(420).call(state.d3Zoom.transform, transform);
+}
+
+function updateMapSelectionHighlight() {
+  document.querySelectorAll('#sidebar-country-list .country-quick-item').forEach((el) => {
+    el.classList.toggle('selected', el.dataset.iso === state.selectedIso);
+  });
+
+  if (!state.d3RootG || !state.policies) return;
+
+  const selectedIso = state.selectedIso;
+  const invSqrt = 1 / Math.pow(state.d3ZoomK || 1, 0.55);
+  const byIso = Object.fromEntries(state.policies.jurisdictions.map((j) => [j.iso3, j]));
+
+  state.d3RootG.selectAll('.land-layer path')
+    .attr('fill-opacity', (f) => {
+      const reg = byIso[f.properties.iso3];
+      if (!selectedIso) {
+        if (!reg) return 1;
+        return matchesFilters(reg) ? 0.96 : 0.22;
+      }
+      if (f.properties.iso3 === selectedIso) return 1;
+      if (!reg) return 0.85;
+      return matchesFilters(reg) ? 0.48 : 0.16;
+    });
+
+  state.d3RootG.selectAll('.marker-layer circle')
+    .attr('data-base-r', (j) => {
+      if (selectedIso && j.iso3 === selectedIso) return 7.4;
+      return matchesFilters(j) ? 5.6 : 4.2;
+    })
+    .attr('r', (j) => {
+      const baseR = selectedIso && j.iso3 === selectedIso ? 7.4 : (matchesFilters(j) ? 5.6 : 4.2);
+      return (baseR * invSqrt).toFixed(2);
+    })
+    .attr('fill-opacity', (j) => {
+      if (!selectedIso) return matchesFilters(j) ? 0.96 : 0.25;
+      if (j.iso3 === selectedIso) return 1;
+      return matchesFilters(j) ? 0.42 : 0.16;
+    })
+    .attr('stroke', (j) => (selectedIso && j.iso3 === selectedIso ? '#f59e0b' : '#ffffff'))
+    .attr('data-base-sw', (j) => (selectedIso && j.iso3 === selectedIso ? 2.4 : 1.6))
+    .attr('stroke-width', (j) => ((selectedIso && j.iso3 === selectedIso ? 2.4 : 1.6) * invSqrt).toFixed(2));
+
+  const selG = state.d3RootG.select('.selection-layer');
+  selG.selectAll('*').remove();
+  if (!selectedIso) return;
+
+  const j = byIso[selectedIso];
+  const feat = state.featuresByIso?.[selectedIso];
+  if (!j) return;
+
+  if (feat && state.d3Path) {
+    const pathD = state.d3Path(feat);
+    selG.append('path')
+      .attr('class', 'selection-halo')
+      .attr('d', pathD)
+      .attr('fill', 'none')
+      .attr('stroke', '#fbbf24')
+      .attr('stroke-opacity', 0.65)
+      .attr('stroke-linejoin', 'round')
+      .attr('stroke-linecap', 'round')
+      .attr('data-base-sw', 8)
+      .attr('stroke-width', (8 * invSqrt).toFixed(2));
+
+    selG.append('path')
+      .attr('class', 'selection-outline-dark')
+      .attr('d', pathD)
+      .attr('fill', 'none')
+      .attr('stroke', '#0f172a')
+      .attr('stroke-linejoin', 'round')
+      .attr('stroke-linecap', 'round')
+      .attr('data-base-sw', 3.6)
+      .attr('stroke-width', (3.6 * invSqrt).toFixed(2));
+
+    selG.append('path')
+      .attr('class', 'selection-outline')
+      .attr('d', pathD)
+      .attr('fill', 'none')
+      .attr('stroke', '#f59e0b')
+      .attr('stroke-linejoin', 'round')
+      .attr('stroke-linecap', 'round')
+      .attr('data-base-sw', 2.2)
+      .attr('stroke-width', (2.2 * invSqrt).toFixed(2));
+  }
+
+  let dx = 0;
+  let dy = 0;
+  let px = null;
+  let py = null;
+  if (feat && state.d3Path) {
+    const [[x0, y0], [x1, y1]] = state.d3Path.bounds(feat);
+    dx = Math.abs(x1 - x0);
+    dy = Math.abs(y1 - y0);
+    if (!j.needs_marker && dx < state.d3Width * 0.45 && dy < state.d3Height * 0.65 && dx > 1 && dy > 1) {
+      const cent = state.d3Path.centroid(feat);
+      if (cent && Number.isFinite(cent[0]) && Number.isFinite(cent[1])) {
+        [px, py] = cent;
+      } else {
+        px = (x0 + x1) / 2;
+        py = (y0 + y1) / 2;
+      }
+    }
+  }
+  if ((px === null || py === null) && state.d3Projection) {
+    const projPt = state.d3Projection([j.centroid[1], j.centroid[0]]);
+    if (projPt) [px, py] = projPt;
+  }
+
+  if (px !== null && py !== null && (j.needs_marker || !feat || Math.max(dx, dy) < 42)) {
+    selG.append('circle')
+      .attr('class', 'selection-pulse-ring')
+      .attr('cx', px)
+      .attr('cy', py)
+      .attr('data-base-r', 14)
+      .attr('r', (14 * invSqrt).toFixed(2))
+      .attr('fill', '#f59e0b')
+      .attr('fill-opacity', 0.16)
+      .attr('stroke', '#f59e0b')
+      .attr('data-base-sw', 2.2)
+      .attr('stroke-width', (2.2 * invSqrt).toFixed(2));
+
+    selG.append('circle')
+      .attr('class', 'selection-beacon-outer')
+      .attr('cx', px)
+      .attr('cy', py)
+      .attr('data-base-r', 20)
+      .attr('r', (20 * invSqrt).toFixed(2))
+      .attr('fill', 'none')
+      .attr('stroke', '#fbbf24')
+      .attr('stroke-opacity', 0.85)
+      .attr('data-base-sw', 1.6)
+      .attr('stroke-width', (1.6 * invSqrt).toFixed(2))
+      .attr('stroke-dasharray', `${(4 * invSqrt).toFixed(2)},${(3 * invSqrt).toFixed(2)}`);
+  }
 }
 
 function buildExportSvgString() {
@@ -1575,11 +1744,14 @@ function openCountryDrawer(iso) {
 
   document.getElementById('country-drawer').classList.add('open');
   document.getElementById('country-drawer').setAttribute('aria-hidden', 'false');
+  updateMapSelectionHighlight();
 }
 
 function closeCountryDrawer() {
   document.getElementById('country-drawer').classList.remove('open');
   document.getElementById('country-drawer').setAttribute('aria-hidden', 'true');
+  state.selectedIso = null;
+  updateMapSelectionHighlight();
 }
 
 window.jumpToSubnational = function (iso) {
