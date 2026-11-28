@@ -839,9 +839,10 @@ function resizeMap() {
 
   const legendEl = document.getElementById('map-legend');
   const legendW = legendEl ? (legendEl.offsetWidth || 248) : 248;
-  const rightPad = w > 640 ? legendW + 28 : 16;
+  const isMobileLegendBelow = window.innerWidth <= 768;
+  const rightPad = !isMobileLegendBelow && w > 640 ? legendW + 28 : 16;
 
-  state.d3Projection = computeProjection(w, h, rightPad, 22, 20);
+  state.d3Projection = computeProjection(w, h, rightPad, isMobileLegendBelow ? 46 : 22, isMobileLegendBelow ? 12 : 20);
   state.d3Path = d3.geoPath(state.d3Projection);
 
   state.d3RootG.select('.ocean-sphere').datum({ type: 'Sphere' }).attr('d', state.d3Path);
@@ -1023,7 +1024,7 @@ function focusCountryOnMap(iso) {
   if (!j || !state.d3Svg || !state.d3Zoom || !state.d3Projection || !state.d3Path) return;
 
   const legendEl = document.getElementById('map-legend');
-  const legendW = legendEl && state.d3Width > 640 ? (legendEl.offsetWidth || 248) : 0;
+  const legendW = legendEl && window.innerWidth > 768 && state.d3Width > 640 ? (legendEl.offsetWidth || 248) : 0;
   const clearCx = (state.d3Width - legendW) * 0.5;
   const clearCy = state.d3Height * 0.5;
 
