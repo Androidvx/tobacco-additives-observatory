@@ -1,1 +1,1 @@
-"""20-Language Tobacco & Nicotine Additives Regulatory Intelligence Agents."""
+"""20-Language Regulatory Intelligence Agents — Global Observatory on Additives in Tobacco and Nicotine Products."""

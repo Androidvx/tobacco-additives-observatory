@@ -1,5 +1,5 @@
 """
-Multi-Agent Orchestrator for the 20-Language Tobacco & Nicotine Additives Regulatory Radar.
+Multi-Agent Orchestrator for the 20-Language Regulatory Radar — Global Observatory on Additives in Tobacco and Nicotine Products.
 
 Usage:
   python -m agents.orchestrator
@@ -39,7 +39,7 @@ def write_markdown_report(payload: dict[str, Any], out_path: Path) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     meta = payload["metadata"]
     lines = [
-        "# Global Tobacco & Nicotine Additives — 20-Language Regulatory Radar",
+        "# Global Observatory on Additives in Tobacco and Nicotine Products — 20-Language Regulatory Radar",
         "",
         f"- **Generated at (UTC):** {meta['generated_at_utc']}",
         f"- **Monitoring Window:** `>= {meta.get('min_date', '2025-01-01')}`",
@@ -312,7 +312,7 @@ def run_radar(
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Run the 20-language Tobacco & Nicotine Additives Regulatory Radar."
+        description="Run the 20-language Regulatory Radar for the Global Observatory on Additives in Tobacco and Nicotine Products."
     )
     parser.add_argument(
         "--languages",

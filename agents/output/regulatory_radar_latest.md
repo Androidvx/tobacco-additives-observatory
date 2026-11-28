@@ -1,4 +1,4 @@
-# Global Tobacco & Nicotine Additives — 20-Language Regulatory Radar
+# Global Observatory on Additives in Tobacco and Nicotine Products — 20-Language Regulatory Radar
 
 - **Generated at (UTC):** 2026-11-27T12:38:58Z
 - **Monitoring Window:** `>= 2025-01-01`

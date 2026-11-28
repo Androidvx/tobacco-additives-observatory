@@ -1,4 +1,4 @@
-# Global Tobacco & Nicotine Additives Regulatory Observatory
+# Global Observatory on Additives in Tobacco and Nicotine Products
 
 Interactive cartographic web platform and **20-language regulatory monitoring system** tracking tobacco and nicotine product additive, flavour, and menthol regulations worldwide.
 

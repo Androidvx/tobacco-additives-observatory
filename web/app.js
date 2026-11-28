@@ -1,4 +1,4 @@
-/* Global Tobacco & Nicotine Additives Observatory — Interactive App */
+/* Global Observatory on Additives in Tobacco and Nicotine Products — Interactive App */
 
 const state = {
   lang: 'en',
@@ -40,8 +40,8 @@ const state = {
 
 const I18N = {
   pt: {
-    doc_title: 'Observatório Global de Regulação de Aditivos em Tabaco e Nicotina',
-    app_title: 'Observatório Global de Aditivos em Tabaco e Nicotina',
+    doc_title: 'Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina',
+    app_title: 'Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina',
     nav_aria: 'Navegação principal',
     lang_toggle_aria: 'Idioma da interface',
     map_aria: 'Mapa mundial interativo de regulação de aditivos',
@@ -229,8 +229,8 @@ const I18N = {
     no_reg: 'Sem regulação identificada',
   },
   en: {
-    doc_title: 'Global Tobacco & Nicotine Additives Regulatory Observatory',
-    app_title: 'Global Tobacco & Nicotine Additives Regulatory Observatory',
+    doc_title: 'Global Observatory on Additives in Tobacco and Nicotine Products',
+    app_title: 'Global Observatory on Additives in Tobacco and Nicotine Products',
     nav_aria: 'Main navigation',
     lang_toggle_aria: 'Interface language',
     map_aria: 'Interactive world map of additive regulations',
@@ -277,7 +277,7 @@ const I18N = {
     references_search_placeholder: 'Filter references by country, year, law or author...',
     references_core_heading: 'Core Methodological Reference',
     references_inventory_heading: 'References',
-    references_further_heading: 'Further Reading on Tobacco & Nicotine Additives',
+    references_further_heading: 'Further Reading on Additives in Tobacco and Nicotine Products',
     nav_map: 'Interactive Map',
     nav_directory: 'Directory & Search',
     nav_subnational: 'Subnational',

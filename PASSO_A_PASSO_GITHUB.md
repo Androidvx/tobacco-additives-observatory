@@ -1,4 +1,4 @@
-# Passo a Passo — Publicar o Observatório no GitHub Pages
+# Passo a Passo — Publicar o Global Observatory on Additives in Tobacco and Nicotine Products no GitHub Pages
 
 Esta pasta (`github_deploy`) já está pronta e limpa para ir diretamente para o **GitHub** (contém apenas o site estático `web/`, os agentes multilíngues `agents/`, o `.gitignore`, `requirements.txt` e o workflow automático `.github/workflows/update_radar.yml`, **sem** PDFs nem arquivos `.docx`).
 
@@ -29,7 +29,7 @@ cd "d:\OneDrive - ANVISA - Agencia Nacional de Vigilancia Sanitaria\teste IA\Pyt
 git init
 git branch -M main
 git add .
-git commit -m "Initial release: Global Tobacco & Nicotine Additives Regulatory Observatory"
+git commit -m "Initial release: Global Observatory on Additives in Tobacco and Nicotine Products"
 git remote add origin https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
 git push -u origin main
 ```
