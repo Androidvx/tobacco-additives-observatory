@@ -626,7 +626,13 @@ function matchesFilters(j) {
   if (f.product !== 'all' && !(j.products_covered || []).includes(f.product)) return false;
   if (f.status !== 'all' && j.status !== f.status) return false;
   if (f.only2025 && !j.has_2025_2026_update) return false;
-  if (state.legendFocus && getCategoryKeyForLayer(j, state.layer) !== state.legendFocus) return false;
+  if (state.legendFocus) {
+    if (state.legendFocus === 'in_force_litigation') {
+      if (j.status !== 'in_force_litigation') return false;
+    } else if (getCategoryKeyForLayer(j, state.layer) !== state.legendFocus) {
+      return false;
+    }
+  }
   return true;
 }
 
@@ -1030,7 +1036,7 @@ function renderLegend() {
         })
         .join('')}
       ${showLitigationKey ? `
-        <div class="legend-item" data-info="litigation-hatch">
+        <div class="legend-item ${state.legendFocus && state.legendFocus !== 'in_force_litigation' ? 'dimmed' : ''}" data-key="in_force_litigation">
           <span class="legend-swatch" style="${buildSwatchCssStyle('#0f766e', true)}"></span>
           <span>${escapeHtml(t('legend_litigation_hatch'))}</span>
         </div>
