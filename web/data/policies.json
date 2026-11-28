@@ -1573,8 +1573,8 @@
         "primary_category": "design_sensorial"
       },
       "menthol_status": "exempted",
-      "menthol_note_en": "2015 flavour/taste restriction was reversed in March 2022 (rule made not applicable to tobacco products).",
-      "menthol_note_pt": "Restrição de 2015 foi revogada em março de 2022 (regra deixou de se aplicar a produtos de tabaco).",
+      "menthol_note_en": "2015 flavour/taste restriction (under which menthol was exempted) was reversed in March 2022 (rule made not applicable to tobacco products).",
+      "menthol_note_pt": "Restrição de sabores de 2015 (sob a qual o mentol era isento) foi revogada em março de 2022 (regra deixou de se aplicar a produtos de tabaco).",
       "products_covered": [
         "all_tobacco"
       ],

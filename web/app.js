@@ -457,19 +457,45 @@ const MENTHOL_LABELS = {
   banned: { pt: 'Mentol proibido', en: 'Menthol banned', cls: 'badge-green' },
   partial_or_product_specific: { pt: 'Parcial (produto / subnacional)', en: 'Partial (product / subnational)', cls: 'badge-blue' },
   exempted: { pt: 'Mentol isento / permitido', en: 'Menthol exempted / allowed', cls: 'badge-amber' },
-  not_applicable: { pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative', cls: 'badge-purple' },
+  not_applicable: { pt: 'Promulgada, ainda não vigente (mentol proibido)', en: 'Enacted, not yet operative (menthol banned)', cls: 'badge-purple' },
 };
 
 function getMentholBadgeInfo(j) {
   if (j.status === 'reversed') {
-    return { pt: 'Revogada', en: 'Reversed', cls: 'badge-red' };
+    return {
+      pt: 'Revogada (mentol era isento)',
+      en: 'Reversed (menthol previously exempted)',
+      cls: 'badge-red',
+    };
+  }
+  if (j.status === 'enacted_not_operative' || j.menthol_status === 'not_applicable') {
+    return {
+      pt: 'Promulgada, ainda não vigente (mentol proibido)',
+      en: 'Enacted, not yet operative (menthol banned)',
+      cls: 'badge-purple',
+    };
+  }
+  if (j.iso3 === 'AUS') {
+    return {
+      pt: 'Mentol proibido (cigarros eletrônicos isentos)',
+      en: 'Menthol banned (e-cigarettes exempted)',
+      cls: 'badge-green',
+    };
   }
   if (j.menthol_status === 'partial_or_product_specific') {
     if (j.iso3 === 'CHN') {
-      return { pt: 'Apenas cigarros eletrônicos', en: 'E-cigarettes only', cls: 'badge-blue' };
+      return {
+        pt: 'Mentol proibido apenas em cigarros eletrônicos',
+        en: 'Menthol banned in e-cigarettes only',
+        cls: 'badge-blue',
+      };
     }
     if (j.iso3 === 'USA') {
-      return { pt: 'Apenas subnacional', en: 'Subnational only', cls: 'badge-blue' };
+      return {
+        pt: 'Mentol proibido (apenas subnacional)',
+        en: 'Menthol banned (subnational only)',
+        cls: 'badge-blue',
+      };
     }
   }
   return MENTHOL_LABELS[j.menthol_status] || { pt: j.menthol_status, en: j.menthol_status, cls: 'badge-slate' };
