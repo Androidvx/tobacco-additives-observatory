@@ -1076,8 +1076,8 @@
     },
     {
       "iso3": "HKG",
-      "country_name_en": "China (Hong Kong)",
-      "country_name_pt": "China (Hong Kong)",
+      "country_name_en": "China - Hong Kong",
+      "country_name_pt": "China - Hong Kong",
       "watch_type": "potential_legislative_change",
       "articles_count": 3,
       "languages": [
@@ -4551,8 +4551,8 @@
     {
       "scout_type": "country_targeted",
       "target_iso3": "HKG",
-      "target_name_en": "China (Hong Kong)",
-      "target_name_pt": "China (Hong Kong)",
+      "target_name_en": "China - Hong Kong",
+      "target_name_pt": "China - Hong Kong",
       "language_code": "en",
       "language_name_en": "English",
       "language_name_pt": "Inglês",
@@ -4864,8 +4864,8 @@
     {
       "scout_type": "country_targeted",
       "target_iso3": "HKG",
-      "target_name_en": "China (Hong Kong)",
-      "target_name_pt": "China (Hong Kong)",
+      "target_name_en": "China - Hong Kong",
+      "target_name_pt": "China - Hong Kong",
       "language_code": "en",
       "language_name_en": "English",
       "language_name_pt": "Inglês",
@@ -4883,8 +4883,8 @@
       "relevance_score": 80,
       "classification_mode": "multilingual_lexicon",
       "country_iso3": "HKG",
-      "country_name_en": "China (Hong Kong)",
-      "country_name_pt": "China (Hong Kong)",
+      "country_name_en": "China - Hong Kong",
+      "country_name_pt": "China - Hong Kong",
       "policy_categories": [
         "design_sensorial"
       ],
@@ -5092,8 +5092,8 @@
     {
       "scout_type": "country_targeted",
       "target_iso3": "HKG",
-      "target_name_en": "China (Hong Kong)",
-      "target_name_pt": "China (Hong Kong)",
+      "target_name_en": "China - Hong Kong",
+      "target_name_pt": "China - Hong Kong",
       "language_code": "en",
       "language_name_en": "English",
       "language_name_pt": "Inglês",
@@ -5111,8 +5111,8 @@
       "relevance_score": 80,
       "classification_mode": "multilingual_lexicon",
       "country_iso3": "HKG",
-      "country_name_en": "China (Hong Kong)",
-      "country_name_pt": "China (Hong Kong)",
+      "country_name_en": "China - Hong Kong",
+      "country_name_pt": "China - Hong Kong",
       "policy_categories": [
         "design_sensorial"
       ],
@@ -6434,8 +6434,8 @@
       "relevance_score": 80,
       "classification_mode": "multilingual_lexicon",
       "country_iso3": "HKG",
-      "country_name_en": "China (Hong Kong)",
-      "country_name_pt": "China (Hong Kong)",
+      "country_name_en": "China - Hong Kong",
+      "country_name_pt": "China - Hong Kong",
       "policy_categories": [
         "design_sensorial"
       ],

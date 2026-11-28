@@ -24,7 +24,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("GBR", "United Kingdom", "Reino Unido", ["united kingdom", "u.k.", "uk ", "britain", "england", "scotland", "wales", "tobacco and vapes bill", "reino unido", "royaume-uni", "großbritannien", "великобритания", "イギリス", "영국"]),
     ("AUS", "Australia", "Austrália", ["australia", "australian", "tga", "queensland", "victoria", "tasmania", "new south wales", "австралия", "オーストラリア", "호주"]),
     ("CHN", "China", "China", ["china", "beijing", "中国", "国家烟草", "китай", "چین"]),
-    ("HKG", "China (Hong Kong)", "China (Hong Kong)", ["hong kong", "香港"]),
+    ("HKG", "China - Hong Kong", "China - Hong Kong", ["hong kong", "香港"]),
     ("EUR", "European Union", "União Europeia", ["european union", " eu ", "eutpd", "brussels", "european commission", "união europeia", "unión europea", "union européenne", "europäische union", "ес ", "евросоюз", "eu법"]),
     ("ALB", "Albania", "Albânia", ["albania", "albânia", "shqipëria"]),
     ("AUT", "Austria", "Áustria", ["austria", "áustria", "österreich"]),
@@ -115,7 +115,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("SRB", "Serbia", "Sérvia", ["serbia", "sérvia", "сербия"]),
     ("TZA", "Tanzania", "Tanzânia", ["tanzania", "tanzânia"]),
     ("GHA", "Ghana", "Gana", ["ghana", "gana"]),
-    ("TWN", "China (Taiwan)", "China (Taiwan)", ["taiwan", "台湾"]),
+    ("TWN", "China - Taiwan", "China - Taiwan", ["taiwan", "台湾"]),
 ]
 
 ISO_TO_PT: dict[str, str] = {iso: pt for iso, _, pt, _ in COUNTRY_PATTERNS}

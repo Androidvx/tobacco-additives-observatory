@@ -593,8 +593,23 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
+function formatWithWhoRegion(name, whoRegion) {
+  if (!name || !whoRegion) return name || '';
+  const suffix = ` (${whoRegion})`;
+  return name.endsWith(suffix) ? name : `${name}${suffix}`;
+}
+
+function getWhoRegionByIso(iso3) {
+  if (!iso3 || iso3 === 'EUR' || iso3 === 'GLOBAL') return '';
+  const jur = (state.policies?.jurisdictions || []).find((j) => j.iso3 === iso3);
+  if (jur && jur.who_region) return jur.who_region;
+  const feat = (state.d3Features || []).find((f) => f.properties?.iso3 === iso3);
+  return feat?.properties?.who_region || '';
+}
+
 function getJurisdictionName(j) {
-  return state.lang === 'pt' ? j.name_pt : j.name_en;
+  const base = state.lang === 'pt' ? j.name_pt : j.name_en;
+  return formatWithWhoRegion(base, j.who_region);
 }
 
 function getCategoryKeyForLayer(j, layer) {
@@ -1026,14 +1041,12 @@ function resetMapView(animate = true) {
 
 function buildTooltipHtml(reg, fallbackName, fallbackWhoRegion = '') {
   if (!reg) {
-    const whoSuffix = fallbackWhoRegion ? ` (${fallbackWhoRegion})` : '';
-    return `<strong>${escapeHtml(fallbackName)}${escapeHtml(whoSuffix)}</strong><br/><span>${escapeHtml(t('no_reg'))}</span>`;
+    return `<strong>${escapeHtml(formatWithWhoRegion(fallbackName, fallbackWhoRegion))}</strong><br/><span>${escapeHtml(t('no_reg'))}</span>`;
   }
   const st = STATUS_LABELS[reg.status]?.[state.lang] || reg.status;
   const men = getMentholBadgeInfo(reg)[state.lang];
-  const whoLabel = reg.who_region && reg.iso3 !== 'CHN' && reg.iso3 !== 'HKG' ? ` (${reg.who_region})` : '';
   return `
-    <strong>${escapeHtml(getJurisdictionName(reg))}${escapeHtml(whoLabel)}</strong><br/>
+    <strong>${escapeHtml(getJurisdictionName(reg))}</strong><br/>
     <span>${escapeHtml(st)} · ${escapeHtml(men)}</span>
   `;
 }
@@ -1120,7 +1133,7 @@ function renderSidebarAndMap() {
             <span class="legend-swatch" style="display:inline-block;width:10px;height:10px;${swStyle}margin-right:6px;vertical-align:middle;"></span>
             <strong>${escapeHtml(getJurisdictionName(j))}</strong>
           </span>
-          <span class="badge badge-slate">${j.who_region}</span>
+          <span class="badge badge-slate">${j.iso3}</span>
         </li>
       `;
     })
@@ -1434,7 +1447,7 @@ function openCountryDrawer(iso) {
   const updateBadgeText = state.lang === 'pt' ? 'Atualização 2025–2026' : '2025–2026 Update';
   const blocLabel = j.regional_bloc === 'EU' && state.lang === 'pt' ? 'UE' : j.regional_bloc;
 
-  document.getElementById('drawer-title').textContent = `${getJurisdictionName(j)} (${j.iso3})`;
+  document.getElementById('drawer-title').textContent = `${getJurisdictionName(j)} · ${j.iso3}`;
   document.getElementById('drawer-badges').innerHTML = `
     <span class="badge badge-navy">${j.who_region}</span>
     ${blocLabel ? `<span class="badge badge-blue">${blocLabel}</span>` : ''}
@@ -1553,7 +1566,7 @@ function openCountryDrawer(iso) {
       <h3>${state.lang === 'pt' ? 'Referências Bibliográficas' : 'References'}</h3>
       <ol class="ref-list">${refsHtml}</ol>
       <div class="mt-16">
-        <button class="btn-secondary" type="button" onclick="openReportModal('${escapeHtml(`${getJurisdictionName(j)} (${j.iso3})`).replace(/'/g, "\\'")}')">
+        <button class="btn-secondary" type="button" onclick="openReportModal('${escapeHtml(`${getJurisdictionName(j)} · ${j.iso3}`).replace(/'/g, "\\'")}')">
           ${escapeHtml(t('drawer_report_btn'))}
         </button>
       </div>
@@ -2061,7 +2074,8 @@ function renderWatchlistTable() {
 
   tbody.innerHTML = filteredWl
     .map((w) => {
-      const countryName = state.lang === 'pt' ? (w.country_name_pt || w.country_name_en) : (w.country_name_en || w.country_name_pt);
+      const rawCountryName = state.lang === 'pt' ? (w.country_name_pt || w.country_name_en) : (w.country_name_en || w.country_name_pt);
+      const countryName = formatWithWhoRegion(rawCountryName, getWhoRegionByIso(w.iso3));
       const wInfo = watchLabels[w.watch_type] || { pt: w.watch_type, en: w.watch_type, cls: 'badge-slate' };
       const langs = (w.languages || [])
         .map((c) => `<span class="badge badge-navy">${escapeHtml(c.toUpperCase())}</span>`)
@@ -2251,11 +2265,12 @@ function renderRadarCards() {
     if (state.radarCountryIso) {
       const wlMatch = getMonitoringWatchlist().find((w) => w.iso3 === state.radarCountryIso);
       const jurMatch = (state.policies?.jurisdictions || []).find((j) => j.iso3 === state.radarCountryIso);
-      const countryDisplay = wlMatch
+      const rawCountryDisplay = wlMatch
         ? (state.lang === 'pt' ? (wlMatch.country_name_pt || wlMatch.country_name_en) : (wlMatch.country_name_en || wlMatch.country_name_pt))
         : (jurMatch ? getJurisdictionName(jurMatch) : state.radarCountryIso);
+      const countryDisplay = formatWithWhoRegion(rawCountryDisplay, getWhoRegionByIso(state.radarCountryIso));
       const fullCountryLabel = countryDisplay && countryDisplay !== state.radarCountryIso
-        ? `${countryDisplay} (${state.radarCountryIso})`
+        ? `${countryDisplay} · ${state.radarCountryIso}`
         : state.radarCountryIso;
       const label = state.lang === 'pt'
         ? `Filtrando notícias do país: ${fullCountryLabel}`
@@ -2293,9 +2308,10 @@ function renderRadarCards() {
         .slice(0, 3)
         .map((p) => `<span class="badge badge-slate">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
         .join(' ');
-      const countryLabel = state.lang === 'pt'
+      const rawCountryLabel = state.lang === 'pt'
         ? (a.country_name_pt || a.country_name_en)
         : (a.country_name_en || a.country_name_pt);
+      const countryLabel = formatWithWhoRegion(rawCountryLabel, getWhoRegionByIso(a.country_iso3));
       const stageLabel = STAGE_LABELS[a.regulatory_stage]?.[state.lang] || a.regulatory_stage;
       const mentholLabel = MENTHOL_SIGNAL_LABELS[a.menthol_signal]?.[state.lang] || a.menthol_signal;
       const showOriginalPrimary = a.language_code === 'en' || (state.lang === 'pt' && a.language_code === 'pt');

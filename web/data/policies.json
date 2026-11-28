@@ -16,7 +16,7 @@
         {
           "id": "docx_2026",
           "title": "Consolidated Global Nicotine and Tobacco Product Additive/Flavour Regulation (as of 23 Nov 2026)",
-          "role": "Primary authoritative policy inventory (62 countries + China (Hong Kong) pending + 239 US local appendix rows, Refs 1–103)"
+          "role": "Primary authoritative policy inventory (62 countries + China - Hong Kong pending + 239 US local appendix rows, Refs 1–103)"
         },
         {
           "id": "paper_2024",
@@ -865,8 +865,8 @@
     },
     {
       "iso3": "HKG",
-      "name_en": "China (Hong Kong)",
-      "name_pt": "China (Hong Kong)",
+      "name_en": "China - Hong Kong",
+      "name_pt": "China - Hong Kong",
       "who_region": "WPR",
       "regional_bloc": null,
       "centroid": [
