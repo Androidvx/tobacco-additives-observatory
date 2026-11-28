@@ -956,14 +956,14 @@ function initMap() {
       const name = reg
         ? getJurisdictionName(reg)
         : (state.lang === 'pt' ? (f.properties.name_pt || f.properties.name_en) : f.properties.name_en);
-      showMapTooltip(event, buildTooltipHtml(reg, name));
+      showMapTooltip(event, buildTooltipHtml(reg, name, f.properties.who_region || ''));
     })
     .on('mousemove', (event, f) => {
       const reg = byIso[f.properties.iso3];
       const name = reg
         ? getJurisdictionName(reg)
         : (state.lang === 'pt' ? (f.properties.name_pt || f.properties.name_en) : f.properties.name_en);
-      showMapTooltip(event, buildTooltipHtml(reg, name));
+      showMapTooltip(event, buildTooltipHtml(reg, name, f.properties.who_region || ''));
     })
     .on('mouseleave', function (event, f) {
       const reg = byIso[f.properties.iso3];
@@ -1024,9 +1024,10 @@ function resetMapView(animate = true) {
   }
 }
 
-function buildTooltipHtml(reg, fallbackName) {
+function buildTooltipHtml(reg, fallbackName, fallbackWhoRegion = '') {
   if (!reg) {
-    return `<strong>${escapeHtml(fallbackName)}</strong><br/><span>${escapeHtml(t('no_reg'))}</span>`;
+    const whoSuffix = fallbackWhoRegion ? ` (${fallbackWhoRegion})` : '';
+    return `<strong>${escapeHtml(fallbackName)}${escapeHtml(whoSuffix)}</strong><br/><span>${escapeHtml(t('no_reg'))}</span>`;
   }
   const st = STATUS_LABELS[reg.status]?.[state.lang] || reg.status;
   const men = getMentholBadgeInfo(reg)[state.lang];
