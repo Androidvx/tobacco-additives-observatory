@@ -54,6 +54,7 @@ const I18N = {
     toggle_sidebar_title: 'Mostrar/ocultar painel de filtros',
     drawer_close_aria: 'Fechar painel',
     btn_authorship: 'Sobre',
+    btn_report: 'Reportar Erro / Atualização',
     btn_references: 'Referências',
     authorship_title: 'Sobre',
     authorship_dev_heading: 'Autor',
@@ -63,6 +64,22 @@ const I18N = {
     about_methodology_heading: 'Base Metodológica',
     about_methodology_intro: 'Este mapa baseia-se nos dados, na nomenclatura e na classificação apresentados em:',
     btn_all_references: 'Referências',
+    report_title: 'Reportar Erro ou Atualização Regulatória',
+    report_intro: 'Encontrou uma imprecisão, link quebrado ou nova norma sobre aditivos/sabores? Preencha os campos abaixo e envie diretamente por GitHub Issue ou e-mail.',
+    report_type_label: 'Tipo de envio',
+    report_opt_error: 'Correção / Erro nos dados',
+    report_opt_update: 'Atualização regulatória / Nova lei',
+    report_opt_new_jur: 'Nova jurisdição não mapeada',
+    report_country_label: 'País ou jurisdição (opcional)',
+    report_country_placeholder: 'Ex.: Brasil, Califórnia (EUA), Japão...',
+    report_details_label: 'Descrição do erro ou atualização',
+    report_details_placeholder: 'Descreva o que deve ser corrigido ou atualizado (lei, data de vigência, produtos abrangidos)...',
+    report_source_label: 'Fonte oficial ou link de referência (opcional)',
+    report_source_placeholder: 'https://...',
+    report_btn_github: 'Enviar via GitHub Issue',
+    report_btn_email: 'Enviar por E-mail',
+    report_err_required: 'Por favor, preencha a descrição antes de enviar.',
+    drawer_report_btn: 'Reportar erro ou atualização para esta jurisdição',
     references_modal_title: 'Referências Utilizadas',
     references_search_placeholder: 'Filtrar referências por país, ano, lei ou autor...',
     references_core_heading: 'Referência Metodológica Principal',
@@ -179,7 +196,6 @@ const I18N = {
     th_mapped_2026: 'Jurisdições Mapeadas (nov/2026)',
     radar_title: 'Radar Regulatório Global — Agentes de Monitoramento',
     radar_sub: 'Superando a limitação multilíngue descrita em Oliveira da Silva & Bialous (2024), 20 agentes autônomos buscam atualizações sobre aditivos, sabores e mentol nas 20 principais línguas do mundo.',
-    radar_cli_hint: '<strong>Atualização contínua:</strong> Execute <code>python -m agents.orchestrator</code> localmente (ou via GitHub Actions semanal) para atualizar os feeds em tempo real. Defina <code>GEMINI_API_KEY</code> e use <code>--use-llm</code> para tradução automática e extração semântica via Gemini.',
     radar_langs_heading: 'Cobertura dos 20 Agentes Linguísticos',
     radar_watchlist_heading: 'Jurisdições em Monitoramento (Potenciais Novas Jurisdições e Mudanças Legislativas)',
     radar_watchlist_sub: 'Países ainda não listados no mapa e países já mapeados com sinais de possível alteração legislativa sobre aditivos (cada país contabilizado uma única vez).',
@@ -223,6 +239,7 @@ const I18N = {
     toggle_sidebar_title: 'Show/hide filters panel',
     drawer_close_aria: 'Close panel',
     btn_authorship: 'About',
+    btn_report: 'Report Error / Update',
     btn_references: 'References',
     authorship_title: 'About',
     authorship_dev_heading: 'Author',
@@ -232,6 +249,22 @@ const I18N = {
     about_methodology_heading: 'Methodological Basis',
     about_methodology_intro: 'This map is based on the data, nomenclature, and classification presented in:',
     btn_all_references: 'References',
+    report_title: 'Report Error or Regulatory Update',
+    report_intro: 'Found an inaccuracy, broken link, or new additive/flavour regulation? Fill in the fields below and submit via GitHub Issue or email.',
+    report_type_label: 'Submission type',
+    report_opt_error: 'Error / Data correction',
+    report_opt_update: 'Regulatory update / New law',
+    report_opt_new_jur: 'Missing / New jurisdiction',
+    report_country_label: 'Country or jurisdiction (optional)',
+    report_country_placeholder: 'e.g., Brazil, California (USA), Japan...',
+    report_details_label: 'Description of error or update',
+    report_details_placeholder: 'Describe what should be corrected or updated (law, effective date, covered products)...',
+    report_source_label: 'Official source or reference URL (optional)',
+    report_source_placeholder: 'https://...',
+    report_btn_github: 'Submit via GitHub Issue',
+    report_btn_email: 'Send via Email',
+    report_err_required: 'Please enter a description before submitting.',
+    drawer_report_btn: 'Report error or update for this jurisdiction',
     references_modal_title: 'References',
     references_search_placeholder: 'Filter references by country, year, law or author...',
     references_core_heading: 'Core Methodological Reference',
@@ -348,7 +381,6 @@ const I18N = {
     th_mapped_2026: 'Mapped Jurisdictions (Nov 2026)',
     radar_title: 'Global Regulatory Radar — Monitoring Agents',
     radar_sub: 'Addressing the multilingual limitation noted in Oliveira da Silva & Bialous (2024), 20 autonomous scout agents monitor additive, flavour and menthol updates across the 20 most widely spoken languages.',
-    radar_cli_hint: '<strong>Continuous updates:</strong> Run <code>python -m agents.orchestrator</code> locally (or via weekly GitHub Actions) to refresh feeds in real time. Set <code>GEMINI_API_KEY</code> and pass <code>--use-llm</code> for automatic translation and semantic extraction via Gemini.',
     radar_langs_heading: 'Coverage Across 20 Language Scouts',
     radar_watchlist_heading: 'Monitoring Watchlist (Potential New Jurisdictions & Legislative Changes)',
     radar_watchlist_sub: 'Countries not yet mapped and mapped countries showing signals of potential legislative changes on additives (each country counted once).',
@@ -1383,6 +1415,11 @@ function openCountryDrawer(iso) {
     <div class="drawer-section" style="border-bottom:none;">
       <h3>${state.lang === 'pt' ? 'Referências Bibliográficas' : 'References'}</h3>
       <ol class="ref-list">${refsHtml}</ol>
+      <div class="mt-16">
+        <button class="btn-secondary" type="button" onclick="openReportModal('${escapeHtml(`${getJurisdictionName(j)} (${j.iso3})`).replace(/'/g, "\\'")}')">
+          ${escapeHtml(t('drawer_report_btn'))}
+        </button>
+      </div>
     </div>
   `;
 
@@ -2315,6 +2352,7 @@ function bindEvents() {
 
   const authorshipModal = document.getElementById('authorship-modal');
   const referencesModal = document.getElementById('references-modal');
+  const reportModal = document.getElementById('report-modal');
   const openAuthorship = () => {
     authorshipModal.classList.add('open');
     authorshipModal.setAttribute('aria-hidden', 'false');
@@ -2332,6 +2370,61 @@ function bindEvents() {
     referencesModal.classList.remove('open');
     referencesModal.setAttribute('aria-hidden', 'true');
   };
+  const closeReportModal = () => {
+    reportModal.classList.remove('open');
+    reportModal.setAttribute('aria-hidden', 'true');
+  };
+  window.openReportModal = (prefillCountry = '') => {
+    const valEl = document.getElementById('report-validation');
+    if (valEl) valEl.textContent = '';
+    const cEl = document.getElementById('report-country');
+    if (cEl && prefillCountry) cEl.value = prefillCountry;
+    reportModal.classList.add('open');
+    reportModal.setAttribute('aria-hidden', 'false');
+  };
+  window.buildReportUrls = () => {
+    const typeVal = document.getElementById('report-type')?.value || 'error';
+    const countryVal = (document.getElementById('report-country')?.value || '').trim();
+    const detailsVal = (document.getElementById('report-details')?.value || '').trim();
+    const sourceVal = (document.getElementById('report-source')?.value || '').trim();
+    const typeTagMap = {
+      error: '[Error / Correction]',
+      update: '[Regulatory Update]',
+      new_jurisdiction: '[New Jurisdiction]',
+    };
+    const titlePrefix = typeTagMap[typeVal] || '[Feedback]';
+    const title = `${titlePrefix}${countryVal ? ' ' + countryVal : ''}: Observatory submission`;
+    const bodyLines = [
+      `**Type:** ${typeVal}`,
+      `**Country / Jurisdiction:** ${countryVal || 'Not specified'}`,
+      `**Interface Language:** ${state.lang.toUpperCase()}`,
+      `**Details:**`,
+      detailsVal,
+      '',
+      `**Official Source / URL:** ${sourceVal || 'Not provided'}`,
+    ];
+    const body = bodyLines.join('\n');
+    return {
+      githubUrl: `https://github.com/Androidvx/tobacco-additives-observatory/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`,
+      mailtoUrl: `mailto:andre.sp.ensp@gmail.com?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`,
+      detailsVal,
+    };
+  };
+  const submitReport = (channel) => {
+    const valEl = document.getElementById('report-validation');
+    const built = window.buildReportUrls();
+    if (!built.detailsVal) {
+      if (valEl) valEl.textContent = t('report_err_required');
+      document.getElementById('report-details')?.focus();
+      return;
+    }
+    if (valEl) valEl.textContent = '';
+    if (channel === 'github') {
+      window.open(built.githubUrl, '_blank', 'noopener');
+    } else {
+      window.location.href = built.mailtoUrl;
+    }
+  };
   document.getElementById('btn-authorship').addEventListener('click', openAuthorship);
   document.getElementById('authorship-close').addEventListener('click', closeAuthorship);
   document.getElementById('btn-open-all-refs').addEventListener('click', () => {
@@ -2340,16 +2433,24 @@ function bindEvents() {
   });
   document.getElementById('references-close').addEventListener('click', closeReferences);
   document.getElementById('references-search').addEventListener('input', renderAllReferencesModal);
+  document.getElementById('btn-report').addEventListener('click', () => window.openReportModal());
+  document.getElementById('report-close').addEventListener('click', closeReportModal);
+  document.getElementById('btn-report-github').addEventListener('click', () => submitReport('github'));
+  document.getElementById('btn-report-email').addEventListener('click', () => submitReport('email'));
   authorshipModal.addEventListener('click', (e) => {
     if (e.target === authorshipModal) closeAuthorship();
   });
   referencesModal.addEventListener('click', (e) => {
     if (e.target === referencesModal) closeReferences();
   });
+  reportModal.addEventListener('click', (e) => {
+    if (e.target === reportModal) closeReportModal();
+  });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       if (referencesModal.classList.contains('open')) closeReferences();
       if (authorshipModal.classList.contains('open')) closeAuthorship();
+      if (reportModal.classList.contains('open')) closeReportModal();
     }
   });
 }

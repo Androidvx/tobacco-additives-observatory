@@ -84,6 +84,8 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("TWN", "Taiwan", "Taiwan", ["taiwan", "台湾"]),
 ]
 
+ISO_TO_PT: dict[str, str] = {iso: pt for iso, _, pt, _ in COUNTRY_PATTERNS}
+
 # Multilingual regex cues for 2024 Taxonomy & product detection
 SALES_BAN_CUES = re.compile(
     r"(sales ban|ban on sale|retail ban|prohib\w+ la venta|proib\w+ a venda|interdi\w+.*vente|verkaufsverbot|запрет продаж|禁止销售|販売禁止|판매 금지|divieto di vendita|yasak|larangan jual|cấm bán|حظر بيع)",
@@ -234,6 +236,7 @@ class RegulatoryClassifierAgent:
 
     def _classify_batch_gemini(self, items: list[dict[str, Any]]) -> list[dict[str, Any]]:
         from google import genai  # type: ignore
+        from google.genai import types  # type: ignore
 
         client = genai.Client(api_key=self.api_key)
         compact_inputs = [
@@ -255,6 +258,10 @@ class RegulatoryClassifierAgent:
         resp = client.models.generate_content(
             model="gemini-2.5-flash",
             contents=prompt,
+            config=types.GenerateContentConfig(
+                response_mime_type="application/json",
+                temperature=0.1,
+            ),
         )
         raw = (resp.text or "").strip()
         raw = re.sub(r"^```(?:json)?|```$", "", raw, flags=re.M).strip()
@@ -277,6 +284,14 @@ class RegulatoryClassifierAgent:
             else:
                 delta = "potential_new_jurisdiction"
 
+            title_en = llm.get("title_en") or item["title_original"]
+            country_en = llm.get("country_name_en") or "Global / Regional"
+            country_pt = (
+                llm.get("country_name_pt")
+                or ISO_TO_PT.get(iso3 or "", "")
+                or country_en
+            )
+
             results.append(
                 {
                     **item,
@@ -284,14 +299,15 @@ class RegulatoryClassifierAgent:
                     "relevance_score": int(llm.get("relevance_score", 75)),
                     "classification_mode": "gemini_llm",
                     "country_iso3": iso3,
-                    "country_name_en": llm.get("country_name_en") or "Global / Regional",
-                    "country_name_pt": llm.get("country_name_en") or "Global / Regional",
+                    "country_name_en": country_en,
+                    "country_name_pt": country_pt,
                     "policy_categories": llm.get("policy_categories") or ["design_sensorial"],
                     "menthol_signal": llm.get("menthol_signal", "none"),
                     "products": llm.get("products") or ["cigarettes"],
                     "regulatory_stage": llm.get("regulatory_stage", "enforcement_update"),
                     "baseline_delta": delta,
-                    "title_en": llm.get("title_en") or item["title_original"],
+                    "title_en": title_en,
+                    "is_translated_en": title_en != item["title_original"],
                     "title_pt": llm.get("title_pt") or item["title_original"],
                     "summary_en": llm.get("summary_en") or item["snippet_original"],
                     "summary_pt": llm.get("summary_pt") or item["snippet_original"],
@@ -305,16 +321,21 @@ class RegulatoryClassifierAgent:
         if self.use_llm:
             results: list[dict[str, Any]] = []
             batch_size = 15
+            gemini_ok_batches = 0
             for start in range(0, len(items), batch_size):
                 batch = items[start : start + batch_size]
                 try:
                     results.extend(self._classify_batch_gemini(batch))
-                except Exception:
+                    gemini_ok_batches += 1
+                except Exception as exc:
+                    print(f"[Gemini] Batch {start} failed: {type(exc).__name__}: {exc}", flush=True)
                     trans = self.translator.translate_batch(batch)
                     results.extend(
                         self._classify_rule_based(it, title_en=trans.get(i))
                         for i, it in enumerate(batch)
                     )
+            if gemini_ok_batches == 0:
+                self.mode = "multilingual_lexicon"
             return results
         translations = self.translator.translate_batch(items)
         return [

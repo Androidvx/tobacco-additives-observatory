@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261127f" />
+  <link rel="stylesheet" href="styles.css?v=20261127g" />
 </head>
 <body>
   <header class="topbar">
@@ -35,6 +35,7 @@
     </nav>
 
     <div class="topbar-actions">
+      <button id="btn-report" class="topbar-info-btn topbar-report-btn" type="button" data-i18n="btn_report">Report Error / Update</button>
       <button id="btn-authorship" class="topbar-info-btn" type="button" data-i18n="btn_authorship">About</button>
       <div class="lang-toggle" role="group" data-i18n-aria="lang_toggle_aria" aria-label="Interface language">
         <button id="btn-lang-pt" class="lang-btn" type="button">PT</button>
@@ -368,10 +369,6 @@
           <div class="radar-meta-pills" id="radar-meta-pills"></div>
         </div>
 
-        <div class="alert-box alert-info" id="radar-cli-hint" data-i18n-html="radar_cli_hint">
-          <strong>Continuous updates:</strong> Run <code>python -m agents.orchestrator</code> locally (or via weekly GitHub Actions) to refresh feeds in real time. Set <code>GEMINI_API_KEY</code> and pass <code>--use-llm</code> for automatic translation and semantic extraction via Gemini.
-        </div>
-
         <h3 class="section-heading mt-16" data-i18n="radar_langs_heading">Coverage Across 20 Language Scouts</h3>
         <div class="lang-matrix" id="radar-lang-matrix"></div>
 
@@ -542,10 +539,52 @@
     </div>
   </div>
 
+  <!-- REPORT ERROR / UPDATE MODAL -->
+  <div id="report-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="report-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="report-modal-title" data-i18n="report_title">Report Error or Regulatory Update</h2>
+        <button id="report-close" class="drawer-close-btn" type="button" data-i18n-aria="drawer_close_aria" aria-label="Close panel">✕</button>
+      </div>
+      <div class="modal-body modal-body-scroll">
+        <p class="about-citation-intro" data-i18n="report_intro">
+          Found an inaccuracy, broken link, or new additive/flavour regulation? Fill in the fields below and submit via GitHub Issue or email.
+        </p>
+        <form id="report-form" class="report-form" onsubmit="return false;">
+          <div class="report-field">
+            <label for="report-type" data-i18n="report_type_label">Submission type</label>
+            <select id="report-type" class="input-control">
+              <option value="error" data-i18n="report_opt_error">Error / Data correction</option>
+              <option value="update" data-i18n="report_opt_update">Regulatory update / New law</option>
+              <option value="new_jurisdiction" data-i18n="report_opt_new_jur">Missing / New jurisdiction</option>
+            </select>
+          </div>
+          <div class="report-field">
+            <label for="report-country" data-i18n="report_country_label">Country or jurisdiction (optional)</label>
+            <input id="report-country" type="text" class="input-control" data-i18n-placeholder="report_country_placeholder" placeholder="e.g., Brazil, California (USA), Japan..." />
+          </div>
+          <div class="report-field">
+            <label for="report-details" data-i18n="report_details_label">Description of error or update</label>
+            <textarea id="report-details" class="input-control report-textarea" rows="4" data-i18n-placeholder="report_details_placeholder" placeholder="Describe what should be corrected or updated (law, effective date, covered products)..."></textarea>
+          </div>
+          <div class="report-field">
+            <label for="report-source" data-i18n="report_source_label">Official source or reference URL (optional)</label>
+            <input id="report-source" type="url" class="input-control" data-i18n-placeholder="report_source_placeholder" placeholder="https://..." />
+          </div>
+          <p id="report-validation" class="report-validation" aria-live="polite"></p>
+          <div class="report-actions">
+            <button id="btn-report-github" class="btn-primary" type="button" data-i18n="report_btn_github">Submit via GitHub Issue</button>
+            <button id="btn-report-email" class="btn-secondary" type="button" data-i18n="report_btn_email">Send via Email</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
   <script
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261127v"></script>
+  <script src="app.js?v=20261127w"></script>
 </body>
 </html>

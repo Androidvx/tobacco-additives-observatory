@@ -1254,4 +1254,77 @@ code {
     text-align: right;
     pointer-events: auto;
   }
+  .topbar-actions {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .topbar-info-btn {
+    padding: 5px 9px;
+    font-size: 0.76rem;
+  }
+}
+
+.topbar-report-btn {
+  background: rgba(56, 189, 248, 0.22);
+  border-color: rgba(125, 211, 252, 0.45);
+}
+
+.topbar-report-btn:hover {
+  background: rgba(56, 189, 248, 0.34);
+}
+
+.btn-primary {
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #0369a1;
+  border-color: #0369a1;
+}
+
+.report-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.report-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.report-field label {
+  font-size: 0.79rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.report-textarea {
+  resize: vertical;
+  min-height: 92px;
+  font-family: inherit;
+}
+
+.report-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.report-validation {
+  margin: 0;
+  min-height: 16px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #dc2626;
 }
