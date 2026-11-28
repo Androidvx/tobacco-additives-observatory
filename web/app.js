@@ -1841,8 +1841,8 @@ function renderFramework() {
       badge_en: '2 · Sales Bans',
       title_pt: 'Proibições de Venda',
       title_en: 'Sales Bans',
-      desc_pt: 'Veda a comercialização no varejo de produtos com sabores característicos.',
-      desc_en: 'Prohibits retail outlets from selling products with characterizing flavours.',
+      desc_pt: 'Veda a comercialização no varejo de produtos com sabores característicos; normalmente aplicada em proibições locais ou subnacionais (como estados, províncias e municípios).',
+      desc_en: 'Prohibits retail outlets from selling products with characterizing flavours; typically implemented as local or subnational bans (e.g., states, provinces, and municipalities).',
     },
     {
       badge_pt: '3A · Design (Funcional)',
