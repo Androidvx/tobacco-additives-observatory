@@ -1336,7 +1336,7 @@ function openCountryDrawer(iso) {
     ` : ''}
 
     <div class="drawer-section">
-      <h3>${state.lang === 'pt' ? 'Classificação 2024 (Oliveira da Silva & Bialous)' : '2024 Taxonomy (Oliveira da Silva & Bialous)'}</h3>
+      <h3>${state.lang === 'pt' ? 'Taxonomia (Oliveira da Silva & Bialous, 2024)' : 'Taxonomy (Oliveira da Silva & Bialous, 2024)'}</h3>
       <div class="tax-grid">
         ${taxItems
           .map(([k, lbl]) => `<div class="tax-pill ${tx[k] ? 'active' : ''}">${tx[k] ? '✓ ' : '— '}${escapeHtml(lbl)}</div>`)
