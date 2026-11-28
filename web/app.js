@@ -65,18 +65,23 @@ const I18N = {
     about_methodology_intro: 'Este mapa baseia-se nos dados, na nomenclatura e na classificação apresentados em:',
     btn_all_references: 'Referências',
     report_title: 'Reportar Erro ou Atualização Regulatória',
-    report_intro: 'Encontrou uma imprecisão, link quebrado ou nova norma sobre aditivos/sabores? Preencha os campos abaixo e clique em Enviar para encaminhar por e-mail.',
+    report_intro: 'Encontrou uma imprecisão, link quebrado ou nova norma sobre aditivos/sabores? Preencha os campos abaixo e clique em Enviar — sua mensagem será enviada diretamente para nossa equipe.',
     report_type_label: 'Tipo de envio',
     report_opt_error: 'Correção / Erro nos dados',
     report_opt_update: 'Atualização regulatória / Nova lei',
     report_opt_new_jur: 'Nova jurisdição não mapeada',
     report_country_label: 'País ou jurisdição (opcional)',
     report_country_placeholder: 'Ex.: Brasil, Califórnia (EUA), Japão...',
+    report_email_label: 'Seu e-mail para retorno (opcional)',
+    report_email_placeholder: 'voce@exemplo.com',
     report_details_label: 'Descrição do erro ou atualização',
     report_details_placeholder: 'Descreva o que deve ser corrigido ou atualizado (lei, data de vigência, produtos abrangidos)...',
     report_source_label: 'Fonte oficial ou link de referência (opcional)',
     report_source_placeholder: 'https://...',
     report_btn_submit: 'Enviar',
+    report_sending: 'Enviando...',
+    report_success: 'Mensagem enviada com sucesso! Obrigado pela contribuição.',
+    report_error_send: 'Não foi possível enviar agora. Verifique sua conexão e tente novamente.',
     report_err_required: 'Por favor, preencha a descrição antes de enviar.',
     drawer_report_btn: 'Reportar erro ou atualização para esta jurisdição',
     references_modal_title: 'Referências Utilizadas',
@@ -249,18 +254,23 @@ const I18N = {
     about_methodology_intro: 'This map is based on the data, nomenclature, and classification presented in:',
     btn_all_references: 'References',
     report_title: 'Report Error or Regulatory Update',
-    report_intro: 'Found an inaccuracy, broken link, or new additive/flavour regulation? Fill in the fields below and click Send to submit by email.',
+    report_intro: 'Found an inaccuracy, broken link, or new additive/flavour regulation? Fill in the fields below and click Send — your message will be delivered directly to the observatory team.',
     report_type_label: 'Submission type',
     report_opt_error: 'Error / Data correction',
     report_opt_update: 'Regulatory update / New law',
     report_opt_new_jur: 'Missing / New jurisdiction',
     report_country_label: 'Country or jurisdiction (optional)',
     report_country_placeholder: 'e.g., Brazil, California (USA), Japan...',
+    report_email_label: 'Your email for a reply (optional)',
+    report_email_placeholder: 'you@example.com',
     report_details_label: 'Description of error or update',
     report_details_placeholder: 'Describe what should be corrected or updated (law, effective date, covered products)...',
     report_source_label: 'Official source or reference URL (optional)',
     report_source_placeholder: 'https://...',
     report_btn_submit: 'Send',
+    report_sending: 'Sending...',
+    report_success: 'Message sent successfully! Thank you for your contribution.',
+    report_error_send: 'Could not send right now. Please check your connection and try again.',
     report_err_required: 'Please enter a description before submitting.',
     drawer_report_btn: 'Report error or update for this jurisdiction',
     references_modal_title: 'References',
@@ -2378,51 +2388,92 @@ function bindEvents() {
     reportModal.classList.remove('open');
     reportModal.setAttribute('aria-hidden', 'true');
   };
+  const setReportStatus = (msg, kind = '') => {
+    const stEl = document.getElementById('report-status');
+    if (!stEl) return;
+    stEl.textContent = msg;
+    stEl.classList.remove('is-error', 'is-success');
+    if (kind === 'error') stEl.classList.add('is-error');
+    if (kind === 'success') stEl.classList.add('is-success');
+  };
   window.openReportModal = (prefillCountry = '') => {
-    const valEl = document.getElementById('report-validation');
-    if (valEl) valEl.textContent = '';
+    setReportStatus('');
     const cEl = document.getElementById('report-country');
     if (cEl && prefillCountry) cEl.value = prefillCountry;
     reportModal.classList.add('open');
     reportModal.setAttribute('aria-hidden', 'false');
   };
-  window.buildReportUrls = () => {
+  const REPORT_ENDPOINT = 'https://formsubmit.co/ajax/androidvx@gmail.com';
+  const submitReport = async () => {
+    const submitBtn = document.getElementById('btn-report-submit');
     const typeVal = document.getElementById('report-type')?.value || 'error';
     const countryVal = (document.getElementById('report-country')?.value || '').trim();
+    const replyEmail = (document.getElementById('report-reply-email')?.value || '').trim();
     const detailsVal = (document.getElementById('report-details')?.value || '').trim();
     const sourceVal = (document.getElementById('report-source')?.value || '').trim();
+    const honeyVal = document.getElementById('report-honey')?.value || '';
+
+    if (!detailsVal) {
+      setReportStatus(t('report_err_required'), 'error');
+      document.getElementById('report-details')?.focus();
+      return;
+    }
+
     const typeTagMap = {
       error: '[Error / Correction]',
       update: '[Regulatory Update]',
       new_jurisdiction: '[New Jurisdiction]',
     };
     const titlePrefix = typeTagMap[typeVal] || '[Feedback]';
-    const title = `${titlePrefix}${countryVal ? ' ' + countryVal : ''}: Observatory submission`;
-    const bodyLines = [
-      `**Type:** ${typeVal}`,
-      `**Country / Jurisdiction:** ${countryVal || 'Not specified'}`,
-      `**Interface Language:** ${state.lang.toUpperCase()}`,
-      `**Details:**`,
-      detailsVal,
-      '',
-      `**Official Source / URL:** ${sourceVal || 'Not provided'}`,
-    ];
-    const body = bodyLines.join('\n');
-    return {
-      mailtoUrl: `mailto:androidvx@gmail.com?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`,
-      detailsVal,
+    const subject = `${titlePrefix}${countryVal ? ' ' + countryVal : ''} — Observatory Report`;
+    const payload = {
+      _subject: subject,
+      _template: 'table',
+      _captcha: 'false',
+      _honey: honeyVal,
+      type: typeVal,
+      jurisdiction: countryVal || 'Not specified',
+      language: state.lang.toUpperCase(),
+      description: detailsVal,
+      official_source: sourceVal || 'Not provided',
     };
-  };
-  const submitReport = () => {
-    const valEl = document.getElementById('report-validation');
-    const built = window.buildReportUrls();
-    if (!built.detailsVal) {
-      if (valEl) valEl.textContent = t('report_err_required');
-      document.getElementById('report-details')?.focus();
-      return;
+    if (replyEmail) {
+      payload.email = replyEmail;
+      payload._replyto = replyEmail;
     }
-    if (valEl) valEl.textContent = '';
-    window.location.href = built.mailtoUrl;
+
+    setReportStatus('');
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = t('report_sending');
+    }
+    try {
+      const resp = await fetch(REPORT_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify(payload),
+      });
+      const data = await resp.json().catch(() => ({}));
+      if (resp.ok && (data.success === true || data.success === 'true')) {
+        setReportStatus(t('report_success'), 'success');
+        const dEl = document.getElementById('report-details');
+        const sEl = document.getElementById('report-source');
+        if (dEl) dEl.value = '';
+        if (sEl) sEl.value = '';
+      } else {
+        setReportStatus(t('report_error_send'), 'error');
+      }
+    } catch (_err) {
+      setReportStatus(t('report_error_send'), 'error');
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = t('report_btn_submit');
+      }
+    }
   };
   document.getElementById('btn-authorship').addEventListener('click', openAuthorship);
   document.getElementById('authorship-close').addEventListener('click', closeAuthorship);
