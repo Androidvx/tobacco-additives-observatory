@@ -2,7 +2,7 @@
   "metadata": {
     "title_en": "Global Observatory on Additives in Tobacco and Nicotine Products",
     "title_pt": "Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina",
-    "baseline_date": "2026-11-23",
+    "baseline_date": "2026-11-30",
     "original_article_baseline": "2024-10-04",
     "total_mapped_jurisdictions": 63,
     "sovereign_countries_count": 62,
@@ -10,13 +10,13 @@
     "enacted_not_operative_count": 2,
     "reversed_count": 1,
     "menthol_banned_count": 47,
-    "updated_2025_2026_count": 10,
+    "updated_2025_2026_count": 11,
     "framework": {
       "sources": [
         {
           "id": "docx_2026",
-          "title": "Consolidated Global Nicotine and Tobacco Product Additive/Flavour Regulation (as of 23 Nov 2026)",
-          "role": "Primary authoritative policy inventory (62 countries + China - Hong Kong pending + 239 US local appendix rows, Refs 1–103)"
+          "title": "Consolidated Global Nicotine and Tobacco Product Additive/Flavour Regulation (as of 30 Nov 2026)",
+          "role": "Primary authoritative policy inventory (62 countries + China - Hong Kong pending + 239 US local appendix rows, Refs 1–108)"
         },
         {
           "id": "paper_2024",
@@ -2972,35 +2972,38 @@
       "needs_marker": false,
       "status": "in_force",
       "year_first_implemented": 2014,
-      "last_update_year": 2022,
-      "has_2025_2026_update": false,
-      "update_2025_2026_summary_en": "",
-      "update_2025_2026_summary_pt": "",
+      "last_update_year": 2026,
+      "has_2025_2026_update": true,
+      "update_2025_2026_summary_en": "Published 30 Nov 2026 (Real Decreto 1044/2026, BOE-A-2026-25082, amending RD 579/2017; enters into force 1 Dec 2026): restricts flavourings exclusively to tobacco aroma/flavour (banning fruit, sweet, and menthol flavours) in e-cigarettes and refill containers (with and without nicotine), nicotine pouches (capped at 4 mg/pouch), and heated herbal products (capped at 5 mg/unit); bans caffeine, taurine, CBD, and nicotine-uptake additives across these categories and extends CMR additive bans to heated products. Transition periods: up to 10 months (1 Oct 2027) for manufacture/import and 18 months (1 Jun 2028) for retail sell-through. Plain packaging and a disposable-vape ban were excluded.",
+      "update_2025_2026_summary_pt": "Publicado em 30/11/2026 (Real Decreto 1044/2026, BOE-A-2026-25082, alterando o RD 579/2017; vigência em 01/12/2026): restringe aromatizantes exclusivamente ao aroma/sabor de tabaco (proibindo frutas, doces e mentol) em cigarros eletrônicos e refis (com e sem nicotina), bolsas de nicotina (teto de 4 mg/bolsa) e produtos de ervas aquecidas (teto de 5 mg/unidade); proíbe cafeína, taurina, CBD e aditivos facilitadores da absorção de nicotina, e estende a vedação de substâncias CMR a produtos aquecidos. Prazos de transição: até 10 meses (01/10/2027) para fabricação/importação e 18 meses (01/06/2028) para escoamento no varejo. Embalagem genérica e proibição de descartáveis ficaram de fora.",
       "taxonomy_2024": {
         "packaging_labelling": false,
         "sales_ban": false,
         "design_sensorial": true,
         "design_functional": false,
         "design_health_concerns": true,
-        "health_concerns_detail": "CMR and nicotine uptake",
-        "health_concerns_detail_pt": "CMR e absorção de nicotina",
+        "health_concerns_detail": "CMR (incl. heated products), nicotine uptake, caffeine, taurine, CBD; nicotine caps (4 mg/pouch; 5 mg/heated herbal unit; 20 mg/ml e-liquids)",
+        "health_concerns_detail_pt": "CMR (incl. produtos aquecidos), absorção de nicotina, cafeína, taurina, CBD; tetos de nicotina (4 mg/bolsa; 5 mg/unidade de ervas aquecidas; 20 mg/ml em e-líquidos)",
         "primary_category": "design_sensorial_and_health"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
-      "menthol_note_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+      "menthol_note_en": "Menthol banned in cigarettes and RYO since May 2020 (RD 579/2017 / EU TPD), in HTPs since 17 Apr 2024 (RD 47/2024 / Directive 2022/2100), and banned in e-cigarettes (with/without nicotine), nicotine pouches, and heated herbal products under RD 1044/2026 (in force 1 Dec 2026; retail sell-through until 1 Jun 2028).",
+      "menthol_note_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (RD 579/2017 / EUTPD), em HTP desde 17/04/2024 (RD 47/2024 / Diretiva 2022/2100) e proibido em cigarros eletrônicos (com/sem nicotina), bolsas de nicotina e ervas aquecidas pelo RD 1044/2026 (vigência 01/12/2026; escoamento no varejo até 01/06/2028).",
       "products_covered": [
         "cigarettes",
         "ryo",
+        "e_cigarettes",
         "htp",
+        "nicotine_pouches",
+        "heated_herbal",
         "flavour_accessories"
       ],
       "governance_levels": [
         "regional",
         "national"
       ],
-      "national_summary_en": "EU Tobacco Products Directive (2014/40/EU): banned characterizing flavours in cigarettes, roll-your-own tobacco and capsules (2014; menthol banned May 2020), plus CMR/nicotine-uptake additives. Commission Delegated Directive (EU) 2022/2100 extended the characterizing flavour ban to Heated Tobacco Products (HTPs).",
-      "national_summary_pt": "Diretiva de Produtos de Tabaco da UE (2014/40/UE): proibiu sabores característicos em cigarros, tabaco de enrolar e cápsulas (2014; mentol proibido em 2020), além de aditivos CMR e que facilitam a absorção de nicotina. A Diretiva Delegada (UE) 2022/2100 estendeu a proibição de sabores característicos aos Produtos de Tabaco Aquecido (HTP).",
+      "national_summary_en": "Spain: EU TPD baseline transposed via Real Decreto 579/2017 (cigarettes, RYO, capsules; menthol banned May 2020) and Real Decreto 47/2024 (HTP flavour ban in force 17 Apr 2024; cigars, cigarillos, pipe and waterpipe tobacco remain exempted under art. 5.3). Real Decreto 1044/2026 (BOE-A-2026-25082, published 30 Nov 2026; in force 1 Dec 2026) restricts flavours exclusively to tobacco in e-cigarettes/refills (with and without nicotine, max 20 mg/ml, 10 ml refill, 2 ml tank), nicotine pouches (max 4 mg/pouch), and heated herbal products (max 5 mg/unit), bans caffeine/taurine/CBD and nicotine-uptake additives, mandates EU-CEG reporting and health warnings for 0 mg vapes, with 10-month manufacture (1 Oct 2027) and 18-month retail sell-through (1 Jun 2028) transition periods.",
+      "national_summary_pt": "Espanha: base da EUTPD transposta pelo Real Decreto 579/2017 (cigarros, RYO, cápsulas; mentol proibido em maio/2020) e pelo Real Decreto 47/2024 (proibição de aromas em HTP vigente desde 17/04/2024; charutos, cigarrilhas, cachimbo e narguilé seguem isentos pelo art. 5.3). O Real Decreto 1044/2026 (BOE-A-2026-25082, publicado em 30/11/2026; vigência em 01/12/2026) restringe sabores exclusivamente ao tabaco em cigarros eletrônicos/refis (com e sem nicotina, máx. 20 mg/ml, 10 ml refil, 2 ml cartucho), bolsas de nicotina (máx. 4 mg/bolsa) e ervas aquecidas (máx. 5 mg/unidade), proíbe cafeína/taurina/CBD e aditivos facilitadores da absorção de nicotina, exige notificação no EU-CEG e advertências sanitárias para vapes 0 mg, com transição de 10 meses para fabricação/importação (01/10/2027) e 18 meses para varejo (01/06/2028).",
       "regional_baseline_en": "European Union Tobacco Products Directive (EUTPD 2014/40/EU): prohibits flavour additives in cigarettes, roll-your-own tobacco, and capsules since 2014; menthol banned since May 2020; Commission Delegated Directive (EU) 2022/2100 extended the characterizing flavour ban to heated tobacco products (HTPs). Adopted by all EU Member States [33, 92].",
       "regional_baseline_pt": "Diretiva Europeia de Produtos de Tabaco (EUTPD 2014/40/UE): proibição de aditivos aromatizantes em cigarros, tabaco de enrolar e cápsulas desde 2014; mentol proibido desde maio/2020; proibição de sabores característicos em produtos de tabaco aquecido (Diretiva Delegada 2022/2100). Adotada por todos os Estados-Membros da UE [33, 92].",
       "subnational_entries": [],
@@ -3008,7 +3011,12 @@
       "legal_notes_pt": "",
       "reference_ids": [
         33,
-        92
+        92,
+        104,
+        105,
+        106,
+        107,
+        108
       ]
     },
     {

@@ -440,6 +440,7 @@ const PRODUCT_LABELS = {
   e_cigarettes: { pt: 'Cigarros eletrônicos', en: 'E-cigarettes / Vapes' },
   htp: { pt: 'Tabaco aquecido (HTP)', en: 'Heated tobacco (HTP)' },
   nicotine_pouches: { pt: 'Sachês de nicotina', en: 'Nicotine pouches' },
+  heated_herbal: { pt: 'Ervas aquecidas', en: 'Heated herbal products' },
   flavour_accessories: { pt: 'Cápsulas/Acessórios', en: 'Flavour capsules/accessories' },
   shisha: { pt: 'Narguilé / Shisha', en: 'Shisha / Waterpipe' },
   smokeless: { pt: 'Tabaco sem fumaça', en: 'Smokeless tobacco' },

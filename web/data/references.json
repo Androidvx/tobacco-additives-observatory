@@ -616,5 +616,35 @@
     "citation": "Government of Western Australia — Department of Health (2026). 2026 tobacco and vaping legislative reforms: illicit trade penalties, premises closures, and vape-free public spaces. https://www.health.wa.gov.au/",
     "url": "https://www.health.wa.gov.au/",
     "era": "2025-2026_update"
+  },
+  {
+    "id": 104,
+    "citation": "Spain. Real Decreto 579/2017, de 9 de junio (BOE-A-2017-6585), por el que se regulan determinados aspectos relativos a la fabricación, presentación y comercialización de los productos del tabaco y los productos relacionados. Boletín Oficial del Estado. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-6585",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-6585",
+    "era": "2024_baseline"
+  },
+  {
+    "id": 105,
+    "citation": "Spain. Real Decreto 47/2024, de 16 de enero (BOE-A-2024-812), por el que se modifica el Real Decreto 579/2017 para incorporar la Directiva Delegada (UE) 2022/2100 sobre productos de tabaco calentado (en vigor desde 17/04/2024). Boletín Oficial del Estado. https://www.boe.es/buscar/doc.php?id=BOE-A-2024-812",
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-812",
+    "era": "2024_baseline"
+  },
+  {
+    "id": 106,
+    "citation": "Spain. Real Decreto 1044/2026, de 25 de noviembre (BOE-A-2026-25082), por el que se modifica el Real Decreto 579/2017 sobre fabricación, presentación y comercialización de los productos del tabaco y los productos relacionados (BOE núm. 297, 30/11/2026; entrada en vigor 01/12/2026). Boletín Oficial del Estado. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25082",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25082",
+    "era": "2025-2026_update"
+  },
+  {
+    "id": 107,
+    "citation": "Spain — Ministerio de Sanidad (2024). Nota de Prensa (21/11/2024): Sanidad regula las bolsas de nicotina y los vapers con y sin nicotina, incluyendo restricciones a los aromas (Plan Integral de Prevención y Control del Tabaquismo 2024–2027). https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6569",
+    "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6569",
+    "era": "2025-2026_update"
+  },
+  {
+    "id": 108,
+    "citation": "Spain — Ministerio de Sanidad (2026). Plan Anual de Muestreo y Verificación de Productos de Tabaco, Dispositivos Susceptibles de Liberación de Nicotina y Envases de Recarga 2026. https://www.sanidad.gob.es/areas/promocionPrevencion/tabaco/vigilancia/docs/planAnualverificacion2026.pdf",
+    "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/tabaco/vigilancia/docs/planAnualverificacion2026.pdf",
+    "era": "2025-2026_update"
   }
 ]
