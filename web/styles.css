@@ -483,7 +483,7 @@ code {
   right: 12px;
   z-index: 800;
   display: grid;
-  grid-template-columns: auto auto auto auto;
+  grid-template-columns: auto auto auto;
   align-items: center;
   gap: 6px;
 }
@@ -525,15 +525,17 @@ code {
 
 .map-attribution {
   position: absolute;
-  bottom: 8px;
+  bottom: 10px;
   left: 12px;
-  z-index: 750;
-  font-size: 0.69rem;
-  color: #475569;
-  background: rgba(255, 255, 255, 0.82);
-  padding: 2px 8px;
-  border-radius: 6px;
-  pointer-events: none;
+  z-index: 800;
+  background: transparent;
+  padding: 0;
+  pointer-events: auto;
+}
+
+.map-attribution-cite-btn {
+  padding: 5px 10px;
+  font-size: 0.76rem;
 }
 
 /* FLOATING MAP LEGEND */
@@ -1424,8 +1426,8 @@ code {
     border-radius: 0;
     border-top: 1px solid #f1f5f9;
     background: #f8fafc;
-    padding: 5px 12px;
-    text-align: right;
+    padding: 6px 12px;
+    text-align: left;
     pointer-events: auto;
   }
   .topbar-actions {
@@ -1598,4 +1600,57 @@ code {
   border-radius: 0;
   font-size: inherit;
   font-family: inherit;
+}
+
+.site-footer {
+  max-width: 1480px;
+  margin: 0 auto 14px;
+  padding: 0 24px;
+}
+
+.site-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+  padding: 10px 14px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  box-shadow: var(--shadow-sm);
+}
+
+.site-footer-item strong {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.cite-dates-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.cite-date-pill {
+  background: #f1f5f9;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 0.78rem;
+  color: var(--text);
+}
+
+.cite-date-pill strong {
+  color: var(--navy);
 }

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261130o" />
+  <link rel="stylesheet" href="styles.css?v=20261130p" />
 </head>
 <body>
   <header class="topbar">
@@ -186,7 +186,6 @@
             </select>
             <button id="btn-export-map-png" class="map-tool-btn" type="button" data-i18n-title="export_png_title" title="Export high-resolution PNG">PNG ↓</button>
             <button id="btn-export-map-svg" class="map-tool-btn" type="button" data-i18n-title="export_svg_title" title="Export vector SVG">SVG ↓</button>
-            <button id="btn-cite-map" class="map-tool-btn map-tool-btn-cite" type="button" data-i18n="btn_cite_this" data-i18n-title="cite_btn_title" title="Cite this observatory">Cite this</button>
             <button id="btn-reset-zoom-map" class="map-tool-btn map-tool-btn-reset" type="button" data-i18n="reset_zoom_map" data-i18n-title="reset_zoom_map" title="Reset Zoom">Reset Zoom</button>
           </div>
           <div id="map" class="d3-map-canvas" data-i18n-aria="map_aria" aria-label="Interactive world map of additive regulations">
@@ -194,7 +193,9 @@
           </div>
           <div id="map-tooltip" class="map-tooltip" aria-hidden="true"></div>
           <div id="map-legend" class="map-legend" aria-live="polite"></div>
-          <div class="map-attribution">Oliveira da Silva, 2026</div>
+          <div class="map-attribution">
+            <button id="btn-cite-map" class="map-tool-btn map-tool-btn-cite map-attribution-cite-btn" type="button" data-i18n="btn_cite_this" data-i18n-title="cite_btn_title" title="Cite this observatory">Cite this</button>
+          </div>
         </div>
       </div>
     </section>
@@ -445,6 +446,10 @@
     </section>
   </main>
 
+  <footer class="site-footer" id="site-footer">
+    <div class="site-footer-inner" id="site-footer-dates"></div>
+  </footer>
+
   <!-- SLIDE-OVER COUNTRY DETAIL DRAWER -->
   <aside id="country-drawer" class="country-drawer" aria-hidden="true">
     <div class="drawer-header">
@@ -480,6 +485,10 @@
           </ul>
         </div>
         <div class="author-section">
+          <h3 data-i18n="about_dates_heading">Publication &amp; Updates</h3>
+          <ul id="about-dates-list" class="author-list"></ul>
+        </div>
+        <div class="author-section">
           <h3 data-i18n="about_methodology_heading">Methodological Basis</h3>
           <p class="about-citation-intro" data-i18n="about_methodology_intro">
             This map is based on the data, nomenclature, and classification presented in:
@@ -491,9 +500,12 @@
             PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/39401890/" target="_blank" rel="noopener">39401890</a>;
             PMCID: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12116206/" target="_blank" rel="noopener">PMC12116206</a>.
           </p>
-          <div class="mt-8">
+          <div class="about-actions mt-8">
             <button id="btn-open-all-refs" class="btn-secondary" type="button" data-i18n="btn_all_references">
               References
+            </button>
+            <button id="btn-open-cite-about" class="btn-secondary" type="button" data-i18n="btn_cite_this" data-i18n-title="cite_btn_title" title="Cite this observatory">
+              Cite this
             </button>
           </div>
         </div>
@@ -596,6 +608,7 @@
         <button id="cite-close" class="drawer-close-btn" type="button" data-i18n-aria="drawer_close_aria" aria-label="Close panel">✕</button>
       </div>
       <div class="modal-body modal-body-scroll">
+        <div id="cite-dates-meta" class="cite-dates-meta"></div>
         <p class="about-citation-intro" data-i18n="cite_modal_intro">
           Choose a citation format below or click Copy.
         </p>
@@ -608,6 +621,6 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261130az"></script>
+  <script src="app.js?v=20261130ba"></script>
 </body>
 </html>

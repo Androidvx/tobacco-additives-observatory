@@ -70,6 +70,9 @@ const I18N = {
     authorship_contact_heading: 'Contato',
     authorship_email: 'E-mail:',
     authorship_lattes: 'Currículo Lattes (CNPq):',
+    about_dates_heading: 'Publicação e Atualizações',
+    date_original_label: 'Publicação original',
+    date_updated_label: 'Última atualização',
     about_methodology_heading: 'Base Metodológica',
     about_methodology_intro: 'Este mapa baseia-se nos dados, na nomenclatura e na classificação apresentados em:',
     btn_all_references: 'Referências',
@@ -266,6 +269,9 @@ const I18N = {
     authorship_contact_heading: 'Contact',
     authorship_email: 'Email:',
     authorship_lattes: 'Lattes CV (CNPq):',
+    about_dates_heading: 'Publication & Updates',
+    date_original_label: 'Original publication',
+    date_updated_label: 'Last updated',
     about_methodology_heading: 'Methodological Basis',
     about_methodology_intro: 'This map is based on the data, nomenclature, and classification presented in:',
     btn_all_references: 'References',
@@ -2687,6 +2693,7 @@ function applyLanguage() {
   renderFramework();
   renderRadar();
   renderAllReferencesModal();
+  renderSiteDates();
   renderCiteModal();
   if (state.selectedIso && document.getElementById('country-drawer').classList.contains('open')) {
     openCountryDrawer(state.selectedIso);
@@ -2724,6 +2731,68 @@ function renderAllReferencesModal() {
 }
 
 const OBSERVATORY_URL = 'https://androidvx.github.io/tobacco-additives-observatory/';
+const ORIGINAL_PUBLICATION_DATE = '2026-11-27';
+
+function getLastUpdatedDateIso() {
+  const candidates = [
+    ORIGINAL_PUBLICATION_DATE,
+    (state.policies?.metadata?.baseline_date || '').slice(0, 10),
+    (state.newsData?.metadata?.generated_at_utc || '').slice(0, 10),
+  ].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d));
+  candidates.sort();
+  return candidates[candidates.length - 1] || ORIGINAL_PUBLICATION_DATE;
+}
+
+function formatDateLong(isoDate, lang) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(isoDate || '');
+  if (!m) return isoDate || '';
+  const year = Number(m[1]);
+  const monthIdx = Number(m[2]) - 1;
+  const day = Number(m[3]);
+  const ptMonths = [
+    'janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho',
+    'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro',
+  ];
+  const enMonths = [
+    'January', 'February', 'March', 'April', 'May', 'June',
+    'July', 'August', 'September', 'October', 'November', 'December',
+  ];
+  if (lang === 'pt') {
+    return `${day} de ${ptMonths[monthIdx]} de ${year}`;
+  }
+  return `${enMonths[monthIdx]} ${day}, ${year}`;
+}
+
+function renderSiteDates() {
+  const origLabel = t('date_original_label');
+  const updLabel = t('date_updated_label');
+  const origFormatted = formatDateLong(ORIGINAL_PUBLICATION_DATE, state.lang);
+  const updFormatted = formatDateLong(getLastUpdatedDateIso(), state.lang);
+
+  const footerEl = document.getElementById('site-footer-dates');
+  if (footerEl) {
+    footerEl.innerHTML = `
+      <span class="site-footer-item"><strong>${escapeHtml(origLabel)}:</strong> ${escapeHtml(origFormatted)}</span>
+      <span class="site-footer-item"><strong>${escapeHtml(updLabel)}:</strong> ${escapeHtml(updFormatted)}</span>
+    `;
+  }
+
+  const aboutListEl = document.getElementById('about-dates-list');
+  if (aboutListEl) {
+    aboutListEl.innerHTML = `
+      <li><strong>${escapeHtml(origLabel)}:</strong> ${escapeHtml(origFormatted)}</li>
+      <li><strong>${escapeHtml(updLabel)}:</strong> ${escapeHtml(updFormatted)}</li>
+    `;
+  }
+
+  const citeMetaEl = document.getElementById('cite-dates-meta');
+  if (citeMetaEl) {
+    citeMetaEl.innerHTML = `
+      <span class="cite-date-pill"><strong>${escapeHtml(origLabel)}:</strong> ${escapeHtml(origFormatted)}</span>
+      <span class="cite-date-pill"><strong>${escapeHtml(updLabel)}:</strong> ${escapeHtml(updFormatted)}</span>
+    `;
+  }
+}
 
 function getCitationFormats(lang) {
   const urlLink = `<a href="${OBSERVATORY_URL}" target="_blank" rel="noopener">${OBSERVATORY_URL}</a>`;
@@ -2875,6 +2944,7 @@ function fallbackCopyText(text) {
 }
 
 function renderCiteModal() {
+  renderSiteDates();
   const listEl = document.getElementById('cite-formats-list');
   if (!listEl) return;
   const formats = getCitationFormats(state.lang);
@@ -3152,6 +3222,10 @@ function bindEvents() {
   document.getElementById('btn-open-all-refs').addEventListener('click', () => {
     closeAuthorship();
     openReferences();
+  });
+  document.getElementById('btn-open-cite-about').addEventListener('click', () => {
+    closeAuthorship();
+    openCiteModal();
   });
   document.getElementById('references-close').addEventListener('click', closeReferences);
   document.getElementById('references-search').addEventListener('input', renderAllReferencesModal);
