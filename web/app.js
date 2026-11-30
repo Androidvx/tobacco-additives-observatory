@@ -24,6 +24,7 @@ const state = {
   dirSearch: '',
   radarLang: 'all',
   radarCountryIso: null,
+  radarYear: null,
   projectionType: 'equalEarth',
   d3Svg: null,
   d3RootG: null,
@@ -1638,9 +1639,9 @@ function openCountryDrawer(iso) {
     .map((p) => `<span class="badge badge-slate">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
     .join(' ');
 
-  const matchingNews = (state.newsData?.articles || []).filter(
-    (a) => a.country_iso3 === j.iso3 || (j.regional_bloc === 'EU' && a.country_iso3 === 'EUR')
-  );
+  const matchingNews = (state.newsData?.articles || [])
+    .filter((a) => a.country_iso3 === j.iso3 || (j.regional_bloc === 'EU' && a.country_iso3 === 'EUR'))
+    .sort((a, b) => (b.published_date || '').localeCompare(a.published_date || '') || (b.relevance_score || 0) - (a.relevance_score || 0));
 
   const sourceWord = state.lang === 'pt' ? 'Fonte' : 'Source';
   const refsHtml = (j.reference_ids || [])
@@ -2224,8 +2225,13 @@ function getMonitoringWatchlist() {
 function getFilteredWatchlist() {
   const wl = getMonitoringWatchlist();
   const typeFilter = document.getElementById('watchlist-type-filter')?.value || 'all';
-  if (typeFilter === 'all') return wl;
-  return wl.filter((w) => w.watch_type === typeFilter);
+  const filtered = typeFilter === 'all' ? wl : wl.filter((w) => w.watch_type === typeFilter);
+  return [...filtered].sort(
+    (a, b) =>
+      (b.latest_date || '').localeCompare(a.latest_date || '') ||
+      (b.max_relevance_score || 0) - (a.max_relevance_score || 0) ||
+      (b.articles_count || 0) - (a.articles_count || 0)
+  );
 }
 
 function renderWatchlistTable() {
@@ -2413,6 +2419,14 @@ function renderRadar() {
   renderRadarCards();
 }
 
+window.setRadarYear = function (year, scrollToTop = false) {
+  state.radarYear = year;
+  renderRadarCards();
+  if (scrollToTop) {
+    document.getElementById('radar-year-tabs')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+};
+
 function renderRadarCards() {
   if (!state.newsData) return;
   const q = document.getElementById('radar-search').value.toLowerCase();
@@ -2420,18 +2434,57 @@ function renderRadarCards() {
   const stage = document.getElementById('radar-stage-filter').value;
   const delta = document.getElementById('radar-delta-filter').value;
 
-  const items = state.newsData.articles.filter((a) => {
-    if (state.radarLang !== 'all' && a.language_code !== state.radarLang) return false;
-    if (state.radarCountryIso && a.country_iso3 !== state.radarCountryIso) return false;
-    if (cat !== 'all' && !(a.policy_categories || []).includes(cat)) return false;
-    if (stage !== 'all' && a.regulatory_stage !== stage) return false;
-    if (delta !== 'all' && a.baseline_delta !== delta) return false;
-    if (q) {
-      const blob = `${a.title_original} ${a.title_en} ${a.title_pt} ${a.source} ${a.country_name_en} ${a.country_name_pt}`.toLowerCase();
-      if (!blob.includes(q)) return false;
+  const items = state.newsData.articles
+    .filter((a) => {
+      if (state.radarLang !== 'all' && a.language_code !== state.radarLang) return false;
+      if (state.radarCountryIso && a.country_iso3 !== state.radarCountryIso) return false;
+      if (cat !== 'all' && !(a.policy_categories || []).includes(cat)) return false;
+      if (stage !== 'all' && a.regulatory_stage !== stage) return false;
+      if (delta !== 'all' && a.baseline_delta !== delta) return false;
+      if (q) {
+        const blob = `${a.title_original} ${a.title_en} ${a.title_pt} ${a.source} ${a.country_name_en} ${a.country_name_pt}`.toLowerCase();
+        if (!blob.includes(q)) return false;
+      }
+      return true;
+    })
+    .sort((a, b) => (b.published_date || '').localeCompare(a.published_date || '') || (b.relevance_score || 0) - (a.relevance_score || 0));
+
+  const yearCounts = {};
+  for (const a of items) {
+    const yr = (a.published_date || '').slice(0, 4) || 'Other';
+    yearCounts[yr] = (yearCounts[yr] || 0) + 1;
+  }
+  const availableYears = Object.keys(yearCounts).sort((a, b) => b.localeCompare(a));
+  const activeYear =
+    state.radarYear === 'all'
+      ? 'all'
+      : state.radarYear && yearCounts[state.radarYear]
+      ? state.radarYear
+      : availableYears[0] || 'all';
+
+  const visibleItems =
+    activeYear === 'all'
+      ? items
+      : items.filter((a) => ((a.published_date || '').slice(0, 4) || 'Other') === activeYear);
+
+  const yearTabsEl = document.getElementById('radar-year-tabs');
+  if (yearTabsEl) {
+    if (availableYears.length > 0) {
+      const allYearsLbl = state.lang === 'pt' ? 'Todos os anos' : 'All years';
+      const tabsHtml = availableYears
+        .map(
+          (yr) => `<button class="radar-year-btn${activeYear === yr ? ' active' : ''}" type="button" onclick="setRadarYear('${escapeHtml(yr)}')">${escapeHtml(yr)} (${yearCounts[yr]})</button>`
+        )
+        .join('');
+      const allTabHtml =
+        availableYears.length > 1
+          ? `<button class="radar-year-btn${activeYear === 'all' ? ' active' : ''}" type="button" onclick="setRadarYear('all')">${escapeHtml(allYearsLbl)} (${items.length})</button>`
+          : '';
+      yearTabsEl.innerHTML = tabsHtml + allTabHtml;
+    } else {
+      yearTabsEl.innerHTML = '';
     }
-    return true;
-  });
+  }
 
   const activeBar = document.getElementById('radar-active-country-bar');
   if (activeBar) {
@@ -2457,8 +2510,12 @@ function renderRadarCards() {
 
   document.getElementById('radar-result-count').textContent =
     state.lang === 'pt'
-      ? `Exibindo ${items.length} de ${state.newsData.articles.length} atualizações classificadas`
-      : `Showing ${items.length} of ${state.newsData.articles.length} classified updates`;
+      ? (activeYear === 'all'
+          ? `Exibindo ${visibleItems.length} de ${state.newsData.articles.length} atualizações classificadas (mais recentes primeiro)`
+          : `Exibindo ${visibleItems.length} reportagens de ${activeYear} (${items.length} no filtro · mais recentes primeiro)`)
+      : (activeYear === 'all'
+          ? `Showing ${visibleItems.length} of ${state.newsData.articles.length} classified updates (newest first)`
+          : `Showing ${visibleItems.length} ${activeYear} articles (${items.length} matching filter · newest first)`);
 
   const deltaBadges = {
     potential_new_jurisdiction: { pt: 'Potencial Nova Jurisdição', en: 'Potential New Jurisdiction', cls: 'badge-amber' },
@@ -2475,60 +2532,86 @@ function renderRadarCards() {
   const mapLinkLabel = state.lang === 'pt' ? 'Ver no mapa' : 'View on map';
   const mappedIsoSet = new Set((state.policies?.jurisdictions || []).map((j) => j.iso3));
 
-  document.getElementById('radar-cards-grid').innerHTML = items
-    .map((a) => {
-      const dInfo = deltaBadges[a.baseline_delta] || { pt: a.baseline_delta, en: a.baseline_delta, cls: 'badge-slate' };
-      const cats = (a.policy_categories || [])
-        .map((c) => `<span class="badge badge-blue">${escapeHtml(CATEGORY_SHORT_LABELS[c]?.[state.lang] || c)}</span>`)
-        .join(' ');
-      const prods = (a.products || [])
-        .slice(0, 3)
-        .map((p) => `<span class="badge badge-slate">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
-        .join(' ');
-      const rawCountryLabel = state.lang === 'pt'
-        ? (a.country_name_pt || a.country_name_en)
-        : (a.country_name_en || a.country_name_pt);
-      const countryLabel = formatWithWhoRegion(rawCountryLabel, getWhoRegionByIso(a.country_iso3));
-      const isSpecificCountry = Boolean(a.country_iso3 && a.country_iso3 !== 'EUR' && a.country_iso3 !== 'GLOBAL');
-      const geoPrefix = isSpecificCountry ? countryPrefix : scopePrefix;
-      const stageLabel = STAGE_LABELS[a.regulatory_stage]?.[state.lang] || a.regulatory_stage;
-      const mentholLabel = MENTHOL_SIGNAL_LABELS[a.menthol_signal]?.[state.lang] || a.menthol_signal;
-      const showOriginalPrimary = a.language_code === 'en' || (state.lang === 'pt' && a.language_code === 'pt');
-      const hasEnTranslation = !showOriginalPrimary && a.title_en && a.title_en.trim() !== a.title_original.trim();
-      const headline = hasEnTranslation ? a.title_en : a.title_original;
-      const originalLine = hasEnTranslation
-        ? `<p class="muted-note"><strong>Original (${a.language_code.toUpperCase()}):</strong> ${escapeHtml(a.title_original)}</p>`
-        : '';
+  const cardsEl = document.getElementById('radar-cards-grid');
+  if (!visibleItems.length) {
+    cardsEl.innerHTML = `<p class="muted-note">${state.lang === 'pt' ? 'Nenhuma reportagem encontrada para os filtros selecionados.' : 'No articles found for the selected filters.'}</p>`;
+  } else {
+    cardsEl.innerHTML = visibleItems
+      .map((a) => {
+        const dInfo = deltaBadges[a.baseline_delta] || { pt: a.baseline_delta, en: a.baseline_delta, cls: 'badge-slate' };
+        const cats = (a.policy_categories || [])
+          .map((c) => `<span class="badge badge-blue">${escapeHtml(CATEGORY_SHORT_LABELS[c]?.[state.lang] || c)}</span>`)
+          .join(' ');
+        const prods = (a.products || [])
+          .slice(0, 3)
+          .map((p) => `<span class="badge badge-slate">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
+          .join(' ');
+        const rawCountryLabel = state.lang === 'pt'
+          ? (a.country_name_pt || a.country_name_en)
+          : (a.country_name_en || a.country_name_pt);
+        const countryLabel = formatWithWhoRegion(rawCountryLabel, getWhoRegionByIso(a.country_iso3));
+        const isSpecificCountry = Boolean(a.country_iso3 && a.country_iso3 !== 'EUR' && a.country_iso3 !== 'GLOBAL');
+        const geoPrefix = isSpecificCountry ? countryPrefix : scopePrefix;
+        const stageLabel = STAGE_LABELS[a.regulatory_stage]?.[state.lang] || a.regulatory_stage;
+        const mentholLabel = MENTHOL_SIGNAL_LABELS[a.menthol_signal]?.[state.lang] || a.menthol_signal;
+        const showOriginalPrimary = a.language_code === 'en' || (state.lang === 'pt' && a.language_code === 'pt');
+        const hasEnTranslation = !showOriginalPrimary && a.title_en && a.title_en.trim() !== a.title_original.trim();
+        const headline = hasEnTranslation ? a.title_en : a.title_original;
+        const originalLine = hasEnTranslation
+          ? `<p class="muted-note"><strong>Original (${a.language_code.toUpperCase()}):</strong> ${escapeHtml(a.title_original)}</p>`
+          : '';
 
-      return `
-        <article class="radar-card">
-          <div class="radar-card-top">
-            <div>
-              <span class="badge badge-navy">${a.language_code.toUpperCase()} · ${escapeHtml(a.language_native)}</span>
-              <span class="badge ${dInfo.cls}">${escapeHtml(dInfo[state.lang])}</span>
+        return `
+          <article class="radar-card">
+            <div class="radar-card-top">
+              <div>
+                <span class="badge badge-navy">${a.language_code.toUpperCase()} · ${escapeHtml(a.language_native)}</span>
+                <span class="badge ${dInfo.cls}">${escapeHtml(dInfo[state.lang])}</span>
+              </div>
+              <span class="badge badge-slate">${scorePrefix} ${a.relevance_score}</span>
             </div>
-            <span class="badge badge-slate">${scorePrefix} ${a.relevance_score}</span>
-          </div>
-          <div class="radar-card-country${isSpecificCountry ? '' : ' radar-card-country-scope'}">
-            <span class="radar-card-country-main">
-              <span class="radar-card-country-label">${escapeHtml(geoPrefix)}:</span>
-              <strong>${escapeHtml(countryLabel)}</strong>
-              ${isSpecificCountry ? `<span class="radar-card-iso">${escapeHtml(a.country_iso3)}</span>` : ''}
-            </span>
-            ${mappedIsoSet.has(a.country_iso3) ? `<button class="btn-text radar-card-map-btn" type="button" onclick="inspectFromDirectory('${escapeHtml(a.country_iso3)}')">${escapeHtml(mapLinkLabel)} ↗</button>` : ''}
-          </div>
-          <h4>${escapeHtml(headline)}</h4>
-          ${originalLine}
-          <p>${stagePrefix}: <code>${escapeHtml(stageLabel)}</code>${a.menthol_signal !== 'none' ? ` · ${mentholPrefix}: <code>${escapeHtml(mentholLabel)}</code>` : ''}</p>
-          <div style="display:flex;gap:5px;flex-wrap:wrap;">${cats} ${prods}</div>
-          <div class="radar-card-footer">
-            <span>${escapeHtml(a.source)} · ${escapeHtml(a.published_date)}</span>
-            <a href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${openLinkText}</a>
-          </div>
-        </article>
-      `;
-    })
-    .join('');
+            <div class="radar-card-country${isSpecificCountry ? '' : ' radar-card-country-scope'}">
+              <span class="radar-card-country-main">
+                <span class="radar-card-country-label">${escapeHtml(geoPrefix)}:</span>
+                <strong>${escapeHtml(countryLabel)}</strong>
+                ${isSpecificCountry ? `<span class="radar-card-iso">${escapeHtml(a.country_iso3)}</span>` : ''}
+              </span>
+              ${mappedIsoSet.has(a.country_iso3) ? `<button class="btn-text radar-card-map-btn" type="button" onclick="inspectFromDirectory('${escapeHtml(a.country_iso3)}')">${escapeHtml(mapLinkLabel)} ↗</button>` : ''}
+            </div>
+            <h4>${escapeHtml(headline)}</h4>
+            ${originalLine}
+            <p>${stagePrefix}: <code>${escapeHtml(stageLabel)}</code>${a.menthol_signal !== 'none' ? ` · ${mentholPrefix}: <code>${escapeHtml(mentholLabel)}</code>` : ''}</p>
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">${cats} ${prods}</div>
+            <div class="radar-card-footer">
+              <span>${escapeHtml(a.source)} · ${escapeHtml(a.published_date)}</span>
+              <a href="${escapeHtml(a.url)}" target="_blank" rel="noopener">${openLinkText}</a>
+            </div>
+          </article>
+        `;
+      })
+      .join('');
+  }
+
+  const footerEl = document.getElementById('radar-year-nav-footer');
+  if (footerEl) {
+    if (activeYear !== 'all' && availableYears.length > 1) {
+      const idx = availableYears.indexOf(activeYear);
+      const newerYear = idx > 0 ? availableYears[idx - 1] : null;
+      const olderYear = idx >= 0 && idx < availableYears.length - 1 ? availableYears[idx + 1] : null;
+      const endMsg = state.lang === 'pt' ? `Fim das reportagens de ${activeYear}` : `End of ${activeYear} articles`;
+      const newerBtn = newerYear
+        ? `<button class="radar-year-nav-link" type="button" onclick="setRadarYear('${escapeHtml(newerYear)}', true)">← ${state.lang === 'pt' ? `Ver reportagens de ${escapeHtml(newerYear)} (${yearCounts[newerYear]})` : `View ${escapeHtml(newerYear)} articles (${yearCounts[newerYear]})`}</button>`
+        : '';
+      const olderBtn = olderYear
+        ? `<button class="radar-year-nav-link" type="button" onclick="setRadarYear('${escapeHtml(olderYear)}', true)">${state.lang === 'pt' ? `Ver reportagens de ${escapeHtml(olderYear)} (${yearCounts[olderYear]})` : `View ${escapeHtml(olderYear)} articles (${yearCounts[olderYear]})`} →</button>`
+        : '';
+      footerEl.innerHTML = `<span class="muted-note">${escapeHtml(endMsg)}</span><div class="radar-year-nav-actions">${newerBtn}${olderBtn}</div>`;
+      footerEl.style.display = 'flex';
+    } else {
+      footerEl.innerHTML = '';
+      footerEl.style.display = 'none';
+    }
+  }
 }
 
 /* UI EVENTS & LANGUAGE */

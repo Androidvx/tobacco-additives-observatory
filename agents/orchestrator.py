@@ -190,10 +190,9 @@ def aggregate_monitoring_watchlist(
         item["languages"].sort()
     watchlist.sort(
         key=lambda x: (
-            1 if x["watch_type"] == "new_jurisdiction" else 0,
             x["latest_date"],
-            x["articles_count"],
             x["max_relevance_score"],
+            x["articles_count"],
         ),
         reverse=True,
     )
