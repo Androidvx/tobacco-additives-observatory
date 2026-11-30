@@ -18,7 +18,7 @@ from agents.translator import TitleTranslator
 
 # Multilingual country/jurisdiction matcher -> (ISO3, EN, PT)
 COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
-    ("USA", "United States of America", "Estados Unidos da América", ["united states", "u.s.", "fda", "truth initiative", "california", "massachusetts", "new york", "denver", "ohio", "oregon", "pennsylvania", "philly", "philadelphia", "colorado", "steamboat springs", "rutgers", "rhode island", "federal comment process", "eua", "estados unidos", "ee.uu.", "états-unis", "сша", "アメリカ", "米国", "미국"]),
+    ("USA", "United States of America", "Estados Unidos da América", ["united states", "u.s.", "fda", "truth initiative", "california", "massachusetts", "new york", "new jersey", "n.j.", "denver", "ohio", "oregon", "pennsylvania", "philly", "philadelphia", "colorado", "steamboat springs", "rutgers", "rhode island", "federal comment process", "trump administration", "米トランプ政権", "eua", "estados unidos", "ee.uu.", "états-unis", "сша", "アメリカ", "米国", "미국"]),
     ("BRA", "Brazil", "Brasil", ["brazil", "brazilian", "brasil", "anvisa", "rdc 14", "stf", "inca", "бразилия", "ブラジル"]),
     ("CAN", "Canada", "Canadá", ["canada", "canadá", "canadian", "health canada", "santé canada", "ontario", "quebec", "québec", "british columbia", "alberta", "nova scotia", "new brunswick", "newfoundland", "manitoba", "saskatchewan", "nunavut", "加拿大", "канада", "カナダ"]),
     ("GBR", "United Kingdom", "Reino Unido", ["united kingdom", "u.k.", "uk", "britain", "british", "england", "scotland", "wales", "tobacco and vapes bill", "reino unido", "royaume-uni", "großbritannien", "великобритания", "イギリス", "영국"]),
@@ -32,7 +32,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("HRV", "Croatia", "Croácia", ["croatia", "croatian", "croácia", "hrvatska"]),
     ("CYP", "Cyprus", "Chipre", ["cyprus", "chipre", "κύπρος"]),
     ("CZE", "Czechia", "Tchéquia", ["czechia", "czech republic", "tchéquia", "república tcheca"]),
-    ("DEU", "Germany", "Alemanha", ["germany", "german", "deutschland", "alemanha", "alemania", "allemagne", "германия", "ドイツ"]),
+    ("DEU", "Germany", "Alemanha", ["germany", "german", "deutschland", "bundesernährungsministerium", "alemanha", "alemania", "allemagne", "германия", "ドイツ"]),
     ("FRA", "France", "França", ["france", "french", "frança", "francia", "frankreich", "франция", "フランス"]),
     ("GRC", "Greece", "Grécia", ["greece", "greek", "grécia", "ελλάδα"]),
     ("HUN", "Hungary", "Hungria", ["hungary", "hungarian", "hungria", "magyarország"]),
@@ -48,7 +48,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("BEL", "Belgium", "Bélgica", ["belgium", "belgian", "bélgica", "belgique", "belgien", "belgië"]),
     ("ITA", "Italy", "Itália", ["italy", "italian", "italia", "itália", "italie", "italien", "италия"]),
     ("URY", "Uruguay", "Uruguai", ["uruguay", "uruguai", "el país uruguay"]),
-    ("ESP", "Spain", "Espanha", ["spain", "spanish", "españa", "español", "española", "espanha", "espagne", "espagnol", "espagnole", "spanien", "испания", "real decreto", "boletín oficial del estado", "madrid"]),
+    ("ESP", "Spain", "Espanha", ["spain", "spanish", "españa", "español", "española", "espanha", "espagne", "espagnol", "espagnole", "spanien", "испания", "real decreto", "boletín oficial del estado", "madrid", "mesa del tabaco"]),
     ("PRT", "Portugal", "Portugal", ["portugal", "portugu"]),
     ("ROU", "Romania", "Romênia", ["romania", "romanian", "romênia", "românia"]),
     ("SVK", "Slovakia", "Eslováquia", ["slovakia", "slovak", "eslováquia", "slovensko"]),
@@ -58,7 +58,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("MDA", "Moldova", "Moldávia", ["moldova", "moldávia"]),
     ("MNE", "Montenegro", "Montenegro", ["montenegro"]),
     ("TUR", "Türkiye", "Turquia", ["turkey", "turkish", "türkiye", "turquia", "turquía", "turquie", "türkei", "турция"]),
-    ("RUS", "Russia", "Rússia", ["russia", "russian", "rússia", "россия", "россии", "госдум", "минздрав", "педиатры"]),
+    ("RUS", "Russia", "Rússia", ["russia", "russian", "rússia", "россия", "россии", "государственная дума", "госдум", "минздрав", "педиатры"]),
     ("UKR", "Ukraine", "Ucrânia", ["ukraine", "ukrainian", "ucrânia", "ucrania", "украин"]),
     ("SAU", "Saudi Arabia", "Arábia Saudita", ["saudi", "sfda", "السعودية", "المملكة العربية السعودية"]),
     ("ARE", "United Arab Emirates", "Emirados Árabes Unidos", ["united arab emirates", "uae", "dubai", "abu dhabi", "الإمارات"]),
@@ -111,6 +111,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("ISR", "Israel", "Israel", ["israel", "إسرائيل"]),
     ("JOR", "Jordan", "Jordânia", ["jordan", "jordânia", "الأردن"]),
     ("KAZ", "Kazakhstan", "Cazaquistão", ["kazakhstan", "казахстан"]),
+    ("AZE", "Azerbaijan", "Azerbaijão", ["azerbaijan", "azerbaijani", "azerbaijão", "azerbaycan", "азербайджан"]),
     ("BLR", "Belarus", "Belarus", ["belarus", "беларусь"]),
     ("SRB", "Serbia", "Sérvia", ["serbia", "sérvia", "сербия"]),
     ("TZA", "Tanzania", "Tanzânia", ["tanzania", "tanzânia"]),
@@ -121,16 +122,19 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
 # National media/institution hints used ONLY when headline/snippet itself mentions no country
 SOURCE_COUNTRY_HINTS: list[tuple[str, str, str, list[str]]] = [
     ("URY", "Uruguay", "Uruguai", ["el país uruguay", "diario río uruguay"]),
-    ("ESP", "Spain", "Espanha", ["demócrata", "el país", "el economista", "el mundo", "noticias de navarra", "diario de sevilla", "forbes españa", "mundo deportivo", "lavozdelsur.es", "europa press", "rtve", "20minutos", "abc.es"]),
-    ("BRA", "Brazil", "Brasil", ["o joio e o trigo", "agência brasil", "consultor jurídico", "jota info"]),
-    ("IDN", "Indonesia", "Indonésia", ["suara merdeka jakarta", "pikiran-rakyat", "prohealth.id", "kabarprima", "ekbisbanten", "kompas", "detik", "tempo.co"]),
-    ("VNM", "Vietnam", "Vietnã", ["vnexpress", "laodong.vn", "hcdc.vn", "chinhphu.vn", "thuonghieucongluan.com.vn", "báo sức khỏe", "báo pháp luật", "công an tỉnh lâm đồng"]),
-    ("KOR", "South Korea", "Coreia do Sul", ["법치뉴스", "헬스조선", "시민언론 뉴탐사"]),
-    ("THA", "Thailand", "Tailândia", ["เชียงใหม่นิวส์", "tnn thailand"]),
-    ("RUS", "Russia", "Rússia", ["medvestnik", "медвестник", "kazanfirst"]),
-    ("IND", "India", "Índia", ["india tv hindi"]),
+    ("USA", "United States of America", "Estados Unidos da América", ["nj.com"]),
+    ("ESP", "Spain", "Espanha", ["demócrata", "el país", "el economista", "el mundo", "noticias de navarra", "diario de sevilla", "forbes españa", "mundo deportivo", "lavozdelsur.es", "europa press", "rtve", "20minutos", "abc.es", "diario en positivo", "la razón"]),
+    ("BRA", "Brazil", "Brasil", ["o joio e o trigo", "agência brasil", "agência cidades", "consultor jurídico", "jota info"]),
+    ("IDN", "Indonesia", "Indonésia", ["suara merdeka", "pikiran-rakyat", "prohealth.id", "kabarprima", "ekbisbanten", "kompas", "detik", "tempo.co"]),
+    ("VNM", "Vietnam", "Vietnã", ["vnexpress", "laodong.vn", "hcdc.vn", "chinhphu.vn", "thuonghieucongluan.com.vn", "báo sức khỏe", "báo pháp luật", "báo tiền phong", "công an tỉnh lâm đồng"]),
+    ("KOR", "South Korea", "Coreia do Sul", ["법치뉴스", "헬스조선", "시민언론 뉴탐사", "ohmynews", "지디넷코리아"]),
+    ("THA", "Thailand", "Tailândia", ["เชียงใหม่นิวส์", "tnn thailand", "thansettakij", "แนวหน้า"]),
+    ("RUS", "Russia", "Rússia", ["medvestnik", "медвестник", "kazanfirst", "государственная дума", "гарант"]),
+    ("IND", "India", "Índia", ["india tv hindi", "dainik tribune"]),
+    ("DEU", "Germany", "Alemanha", ["pharmazeutische zeitung", "lebensmittel zeitung"]),
+    ("LUX", "Luxembourg", "Luxemburgo", ["virgule.lu"]),
     ("FRA", "France", "França", ["ouest-france", "tf1 info", "franceinfo", "le monde du tabac"]),
-    ("BGD", "Bangladesh", "Bangladesh", ["bangladesherkhabor", "publichealth24.com"]),
+    ("BGD", "Bangladesh", "Bangladesh", ["bangladesherkhabor", "publichealth24.com", "প্রথম আলো"]),
 ]
 
 COUNTRY_NAME_PT_MAP: dict[str, str] = {iso: pt for iso, _, pt, _ in COUNTRY_PATTERNS}

@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import unicodedata
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
@@ -272,15 +273,104 @@ def backfill_missing_translations(articles: list[dict[str, Any]]) -> int:
     return updated
 
 
-_DEDUP_STOPWORDS = {
-    "the", "and", "for", "with", "that", "from", "into", "new", "will", "are",
-    "its", "their", "about", "after", "under", "over", "amid", "soon", "says",
-    "over", "how", "why", "what", "who",
+_DEDUP_SYNONYMS: dict[str, str] = {
+    "flavors": "flavor", "flavours": "flavor", "flavour": "flavor", "flavored": "flavor",
+    "flavoured": "flavor", "flavoring": "flavor", "flavorings": "flavor", "flavouring": "flavor",
+    "flavourings": "flavor", "aroma": "flavor", "aromas": "flavor", "scented": "flavor",
+    "vapes": "vape", "vaping": "vape", "vapeadores": "vape", "ecigarette": "vape", "ecigarettes": "vape",
+    "eliquid": "vape", "eliquids": "vape", "liquid": "vape", "liquids": "vape",
+    "bans": "ban", "banned": "ban", "banning": "ban", "prohibit": "ban", "prohibits": "ban",
+    "prohibited": "ban", "prohibiting": "ban", "prohibition": "ban", "forbid": "ban", "forbidden": "ban",
+    "haram": "ban", "outlaw": "ban", "outlaws": "ban",
+    "pouches": "pouch", "snus": "pouch",
+    "cigarettes": "cigarette", "cigars": "cigar",
+    "rules": "law", "rule": "law", "regulation": "law", "regulations": "law", "regulating": "law",
+    "regulate": "law", "laws": "law", "decree": "law", "bill": "law", "standard": "law",
+    "legislation": "law", "act": "law", "ordinance": "law", "norm": "law", "fatwa": "law",
+    "sales": "sale", "selling": "sale", "sell": "sale", "trade": "sale", "retail": "sale",
+    "limits": "limit", "limiting": "limit", "limit": "limit", "restrict": "limit",
+    "restricts": "limit", "restriction": "limit", "restrictions": "limit", "tighten": "limit", "tightens": "limit",
+    "minors": "youth", "minor": "youth", "young": "youth", "teen": "youth", "teens": "youth",
+    "teenagers": "youth", "children": "youth", "kids": "youth", "under21": "21",
+    "singleuse": "disposable", "disposables": "disposable",
+    "groceries": "store", "grocery": "store", "stores": "store", "shops": "store", "shop": "store",
+    "taxes": "tax", "excise": "tax", "taxation": "tax",
+    "packaging": "pack", "plain": "plain", "packages": "pack",
+    "turkiye": "turkey", "uk": "britain", "british": "britain", "irish": "ireland",
+    "spanish": "spain", "french": "france", "german": "germany", "greek": "greece",
+    "russian": "russia", "indonesian": "indonesia", "romanian": "romania",
+    "saudi": "saudia", "arabia": "saudia", "belgian": "belgium", "austrian": "austria",
+    "passes": "pass", "passed": "pass", "approves": "pass", "approved": "pass",
+    "seized": "seize", "siezed": "seize", "seizures": "seize",
+    "smoking": "smoke", "smokers": "smoke", "smokefree": "smoke",
+    "outdoors": "outdoor", "terraces": "terrace",
+    "contraband": "smuggle", "illicit": "smuggle",
+    "mistake": "mistake", "error": "mistake", "oops": "mistake",
+    "ministry": "ministry", "minister": "ministry", "ministers": "ministry",
+    "weakens": "weak", "weaknesses": "weak",
+    "urges": "urge", "calls": "urge", "seeks": "urge",
+    "launches": "launch", "dualcompartment": "dual", "dualflavor": "dual",
+    "oppose": "oppose", "challenge": "oppose",
+    "morris": "pmi", "philip": "pmi",
 }
+
+_DEDUP_GENERIC_DOMAIN = {"tobacco", "nicotine", "vape", "cigarette", "flavor", "ban", "law", "sale", "limit"}
+
+_DEDUP_STOPWORDS = {
+    "the", "and", "for", "with", "that", "from", "into", "new", "will", "are", "its", "their", "about",
+    "after", "under", "over", "amid", "soon", "says", "how", "why", "what", "who", "not", "all", "has",
+    "have", "been", "was", "were", "this", "they", "you", "your", "can", "could", "should", "would",
+    "more", "than", "now", "also", "only", "just", "very", "here", "there", "when", "where", "which",
+    "while", "between", "through", "against", "without", "during", "before", "both", "each", "other",
+    "some", "such", "most", "many", "much", "first", "last", "next", "year", "years", "day", "days",
+    "month", "months", "week", "weeks", "time", "set", "get", "make", "take", "come", "comes", "coming",
+    "effect", "force", "put", "use", "using", "product", "products", "people", "individuals", "country",
+    "state", "states", "nation", "national", "government", "gov", "official", "officially", "said",
+    "warn", "warns", "highlights", "report", "news", "opinion", "article", "story", "update", "latest",
+    "throughout", "around", "move", "moves", "moving", "change", "changing", "start", "starting", "allowed",
+    "explains", "declare", "declares", "declared", "issue", "issues", "push", "face", "faces",
+}
+
+_DEDUP_SUBNATIONAL_GUARDS = {
+    "california", "oregon", "multnomah", "colorado", "steamboat", "denver", "massachusetts", "ohio",
+    "pennsylvania", "philadelphia", "philly", "rhode", "island", "york", "jersey", "minnesota", "maine",
+    "quebec", "ontario", "newfoundland", "labrador", "alberta", "manitoba", "saskatchewan", "nova", "scotia",
+    "victoria", "queensland", "tasmania", "sydney", "melbourne", "wales",
+}
+
+_AUTH_SOURCE_HINTS = (
+    "world health organization", "gov.uk", "parlament", "reuters", "bloomberg", "the guardian",
+    "el país", "agência brasil", "bbc", "associated press", "deutschlandfunk", "tobacco reporter",
+    "abc news", "franceinfo", "tf1 info", "south china morning post",
+)
+
+
+def _event_tokens(text: str, country_en: str = "") -> set[str]:
+    """Normalize headline into stemmed event tokens, excluding generic stopwords and country name."""
+    s = unicodedata.normalize("NFKD", (text or "").lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = s.replace("e-cigarettes", "ecigarettes").replace("e-cigarette", "ecigarette")
+    s = s.replace("e-liquids", "eliquids").replace("e-liquid", "eliquid")
+    s = s.replace("single-use", "singleuse").replace("under-21", "under21")
+    s = s.replace("dual-flavor", "dualflavor").replace("dual-compartment", "dualcompartment")
+    s = s.replace("world health organization", "who_org")
+    s = re.sub(r"[^a-z0-9\s]", " ", s)
+    c_words = set(re.findall(r"[a-z]{3,}", (country_en or "").lower()))
+    out: set[str] = set()
+    for w in s.split():
+        if len(w) < 2:
+            continue
+        w2 = _DEDUP_SYNONYMS.get(w, w)
+        if len(w2) < 3 and w2 not in {"21", "18"}:
+            continue
+        if w2 in _DEDUP_STOPWORDS or w2 in c_words:
+            continue
+        out.add(w2)
+    return out
 
 
 def _en_tokens(text: str) -> set[str]:
-    return set(re.findall(r"[a-z0-9]{3,}", (text or "").lower())) - _DEDUP_STOPWORDS
+    return _event_tokens(text)
 
 
 def _parse_iso_date(s: str | None) -> datetime | None:
@@ -290,22 +380,28 @@ def _parse_iso_date(s: str | None) -> datetime | None:
         return None
 
 
+def _source_authority_rank(source: str | None) -> int:
+    low = (source or "").lower()
+    return 1 if any(hint in low for hint in _AUTH_SOURCE_HINTS) else 0
+
+
 def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Remove duplicate and cross-language mirror articles, preferring English headlines."""
+    """Remove duplicate URLs, cross-language mirrors, and same-country ±5-day event duplicates."""
     ranked = sorted(
         articles,
         key=lambda a: (
-            2 if a.get("language_code") == "en" else (1 if a.get("language_code") == "pt" else 0),
             1 if a.get("country_iso3") and a.get("country_iso3") not in ("EUR", "GLOBAL") else 0,
-            1 if a.get("target_iso3") else 0,
             int(a.get("relevance_score", 0)),
+            _source_authority_rank(a.get("source")),
+            2 if a.get("language_code") == "en" else (1 if a.get("language_code") == "pt" else 0),
             a.get("published_date", ""),
+            0 if (a.get("title_en") or "").endswith(("…", "...")) else 1,
         ),
         reverse=True,
     )
 
     kept: list[dict[str, Any]] = []
-    kept_meta: list[tuple[str, str, str, str, datetime | None, str | None, set[str]]] = []
+    kept_meta: list[tuple[str, str, str, str, datetime | None, str, set[str], set[str], set[str]]] = []
 
     for art in ranked:
         u = (art.get("url") or "").split("?")[0].strip()
@@ -313,37 +409,66 @@ def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict
         t_en = re.sub(r"[^a-z0-9]+", "", (art.get("title_en") or "").lower())[:65]
         src = (art.get("source") or "").strip().lower()
         dt = _parse_iso_date(art.get("published_date"))
-        iso = art.get("country_iso3")
-        toks = _en_tokens(art.get("title_en") or art.get("title_original") or "")
+        iso = art.get("country_iso3") or "GLOBAL"
+        toks = _event_tokens(art.get("title_en") or art.get("title_original") or "", art.get("country_name_en") or "")
+        spec = toks - _DEDUP_GENERIC_DOMAIN
+        sub = toks & _DEDUP_SUBNATIONAL_GUARDS
 
         is_dup = False
-        for ku, kt_orig, kt_en, ksrc, kdt, kiso, ktoks in kept_meta:
+        for ku, kt_orig, kt_en, ksrc, kdt, kiso, ktoks, kspec, ksub in kept_meta:
             if (u and u == ku) or (t_orig and t_orig == kt_orig) or (t_en and len(t_en) >= 18 and t_en == kt_en):
                 is_dup = True
                 break
             if not toks or not ktoks:
                 continue
-            inter = len(toks & ktoks)
-            jacc = inter / len(toks | ktoks)
             day_diff = abs((dt - kdt).days) if (dt and kdt) else 999
+            inter_all = len(toks & ktoks)
+            union_all = len(toks | ktoks)
+            jacc_all = inter_all / union_all if union_all else 0.0
+            overlap_all = inter_all / min(len(toks), len(ktoks))
+
             same_src = bool(src and src == ksrc)
             if same_src:
-                if day_diff <= 3 and jacc >= 0.30:
+                if day_diff <= 3 and jacc_all >= 0.30:
                     is_dup = True
                     break
-                if day_diff <= 1 and iso and iso == kiso and inter >= 2:
+                if day_diff <= 1 and iso != "GLOBAL" and iso == kiso and inter_all >= 2:
                     is_dup = True
                     break
-                if iso and iso == kiso and jacc >= 0.55:
+                if iso != "GLOBAL" and iso == kiso and jacc_all >= 0.55:
                     is_dup = True
                     break
-            elif day_diff <= 2 and jacc >= 0.72:
-                is_dup = True
-                break
+
+            if day_diff > 5:
+                continue
+            if sub and ksub and not (sub & ksub):
+                continue
+
+            inter_spec = len(spec & kspec)
+            overlap_spec = inter_spec / min(len(spec), len(kspec)) if (spec and kspec) else 0.0
+            same_country = (iso == kiso) and (iso not in ("GLOBAL", "EUR"))
+
+            if same_country:
+                if (
+                    (jacc_all >= 0.40 and inter_all >= 3)
+                    or (overlap_all >= 0.55 and inter_all >= 3)
+                    or (inter_spec >= 2 and overlap_spec >= 0.45 and inter_all >= 3)
+                    or (inter_spec >= 2 and inter_all >= 4)
+                    or (day_diff <= 2 and jacc_all >= 0.80 and inter_all >= 2)
+                ):
+                    is_dup = True
+                    break
+            elif "GLOBAL" in (iso, kiso) or "EUR" in (iso, kiso):
+                if day_diff <= 2 and (
+                    (jacc_all >= 0.55 and inter_all >= 4)
+                    or (inter_spec >= 2 and overlap_all >= 0.65)
+                ):
+                    is_dup = True
+                    break
 
         if not is_dup:
             kept.append(art)
-            kept_meta.append((u, t_orig, t_en, src, dt, iso, toks))
+            kept_meta.append((u, t_orig, t_en, src, dt, iso, toks, spec, sub))
 
     kept.sort(
         key=lambda x: (x.get("published_date", ""), int(x.get("relevance_score", 0))),
@@ -488,6 +613,34 @@ def run_radar(
         classifier.reclassify_article_country(art)
     classified = deduplicate_classified_articles(classified)
 
+    return _finalize_and_save_payload(
+        classified=classified,
+        known_isos=known_isos,
+        selected_langs=selected_langs,
+        lang_results=lang_results,
+        classifier_mode=classifier.mode,
+        min_date=min_date,
+        country_scouts_run=country_scouts_run,
+        history_merged_items=history_merged_items,
+        output_json=output_json,
+        report_md=report_md,
+    )
+
+
+def _finalize_and_save_payload(
+    *,
+    classified: list[dict[str, Any]],
+    known_isos: set[str],
+    selected_langs: list[dict[str, Any]],
+    lang_results: dict[str, dict[str, Any]],
+    classifier_mode: str,
+    min_date: str,
+    country_scouts_run: int,
+    history_merged_items: int,
+    output_json: Path,
+    report_md: Path,
+) -> dict[str, Any]:
+    """Compute summary statistics, recent country alerts, write JSON payload and Markdown report."""
     per_lang_counts = Counter(a["language_code"] for a in classified)
     per_cat_counts = Counter(c for a in classified for c in a["policy_categories"])
     per_stage_counts = Counter(a["regulatory_stage"] for a in classified)
@@ -527,7 +680,7 @@ def run_radar(
         "metadata": {
             "generated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "min_date": min_date,
-            "classifier_mode": classifier.mode,
+            "classifier_mode": classifier_mode,
             "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
             "languages_configured": len(selected_langs),
             "languages_succeeded": sum(1 for s in language_stats if s["status"] != "error"),
@@ -562,6 +715,43 @@ def run_radar(
     )
     write_markdown_report(payload, report_md)
     return payload
+
+
+def reprocess_existing_radar(
+    output_json: Path = DEFAULT_OUTPUT_JSON,
+    report_md: Path = DEFAULT_REPORT_MD,
+    min_date: str = "2025-01-01",
+    use_llm: bool = False,
+) -> dict[str, Any]:
+    """Re-classify countries, backfill translations, and run ±5-day event deduplication on stored articles."""
+    prev = json.loads(output_json.read_text(encoding="utf-8"))
+    prev_meta = prev.get("metadata", {})
+    prev_lang_stats = {s["code"]: s for s in prev.get("language_stats", []) if s.get("code")}
+    jurisdictions = load_policies_jurisdictions()
+    known_isos = {j["iso3"] for j in jurisdictions if j.get("iso3")}
+
+    articles = [
+        art for art in prev.get("articles", [])
+        if not min_date or (art.get("published_date") or "") >= min_date
+    ]
+    backfill_missing_translations(articles)
+    classifier = RegulatoryClassifierAgent(known_isos=known_isos, use_llm=use_llm)
+    for art in articles:
+        classifier.reclassify_article_country(art)
+    cleaned = deduplicate_classified_articles(articles)
+
+    return _finalize_and_save_payload(
+        classified=cleaned,
+        known_isos=known_isos,
+        selected_langs=LANGUAGES_20,
+        lang_results=prev_lang_stats,
+        classifier_mode=prev_meta.get("classifier_mode", classifier.mode),
+        min_date=min_date,
+        country_scouts_run=int(prev_meta.get("country_scouts_run", len(known_isos))),
+        history_merged_items=int(prev_meta.get("history_merged_items", 0)),
+        output_json=output_json,
+        report_md=report_md,
+    )
 
 
 def main() -> None:
@@ -629,29 +819,42 @@ def main() -> None:
         default=DEFAULT_OUTPUT_JSON,
         help="Output JSON path (default: web/data/news_updates.json)",
     )
+    parser.add_argument(
+        "--reprocess-existing",
+        action="store_true",
+        help="Re-classify countries and deduplicate events in existing output JSON without fetching RSS",
+    )
     args = parser.parse_args()
 
-    if args.languages.strip().lower() == "all":
-        selected = LANGUAGES_20
+    if args.reprocess_existing:
+        payload = reprocess_existing_radar(
+            output_json=args.output,
+            report_md=DEFAULT_REPORT_MD,
+            min_date=args.min_date,
+            use_llm=args.use_llm,
+        )
     else:
-        wanted = {x.strip().lower() for x in args.languages.split(",") if x.strip()}
-        selected = [cfg for cfg in LANGUAGES_20 if cfg["code"] in wanted]
+        if args.languages.strip().lower() == "all":
+            selected = LANGUAGES_20
+        else:
+            wanted = {x.strip().lower() for x in args.languages.split(",") if x.strip()}
+            selected = [cfg for cfg in LANGUAGES_20 if cfg["code"] in wanted]
 
-    iso_list = [x.strip().upper() for x in args.country_isos.split(",") if x.strip()] or None
+        iso_list = [x.strip().upper() for x in args.country_isos.split(",") if x.strip()] or None
 
-    payload = run_radar(
-        selected_langs=selected,
-        max_per_lang=args.max_per_lang,
-        use_llm=args.use_llm,
-        min_date=args.min_date,
-        output_json=args.output,
-        country_mode=args.country_mode,
-        country_batch_size=args.country_batch_size,
-        country_isos=iso_list,
-        max_per_country=args.max_per_country,
-        merge_existing=not args.no_merge_existing,
-        max_history_per_country=args.max_history_per_country,
-    )
+        payload = run_radar(
+            selected_langs=selected,
+            max_per_lang=args.max_per_lang,
+            use_llm=args.use_llm,
+            min_date=args.min_date,
+            output_json=args.output,
+            country_mode=args.country_mode,
+            country_batch_size=args.country_batch_size,
+            country_isos=iso_list,
+            max_per_country=args.max_per_country,
+            merge_existing=not args.no_merge_existing,
+            max_history_per_country=args.max_history_per_country,
+        )
     meta = payload["metadata"]
     print(
         f"20-Language Radar complete ({meta['classifier_mode']}):\n"
