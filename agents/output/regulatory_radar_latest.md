@@ -38,26 +38,22 @@
 
 | ISO3 | Country | Watch Type | Mentions | Languages | 2024 Taxonomy | Stage | Latest Headline |
 |---|---|---|---:|---|---|---|---|
+| `ESP` | Spain | `potential_legislative_change` | 6 | en, es | design_sensorial, sales_ban | `enforcement_update, enacted_pending, enacted_in_force` | It's now official: Spain bans flavored vapes and limits nicotine pouches (2026-11-30) |
+| `FRA` | France | `potential_legislative_change` | 6 | en, fr | design_sensorial, sales_ban | `enacted_in_force, proposed_bill` | Ban on vape flavors in Europe: Why is France in favor of this measure? (Nicotine World) (2026-11-30) |
+| `CAN` | Canada | `potential_legislative_change` | 6 | en, fr | design_sensorial, sales_ban | `proposed_bill, enacted_in_force, enforcement_update` | Newfoundland and Labrador postpone flavored e-cigarette ban after objections and calls for broader consultations (2026-11-25) |
 | `RUS` | Russia | `new_jurisdiction` | 4 | ru, vi | design_sensorial | `enacted_in_force, proposed_bill` | Russia extends ban on e-cigarettes (2026-11-24) |
+| `USA` | United States of America | `potential_legislative_change` | 7 | ar, en, fr, it | sales_ban, design_sensorial | `enacted_pending, enacted_in_force, litigation_challenge` | Oregon: Multnomah County will implement a ban on the sale of tobacco and e-cigarette flavorings starting January 1, 2027. (2026-11-21) |
+| `URY` | Uruguay | `potential_legislative_change` | 4 | es | design_sensorial, sales_ban | `enacted_in_force, proposed_bill, reversed_repealed` | Smuggled cigarettes worth $110 million were seized on Highway 14 (2026-11-12) |
 | `IDN` | Indonesia | `new_jurisdiction` | 5 | id | design_sensorial | `enforcement_update, proposed_bill, enacted_in_force` | The Indonesian Ulema Council (MUI) Officially Declares Vaping Haram, with Its Use and Sale Prohibited in a Fatwa (2026-11-11) |
+| `TUR` | Türkiye | `potential_legislative_change` | 5 | tr | sales_ban | `enacted_in_force, enforcement_update` | A historic smoking ban is coming to Türkiye: Smoking is also banned outdoors! (2026-11-05) |
+| `IRL` | Ireland | `potential_legislative_change` | 4 | en, ru, zh | design_sensorial | `enacted_in_force, proposed_bill` | Ireland Joins Growing List of Countries Banning E-liquid Flavors (2026-11-04) |
 | `KAZ` | Kazakhstan | `new_jurisdiction` | 1 | ru | design_sensorial | `enacted_in_force` | Ban on Vapes in Kazakhstan: Fines, Excise Taxes, and Cigarette Prices in 2026 (2026-11-02) |
 | `THA` | Thailand | `new_jurisdiction` | 2 | th | design_sensorial | `enacted_in_force, enforcement_update` | UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes and novel tobacco products.’ They report that Thai children as young as 7 years old are starting to smoke, while the number of young people using e-cigarettes has surged to 420,000. They urge the retention of laws prohibiting the import and sale of these products to protect the health of young people. Today (October 22, 2026), at the Parliament. (2026-10-22) |
-| `VNM` | Vietnam | `new_jurisdiction` | 4 | ko, vi | design_sensorial | `proposed_bill, enacted_in_force, enforcement_update` | Proposal to fully incorporate the concepts of e-cigarettes, heated tobacco products, and electronic devices into the law (2026-09-16) |
-| `CRI` | Costa Rica | `new_jurisdiction` | 1 | zh | design_sensorial | `enacted_pending` | Costa Rica postpones comprehensive e-cigarette flavor regulations until 2027 (2026-07-14) |
-| `JPN` | Japan | `new_jurisdiction` | 1 | ja | design_sensorial | `enforcement_update` | Can the flavors of "heated tobacco products" cause "pneumonia"? From a case report in Japan (Masahiko Ishida) - Expert (2026-04-13) |
-| `IND` | India | `new_jurisdiction` | 1 | hi | design_sensorial | `enacted_in_force` | The BJP government has taken a major decision to impose a complete ban on all products containing gutka and tobacco in this state of the country. (2026-01-22) |
-| `BGD` | Bangladesh | `new_jurisdiction` | 1 | bn | design_sensorial | `enacted_in_force` | Young people are addicted to flavored cigarettes (2025-11-30) |
-| `KOR` | South Korea | `new_jurisdiction` | 1 | ko | design_sensorial | `enforcement_update` | Korean Society of Smoking Cessation and Science: "The regulatory gap regarding synthetic nicotine is serious… The National Assembly must pass the amendment to the Tobacco Business Act." (2025-11-21) |
-| `FRA` | France | `potential_legislative_change` | 6 | en, fr | design_sensorial, sales_ban | `enacted_in_force, proposed_bill` | Interdiction des arômes dans la vape en Europe : pourquoi la France est-elle favorable à cette mesure ? (Nicotine World) (2026-11-30) |
-| `ESP` | Spain | `potential_legislative_change` | 4 | en, es | sales_ban, design_sensorial | `enacted_pending, enacted_in_force` | It's now official: The government is changing the rules and, starting in 2027, will ban the sale of flavored vapes throughout Spain. (2026-11-28) |
-| `CAN` | Canada | `potential_legislative_change` | 6 | en, fr | design_sensorial, sales_ban | `proposed_bill, enacted_in_force, enforcement_update` | Newfoundland and Labrador postpone flavored e-cigarette ban after objections and calls for broader consultations (2026-11-25) |
-| `USA` | United States of America | `potential_legislative_change` | 7 | ar, en, fr, it | sales_ban, design_sensorial | `enacted_pending, enacted_in_force, litigation_challenge` | Oregon: Multnomah County will implement a ban on the sale of tobacco and e-cigarette flavorings starting January 1, 2027. (2026-11-21) |
-| `URY` | Uruguay | `potential_legislative_change` | 4 | es | design_sensorial, sales_ban | `enacted_in_force, proposed_bill, reversed_repealed` | Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14 (2026-11-12) |
-| `TUR` | Türkiye | `potential_legislative_change` | 4 | tr | sales_ban | `enacted_in_force` | A historic smoking ban is coming to Türkiye: Smoking is also banned outdoors! (2026-11-05) |
-| `IRL` | Ireland | `potential_legislative_change` | 4 | en, ru, zh | design_sensorial | `enacted_in_force, proposed_bill` | Ireland Joins Growing List of Countries Banning E-liquid Flavors (2026-11-04) |
 | `BRA` | Brazil | `potential_legislative_change` | 4 | en, pt | design_sensorial, design_functional | `enforcement_update, litigation_challenge` | Brazil and Netherlands Vape Crackdowns Highlight Limits of Nicotine Prohibition (2026-09-23) |
+| `VNM` | Vietnam | `new_jurisdiction` | 4 | ko, vi | design_sensorial | `proposed_bill, enacted_in_force, enforcement_update` | Proposal to fully incorporate the concepts of e-cigarettes, heated tobacco products, and electronic devices into the law (2026-09-16) |
 | `LKA` | Sri Lanka | `potential_legislative_change` | 1 | en | design_sensorial | `enacted_in_force` | The Ban That Built a Black Market: Why Sri Lanka Should Regulate Nicotine Products, Not Double Down on Prohibition (2026-08-24) |
 | `KWT` | Kuwait | `potential_legislative_change` | 3 | en | design_sensorial | `enacted_in_force, enacted_pending` | Kuwait Tightens Tobacco and Nicotine Rules, Bans Under-21 Sales and Extends Public Smoking Restrictions to Vapes and Heated Tobacco (2026-08-17) |
+| `CRI` | Costa Rica | `new_jurisdiction` | 1 | zh | design_sensorial | `enacted_pending` | Costa Rica postpones comprehensive e-cigarette flavor regulations until 2027 (2026-07-14) |
 | `GBR` | United Kingdom | `potential_legislative_change` | 6 | en, fr, zh | packaging_labelling, design_sensorial | `enforcement_update, litigation_challenge, proposed_bill, enacted_in_force` | UK Minister Pushes for Plain Packaging and Flavor Name Restrictions on E-Cigarettes (2026-07-13) |
 | `NLD` | Netherlands | `potential_legislative_change` | 2 | en | design_sensorial | `enacted_in_force` | Netherlands Rules Out Disposable Vape, Filter Bans (2026-06-12) |
 | `NGA` | Nigeria | `potential_legislative_change` | 1 | en | design_sensorial | `enacted_in_force` | WHO seeks ban on flavoured tobacco, nicotine products (2026-06-01) |
@@ -65,12 +61,16 @@
 | `PHL` | Philippines | `potential_legislative_change` | 5 | en | design_sensorial | `enacted_in_force` | More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. Read the full story in our co (2026-05-29) |
 | `BEL` | Belgium | `potential_legislative_change` | 3 | en, id, it | design_sensorial | `enacted_pending, enacted_in_force` | Belgium to Ban Flavored Vapes from 2028 (2026-05-01) |
 | `HKG` | China - Hong Kong | `potential_legislative_change` | 3 | en, ja | design_sensorial | `enacted_in_force` | Carrying vapes and e-cigarettes in public is now banned in Hong Kong (2026-04-30) |
+| `JPN` | Japan | `new_jurisdiction` | 1 | ja | design_sensorial | `enforcement_update` | Can the flavors of "heated tobacco products" cause "pneumonia"? From a case report in Japan (Masahiko Ishida) - Expert (2026-04-13) |
 | `AUS` | Australia | `potential_legislative_change` | 2 | en | design_sensorial | `enacted_in_force` | Australia to toughen tobacco crime laws as illegal vape market surges (2026-03-18) |
 | `UKR` | Ukraine | `potential_legislative_change` | 1 | en | design_sensorial | `enacted_in_force` | PMI Director: Ukraine’s Flavor Ban ‘Largely Ineffective’ (2026-03-17) |
 | `POL` | Poland | `potential_legislative_change` | 6 | de, en, fr, it | design_sensorial, design_health_concerns | `enacted_in_force, proposed_bill` | Poland moves to ban disposable vapes (2026-03-10) |
+| `IND` | India | `new_jurisdiction` | 1 | hi | design_sensorial | `enacted_in_force` | The BJP government has taken a major decision to impose a complete ban on all products containing gutka and tobacco in this state of the country. (2026-01-22) |
 | `LVA` | Latvia | `potential_legislative_change` | 4 | en, zh | design_sensorial | `enacted_in_force` | Latvia is the ninth European country to ban flavored e-cigarettes. (2026-01-01) |
 | `CZE` | Czechia | `potential_legislative_change` | 1 | en | design_sensorial | `enacted_in_force` | Czech Republic Bans Candy-Flavored Vapes (2025-12-04) |
 | `LUX` | Luxembourg | `potential_legislative_change` | 4 | en, fr | design_sensorial | `enacted_in_force` | Luxembourg Snus Law Draws Criticism as ‘De Facto Ban’ (2025-12-01) |
+| `BGD` | Bangladesh | `new_jurisdiction` | 1 | bn | design_sensorial | `enacted_in_force` | Young people are addicted to flavored cigarettes (2025-11-30) |
+| `KOR` | South Korea | `new_jurisdiction` | 1 | ko | design_sensorial | `enforcement_update` | Korean Society of Smoking Cessation and Science: "The regulatory gap regarding synthetic nicotine is serious… The National Assembly must pass the amendment to the Tobacco Business Act." (2025-11-21) |
 | `SAU` | Saudi Arabia | `potential_legislative_change` | 4 | en | design_sensorial | `enacted_in_force` | Saudi Arabia Bans Tobacco Shops Near Schools and Mosques (2025-10-10) |
 | `GRC` | Greece | `potential_legislative_change` | 3 | en | design_sensorial | `proposed_bill, enacted_in_force` | Greece Considers Ban on Flavored E-Cigarettes (2025-04-25) |
 | `EST` | Estonia | `potential_legislative_change` | 1 | en | design_sensorial | `enacted_in_force` | Ban on flavored heated tobacco products in Estonia does not cover vaping (2025-04-25) |
@@ -78,27 +78,27 @@
 
 ## Top Classified Regulatory Updates
 
-### 1. [ES] Ya es oficial: España prohíbe los vapeadores de sabores y limita las bolsas de nicotina
+### 1. [ES] It's now official: Spain bans flavored vapes and limits nicotine pouches
 - **Jurisdiction:** Spain (`ESP`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** Infobae (2026-11-30) · [Link](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYjBzaVd1V2xzdGN0MEhYSUtSaDZnVGxuM2h5dC1zZThEWlY4S18zR1N3aEVZMWxrN3JvMmZaVUd2cG9SM3BIWmVGVGRURnlYMGpzd0pPXzhiejZYbmY3OVZ1b2lYdTJnNDA3SS0xQlNpX3RuQ3REZ2VtQ3k5OVZOeXVGbFI3N29vQ2IwVmhYQ1BINW9lbTl2Ym0wQTVzb0d3YklTcXdDZEYta3FLWHpYYVpMUzE1d2x1blpVeVpENEYzbU5Ccmp5cdIB4wFBVV95cUxNTXdVbzJGZHEwcnBHSDFYX2xCejdxY25YQS12bmFrTkpxaTFOYzV2Uk9Zc1FvSWRDUjRDeDBzekdSMGtLT3FsYjlqVnBnVVRnakVzWVdGRU94ZDhXcVlvTG8wUVBQcUNyUnJZUmtEXzVoVkJKMXlRM2UwTDhCSlR0TnkzVjBPNThVeFRNejVXMWl3eURmbnF4cG4tNDBuTG1od01BSE4wQlZqbUNtZU5UOFViVERsNVpYXzk5ZDRZUmIzZkVVZ1doR05mQmNfYS1fb3ZSZno0RUhxbGI2ajhjd2tLQQ?oc=5)
 
-### 2. [ES] La Mesa del Tabaco ve "carente de transparencia" y apresurada la prohibición de sabores para vapeo
+### 2. [ES] The Tobacco Board sees the ban on flavored vaping products as “lacking in transparency” and rushed
 - **Jurisdiction:** Spain (`ESP`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** Forbes España (2026-11-30) · [Link](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVV83ZEsxdDlLcDIyY0Z1V2N1RllIcHB2TC1zMTJLQVRNaHRlYkwzd3A4alRfUXBXcG1HMnZmUlpOX1l4WG1jQUJ3bElTc3NlMHFCMXNTN2t0ZFc4aXBzXzV5TTB5cG9rNWY5dEFvSGlEQ0RCOVpfZ0MxcDc1RVM0SzB6ZFV3OWRObndsQk1XQnYtQWQ4SFNpdlF3c3dqdjNNaGwwbFRjaFpwZkJ1Y1RIa2hwM1FQeVF1LXZHeVVNNnNvNUZMNVgtb3hUQUJTVUQx?oc=5)
 
-### 3. [FR] Interdiction des arômes dans la vape en Europe : pourquoi la France est-elle favorable à cette mesure ? (Nicotine World)
+### 3. [FR] Ban on vape flavors in Europe: Why is France in favor of this measure? (Nicotine World)
 - **Jurisdiction:** France (`FRA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** Le Monde du Tabac (2026-11-30) · [Link](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWVhVMjk2WXlGbmNqNnc4alhmdG9CNnJCWFNuRWpyOFJDLUNhdGpBMncweXJsZ2t4YldlVUNGdmU5R0MydHV5WWNLYnNOY0M5ak1YWFdHa2ZmQmlhN0lEb1Q2R3lCX2xWNmkzQWtJMWdEUWV4TFZWdlpZRUpvTEphVmhJZEJJWTlubmdkUEp1U3RpeHQyX3FmZjNUckp3VW1xbVdDUElqYmVCd2ZGczB3Y0NHRXhVUU8wMnFIOWI3eVF1UU9UcDNyOWJ4OEtaM0JDS2t2Tmhmbm0za0ZpcGdz?oc=5)
 
-### 4. [FR] Demain s’applique la nouvelle norme qui limite les saveurs dans les cigarettes électroniques et autres produits à la nicotine
+### 4. [FR] Tomorrow, the new standard limiting flavors in e-cigarettes and other nicotine products comes into effect
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars`
 - **Source:** Demócrata (2026-11-30) · [Link](https://news.google.com/rss/articles/CBMikAJBVV95cUxOSFd4ZDBzZ1EzVFN3enRnMUNMVmxkNklIOUd0LVFoSFJpd24yYlhqZC11aXkwU01IUHR5bDhHZG1tZFlPNnhVa0pRc1E1Wno3aWhBZVpRNjZodW1CUHJ6clNNVDFjWHlUeFJWNk1IWDM5V1VrSWpfOTRZblpvSHY0LUcwUmxLajd6Snc4cGRvWFRGOGpxNEg4SnFnblV5d1VlVTJNZFlCWkx3ZXZVOEFHOEZydi1fam84eEZrTGsteDNya2FJYzhJWXhPN2dIRjZQT2tfNzhnWjVacUVsbzNMYTBaOGt2UE5zaVJDV29qNUJyVTlzd3dUVDdhc0RiZWNJTUxlT010dno0RV92NnBKRdIBkAJBVV95cUxOSFd4ZDBzZ1EzVFN3enRnMUNMVmxkNklIOUd0LVFoSFJpd24yYlhqZC11aXkwU01IUHR5bDhHZG1tZFlPNnhVa0pRc1E1Wno3aWhBZVpRNjZodW1CUHJ6clNNVDFjWHlUeFJWNk1IWDM5V1VrSWpfOTRZblpvSHY0LUcwUmxLajd6Snc4cGRvWFRGOGpxNEg4SnFnblV5d1VlVTJNZFlCWkx3ZXZVOEFHOEZydi1fam84eEZrTGsteDNya2FJYzhJWXhPN2dIRjZQT2tfNzhnWjVacUVsbzNMYTBaOGt2UE5zaVJDV29qNUJyVTlzd3dUVDdhc0RiZWNJTUxlT010dno0RV92NnBKRQ?oc=5)
 
-### 5. [FR] Demain sera appliquée la nouvelle norme qui limite les saveurs des cigarettes électroniques et autres produits à la nicotine
+### 5. [FR] Tomorrow, the new standard limiting the flavors of e-cigarettes and other nicotine products will come into effect.
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars`
 - **Source:** Demócrata (2026-11-30) · [Link](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOajdXZlBkanBTbWx2blNRdGdnTWUteW0tbHl3QU96VGxubUxiSmdWSlphT0lnbmV2TFpCSlozYWxGel9ibHB3RjFEci1KU0cyV0ZhTDFlYjdUanc3NGNscXIybXFyVnM1RWM4N2ZVcGNUUU44TnZ2MjB0ckowUTNjeHExMXl5YmM2WFVCZGdYX01qNllpT2MydS1TNDFOSzVGZS1Ia2N6SUlvQ3VEcEFsMWNVWXMxN1poSjNYMGNwQmYya19HUGxZRmRFT2xtNFVxTk4tLUFBYUJhU29ad19XWVdXLXlCaGdzcE1jZTVGeno2a2g5YUHSAfYBQVVfeXFMTmo3V2ZQZGpwU21sdm5TUXRnZ01lLXltLWx5d0FPelRsbm1MYkpnVkpaYU9JZ25ldkxaQkpaM2FsRnpfYmxwd0YxRHItSlNHMldGYUwxZWI3VGp3NzRjbHFyMm1xclZzNUVjODdmVXBjVFFOOE52djIwdHJKMFEzY3hxMTF5eWJjNlhVQmRnWF9NajZZaU9jMnUtUzQxTks1RmUtSGtjeklJb0N1RHBBbDFjVVlzMTdaaEozWDBjcEJmMmtfR1BsWUZkRU9sbTRVcU5OLS1BQWFCYVNvWndfV1lXVy15Qmhnc3BNY2U1Rnp6NmtoOWFB?oc=5)
@@ -113,7 +113,7 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** lavozdelsur.es (2026-11-27) · [Link](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVUYzSXZVNWdxTzdmQkJ4M2JJX3dDTFJPYllmSnMwMHBrLWhfc2ZfdDdEWk1UX19QZDc0aVJBZGxuR3dqWno4c2NCZ28xZkUyMVZ4a0JGVzd6ZUR5WDFwV25XeEgyZTNmRVdPeUVlb1NkMFpDY3BMQUpvVXdOR0FYZ3Nrc2JRdnBKSmV1SjVDV19rU0VJQzU1ekpndUJ2U1dRWndtb3Y2MUM5Ym1IejJmTkIyeURfZE5zQXJvWWJGazlzVmdLeUtSZVBPV0d6ZWNZQURuWlJEX2VzN0hGOW11d1FueHlGekwzdXZMQl95c3ZfUnh3UFEzZQ?oc=5)
 
-### 8. [ID] IYCTC Dorong Pelarangan Vape, Minta Perlindungan Kesehatan Juga Mencakup Rokok Konvensional - Suara Merdeka Jakarta
+### 8. [ID] IYCTC Advocates for a Ban on Vaping, Urges Health Protection to Also Cover Conventional Cigarettes - Suara Merdeka Jakarta
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, e_cigarettes`
 - **Source:** Suara Merdeka Jakarta (2026-11-27) · [Link](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX1Vwcms1RExtUUNLX3RCNlJHdGpOVW1NbjltZ0tjd3dZTk1SQjNyVFZrVnUtTG5faG9DWXhuVHB1aWk5UWdjSmQ2ZlFuSzJyQzFMbGJoUnVxV01KNkRrWVdyTldDYVRQSzN3WnFJMDd5eHZVTkI0Q0Nub01yenByNDR2WG1WSTdoZ3VCYlhPZWhGZmRRWTBKRHdpZC0zYm9aVWE2czk3RDBJU2V3NFFyRlUyV2FNRWlHU3JvMl9NVHhkX0R3QmVoNDdSb2dEdllhbllzX1h4S0pCaldXa1A40gHkAUFVX3lxTFBHSTl1RUF0WGF4YWtIaGlaZi1XSUdERlpLLVVQSDBEWHlSUUJLRXFrUnIxTEN6ZWRMWnRsZzI4Nk03TloybzF1TWVFVnRhNDFyUG9BUVk5MVl5TlRLdjVpcGpaNWoxVlZROGlKc1ZPdHN6YTNyajJBUzJFWEZ4YkZZclpsYXNWQXpMdmItM2xvaG0zRjhJekNUVTNJUTlHWFZwWWlkcHMwUEFFOTlITGhXeFJHalY3SmZlb2FUTmRYNGxKeENIRnlLa1EyR1p1RDhad2V1ekVsMDlTb3ZDcWc1bnBOQw?oc=5)
@@ -148,7 +148,7 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, e_cigarettes, cigars`
 - **Source:** El Mundo (2026-11-25) · [Link](https://news.google.com/rss/articles/CBMieEFVX3lxTFBlend6RkxoMlotOHRZNjJmbTZoZmhmcmYyMmotTmJ3dFl6WjZnZGt0X0hCQ0VPbF9hT1dDWmdQdWVzd0JjSWpMTldTMEJ3WWd1ZmVwVExRcjBOYXVsV25ELUdvaFJfMEJKVWN5ZFlPU3lGZ1JWenQwM9IBeEFVX3lxTE12Tmo1THFLNy1rNkNCQnFJa0NrUWhLZFhzYjgzRmxKYkFCS3RZV2dUSmU2azd4NjY0VlNDWC1aNHpQSXp1c1E5ajNSOVZkUDc3Rnkxb0lTa3ZCY2FaWXg1VXQxVFdpSDNuRlR4cnJUTXpSNkh2S0VuOQ?oc=5)
 
-### 15. [ES] El Gobierno español aprueba de tapadillo la norma que prohíbe los aromas y sabores de los vapeadores
+### 15. [ES] The Spanish government quietly approves the regulation banning flavors and aromas in vapes
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** Noticias de Navarra (2026-11-25) · [Link](https://news.google.com/rss/articles/CBMirAFBVV95cUxQSjI3LTJjbk95R0xVNlBmMEJKYko3NVVmbFlrVUhpR1ZnNjB6eWl4VU0tSFZMaGJUeWNCSkYxM28tdVJqczJHNFZzM0FoTXpjSXdxNEFUdk1VZ1pfUXJXUGlJU2doSmpIUDZfV3liYUZRQTAxRDczanVudkRtR0k5RFJyN2hzWU5qSk53RlEwUTlNMjJiOHpCV2JNX3BrTGR1YjlXVWJFSGxNeXJM0gGyAUFVX3lxTE5jOGZoZElrTlQydE5QbUt0eG9OSlRMemJWMnVSUUNjUVBxWE1WaWptZDVPc3NUS2VzUUFrZFJDTE9GdU1uck1pcUJfcGRoWm9XMmI2cU0wVXE4U3VhMUVacXpLWGUwNlk5cGs0SGJxU2I1OHAyOFg2aE9YMTI4NElYaGRzTnJXUlBmeG5jZ2dfUGlNa2JVOFpaV0xLT28tbldBMEdkc3c4LTRtVG9VWVpnelE?oc=5)
@@ -193,7 +193,7 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** KDVR (2026-11-15) · [Link](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWRKd0VJRkJ2Ymp2a3lVam1hcnlrZXdXcEZTTF80MDJNLTlvenJsdDRKOUJsRDRTNTdRRDJpekJiRUk2TUJ4aXRYUVF1VzVEMkNDQXpIQXl6Z1l5SEh0MEVFeExOdDI0X1FvaGtJYl9XY0huT2VfSXE5S3lyNGhGUm9aLW5LNGFnLXhLWnBpMzBXakkyQVZpR3huN1VIdnZzcUZod0VsX0V2aWJBMG1F0gG0AUFVX3lxTE01WEloWmV2TjlnQnVFS1hhM056SWtkZzkxc3VwY3RaZFlQLWhCNGJBOTV2dUFTNkpqcWloTHFtakUyaFZSYjlFR280dTNWei1SMzNvTDY5NVJmSzFjUWlhZ0hkT1ZBTzJ1cTk1Wm9tb1pIbjRKT2hJa21ubHBmdFRHZnBraE5ZQ1FqcnhGSVZ5Z09mTUI1YUR3SGJhZE51dDl3RnM5ZDhDSTFWX0RqaDE3S09GYw?oc=5)
 
-### 24. [ES] Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14
+### 24. [ES] Smuggled cigarettes worth $110 million were seized on Highway 14
 - **Jurisdiction:** Uruguay (`URY`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars`
 - **Source:** Diario Río Uruguay (2026-11-12) · [Link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0thNklpcTVLNnB4OThLbUQxQk9IMEEzc1g2Uk9vYXVUMlA5Y0MxcHN0Z3AyUkZ6QnlFRDVRYS16QUxUMktyZzdxUm9oOWIwckJrbjEwZHRhd1h4UVVPSWtqX09qQms0U0FySTFwV3RzdFNHNDM1bHpjbzk0NVRNbVg5MkxtSnFib2I2dy1mVkdsRmMySVlJWGJsb21xSFpyZThYclBnc28tU1hJZzhuV1JCSnM4T1JzaGRGWHVxMznSAbcBQVVfeXFMUEpUdXp0NmZRSWVXUF9lQUlGUDNqS0Vja1ZBb180bm1hMVpVRmhUOTg5TXBKNFZ5bnNtUU5KblJ5LVd3bXlGUU5pWHl0UzRja0VSV3NQYll5RWZiSzZzelB3VFdxdUcyc1JxSHdhWWhpVVYyTms3RXhQSGczSW51QmNCVEtjZ0RqeHB1Z0M0WThDV3Bpb3I3cGdVWTRxTFpGNkpvYWo4S2hMSlhlanV2YWViVkRZSHM4?oc=5)
@@ -218,7 +218,7 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** NU Online (2026-11-10) · [Link](https://news.google.com/rss/articles/CBMiowFBVV95cUxNLW4wMmwyb3VwM3Rpd1FYOU1YSFc5WnFrUHZYcWdvVm03R3d1U2szUmU5cFozVmR0cVlQX2lWWkpwd3VVY2ZZNFVYNGtiR3pGdW5TcHFVX3M4WkhzV290SXBrM0hoNnF4Z2xFUDRzNmhGN3JNQVpmcjZZWk14cWZBR0RyWEkwckZKekVPUkV6ZUc1UVpnM3lvZTUtQ2wwNWpTUzlR0gGoAUFVX3lxTFB4OTlJQmVyUUlhcU9hWjEzVVlWdzE0OXBfaEVHLVJucm5KSEoweWtkX3VnSWpnam5xNHh4LWlYd2oyWGNPTmxJaGI2UmNjYWxMTW13WEtfdDV5aHlXek4xMDFnU3BEbEJ1NVlxaEVTb0dHVGJsSGNDWjdIay1iRS1Uci05YzJoY0RtbndnLUhUUlg4UEVxaE9kWERSMVExQUdUeHFzYS16Vg?oc=5)
 
-### 29. [ID] MUI Terbitkan Fatwa Haram Vape, Penggunaan, Produksi, dan Perdagangan Dilarang
+### 29. [ID] MUI Issues Fatwa Declaring Vaping, Use, Production, and Trade of Vapes Haram (Forbidden)
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** Pikiran-Rakyat.com (2026-11-10) · [Link](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQnEzZkY1eEt3TGxMU0tNNllpX1dPbDgtOFBaeWZBbGRmNmNvRUZja05pSFkybGxQaTNPQmUzVmVpUWpZY2xaeUtWOWxRc2lzRmkxMGZ0N2NzUmlDUERXRjRULVRlLWkzLVRyWjFhZXE3b0drZEdKWkRnNktqYkhscWJJQURSQlRHZ1d1eTFnd0JxRkY5YTVJU0pUcFRwQUpfN0RfU0Zyc0FSVXRSd1Z1N2I0Zm5pQzYzX3dxMGxMV0M0VlU?oc=5)
@@ -233,7 +233,7 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** The Business Journals (2026-11-09) · [Link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQUg5LTZFU0ZqWGNTbWlWWnd4cHd0T2RiaXVlanh5azQ5UFZBSlJRR1dlUFVsLWV2M05wSlZYWmlObjIxN3FoN3FKWEM5TzZRYWdzZHdjVEZNSm1ZZ1ZTT3BrbzBoNHdqcEhGeDlCWUZkaFRUWFhBaHNBbTlDWG45aHJHSlRZS1FlNkNORzRncm5CeUgyQ2lqM2s5eHFORGNqNGp6cTl3QQ?oc=5)
 
-### 32. [ZH] 加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。
+### 32. [ZH] The Canadian Vaping Association warns that a flavor ban could expand the illegal market.
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** Vaping360 (2026-11-05) · [Link](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFkwVmQxU2pRbng2Sm40dk9RcjdTdnowZVRKcC1aWmpueUM2a3M4Tk1KYmp3MmF6UGVUblM5VGh0RHRQeUlCZWlpZFlmblhvTV9zV2h1Tll0M1A3OVVCVXFJcWs0T1RReGdzYk1zRVlXXzFhdlVWUXY2ZGlXVjdNdTVvR0hKTzBORHc?oc=5)
@@ -248,7 +248,7 @@
 - **2024 Taxonomy:** `sales_ban` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** Köroğlu Gazetesi (2026-11-05) · [Link](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOTAxV1FmQ01OV2JqUmhjVl94MjBmZjF6Q0dwMjE3cjQ2MzNfQy1TRUhEb0NWLVdhQmFBOFlOMm9VVnFwOGhpb2RnUzhYXzZVQTU2OThfTEhKdXlxQ05MajdmTW1SUXdKbE1xWTFWX2pialQtMlB0WWgzcGctZThUbFRteVluZzBkdWc?oc=5)
 
-### 35. [TR] Türkiye'ye Tarihi Sigara Yasağı Geliyor: Açık Havada Da Sigara İçmek Yasaklanıyor!
+### 35. [TR] Historic Smoking Ban Coming to Türkiye: Smoking Outdoors Will Also Be Banned!
 - **Jurisdiction:** Türkiye (`TUR`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `sales_ban` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** Onedio (2026-11-05) · [Link](https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWlRdzJOdHVaR1pDLTBPN01jbkIwYUpLRWZoS1FrRDkwTVVTMWdJNFpUaEVoSzAyZ3h0WnhlaHRxYTV1VjBOVmhTZXFxVllfcUMzX2M5U1UwMzNPLWJVLXNyNGdIY1FEYU1ZUnotMm9tQ3FxOVFvRFBrMnJEQk1VNEhheHJ6NmhOODFIT3JjUld6US1aQ2kwRVlIQ3hELXRWZF9SSGZ3VVFvVkxUX0NkMGFlVQ?oc=5)

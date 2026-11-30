@@ -22,6 +22,7 @@ from agents.classifier_agent import RegulatoryClassifierAgent
 from agents.country_scouts import CountryScoutAgent, select_country_batch
 from agents.language_agents import LanguageScoutAgent
 from agents.languages_config import LANGUAGES_20
+from agents.translator import TitleTranslator
 
 ROOT = Path(__file__).resolve().parent.parent
 POLICIES_PATH = ROOT / "web" / "data" / "policies.json"
@@ -248,6 +249,29 @@ def _merge_with_history(
     return capped, hist_kept
 
 
+def backfill_missing_translations(articles: list[dict[str, Any]]) -> int:
+    """Translate any non-English articles whose title_en is still missing or identical to title_original."""
+    missing = [
+        a
+        for a in articles
+        if a.get("language_code") != "en"
+        and (not a.get("title_en") or a["title_en"].strip() == (a.get("title_original") or "").strip())
+    ]
+    if not missing:
+        return 0
+    translator = TitleTranslator()
+    translations = translator.translate_batch(missing)
+    updated = 0
+    for idx, art in enumerate(missing):
+        orig = (art.get("title_original") or "").strip()
+        en_title = (translations.get(idx) or "").strip()
+        if en_title and en_title != orig:
+            art["title_en"] = en_title
+            art["is_translated_en"] = True
+            updated += 1
+    return updated
+
+
 def run_radar(
     selected_langs: list[dict[str, Any]],
     max_per_lang: int = 6,
@@ -348,6 +372,8 @@ def run_radar(
         )
         classified = newly_classified
         history_merged_items = 0
+
+    backfill_missing_translations(classified)
 
     per_lang_counts = Counter(a["language_code"] for a in classified)
     per_cat_counts = Counter(c for a in classified for c in a["policy_categories"])

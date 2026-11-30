@@ -319,286 +319,37 @@
   ],
   "monitoring_watchlist": [
     {
-      "iso3": "RUS",
-      "country_name_en": "Russia",
-      "country_name_pt": "Rússia",
-      "watch_type": "new_jurisdiction",
-      "articles_count": 4,
+      "iso3": "ESP",
+      "country_name_en": "Spain",
+      "country_name_pt": "Espanha",
+      "watch_type": "potential_legislative_change",
+      "articles_count": 6,
       "languages": [
-        "ru",
-        "vi"
+        "en",
+        "es"
       ],
       "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "e_cigarettes",
-        "cigars"
-      ],
-      "stages": [
-        "enacted_in_force",
-        "proposed_bill"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-11-24",
-      "max_relevance_score": 80,
-      "top_headline_en": "Russia extends ban on e-cigarettes",
-      "top_headline_original": "Nga mở rộng lệnh cấm thuốc lá điện tử",
-      "top_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45cE9TRkM3dnJ6dEYyYlVSUmxZMk5aTXlWVWNOVXhHMllDSHJmMHZZSURvTkc3STF6cVEtN0pnNThzVTFaOFVsYUZuVzBxdGpDLWd4UGhQNDcybndXNFpnV2RDSE81RzBNQXZSRGRDUkEtV2xN?oc=5",
-      "top_source": "Tạp chí Điện tử Luật sư Việt Nam"
-    },
-    {
-      "iso3": "IDN",
-      "country_name_en": "Indonesia",
-      "country_name_pt": "Indonésia",
-      "watch_type": "new_jurisdiction",
-      "articles_count": 5,
-      "languages": [
-        "id"
-      ],
-      "policy_categories": [
-        "design_sensorial"
+        "design_sensorial",
+        "sales_ban"
       ],
       "products": [
         "e_cigarettes",
+        "nicotine_pouches",
         "cigarettes",
         "cigars"
       ],
       "stages": [
         "enforcement_update",
-        "proposed_bill",
+        "enacted_pending",
         "enacted_in_force"
       ],
       "menthol_signals": [],
-      "latest_date": "2026-11-11",
-      "max_relevance_score": 80,
-      "top_headline_en": "The Indonesian Ulema Council (MUI) Officially Declares Vaping Haram, with Its Use and Sale Prohibited in a Fatwa",
-      "top_headline_original": "MUI Resmi Tetapkan Vape Haram, Penggunaan hingga Penjualannya Dilarang dalam Fatwa",
-      "top_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSy05M29BcHU2S0JTTjVGX280eWV0TGhrR2hyY2xTcVVNYTJfMEJJNmU2bW1xWW9ZZEN6bjB2Y1JlSlZiLWdTcXpBcmFWbDN0dnBQS25yQjBiSTBWSnFwaE8xY2hhX04yVmk3Q2hYVVNLLV9YNU9VRWRESlVpSUpPQ0FSX1RHcS00UGtnWmdpS0pWakNrTEJtMW9GRExMcjZVQ1pLMg?oc=5",
-      "top_source": "TOPIK.ID"
-    },
-    {
-      "iso3": "KAZ",
-      "country_name_en": "Kazakhstan",
-      "country_name_pt": "Cazaquistão",
-      "watch_type": "new_jurisdiction",
-      "articles_count": 1,
-      "languages": [
-        "ru"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "e_cigarettes",
-        "cigars"
-      ],
-      "stages": [
-        "enacted_in_force"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-11-02",
-      "max_relevance_score": 80,
-      "top_headline_en": "Ban on Vapes in Kazakhstan: Fines, Excise Taxes, and Cigarette Prices in 2026",
-      "top_headline_original": "Запрет вейпов в Казахстане: штрафы, акцизы и цены на сигареты в 2026 году",
-      "top_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yMTVRMmw0aTRVX25BcklQdElHY2ZpYjhYdFk2MFIyMVFBNE9EMWZiV3BaQ2JsdFMyV3I4dUhhbFRPLUJPcWxWWWpPVmVEUTVocjMwbWFMUmtrdEJ4dGlZZEo3cjY?oc=5",
-      "top_source": "airpress.kz"
-    },
-    {
-      "iso3": "THA",
-      "country_name_en": "Thailand",
-      "country_name_pt": "Tailândia",
-      "watch_type": "new_jurisdiction",
-      "articles_count": 2,
-      "languages": [
-        "th"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "e_cigarettes",
-        "cigars"
-      ],
-      "stages": [
-        "enacted_in_force",
-        "enforcement_update"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-10-22",
-      "max_relevance_score": 80,
-      "top_headline_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes and novel tobacco products.’ They report that Thai children as young as 7 years old are starting to smoke, while the number of young people using e-cigarettes has surged to 420,000. They urge the retention of laws prohibiting the import and sale of these products to protect the health of young people. Today (October 22, 2026), at the Parliament.",
-      "top_headline_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา น",
-      "top_url": "https://news.google.com/rss/articles/CBMihwdBVV95cUxPdkgxckhQc295dC0wRHJYTW9lQ0tOM3B1eXVmVEVDVTdXdXhNdmV6Smhwc2VHQVJIVXdlV3dOSGNEeFV5ejF3dEYzX0hjaktaQ3kzeW1GTk1Td0FPTmZtOGlWcmgyc1ZSYmFLUHowM2tjZVVVUG9ONGlJSlZ0VXk2ZHBIUkZGTW00YTJjVVBodlRBZ0ZKOHhacDVvTnQ4UlRic19FQ2lwR3NZalBXbzc2aEVPVU5hZmE5NWp4OGRyU1JrYTk4U1RZaFhkX1RlaG9QemtvekRUMlVPamdnVG9SYXh3SVlmdElBdC05dFNQT2QwX05sZFZWcWl0YlhYckJ6MHJia2tQVzhEbXRsTE1GNUZoaDRUZlpDVElsU2oycVktUmlJY3p0M3VQSjg0VTZlY0xSTlpLaU5Ia0daQUtNU3dNc2l3RENRYWRPcjZyUGdLWHF2UUdKQ3o3eDJXZGItNGlZNDA3cndMak9zRks0V3U1dlFlUzRQQXBtaGVOeTBYTkdXVTgxNnFyQ1pkbmNPNFhHYWt0SEVxWE4wQlIwYVJRdG40cHdsdURLTmhWaDFJcUdrQXBNdWFmRGt0aU5oU0QxRFE4dGtneUt0b2RfU0wwejZ6bFRxbFBEd3p1VWhiekY5OU5Qd04xZkVqS1JHR2wzM2t2MnNBeVpaQVE0ejJ1Nm5vQlFuT1AzX0RQNDJQUXZJVjJ6SDFHaE12MUpDbWphc3Bmdm0yT3BfTF9FWVVOOGsxRjRfaWp0Y1dkakRvTS1LWF9vaWZEclhPTjlTM29pNkFxcG41UjZueWN0M2pmajJsOEwxUUtrZnc2UmpNZXlfUU1SaFh1VFVpUi0tbHQxM2thNmVtWnM2bUtyUl9Kcy1pc0hUSDhoQnEzNHIzSHhjNmlJbmt6ZmIwczAyRmxXSktIUUtEZllhTi10MXJUUk1JSmpJZ1d4VlJDUnM0eWJaVmJqdy0wbDFQVngyX0ptVjdFcm11OEk2WDdsTThibXUyZlRuR0R6SnAyQTBlaVRiaUhmdjJJUHRDbUd6d1BvSV9zaTRSRDZUZ2JJS1QtSDNSTVFrNzJKRkxaZkJmbXJlOFdObXpNenkwN0YyMGVLd2k0S0RGRnNsUjFIMzBSU1gwTThEczhVTG15R3V5UDcwdjJNYW5MekYxUVFkRmY2dDdQeGc2cWIyRk5iRDZhUzJrNzQ?oc=5",
-      "top_source": "Facebook"
-    },
-    {
-      "iso3": "VNM",
-      "country_name_en": "Vietnam",
-      "country_name_pt": "Vietnã",
-      "watch_type": "new_jurisdiction",
-      "articles_count": 4,
-      "languages": [
-        "ko",
-        "vi"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "e_cigarettes",
-        "htp",
-        "cigars"
-      ],
-      "stages": [
-        "proposed_bill",
-        "enacted_in_force",
-        "enforcement_update"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-09-16",
-      "max_relevance_score": 80,
-      "top_headline_en": "Proposal to fully incorporate the concepts of e-cigarettes, heated tobacco products, and electronic devices into the law",
-      "top_headline_original": "Đề xuất bổ sung đầy đủ các khái niệm thuốc lá điện tử, thuốc lá nung nóng, thiết bị điện tử vào luật",
-      "top_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNpNzFBYzZqeHNjclRVTkFlUmFQZVRITnN3cW4tRnhZZU5BeURzZURJU3FCUF9fTDNPUURMd0owRnI5THFweGRYZGtwdFdod3RpVFZXS1FBaW9PWDR5UUZTZFp3YjRoNkNUVGdTV3pVeFd6SG4zWXpkRkpERlRVWFpiaUVIYi1QeDhiNUdUbDZia3otaTZHR1hHTVBPaVJscnA3SnhqdTBSdzJ3anBxWGVJMUUyQlNpYnF5bkFRRVlON210Qnc?oc=5",
-      "top_source": "Tạp chí Điện tử Luật sư Việt Nam"
-    },
-    {
-      "iso3": "CRI",
-      "country_name_en": "Costa Rica",
-      "country_name_pt": "Costa Rica",
-      "watch_type": "new_jurisdiction",
-      "articles_count": 1,
-      "languages": [
-        "zh"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "e_cigarettes",
-        "cigars"
-      ],
-      "stages": [
-        "enacted_pending"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-07-14",
-      "max_relevance_score": 80,
-      "top_headline_en": "Costa Rica postpones comprehensive e-cigarette flavor regulations until 2027",
-      "top_headline_original": "哥斯达黎加推迟全面的电子烟口味规则至2027年",
-      "top_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMVFEcUpPYTdIYzhOV2hVbnNvNHRVX0lwYUFFUnF6Z3IzYkZ6Q21rWmNjNWt4UVNQcWgzUFpPUVZPMGFnazJKN0l6ZEZPSzZfanZYTUI4cU5Vb0U2UWNSbXVzcVZ6XzF5RHMySmVYSjlJNEdhWVNXZlhMWnJ0NXZfMF9R?oc=5",
-      "top_source": "Vaping360"
-    },
-    {
-      "iso3": "JPN",
-      "country_name_en": "Japan",
-      "country_name_pt": "Japão",
-      "watch_type": "new_jurisdiction",
-      "articles_count": 1,
-      "languages": [
-        "ja"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "htp"
-      ],
-      "stages": [
-        "enforcement_update"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-04-13",
-      "max_relevance_score": 80,
-      "top_headline_en": "Can the flavors of \"heated tobacco products\" cause \"pneumonia\"? From a case report in Japan (Masahiko Ishida) - Expert",
-      "top_headline_original": "「加熱式タバコ」のフレーバーで「肺炎」に？ 日本の症例報告より（石田雅彦） - エキスパート",
-      "top_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbWppbDZLWHU5V2tJaGRrQlNNY0pMTTdTeHozVld5WE5kX3JFdVRnSFhwSTdacU1RMHJjbEo2SUtZSGlNM1oxdUg1a3BBUUdodFp6RVFQLWlrVnZYYXIwRlB1ZHdiUmhVWnZMZlZreUVUdHVvMDdROWF3WFJqeGUyT01HX0dTYzI5?oc=5",
-      "top_source": "Yahoo!ニュース"
-    },
-    {
-      "iso3": "IND",
-      "country_name_en": "India",
-      "country_name_pt": "Índia",
-      "watch_type": "new_jurisdiction",
-      "articles_count": 1,
-      "languages": [
-        "hi"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes"
-      ],
-      "stages": [
-        "enacted_in_force"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-01-22",
-      "max_relevance_score": 80,
-      "top_headline_en": "The BJP government has taken a major decision to impose a complete ban on all products containing gutka and tobacco in this state of the country.",
-      "top_headline_original": "देश के इस राज्य में गुटखा और तंबाकू युक्त सभी उत्पादों पर पूर्ण प्रतिबंध, बीजेपी सरकार ने लिया बड़ा फैसला",
-      "top_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbEFuVGdEaEQ3VEo5N0JUdmpZM3A5QnJCU3MwdVZQUDk0eXF4NGRJeE9jY0JIblZKdW1NQndVUkItU2F5RTF3TDFONnh3QlQzSUh6N21vZ2VzSmtLTTYtOXFweVhMQzc3aG5FYlU0SnU3MHVtbmdjazl6N3ZtTVFFbkRKN1l3Vm5OYnllREZsdEllZzJDUldROXluamN5cElva0NMNFB5dDdSNTZxRElyUnFRNjBnSnRsdW9Jb2RJUUlXN1h0NWJfLWwwaldFck5S0gHWAUFVX3lxTE82TDh4Ukk3Xzhkb055bDYwaDNEa0R3WjdhM0QzQ2VoNk1uUUdib0d5SW1RSWJiVGVjSEtQQVFwZUNEVUlOWTNSWllfZTJjN3JHMW1BcjdmRDczeEdyWE5CLTVUa2pwUnJtWUVCbDhKQTFnZ3ozYUpKVjVuREl1aDFOX1RiVzYteklwdEZGM2RMRjUyQ2xScFgta0JnclhiZC1BVGc0X3pCTTIwci1GYmhHcHMyaEN1ZHFhT3VQeHpGcktFZDRfR2F6US0zaHEyNTIxaXNBeUE?oc=5",
-      "top_source": "India TV Hindi"
-    },
-    {
-      "iso3": "BGD",
-      "country_name_en": "Bangladesh",
-      "country_name_pt": "Bangladesh",
-      "watch_type": "new_jurisdiction",
-      "articles_count": 1,
-      "languages": [
-        "bn"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "stages": [
-        "enacted_in_force"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2025-11-30",
-      "max_relevance_score": 80,
-      "top_headline_en": "Young people are addicted to flavored cigarettes",
-      "top_headline_original": "সুগন্ধি সিগারেটে ধুঁকছে তরুণরা",
-      "top_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wVjRZeDhCYmxIZVhHbzhHOXJFWmhpSXc3MXhzUGJhSmt3VnZ1Q29NSUtBd1BQRTJNUlpCR1pSNFhGREZWbDNpR3hkMUctVEpJRHZSOVcxSS1rbVdIMVM2NnBn?oc=5",
-      "top_source": "www.bangladesherkhabor.net"
-    },
-    {
-      "iso3": "KOR",
-      "country_name_en": "South Korea",
-      "country_name_pt": "Coreia do Sul",
-      "watch_type": "new_jurisdiction",
-      "articles_count": 1,
-      "languages": [
-        "ko"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes"
-      ],
-      "stages": [
-        "enforcement_update"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2025-11-21",
-      "max_relevance_score": 80,
-      "top_headline_en": "Korean Society of Smoking Cessation and Science: \"The regulatory gap regarding synthetic nicotine is serious… The National Assembly must pass the amendment to the Tobacco Business Act.\"",
-      "top_headline_original": "대한금연학회 \"합성니코틴 규제 공백 심각… 국회, 담배사업법 개정안 처리해야\"",
-      "top_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XcHRBR19PLXNXOEd5Z3FWNlZZV2kzQzRPSGtpT01GcE1pTXc5TGVXc3lhSDlKV1hGVXlTUmJPb19Pb3RHRXN1VXFYZDhhcEpyMDJmQ1h2TlBQNjlRNGVPRlJPYUlRZmt5Y3o5ZlJvbVV1T0Q3cGhRLTVVRUhDR1E?oc=5",
-      "top_source": "헬스조선"
+      "latest_date": "2026-11-30",
+      "max_relevance_score": 90,
+      "top_headline_en": "It's now official: Spain bans flavored vapes and limits nicotine pouches",
+      "top_headline_original": "Ya es oficial: España prohíbe los vapeadores de sabores y limita las bolsas de nicotina",
+      "top_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYjBzaVd1V2xzdGN0MEhYSUtSaDZnVGxuM2h5dC1zZThEWlY4S18zR1N3aEVZMWxrN3JvMmZaVUd2cG9SM3BIWmVGVGRURnlYMGpzd0pPXzhiejZYbmY3OVZ1b2lYdTJnNDA3SS0xQlNpX3RuQ3REZ2VtQ3k5OVZOeXVGbFI3N29vQ2IwVmhYQ1BINW9lbTl2Ym0wQTVzb0d3YklTcXdDZEYta3FLWHpYYVpMUzE1d2x1blpVeVpENEYzbU5Ccmp5cdIB4wFBVV95cUxNTXdVbzJGZHEwcnBHSDFYX2xCejdxY25YQS12bmFrTkpxaTFOYzV2Uk9Zc1FvSWRDUjRDeDBzekdSMGtLT3FsYjlqVnBnVVRnakVzWVdGRU94ZDhXcVlvTG8wUVBQcUNyUnJZUmtEXzVoVkJKMXlRM2UwTDhCSlR0TnkzVjBPNThVeFRNejVXMWl3eURmbnF4cG4tNDBuTG1od01BSE4wQlZqbUNtZU5UOFViVERsNVpYXzk5ZDRZUmIzZkVVZ1doR05mQmNfYS1fb3ZSZno0RUhxbGI2ajhjd2tLQQ?oc=5",
+      "top_source": "Infobae"
     },
     {
       "iso3": "FRA",
@@ -627,42 +378,10 @@
       "menthol_signals": [],
       "latest_date": "2026-11-30",
       "max_relevance_score": 80,
-      "top_headline_en": "Interdiction des arômes dans la vape en Europe : pourquoi la France est-elle favorable à cette mesure ? (Nicotine World)",
+      "top_headline_en": "Ban on vape flavors in Europe: Why is France in favor of this measure? (Nicotine World)",
       "top_headline_original": "Interdiction des arômes dans la vape en Europe : pourquoi la France est-elle favorable à cette mesure ? (Nicotine World)",
       "top_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWVhVMjk2WXlGbmNqNnc4alhmdG9CNnJCWFNuRWpyOFJDLUNhdGpBMncweXJsZ2t4YldlVUNGdmU5R0MydHV5WWNLYnNOY0M5ak1YWFdHa2ZmQmlhN0lEb1Q2R3lCX2xWNmkzQWtJMWdEUWV4TFZWdlpZRUpvTEphVmhJZEJJWTlubmdkUEp1U3RpeHQyX3FmZjNUckp3VW1xbVdDUElqYmVCd2ZGczB3Y0NHRXhVUU8wMnFIOWI3eVF1UU9UcDNyOWJ4OEtaM0JDS2t2Tmhmbm0za0ZpcGdz?oc=5",
       "top_source": "Le Monde du Tabac"
-    },
-    {
-      "iso3": "ESP",
-      "country_name_en": "Spain",
-      "country_name_pt": "Espanha",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 4,
-      "languages": [
-        "en",
-        "es"
-      ],
-      "policy_categories": [
-        "sales_ban",
-        "design_sensorial"
-      ],
-      "products": [
-        "e_cigarettes",
-        "nicotine_pouches",
-        "cigarettes",
-        "cigars"
-      ],
-      "stages": [
-        "enacted_pending",
-        "enacted_in_force"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-11-28",
-      "max_relevance_score": 90,
-      "top_headline_en": "It's now official: The government is changing the rules and, starting in 2027, will ban the sale of flavored vapes throughout Spain.",
-      "top_headline_original": "Ya es oficial: el Gobierno cambia las normas y, a partir de 2027, prohibirá la venta de vapeadores con sabores en toda España",
-      "top_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY1RLUHQ1NXUxcTVlYk9KYnAxdTZPLUVPbm54NkQyT2JaTFZQWjREb1BGdjUtYVFNM05fN09LOFYxRjJ1bTZUUnlUel9FSkd6ckpGZzMzZkR3X083cFR4UTBrOFlMNmFaUmQweXBWWkV2dzJMeU8wVGdqNlJXRzFfR21QQVNQdGd3SHJ5ejdaS0NWSzNOeHd1cE1YSkNic3daTFhydEN2MEVQTVJzeDFrbE5iazlueHhVeFlYSXlzRHpoY1ZucDU2Y2IybTI2NGFrUDhzdTRfZVF4a1luNmJqMHB6cXJ5dnlPVGh2RHlLWXVtQdIB_wFBVV95cUxQd0ppZEwySEM5ZUVPcnNxcHhjbk9VSnZ6TkMxbTFKN24tYzk0Y3JHMnk5LW5MOFdDX0pkanEzRi1mU1VXUUt3VW5oOVRBZER6WURRcmhDYUNKa2owcURKTEoyUDEwdnVCbnZ5M21oRUM1OWpHU0lPWkl4NmVxa2xHdUtHVFBMOG9nZVY3NC1zeUJnN25QSDdwS2puMnYzajFNcndmTzBqX2hrRVZDTkZyb1A5SmVfQ0NWTzY1ZUNSLVZsYncyLWw4dU5YY2FUQnF4VkVWVGFpUEVwZWtOY0dSV2ExUU13eTEwbXRXN3NFa3pwOHhDMmFCZU80Q0Q4b00?oc=5",
-      "top_source": "Mundo Deportivo"
     },
     {
       "iso3": "CAN",
@@ -696,6 +415,36 @@
       "top_headline_original": "Newfoundland and Labrador postpone flavored e-cigarette ban after objections and calls for broader consultations",
       "top_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSEpGNU1ydGwtcVg2X0tCRV9oZ3l4OFMwRllwQ2xjUFNOOU4tQWZ2aVhhRnktblFjS3ZXVnB2S2d6dEp6X183RnZyZzdwMHlLSVJUXzBsNDBHcjNicHZZcENzanZRajVHWlBMQkMyVk41VnlrNDVxUkptbmpYa1dIbUkzbVI1bngtbVR1dXRQaU1kTXc5Vmx6Q2Z1a1FPb1Z5cC1VMHk1THpmNnNfS2lLcDlBMlVWSVQ3ei0tZHgtdnlCVmVXRGFOczlkdjB3LXNDRmVlTmlVeThpenowZ25TeWFpQQ?oc=5",
       "top_source": "arabcanadanews.ca"
+    },
+    {
+      "iso3": "RUS",
+      "country_name_en": "Russia",
+      "country_name_pt": "Rússia",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 4,
+      "languages": [
+        "ru",
+        "vi"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "e_cigarettes",
+        "cigars"
+      ],
+      "stages": [
+        "enacted_in_force",
+        "proposed_bill"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-11-24",
+      "max_relevance_score": 80,
+      "top_headline_en": "Russia extends ban on e-cigarettes",
+      "top_headline_original": "Nga mở rộng lệnh cấm thuốc lá điện tử",
+      "top_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45cE9TRkM3dnJ6dEYyYlVSUmxZMk5aTXlWVWNOVXhHMllDSHJmMHZZSURvTkc3STF6cVEtN0pnNThzVTFaOFVsYUZuVzBxdGpDLWd4UGhQNDcybndXNFpnV2RDSE81RzBNQXZSRGRDUkEtV2xN?oc=5",
+      "top_source": "Tạp chí Điện tử Luật sư Việt Nam"
     },
     {
       "iso3": "USA",
@@ -759,17 +508,47 @@
       "menthol_signals": [],
       "latest_date": "2026-11-12",
       "max_relevance_score": 80,
-      "top_headline_en": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14",
+      "top_headline_en": "Smuggled cigarettes worth $110 million were seized on Highway 14",
       "top_headline_original": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14",
       "top_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0thNklpcTVLNnB4OThLbUQxQk9IMEEzc1g2Uk9vYXVUMlA5Y0MxcHN0Z3AyUkZ6QnlFRDVRYS16QUxUMktyZzdxUm9oOWIwckJrbjEwZHRhd1h4UVVPSWtqX09qQms0U0FySTFwV3RzdFNHNDM1bHpjbzk0NVRNbVg5MkxtSnFib2I2dy1mVkdsRmMySVlJWGJsb21xSFpyZThYclBnc28tU1hJZzhuV1JCSnM4T1JzaGRGWHVxMznSAbcBQVVfeXFMUEpUdXp0NmZRSWVXUF9lQUlGUDNqS0Vja1ZBb180bm1hMVpVRmhUOTg5TXBKNFZ5bnNtUU5KblJ5LVd3bXlGUU5pWHl0UzRja0VSV3NQYll5RWZiSzZzelB3VFdxdUcyc1JxSHdhWWhpVVYyTms3RXhQSGczSW51QmNCVEtjZ0RqeHB1Z0M0WThDV3Bpb3I3cGdVWTRxTFpGNkpvYWo4S2hMSlhlanV2YWViVkRZSHM4?oc=5",
       "top_source": "Diario Río Uruguay"
+    },
+    {
+      "iso3": "IDN",
+      "country_name_en": "Indonesia",
+      "country_name_pt": "Indonésia",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 5,
+      "languages": [
+        "id"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "e_cigarettes",
+        "cigarettes",
+        "cigars"
+      ],
+      "stages": [
+        "enforcement_update",
+        "proposed_bill",
+        "enacted_in_force"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-11-11",
+      "max_relevance_score": 80,
+      "top_headline_en": "The Indonesian Ulema Council (MUI) Officially Declares Vaping Haram, with Its Use and Sale Prohibited in a Fatwa",
+      "top_headline_original": "MUI Resmi Tetapkan Vape Haram, Penggunaan hingga Penjualannya Dilarang dalam Fatwa",
+      "top_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSy05M29BcHU2S0JTTjVGX280eWV0TGhrR2hyY2xTcVVNYTJfMEJJNmU2bW1xWW9ZZEN6bjB2Y1JlSlZiLWdTcXpBcmFWbDN0dnBQS25yQjBiSTBWSnFwaE8xY2hhX04yVmk3Q2hYVVNLLV9YNU9VRWRESlVpSUpPQ0FSX1RHcS00UGtnWmdpS0pWakNrTEJtMW9GRExMcjZVQ1pLMg?oc=5",
+      "top_source": "TOPIK.ID"
     },
     {
       "iso3": "TUR",
       "country_name_en": "Türkiye",
       "country_name_pt": "Turquia",
       "watch_type": "potential_legislative_change",
-      "articles_count": 4,
+      "articles_count": 5,
       "languages": [
         "tr"
       ],
@@ -782,7 +561,8 @@
         "cigars"
       ],
       "stages": [
-        "enacted_in_force"
+        "enacted_in_force",
+        "enforcement_update"
       ],
       "menthol_signals": [],
       "latest_date": "2026-11-05",
@@ -824,6 +604,63 @@
       "top_source": "Versed Vaper"
     },
     {
+      "iso3": "KAZ",
+      "country_name_en": "Kazakhstan",
+      "country_name_pt": "Cazaquistão",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 1,
+      "languages": [
+        "ru"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "e_cigarettes",
+        "cigars"
+      ],
+      "stages": [
+        "enacted_in_force"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-11-02",
+      "max_relevance_score": 80,
+      "top_headline_en": "Ban on Vapes in Kazakhstan: Fines, Excise Taxes, and Cigarette Prices in 2026",
+      "top_headline_original": "Запрет вейпов в Казахстане: штрафы, акцизы и цены на сигареты в 2026 году",
+      "top_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yMTVRMmw0aTRVX25BcklQdElHY2ZpYjhYdFk2MFIyMVFBNE9EMWZiV3BaQ2JsdFMyV3I4dUhhbFRPLUJPcWxWWWpPVmVEUTVocjMwbWFMUmtrdEJ4dGlZZEo3cjY?oc=5",
+      "top_source": "airpress.kz"
+    },
+    {
+      "iso3": "THA",
+      "country_name_en": "Thailand",
+      "country_name_pt": "Tailândia",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 2,
+      "languages": [
+        "th"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "e_cigarettes",
+        "cigars"
+      ],
+      "stages": [
+        "enacted_in_force",
+        "enforcement_update"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-10-22",
+      "max_relevance_score": 80,
+      "top_headline_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes and novel tobacco products.’ They report that Thai children as young as 7 years old are starting to smoke, while the number of young people using e-cigarettes has surged to 420,000. They urge the retention of laws prohibiting the import and sale of these products to protect the health of young people. Today (October 22, 2026), at the Parliament.",
+      "top_headline_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา น",
+      "top_url": "https://news.google.com/rss/articles/CBMihwdBVV95cUxPdkgxckhQc295dC0wRHJYTW9lQ0tOM3B1eXVmVEVDVTdXdXhNdmV6Smhwc2VHQVJIVXdlV3dOSGNEeFV5ejF3dEYzX0hjaktaQ3kzeW1GTk1Td0FPTmZtOGlWcmgyc1ZSYmFLUHowM2tjZVVVUG9ONGlJSlZ0VXk2ZHBIUkZGTW00YTJjVVBodlRBZ0ZKOHhacDVvTnQ4UlRic19FQ2lwR3NZalBXbzc2aEVPVU5hZmE5NWp4OGRyU1JrYTk4U1RZaFhkX1RlaG9QemtvekRUMlVPamdnVG9SYXh3SVlmdElBdC05dFNQT2QwX05sZFZWcWl0YlhYckJ6MHJia2tQVzhEbXRsTE1GNUZoaDRUZlpDVElsU2oycVktUmlJY3p0M3VQSjg0VTZlY0xSTlpLaU5Ia0daQUtNU3dNc2l3RENRYWRPcjZyUGdLWHF2UUdKQ3o3eDJXZGItNGlZNDA3cndMak9zRks0V3U1dlFlUzRQQXBtaGVOeTBYTkdXVTgxNnFyQ1pkbmNPNFhHYWt0SEVxWE4wQlIwYVJRdG40cHdsdURLTmhWaDFJcUdrQXBNdWFmRGt0aU5oU0QxRFE4dGtneUt0b2RfU0wwejZ6bFRxbFBEd3p1VWhiekY5OU5Qd04xZkVqS1JHR2wzM2t2MnNBeVpaQVE0ejJ1Nm5vQlFuT1AzX0RQNDJQUXZJVjJ6SDFHaE12MUpDbWphc3Bmdm0yT3BfTF9FWVVOOGsxRjRfaWp0Y1dkakRvTS1LWF9vaWZEclhPTjlTM29pNkFxcG41UjZueWN0M2pmajJsOEwxUUtrZnc2UmpNZXlfUU1SaFh1VFVpUi0tbHQxM2thNmVtWnM2bUtyUl9Kcy1pc0hUSDhoQnEzNHIzSHhjNmlJbmt6ZmIwczAyRmxXSktIUUtEZllhTi10MXJUUk1JSmpJZ1d4VlJDUnM0eWJaVmJqdy0wbDFQVngyX0ptVjdFcm11OEk2WDdsTThibXUyZlRuR0R6SnAyQTBlaVRiaUhmdjJJUHRDbUd6d1BvSV9zaTRSRDZUZ2JJS1QtSDNSTVFrNzJKRkxaZkJmbXJlOFdObXpNenkwN0YyMGVLd2k0S0RGRnNsUjFIMzBSU1gwTThEczhVTG15R3V5UDcwdjJNYW5MekYxUVFkRmY2dDdQeGc2cWIyRk5iRDZhUzJrNzQ?oc=5",
+      "top_source": "Facebook"
+    },
+    {
       "iso3": "BRA",
       "country_name_en": "Brazil",
       "country_name_pt": "Brasil",
@@ -853,6 +690,38 @@
       "top_headline_original": "Brazil and Netherlands Vape Crackdowns Highlight Limits of Nicotine Prohibition",
       "top_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTGtvalNOZDBGLVl5SjFBYzdlQVdXRUZrOERtb0VhOVpJTnJTdDlHX3Z1Qjd5RzZuRnktMFpmOU9KWF9VRDNOLWh3c0JhTWR0YUJZam5UM2RobTN0c2Fla0ttVG9sNHpmMkVDSVBUWnBJVmh5VTZOeU9xYmZaNW9RZzVoT2xMTk1sV3JIM0JJcThQeW56SXBuREtNUW9qb3U3eFhOeGFwNDhHaTljRHg3TGRfbmRqYzlmbVE?oc=5",
       "top_source": "Vaping Post"
+    },
+    {
+      "iso3": "VNM",
+      "country_name_en": "Vietnam",
+      "country_name_pt": "Vietnã",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 4,
+      "languages": [
+        "ko",
+        "vi"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "e_cigarettes",
+        "htp",
+        "cigars"
+      ],
+      "stages": [
+        "proposed_bill",
+        "enacted_in_force",
+        "enforcement_update"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-09-16",
+      "max_relevance_score": 80,
+      "top_headline_en": "Proposal to fully incorporate the concepts of e-cigarettes, heated tobacco products, and electronic devices into the law",
+      "top_headline_original": "Đề xuất bổ sung đầy đủ các khái niệm thuốc lá điện tử, thuốc lá nung nóng, thiết bị điện tử vào luật",
+      "top_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNpNzFBYzZqeHNjclRVTkFlUmFQZVRITnN3cW4tRnhZZU5BeURzZURJU3FCUF9fTDNPUURMd0owRnI5THFweGRYZGtwdFdod3RpVFZXS1FBaW9PWDR5UUZTZFp3YjRoNkNUVGdTV3pVeFd6SG4zWXpkRkpERlRVWFpiaUVIYi1QeDhiNUdUbDZia3otaTZHR1hHTVBPaVJscnA3SnhqdTBSdzJ3anBxWGVJMUUyQlNpYnF5bkFRRVlON210Qnc?oc=5",
+      "top_source": "Tạp chí Điện tử Luật sư Việt Nam"
     },
     {
       "iso3": "LKA",
@@ -908,6 +777,34 @@
       "top_headline_original": "Kuwait Tightens Tobacco and Nicotine Rules, Bans Under-21 Sales and Extends Public Smoking Restrictions to Vapes and Heated Tobacco",
       "top_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMm95V2g0VkJDYmJMX24zVC1XcUR6WnVBOEFTTmhsTFo1Zm5TQTBqaFhYV0JqVDc2LXpibGg1N2FFYl9fWmM3b0NjWWdtWlAwa2pLOFdYN2YxVlpXdTRXV08yVm00LWhzNnFSYVpTQ0ZRUnQ1ZW8zWmpwVnlNUlRLUEw0Rl9kcHVDSlhkODF0SGVjU3hqZktEWXFPQ0ZiWXdwQnNRclAzSnNnOW52VlJXdmIyOUJEdHZQcTVfbHptN0dTeFB6dWEwZGVUaC0xRnh1YWFqdERXOHRQZk5Gb0lfYVR3ZTJ1YUZVYzRXYkVMR24?oc=5",
       "top_source": "2Firsts"
+    },
+    {
+      "iso3": "CRI",
+      "country_name_en": "Costa Rica",
+      "country_name_pt": "Costa Rica",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 1,
+      "languages": [
+        "zh"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "e_cigarettes",
+        "cigars"
+      ],
+      "stages": [
+        "enacted_pending"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-07-14",
+      "max_relevance_score": 80,
+      "top_headline_en": "Costa Rica postpones comprehensive e-cigarette flavor regulations until 2027",
+      "top_headline_original": "哥斯达黎加推迟全面的电子烟口味规则至2027年",
+      "top_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMVFEcUpPYTdIYzhOV2hVbnNvNHRVX0lwYUFFUnF6Z3IzYkZ6Q21rWmNjNWt4UVNQcWgzUFpPUVZPMGFnazJKN0l6ZEZPSzZfanZYTUI4cU5Vb0U2UWNSbXVzcVZ6XzF5RHMySmVYSjlJNEdhWVNXZlhMWnJ0NXZfMF9R?oc=5",
+      "top_source": "Vaping360"
     },
     {
       "iso3": "GBR",
@@ -1110,6 +1007,32 @@
       "top_source": "Lifestyle Asia"
     },
     {
+      "iso3": "JPN",
+      "country_name_en": "Japan",
+      "country_name_pt": "Japão",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 1,
+      "languages": [
+        "ja"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "htp"
+      ],
+      "stages": [
+        "enforcement_update"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-04-13",
+      "max_relevance_score": 80,
+      "top_headline_en": "Can the flavors of \"heated tobacco products\" cause \"pneumonia\"? From a case report in Japan (Masahiko Ishida) - Expert",
+      "top_headline_original": "「加熱式タバコ」のフレーバーで「肺炎」に？ 日本の症例報告より（石田雅彦） - エキスパート",
+      "top_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbWppbDZLWHU5V2tJaGRrQlNNY0pMTTdTeHozVld5WE5kX3JFdVRnSFhwSTdacU1RMHJjbEo2SUtZSGlNM1oxdUg1a3BBUUdodFp6RVFQLWlrVnZYYXIwRlB1ZHdiUmhVWnZMZlZreUVUdHVvMDdROWF3WFJqeGUyT01HX0dTYzI5?oc=5",
+      "top_source": "Yahoo!ニュース"
+    },
+    {
       "iso3": "AUS",
       "country_name_en": "Australia",
       "country_name_pt": "Austrália",
@@ -1198,6 +1121,32 @@
       "top_source": "polskieradio.pl"
     },
     {
+      "iso3": "IND",
+      "country_name_en": "India",
+      "country_name_pt": "Índia",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 1,
+      "languages": [
+        "hi"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes"
+      ],
+      "stages": [
+        "enacted_in_force"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-01-22",
+      "max_relevance_score": 80,
+      "top_headline_en": "The BJP government has taken a major decision to impose a complete ban on all products containing gutka and tobacco in this state of the country.",
+      "top_headline_original": "देश के इस राज्य में गुटखा और तंबाकू युक्त सभी उत्पादों पर पूर्ण प्रतिबंध, बीजेपी सरकार ने लिया बड़ा फैसला",
+      "top_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbEFuVGdEaEQ3VEo5N0JUdmpZM3A5QnJCU3MwdVZQUDk0eXF4NGRJeE9jY0JIblZKdW1NQndVUkItU2F5RTF3TDFONnh3QlQzSUh6N21vZ2VzSmtLTTYtOXFweVhMQzc3aG5FYlU0SnU3MHVtbmdjazl6N3ZtTVFFbkRKN1l3Vm5OYnllREZsdEllZzJDUldROXluamN5cElva0NMNFB5dDdSNTZxRElyUnFRNjBnSnRsdW9Jb2RJUUlXN1h0NWJfLWwwaldFck5S0gHWAUFVX3lxTE82TDh4Ukk3Xzhkb055bDYwaDNEa0R3WjdhM0QzQ2VoNk1uUUdib0d5SW1RSWJiVGVjSEtQQVFwZUNEVUlOWTNSWllfZTJjN3JHMW1BcjdmRDczeEdyWE5CLTVUa2pwUnJtWUVCbDhKQTFnZ3ozYUpKVjVuREl1aDFOX1RiVzYteklwdEZGM2RMRjUyQ2xScFgta0JnclhiZC1BVGc0X3pCTTIwci1GYmhHcHMyaEN1ZHFhT3VQeHpGcktFZDRfR2F6US0zaHEyNTIxaXNBeUE?oc=5",
+      "top_source": "India TV Hindi"
+    },
+    {
       "iso3": "LVA",
       "country_name_en": "Latvia",
       "country_name_pt": "Letônia",
@@ -1279,6 +1228,59 @@
       "top_headline_original": "Luxembourg Snus Law Draws Criticism as ‘De Facto Ban’",
       "top_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazlkYUExdnZBU280VFlNYnRlYzNGbVE2U1BiZ1B1dmFhZjFHd2gxVmhCR2hzdnMzcVkyclVPb0hPMWRYUzl6LXdTTnlfVXZRYkN5ZEhrU1VxZHVYbG05d1RFX3BhTGJsbUhzTkkyTDV5cEpxQno2NVQwYmhEVEVPdlUtQS1QbTlZUWFKaXhvU05HMEdQS3c?oc=5",
       "top_source": "Tobacco Reporter"
+    },
+    {
+      "iso3": "BGD",
+      "country_name_en": "Bangladesh",
+      "country_name_pt": "Bangladesh",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 1,
+      "languages": [
+        "bn"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "cigars"
+      ],
+      "stages": [
+        "enacted_in_force"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2025-11-30",
+      "max_relevance_score": 80,
+      "top_headline_en": "Young people are addicted to flavored cigarettes",
+      "top_headline_original": "সুগন্ধি সিগারেটে ধুঁকছে তরুণরা",
+      "top_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wVjRZeDhCYmxIZVhHbzhHOXJFWmhpSXc3MXhzUGJhSmt3VnZ1Q29NSUtBd1BQRTJNUlpCR1pSNFhGREZWbDNpR3hkMUctVEpJRHZSOVcxSS1rbVdIMVM2NnBn?oc=5",
+      "top_source": "www.bangladesherkhabor.net"
+    },
+    {
+      "iso3": "KOR",
+      "country_name_en": "South Korea",
+      "country_name_pt": "Coreia do Sul",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 1,
+      "languages": [
+        "ko"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes"
+      ],
+      "stages": [
+        "enforcement_update"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2025-11-21",
+      "max_relevance_score": 80,
+      "top_headline_en": "Korean Society of Smoking Cessation and Science: \"The regulatory gap regarding synthetic nicotine is serious… The National Assembly must pass the amendment to the Tobacco Business Act.\"",
+      "top_headline_original": "대한금연학회 \"합성니코틴 규제 공백 심각… 국회, 담배사업법 개정안 처리해야\"",
+      "top_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XcHRBR19PLXNXOEd5Z3FWNlZZV2kzQzRPSGtpT01GcE1pTXc5TGVXc3lhSDlKV1hGVXlTUmJPb19Pb3RHRXN1VXFYZDhhcEpyMDJmQ1h2TlBQNjlRNGVPRlJPYUlRZmt5Y3o5ZlJvbVV1T0Q3cGhRLTVVRUhDR1E?oc=5",
+      "top_source": "헬스조선"
     },
     {
       "iso3": "SAU",
@@ -1708,8 +1710,8 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Ya es oficial: España prohíbe los vapeadores de sabores y limita las bolsas de nicotina",
-      "is_translated_en": false,
+      "title_en": "It's now official: Spain bans flavored vapes and limits nicotine pouches",
+      "is_translated_en": true,
       "title_pt": "Ya es oficial: España prohíbe los vapeadores de sabores y limita las bolsas de nicotina",
       "summary_en": "Ya es oficial: España prohíbe los vapeadores de sabores y limita las bolsas de nicotina Infobae",
       "summary_pt": "Ya es oficial: España prohíbe los vapeadores de sabores y limita las bolsas de nicotina Infobae"
@@ -1747,8 +1749,8 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "La Mesa del Tabaco ve \"carente de transparencia\" y apresurada la prohibición de sabores para vapeo",
-      "is_translated_en": false,
+      "title_en": "The Tobacco Board sees the ban on flavored vaping products as “lacking in transparency” and rushed",
+      "is_translated_en": true,
       "title_pt": "La Mesa del Tabaco ve \"carente de transparencia\" y apresurada la prohibición de sabores para vapeo",
       "summary_en": "La Mesa del Tabaco ve \"carente de transparencia\" y apresurada la prohibición de sabores para vapeo Forbes España",
       "summary_pt": "La Mesa del Tabaco ve \"carente de transparencia\" y apresurada la prohibición de sabores para vapeo Forbes España"
@@ -1786,8 +1788,8 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Interdiction des arômes dans la vape en Europe : pourquoi la France est-elle favorable à cette mesure ? (Nicotine World)",
-      "is_translated_en": false,
+      "title_en": "Ban on vape flavors in Europe: Why is France in favor of this measure? (Nicotine World)",
+      "is_translated_en": true,
       "title_pt": "Interdiction des arômes dans la vape en Europe : pourquoi la France est-elle favorable à cette mesure ? (Nicotine World)",
       "summary_en": "Interdiction des arômes dans la vape en Europe : pourquoi la France est-elle favorable à cette mesure ? (Nicotine World) Le Monde du Tabac",
       "summary_pt": "Interdiction des arômes dans la vape en Europe : pourquoi la France est-elle favorable à cette mesure ? (Nicotine World) Le Monde du Tabac"
@@ -1824,8 +1826,8 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "regional_watch",
-      "title_en": "Demain s’applique la nouvelle norme qui limite les saveurs dans les cigarettes électroniques et autres produits à la nicotine",
-      "is_translated_en": false,
+      "title_en": "Tomorrow, the new standard limiting flavors in e-cigarettes and other nicotine products comes into effect",
+      "is_translated_en": true,
       "title_pt": "Demain s’applique la nouvelle norme qui limite les saveurs dans les cigarettes électroniques et autres produits à la nicotine",
       "summary_en": "Demain s’applique la nouvelle norme qui limite les saveurs dans les cigarettes électroniques et autres produits à la nicotine Demócrata",
       "summary_pt": "Demain s’applique la nouvelle norme qui limite les saveurs dans les cigarettes électroniques et autres produits à la nicotine Demócrata"
@@ -1862,8 +1864,8 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "regional_watch",
-      "title_en": "Demain sera appliquée la nouvelle norme qui limite les saveurs des cigarettes électroniques et autres produits à la nicotine",
-      "is_translated_en": false,
+      "title_en": "Tomorrow, the new standard limiting the flavors of e-cigarettes and other nicotine products will come into effect.",
+      "is_translated_en": true,
       "title_pt": "Demain sera appliquée la nouvelle norme qui limite les saveurs des cigarettes électroniques et autres produits à la nicotine",
       "summary_en": "Demain sera appliquée la nouvelle norme qui limite les saveurs des cigarettes électroniques et autres produits à la nicotine Demócrata",
       "summary_pt": "Demain sera appliquée la nouvelle norme qui limite les saveurs des cigarettes électroniques et autres produits à la nicotine Demócrata"
@@ -1974,8 +1976,8 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "regional_watch",
-      "title_en": "IYCTC Dorong Pelarangan Vape, Minta Perlindungan Kesehatan Juga Mencakup Rokok Konvensional - Suara Merdeka Jakarta",
-      "is_translated_en": false,
+      "title_en": "IYCTC Advocates for a Ban on Vaping, Urges Health Protection to Also Cover Conventional Cigarettes - Suara Merdeka Jakarta",
+      "is_translated_en": true,
       "title_pt": "IYCTC Dorong Pelarangan Vape, Minta Perlindungan Kesehatan Juga Mencakup Rokok Konvensional - Suara Merdeka Jakarta",
       "summary_en": "IYCTC Dorong Pelarangan Vape, Minta Perlindungan Kesehatan Juga Mencakup Rokok Konvensional - Suara Merdeka Jakarta Suara Merdeka Jakarta",
       "summary_pt": "IYCTC Dorong Pelarangan Vape, Minta Perlindungan Kesehatan Juga Mencakup Rokok Konvensional - Suara Merdeka Jakarta Suara Merdeka Jakarta"
@@ -2241,8 +2243,8 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "regional_watch",
-      "title_en": "El Gobierno español aprueba de tapadillo la norma que prohíbe los aromas y sabores de los vapeadores",
-      "is_translated_en": false,
+      "title_en": "The Spanish government quietly approves the regulation banning flavors and aromas in vapes",
+      "is_translated_en": true,
       "title_pt": "El Gobierno español aprueba de tapadillo la norma que prohíbe los aromas y sabores de los vapeadores",
       "summary_en": "El Gobierno español aprueba de tapadillo la norma que prohíbe los aromas y sabores de los vapeadores Noticias de Navarra",
       "summary_pt": "El Gobierno español aprueba de tapadillo la norma que prohíbe los aromas y sabores de los vapeadores Noticias de Navarra"
@@ -2584,8 +2586,8 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14",
-      "is_translated_en": false,
+      "title_en": "Smuggled cigarettes worth $110 million were seized on Highway 14",
+      "is_translated_en": true,
       "title_pt": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14",
       "summary_en": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14 Diario Río Uruguay",
       "summary_pt": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14 Diario Río Uruguay"
@@ -2759,8 +2761,8 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "regional_watch",
-      "title_en": "MUI Terbitkan Fatwa Haram Vape, Penggunaan, Produksi, dan Perdagangan Dilarang",
-      "is_translated_en": false,
+      "title_en": "MUI Issues Fatwa Declaring Vaping, Use, Production, and Trade of Vapes Haram (Forbidden)",
+      "is_translated_en": true,
       "title_pt": "MUI Terbitkan Fatwa Haram Vape, Penggunaan, Produksi, dan Perdagangan Dilarang",
       "summary_en": "MUI Terbitkan Fatwa Haram Vape, Penggunaan, Produksi, dan Perdagangan Dilarang Pikiran-Rakyat.com",
       "summary_pt": "MUI Terbitkan Fatwa Haram Vape, Penggunaan, Produksi, dan Perdagangan Dilarang Pikiran-Rakyat.com"
@@ -2868,8 +2870,8 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "regional_watch",
-      "title_en": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。",
-      "is_translated_en": false,
+      "title_en": "The Canadian Vaping Association warns that a flavor ban could expand the illegal market.",
+      "is_translated_en": true,
       "title_pt": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。",
       "summary_en": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。 Vaping360",
       "summary_pt": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。 Vaping360"
@@ -2985,8 +2987,8 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Türkiye'ye Tarihi Sigara Yasağı Geliyor: Açık Havada Da Sigara İçmek Yasaklanıyor!",
-      "is_translated_en": false,
+      "title_en": "Historic Smoking Ban Coming to Türkiye: Smoking Outdoors Will Also Be Banned!",
+      "is_translated_en": true,
       "title_pt": "Türkiye'ye Tarihi Sigara Yasağı Geliyor: Açık Havada Da Sigara İçmek Yasaklanıyor!",
       "summary_en": "Türkiye'ye Tarihi Sigara Yasağı Geliyor: Açık Havada Da Sigara İçmek Yasaklanıyor! Onedio",
       "summary_pt": "Türkiye'ye Tarihi Sigara Yasağı Geliyor: Açık Havada Da Sigara İçmek Yasaklanıyor! Onedio"
@@ -3776,8 +3778,8 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "regional_watch",
-      "title_en": "Hà Nội chống thuốc lá điện tử: Không có vùng cấm trên không gian mạng, đời thực",
-      "is_translated_en": false,
+      "title_en": "Hanoi's fight against e-cigarettes: No-go zones in cyberspace and real life",
+      "is_translated_en": true,
       "title_pt": "Hà Nội chống thuốc lá điện tử: Không có vùng cấm trên không gian mạng, đời thực",
       "summary_en": "Hà Nội chống thuốc lá điện tử: Không có vùng cấm trên không gian mạng, đời thực Báo Sức khỏe & Đời sống",
       "summary_pt": "Hà Nội chống thuốc lá điện tử: Không có vùng cấm trên không gian mạng, đời thực Báo Sức khỏe & Đời sống"
@@ -3924,8 +3926,8 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "regional_watch",
-      "title_en": "Luật hóa lệnh cấm toàn diện thuốc lá điện tử, thuốc lá nung nóng",
-      "is_translated_en": false,
+      "title_en": "Legalizing a comprehensive ban on e-cigarettes and heated tobacco products",
+      "is_translated_en": true,
       "title_pt": "Luật hóa lệnh cấm toàn diện thuốc lá điện tử, thuốc lá nung nóng",
       "summary_en": "Luật hóa lệnh cấm toàn diện thuốc lá điện tử, thuốc lá nung nóng tiengchuong.chinhphu.vn",
       "summary_pt": "Luật hóa lệnh cấm toàn diện thuốc lá điện tử, thuốc lá nung nóng tiengchuong.chinhphu.vn"
@@ -4073,8 +4075,8 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "regional_watch",
-      "title_en": "Đề xuất cấm toàn diện thuốc lá mới và trưng bày tại điểm bán",
-      "is_translated_en": false,
+      "title_en": "Proposal for a comprehensive ban on new tobacco products and their display at points of sale",
+      "is_translated_en": true,
       "title_pt": "Đề xuất cấm toàn diện thuốc lá mới và trưng bày tại điểm bán",
       "summary_en": "Đề xuất cấm toàn diện thuốc lá mới và trưng bày tại điểm bán VnExpress",
       "summary_pt": "Đề xuất cấm toàn diện thuốc lá mới và trưng bày tại điểm bán VnExpress"
@@ -4839,8 +4841,8 @@
       ],
       "regulatory_stage": "proposed_bill",
       "baseline_delta": "regional_watch",
-      "title_en": "爱尔兰电子烟新法案通过众议院，拟限制口味、包装和零售陈列",
-      "is_translated_en": false,
+      "title_en": "Ireland's new e-cigarette bill passes the House of Representatives, proposing restrictions on flavors, packaging, and retail displays",
+      "is_translated_en": true,
       "title_pt": "爱尔兰电子烟新法案通过众议院，拟限制口味、包装和零售陈列",
       "summary_en": "爱尔兰电子烟新法案通过众议院，拟限制口味、包装和零售陈列 cn.2firsts.com",
       "summary_pt": "爱尔兰电子烟新法案通过众议院，拟限制口味、包装和零售陈列 cn.2firsts.com"
