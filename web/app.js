@@ -2770,6 +2770,11 @@ function getCitationFormats(lang) {
         html: `A. L. Oliveira da Silva, &ldquo;Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina,&rdquo; 27 nov. 2026. [Online]. Disponível em: ${urlLink}. [Acesso em: data].`,
       },
       {
+        style: 'ABNT (NBR 6023)',
+        plain: `OLIVEIRA DA SILVA, André Luiz. Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina. 27 nov. 2026. Disponível em: ${OBSERVATORY_URL}. Acesso em: [data].`,
+        html: `OLIVEIRA DA SILVA, André Luiz. <strong>Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina</strong>. 27 nov. 2026. Disponível em: ${urlLink}. Acesso em: [data].`,
+      },
+      {
         style: 'BibTeX',
         plain: bibtexPt,
         isCode: true,
@@ -2817,6 +2822,11 @@ function getCitationFormats(lang) {
       style: 'IEEE',
       plain: `A. L. Oliveira da Silva, "Global Observatory on Additives in Tobacco and Nicotine Products," Nov. 27, 2026. [Online]. Available: ${OBSERVATORY_URL}. [Accessed: date].`,
       html: `A. L. Oliveira da Silva, &ldquo;Global Observatory on Additives in Tobacco and Nicotine Products,&rdquo; Nov. 27, 2026. [Online]. Available: ${urlLink}. [Accessed: date].`,
+    },
+    {
+      style: 'ABNT (NBR 6023)',
+      plain: `OLIVEIRA DA SILVA, André Luiz. Global Observatory on Additives in Tobacco and Nicotine Products. 27 Nov. 2026. Available from: ${OBSERVATORY_URL}. Accessed: [date].`,
+      html: `OLIVEIRA DA SILVA, André Luiz. <strong>Global Observatory on Additives in Tobacco and Nicotine Products</strong>. 27 Nov. 2026. Available from: ${urlLink}. Accessed: [date].`,
     },
     {
       style: 'BibTeX',
