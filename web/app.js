@@ -781,11 +781,21 @@ function updateKpis() {
   document.getElementById('kpi-radar-count').textContent = radarCount;
   document.getElementById('nav-radar-badge').textContent = radarCount;
   if (state.newsData) {
-    const m = state.newsData.metadata;
-    document.getElementById('kpi-radar-sub').textContent =
+    const yearCounts = {};
+    for (const a of state.newsData.articles || []) {
+      const yr = (a.published_date || '').slice(0, 4);
+      if (/^\d{4}$/.test(yr)) {
+        yearCounts[yr] = (yearCounts[yr] || 0) + 1;
+      }
+    }
+    const years = Object.keys(yearCounts).sort((a, b) => a.localeCompare(b));
+    const unitFor = (n) =>
       state.lang === 'pt'
-        ? `${m.languages_with_hits}/${m.languages_configured} idiomas com resultados`
-        : `${m.languages_with_hits}/${m.languages_configured} languages with hits`;
+        ? (n === 1 ? 'alerta' : 'alertas')
+        : (n === 1 ? 'alert' : 'alerts');
+    document.getElementById('kpi-radar-sub').textContent = years.length
+      ? years.map((yr) => `${yr} - ${yearCounts[yr]} ${unitFor(yearCounts[yr])}`).join(' / ')
+      : t('kpi_radar_sub_default');
   } else {
     document.getElementById('kpi-radar-sub').textContent = t('kpi_radar_sub_default');
   }
