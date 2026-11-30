@@ -74,7 +74,7 @@ COUNTRY_SEARCH_PROFILES: dict[str, dict[str, Any]] = {
         "hl": "en-GB",
         "gl": "GB",
         "ceid": "GB:en",
-        "match_needles": ["united kingdom", "u.k.", "uk ", "britain", "england", "scotland", "wales", "tobacco and vapes bill"],
+        "match_needles": ["united kingdom", "u.k.", "uk", "britain", "england", "scotland", "wales", "tobacco and vapes bill"],
     },
     "HKG": {
         "queries": [
@@ -286,6 +286,196 @@ COUNTRY_SEARCH_PROFILES: dict[str, dict[str, Any]] = {
         "ceid": "UY:es-419",
         "match_needles": ["uruguay"],
     },
+    "AUT": {
+        "queries": [
+            '("Austria" OR "Österreich") (tabak OR "e-zigarette" OR menthol OR aroma OR nikotinbeutel OR vape) (verbot OR gesetz OR regulation)',
+        ],
+        "lang_sequence": ["de"],
+        "hl": "de",
+        "gl": "AT",
+        "ceid": "AT:de",
+        "match_needles": ["austria", "austrian", "österreich"],
+    },
+    "HUN": {
+        "queries": [
+            '("Hungary" OR "Magyarország") (tobacco OR vape OR menthol OR flavour OR flavor OR "e-cigarette" OR dohány OR ízesített) (ban OR law OR regulation OR tilalom)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "HU",
+        "ceid": "HU:en",
+        "match_needles": ["hungary", "hungarian", "magyarország"],
+    },
+    "ROU": {
+        "queries": [
+            '("Romania" OR "România") (tobacco OR vape OR menthol OR flavour OR flavor OR tutun OR "țigări electronice") (ban OR law OR regulation OR interzicere)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "RO",
+        "ceid": "RO:en",
+        "match_needles": ["romania", "romanian", "românia"],
+    },
+    "SVK": {
+        "queries": [
+            '("Slovakia" OR "Slovensko") (tobacco OR vape OR menthol OR flavour OR flavor OR "nicotine pouch") (ban OR law OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "SK",
+        "ceid": "SK:en",
+        "match_needles": ["slovakia", "slovak", "slovensko"],
+    },
+    "SVN": {
+        "queries": [
+            '("Slovenia" OR "Slovenija") (tobacco OR vape OR menthol OR flavour OR flavor OR "e-cigarette") (ban OR law OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "SI",
+        "ceid": "SI:en",
+        "match_needles": ["slovenia", "slovenian", "slovenija"],
+    },
+    "LTU": {
+        "queries": [
+            '("Lithuania" OR "Lietuva") (tobacco OR vape OR menthol OR flavour OR flavor OR "e-cigarette") (ban OR law OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "LT",
+        "ceid": "LT:en",
+        "match_needles": ["lithuania", "lithuanian", "lietuva"],
+    },
+    "CYP": {
+        "queries": [
+            '("Cyprus") (tobacco OR vape OR menthol OR flavour OR flavor OR cigarette) (ban OR law OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "CY",
+        "ceid": "CY:en",
+        "match_needles": ["cyprus", "cypriot"],
+    },
+    "MLT": {
+        "queries": [
+            '("Malta") (tobacco OR vape OR menthol OR flavour OR flavor OR cigarette) (ban OR law OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "MT",
+        "ceid": "MT:en",
+        "match_needles": ["malta", "maltese"],
+    },
+    "ALB": {
+        "queries": [
+            '("Albania" OR "Shqipëria") (tobacco OR vape OR menthol OR flavour OR cigarette) (ban OR law OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "US",
+        "ceid": "US:en",
+        "match_needles": ["albania", "albanian", "shqipëria"],
+    },
+    "MDA": {
+        "queries": [
+            '("Moldova") (tobacco OR vape OR menthol OR flavour OR cigarette) (ban OR law OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "US",
+        "ceid": "US:en",
+        "match_needles": ["moldova", "moldovan"],
+    },
+    "MNE": {
+        "queries": [
+            '("Montenegro") (tobacco OR vape OR menthol OR flavour OR cigarette) (ban OR law OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "US",
+        "ceid": "US:en",
+        "match_needles": ["montenegro"],
+    },
+    "BHR": {
+        "queries": [
+            '("Bahrain" OR "البحرين") (tobacco OR vape OR menthol OR flavour OR cigarette OR السجائر OR التبغ) (ban OR law OR regulation OR حظر)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "US",
+        "ceid": "US:en",
+        "match_needles": ["bahrain", "bahraini", "البحرين"],
+    },
+    "OMN": {
+        "queries": [
+            '("Oman" OR "Sultanate of Oman" OR "سلطنة عمان") (tobacco OR vape OR menthol OR flavour OR cigarette OR التبغ) (ban OR law OR regulation OR حظر)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "US",
+        "ceid": "US:en",
+        "match_needles": ["oman", "oman's", "sultanate of oman", "سلطنة عمان"],
+    },
+    "QAT": {
+        "queries": [
+            '("Qatar" OR "قطر") (tobacco OR vape OR menthol OR flavour OR cigarette OR التبغ) (ban OR law OR regulation OR حظر)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "US",
+        "ceid": "US:en",
+        "match_needles": ["qatar", "qatari", "قطر"],
+    },
+    "SEN": {
+        "queries": [
+            '("Senegal" OR "Sénégal") (tabac OR tobacco OR cigarette OR vape OR menthol OR arôme) (loi OR interdiction OR ban OR regulation)',
+        ],
+        "lang_sequence": ["fr", "en"],
+        "hl": "fr",
+        "gl": "SN",
+        "ceid": "SN:fr",
+        "match_needles": ["senegal", "sénégal"],
+    },
+    "COG": {
+        "queries": [
+            '("Republic of the Congo" OR "Congo-Brazzaville") (tabac OR tobacco OR cigarette OR vape OR menthol) (loi OR interdiction OR ban)',
+        ],
+        "lang_sequence": ["en", "fr"],
+        "hl": "en-US",
+        "gl": "US",
+        "ceid": "US:en",
+        "match_needles": ["congo", "brazzaville"],
+    },
+    "UGA": {
+        "queries": [
+            '("Uganda") (tobacco OR cigarette OR vape OR menthol OR shisha OR flavour) (ban OR law OR control OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-UG",
+        "gl": "UG",
+        "ceid": "UG:en",
+        "match_needles": ["uganda", "ugandan"],
+    },
+    "ETH": {
+        "queries": [
+            '("Ethiopia") (tobacco OR cigarette OR vape OR menthol OR shisha OR flavour) (ban OR law OR proclamation OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-ET",
+        "gl": "ET",
+        "ceid": "ET:en",
+        "match_needles": ["ethiopia", "ethiopian"],
+    },
+    "MUS": {
+        "queries": [
+            '("Mauritius") (tobacco OR cigarette OR vape OR menthol OR flavour) (ban OR law OR regulation)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "MU",
+        "ceid": "MU:en",
+        "match_needles": ["mauritius", "mauritian"],
+    },
 }
 
 # Clean search aliases for mapped countries whose official ISO name is verbose or multi-word
@@ -361,7 +551,9 @@ class CountryScoutAgent:
         iso3 = jurisdiction["iso3"]
         name_en = jurisdiction["name_en"]
         if iso3 in COUNTRY_SEARCH_PROFILES:
-            return COUNTRY_SEARCH_PROFILES[iso3]
+            plan = dict(COUNTRY_SEARCH_PROFILES[iso3])
+            plan["queries"] = list(plan["queries"])
+            return plan
 
         q_name = CLEAN_QUERY_NAME.get(iso3, name_en)
         short_needle = name_en.split("(")[0].strip().lower()
@@ -371,9 +563,9 @@ class CountryScoutAgent:
         elif iso3 == "TUR":
             needles.extend(["turkey", "türkiye"])
         elif iso3 == "NER":
-            needles = [" niger ", "niger's"]
+            needles = ["niger", "niger's"]
         elif iso3 == "OMN":
-            needles = [" oman ", "oman's", "sultanate of oman"]
+            needles = ["oman", "oman's", "sultanate of oman"]
 
         return {
             "queries": [
@@ -386,6 +578,21 @@ class CountryScoutAgent:
             "match_needles": needles,
         }
 
+    def _build_fallback_query(self, jurisdiction: dict[str, Any]) -> str:
+        iso3 = jurisdiction["iso3"]
+        name_en = jurisdiction["name_en"]
+        q_name = CLEAN_QUERY_NAME.get(iso3, name_en.split("(")[0].strip())
+        return f'("{q_name}") (tobacco OR cigarette OR vape OR "e-cigarette" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)'
+
+    @staticmethod
+    def _needle_matches(blob: str, needle: str) -> bool:
+        n = needle.strip().lower()
+        if not n:
+            return False
+        if all(ord(c) < 128 for c in n):
+            return bool(re.search(rf"(?<![a-z0-9]){re.escape(n)}(?![a-z0-9])", blob))
+        return n in blob
+
     def _is_relevant_to_country(
         self, title: str, snippet: str, lang_code: str, match_needles: list[str]
     ) -> bool:
@@ -393,7 +600,7 @@ class CountryScoutAgent:
         en_cfg = LANG_BY_CODE["en"]
         blob = f" {title} {snippet} ".lower()
 
-        has_country = any(n in blob for n in match_needles)
+        has_country = any(self._needle_matches(blob, n) for n in match_needles)
         if not has_country:
             return False
 
@@ -407,7 +614,7 @@ class CountryScoutAgent:
         return has_tobacco and (has_additive or has_policy)
 
     def fetch_for_jurisdiction(
-        self, jurisdiction: dict[str, Any], max_items: int = 3
+        self, jurisdiction: dict[str, Any], max_items: int = 5
     ) -> dict[str, Any]:
         iso3 = jurisdiction["iso3"]
         name_en = jurisdiction["name_en"]
@@ -415,22 +622,39 @@ class CountryScoutAgent:
         who_region = jurisdiction.get("who_region", "")
         plan = self._build_plan(jurisdiction)
 
+        queries = list(plan["queries"])
+        lang_seq = list(plan.get("lang_sequence", ["en"]))
+        fallback_q = self._build_fallback_query(jurisdiction)
+        if fallback_q not in queries:
+            queries.append(fallback_q)
+            lang_seq.append("en")
+
         collected: list[dict[str, Any]] = []
         seen_titles: set[str] = set()
         errors: list[str] = []
 
-        for q_idx, query in enumerate(plan["queries"]):
-            lang_seq = plan.get("lang_sequence", ["en"])
+        for q_idx, query in enumerate(queries):
+            if len(collected) >= max_items:
+                break
+            is_fallback = q_idx == len(queries) - 1 and q_idx >= len(plan["queries"])
             lang_code = lang_seq[min(q_idx, len(lang_seq) - 1)]
             lang_cfg = LANG_BY_CODE.get(lang_code) or LANG_BY_CODE["en"]
 
             scoped_query = f"{query} after:{self.min_date}" if self.min_date else query
-            params = {
-                "q": scoped_query,
-                "hl": plan.get("hl", lang_cfg["hl"]),
-                "gl": plan.get("gl", lang_cfg["gl"]),
-                "ceid": plan.get("ceid", lang_cfg["ceid"]),
-            }
+            if is_fallback:
+                params = {
+                    "q": scoped_query,
+                    "hl": "en-US",
+                    "gl": "US",
+                    "ceid": "US:en",
+                }
+            else:
+                params = {
+                    "q": scoped_query,
+                    "hl": plan.get("hl", lang_cfg["hl"]),
+                    "gl": plan.get("gl", lang_cfg["gl"]),
+                    "ceid": plan.get("ceid", lang_cfg["ceid"]),
+                }
             url = f"{self.RSS_BASE}?{urllib.parse.urlencode(params)}"
             try:
                 resp = self.session.get(url, timeout=self.timeout)
@@ -486,14 +710,11 @@ class CountryScoutAgent:
                         "url": link,
                     }
                 )
-                if len(collected) >= max_items:
-                    break
-            if len(collected) >= max_items:
-                break
 
+        collected.sort(key=lambda x: x.get("published_date", ""), reverse=True)
         return {
             "iso3": iso3,
             "status": "ok" if not errors or collected else "partial_error",
             "errors": errors,
-            "items": collected,
+            "items": collected[:max_items],
         }

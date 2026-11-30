@@ -352,6 +352,36 @@ def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict
     return kept
 
 
+def build_country_recent_alerts(
+    articles: list[dict[str, Any]],
+    known_isos: set[str],
+    limit: int = 5,
+) -> dict[str, list[dict[str, Any]]]:
+    """Return up to the N most recent Radar alerts for each mapped jurisdiction."""
+    grouped: dict[str, list[dict[str, Any]]] = {iso: [] for iso in sorted(known_isos)}
+    ordered = sorted(
+        articles,
+        key=lambda x: (x.get("published_date", ""), int(x.get("relevance_score", 0))),
+        reverse=True,
+    )
+    for art in ordered:
+        iso = art.get("country_iso3")
+        if iso in grouped and len(grouped[iso]) < limit:
+            grouped[iso].append(
+                {
+                    "title_en": art.get("title_en") or art.get("title_original") or "",
+                    "title_original": art.get("title_original") or "",
+                    "language_code": art.get("language_code") or "en",
+                    "published_date": art.get("published_date") or "",
+                    "source": art.get("source") or "",
+                    "url": art.get("url") or "",
+                    "regulatory_stage": art.get("regulatory_stage") or "",
+                    "relevance_score": int(art.get("relevance_score", 0)),
+                }
+            )
+    return grouped
+
+
 def run_radar(
     selected_langs: list[dict[str, Any]],
     max_per_lang: int = 6,
@@ -362,9 +392,9 @@ def run_radar(
     country_mode: str = "all",
     country_batch_size: int = 16,
     country_isos: list[str] | None = None,
-    max_per_country: int = 3,
+    max_per_country: int = 5,
     merge_existing: bool = True,
-    max_history_per_country: int = 8,
+    max_history_per_country: int = 10,
 ) -> dict[str, Any]:
     jurisdictions = load_policies_jurisdictions()
     known_isos = {j["iso3"] for j in jurisdictions if j.get("iso3")}
@@ -491,6 +521,7 @@ def run_radar(
     potential_changes_only = [
         w for w in monitoring_watchlist if w["watch_type"] == "potential_legislative_change"
     ]
+    country_recent_alerts = build_country_recent_alerts(classified, known_isos, limit=5)
 
     payload = {
         "metadata": {
@@ -504,6 +535,7 @@ def run_radar(
             "country_scouts_run": country_scouts_run,
             "mapped_jurisdictions_total": len(known_isos),
             "mapped_jurisdictions_with_news": len(country_coverage),
+            "countries_with_5_alerts": sum(1 for iso in known_isos if len(country_recent_alerts.get(iso, [])) >= 5),
             "country_coverage": country_coverage,
             "history_merged_items": history_merged_items,
             "total_items": len(classified),
@@ -520,6 +552,7 @@ def run_radar(
         "language_stats": language_stats,
         "monitoring_watchlist": monitoring_watchlist,
         "potential_new_jurisdictions": potential_new_only,
+        "country_recent_alerts": country_recent_alerts,
         "articles": classified,
     }
 
@@ -576,8 +609,8 @@ def main() -> None:
     parser.add_argument(
         "--max-per-country",
         type=int,
-        default=3,
-        help="Maximum new items fetched per country scout (default: 3)",
+        default=5,
+        help="Maximum new items fetched per country scout (default: 5)",
     )
     parser.add_argument(
         "--no-merge-existing",
@@ -587,8 +620,8 @@ def main() -> None:
     parser.add_argument(
         "--max-history-per-country",
         type=int,
-        default=8,
-        help="Maximum retained historical articles per country (default: 8)",
+        default=10,
+        help="Maximum retained historical articles per country (default: 10)",
     )
     parser.add_argument(
         "--output",

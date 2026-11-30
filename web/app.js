@@ -736,11 +736,11 @@ function getFilteredJurisdictions() {
 /* INIT & DATA LOADING */
 async function bootstrap() {
   const [policiesRes, usRes, refsRes, geoRes, newsRes] = await Promise.all([
-    fetch('data/policies.json'),
+    fetch('data/policies.json', { cache: 'no-cache' }),
     fetch('data/us_local.json'),
     fetch('data/references.json'),
     fetch('data/world.geojson'),
-    fetch('data/news_updates.json').catch(() => null),
+    fetch('data/news_updates.json', { cache: 'no-cache' }).catch(() => null),
   ]);
 
   state.policies = await policiesRes.json();
@@ -1649,9 +1649,13 @@ function openCountryDrawer(iso) {
     .map((p) => `<span class="badge badge-slate">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
     .join(' ');
 
-  const matchingNews = (state.newsData?.articles || [])
-    .filter((a) => a.country_iso3 === j.iso3 || (j.regional_bloc === 'EU' && a.country_iso3 === 'EUR'))
-    .sort((a, b) => (b.published_date || '').localeCompare(a.published_date || '') || (b.relevance_score || 0) - (a.relevance_score || 0));
+  const precomputedAlerts = state.newsData?.country_recent_alerts?.[j.iso3];
+  const matchingNews = (Array.isArray(precomputedAlerts) && precomputedAlerts.length)
+    ? precomputedAlerts
+    : (state.newsData?.articles || [])
+        .filter((a) => a.country_iso3 === j.iso3 || (j.regional_bloc === 'EU' && a.country_iso3 === 'EUR'))
+        .sort((a, b) => (b.published_date || '').localeCompare(a.published_date || '') || (b.relevance_score || 0) - (a.relevance_score || 0));
+  const radarUpdatedDate = (state.newsData?.metadata?.generated_at_utc || '').slice(0, 10);
 
   const sourceWord = state.lang === 'pt' ? 'Fonte' : 'Source';
   const refsHtml = (j.reference_ids || [])
@@ -1728,20 +1732,27 @@ function openCountryDrawer(iso) {
 
     ${subSectionHtml}
 
-    ${matchingNews.length ? `
-      <div class="drawer-section">
-        <h3>${state.lang === 'pt' ? 'Alertas Recentes do Radar Regulatório' : 'Recent Regulatory Radar Alerts'}</h3>
+    <div class="drawer-section">
+      <h3>${state.lang === 'pt'
+        ? `Alertas Recentes do Radar Regulatório (${Math.min(5, matchingNews.length)}${radarUpdatedDate ? ` · atualizado em ${radarUpdatedDate}` : ''})`
+        : `Recent Regulatory Radar Alerts (${Math.min(5, matchingNews.length)}${radarUpdatedDate ? ` · updated ${radarUpdatedDate}` : ''})`}</h3>
+      ${matchingNews.length ? `
         <ul class="ref-list">
           ${matchingNews.slice(0, 5).map((n) => {
             const showOriginalPrimary = n.language_code === 'en' || (state.lang === 'pt' && n.language_code === 'pt');
             const title = showOriginalPrimary
               ? n.title_original
               : (n.title_en || n.title_original);
-            return `<li><strong>[${n.language_code.toUpperCase()}]</strong> ${escapeHtml(title)} (${n.published_date}) — <a href="${escapeHtml(n.url)}" target="_blank" rel="noopener">${sourceWord}</a></li>`;
+            const srcLabel = n.source ? ` · ${escapeHtml(n.source)}` : '';
+            return `<li><strong>[${n.language_code.toUpperCase()}]</strong> ${escapeHtml(title)} (${escapeHtml(n.published_date)}${srcLabel}) — <a href="${escapeHtml(n.url)}" target="_blank" rel="noopener">${sourceWord}</a></li>`;
           }).join('')}
         </ul>
-      </div>
-    ` : ''}
+      ` : `
+        <p class="muted-note">${state.lang === 'pt'
+          ? 'Nenhum alerta regulatório recente identificado no monitoramento desde 2025.'
+          : 'No recent regulatory alerts identified in automated monitoring since 2025.'}</p>
+      `}
+    </div>
 
     <div class="drawer-section" style="border-bottom:none;">
       <h3>${state.lang === 'pt' ? 'Referências Bibliográficas' : 'References'}</h3>

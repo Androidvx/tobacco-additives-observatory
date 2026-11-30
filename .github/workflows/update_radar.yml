@@ -43,10 +43,10 @@ jobs:
         run: |
           if [ -n "$GEMINI_API_KEY" ]; then
             echo "[Radar] GEMINI_API_KEY detected — running with --use-llm"
-            python -m agents.orchestrator --max-per-lang 8 --country-mode all --max-per-country 3 --use-llm
+            python -m agents.orchestrator --max-per-lang 8 --country-mode all --max-per-country 5 --max-history-per-country 10 --use-llm
           else
             echo "[Radar] GEMINI_API_KEY not set — running in multilingual_lexicon mode"
-            python -m agents.orchestrator --max-per-lang 8 --country-mode all --max-per-country 3
+            python -m agents.orchestrator --max-per-lang 8 --country-mode all --max-per-country 5 --max-history-per-country 10
           fi
           python -c "import json; m=json.load(open('web/data/news_updates.json', encoding='utf-8'))['metadata']; print('[Radar] classifier_mode:', m.get('classifier_mode'), '| total_items:', m.get('total_items'), '| mapped_jurisdictions:', f\"{m.get('mapped_jurisdictions_with_news')}/{m.get('mapped_jurisdictions_total')}\")"
 
