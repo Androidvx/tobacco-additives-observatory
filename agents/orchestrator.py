@@ -272,6 +272,86 @@ def backfill_missing_translations(articles: list[dict[str, Any]]) -> int:
     return updated
 
 
+_DEDUP_STOPWORDS = {
+    "the", "and", "for", "with", "that", "from", "into", "new", "will", "are",
+    "its", "their", "about", "after", "under", "over", "amid", "soon", "says",
+    "over", "how", "why", "what", "who",
+}
+
+
+def _en_tokens(text: str) -> set[str]:
+    return set(re.findall(r"[a-z0-9]{3,}", (text or "").lower())) - _DEDUP_STOPWORDS
+
+
+def _parse_iso_date(s: str | None) -> datetime | None:
+    try:
+        return datetime.strptime((s or "")[:10], "%Y-%m-%d")
+    except Exception:
+        return None
+
+
+def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Remove duplicate and cross-language mirror articles, preferring English headlines."""
+    ranked = sorted(
+        articles,
+        key=lambda a: (
+            2 if a.get("language_code") == "en" else (1 if a.get("language_code") == "pt" else 0),
+            1 if a.get("country_iso3") and a.get("country_iso3") not in ("EUR", "GLOBAL") else 0,
+            1 if a.get("target_iso3") else 0,
+            int(a.get("relevance_score", 0)),
+            a.get("published_date", ""),
+        ),
+        reverse=True,
+    )
+
+    kept: list[dict[str, Any]] = []
+    kept_meta: list[tuple[str, str, str, str, datetime | None, str | None, set[str]]] = []
+
+    for art in ranked:
+        u = (art.get("url") or "").split("?")[0].strip()
+        t_orig = re.sub(r"\W+", "", (art.get("title_original") or "").lower())[:65]
+        t_en = re.sub(r"[^a-z0-9]+", "", (art.get("title_en") or "").lower())[:65]
+        src = (art.get("source") or "").strip().lower()
+        dt = _parse_iso_date(art.get("published_date"))
+        iso = art.get("country_iso3")
+        toks = _en_tokens(art.get("title_en") or art.get("title_original") or "")
+
+        is_dup = False
+        for ku, kt_orig, kt_en, ksrc, kdt, kiso, ktoks in kept_meta:
+            if (u and u == ku) or (t_orig and t_orig == kt_orig) or (t_en and len(t_en) >= 18 and t_en == kt_en):
+                is_dup = True
+                break
+            if not toks or not ktoks:
+                continue
+            inter = len(toks & ktoks)
+            jacc = inter / len(toks | ktoks)
+            day_diff = abs((dt - kdt).days) if (dt and kdt) else 999
+            same_src = bool(src and src == ksrc)
+            if same_src:
+                if day_diff <= 3 and jacc >= 0.30:
+                    is_dup = True
+                    break
+                if day_diff <= 1 and iso and iso == kiso and inter >= 2:
+                    is_dup = True
+                    break
+                if iso and iso == kiso and jacc >= 0.55:
+                    is_dup = True
+                    break
+            elif day_diff <= 2 and jacc >= 0.72:
+                is_dup = True
+                break
+
+        if not is_dup:
+            kept.append(art)
+            kept_meta.append((u, t_orig, t_en, src, dt, iso, toks))
+
+    kept.sort(
+        key=lambda x: (x.get("published_date", ""), int(x.get("relevance_score", 0))),
+        reverse=True,
+    )
+    return kept
+
+
 def run_radar(
     selected_langs: list[dict[str, Any]],
     max_per_lang: int = 6,
@@ -374,6 +454,9 @@ def run_radar(
         history_merged_items = 0
 
     backfill_missing_translations(classified)
+    for art in classified:
+        classifier.reclassify_article_country(art)
+    classified = deduplicate_classified_articles(classified)
 
     per_lang_counts = Counter(a["language_code"] for a in classified)
     per_cat_counts = Counter(c for a in classified for c in a["policy_categories"])
