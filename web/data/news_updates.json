@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-11-30T23:37:48Z",
+    "generated_at_utc": "2026-12-01T23:41:29Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
@@ -10,7 +10,7 @@
     "country_scouts_run": 63,
     "mapped_jurisdictions_total": 63,
     "mapped_jurisdictions_with_news": 45,
-    "countries_with_5_alerts": 17,
+    "countries_with_5_alerts": 19,
     "country_coverage": {
       "ESP": 7,
       "FRA": 9,
@@ -21,7 +21,7 @@
       "ARE": 1,
       "HUN": 2,
       "ALB": 4,
-      "POL": 4,
+      "POL": 5,
       "TUR": 4,
       "IRL": 6,
       "SWE": 1,
@@ -38,8 +38,8 @@
       "MUS": 1,
       "GBR": 6,
       "AUT": 3,
+      "NLD": 5,
       "MDA": 2,
-      "NLD": 4,
       "NGA": 5,
       "OMN": 2,
       "BEL": 6,
@@ -59,24 +59,24 @@
       "EST": 1
     },
     "history_merged_items": 51,
-    "total_items": 231,
+    "total_items": 234,
     "monitoring_watchlist_count": 54,
     "potential_new_jurisdictions_count": 11,
     "potential_legislative_changes_count": 43,
     "potential_new_articles_count": 41,
-    "known_jurisdiction_updates_count": 185,
+    "known_jurisdiction_updates_count": 187,
     "category_counts": {
-      "design_sensorial": 216,
-      "sales_ban": 13,
-      "design_functional": 5,
+      "design_sensorial": 218,
+      "sales_ban": 14,
+      "design_functional": 6,
       "design_health_concerns": 2,
-      "packaging_labelling": 3
+      "packaging_labelling": 5
     },
     "stage_counts": {
       "enacted_in_force": 140,
       "enacted_pending": 6,
       "enforcement_update": 45,
-      "proposed_bill": 27,
+      "proposed_bill": 30,
       "litigation_challenge": 10,
       "reversed_repealed": 3
     }
@@ -94,7 +94,7 @@
         "AFR",
         "SEAR"
       ],
-      "items_count": 130,
+      "items_count": 133,
       "status": "ok",
       "errors": []
     },
@@ -677,17 +677,18 @@
       "country_name_en": "Poland",
       "country_name_pt": "Polônia",
       "watch_type": "potential_legislative_change",
-      "articles_count": 4,
+      "articles_count": 5,
       "languages": [
         "en"
       ],
       "policy_categories": [
-        "design_sensorial"
+        "design_sensorial",
+        "sales_ban"
       ],
       "products": [
         "e_cigarettes",
-        "htp",
-        "nicotine_pouches"
+        "nicotine_pouches",
+        "htp"
       ],
       "stages": [
         "enacted_in_force",
@@ -695,7 +696,7 @@
       ],
       "menthol_signals": [],
       "latest_date": "2026-11-16",
-      "max_relevance_score": 80,
+      "max_relevance_score": 95,
       "top_headline_en": "Poland: The president signs the vape excise law, the sector enters a new fiscal era",
       "top_headline_original": "Poland: The president signs the vape excise law, the sector enters a new fiscal era",
       "top_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGxUbEw3blkwVm55b0ZBalZmUHBVWjY4eGtWRjJSXzI5VFg5M1ZDakdhbm1iNzlaZGtrMlB4R01Ic250WmFBT25Tbk5SSU1OT2xhLXNicWFSSXJNbzM4aXEyUWdxVTR0MjN1MjdpVHMzeXZuTDhyVGtCdld3clUtNVhBR1dKQU0yRkJR?oc=5",
@@ -1284,6 +1285,36 @@
       "top_source": "EUWID Recycling und Entsorgung"
     },
     {
+      "iso3": "NLD",
+      "country_name_en": "Netherlands",
+      "country_name_pt": "Países Baixos",
+      "watch_type": "potential_legislative_change",
+      "articles_count": 5,
+      "languages": [
+        "en"
+      ],
+      "policy_categories": [
+        "design_functional",
+        "packaging_labelling",
+        "design_sensorial"
+      ],
+      "products": [
+        "nicotine_pouches",
+        "e_cigarettes"
+      ],
+      "stages": [
+        "proposed_bill",
+        "enacted_in_force"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-07-04",
+      "max_relevance_score": 95,
+      "top_headline_en": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
+      "top_headline_original": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
+      "top_url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/28127",
+      "top_source": "European Commission (EU TRIS)"
+    },
+    {
       "iso3": "MDA",
       "country_name_en": "Moldova",
       "country_name_pt": "Moldávia",
@@ -1308,32 +1339,6 @@
       "top_headline_en": "Moldova Aligning New Smoking Bans with EU Standards",
       "top_headline_original": "Moldova Aligning New Smoking Bans with EU Standards",
       "top_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVpiOHlrc2E1Zy00al8yek5jU0lrRl9QenBueGlLX28wSFg2UGNpX1Z0dk45cUpoSzM5QTczNklHaml6QmEtQ2JYZkxndUtLU2MxUzBEXzYtODRrSkFaVmppNmNkZ3pKRjVwam5NNlFKWEVLZ1pBZVU1cDZDeXFFbTNndDNFQ1ZLVVNRcTg2bzBmN2xQcXc?oc=5",
-      "top_source": "Tobacco Reporter"
-    },
-    {
-      "iso3": "NLD",
-      "country_name_en": "Netherlands",
-      "country_name_pt": "Países Baixos",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 4,
-      "languages": [
-        "en"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "e_cigarettes"
-      ],
-      "stages": [
-        "enacted_in_force"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-06-12",
-      "max_relevance_score": 80,
-      "top_headline_en": "Netherlands Rules Out Disposable Vape, Filter Bans",
-      "top_headline_original": "Netherlands Rules Out Disposable Vape, Filter Bans",
-      "top_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0NyMmQ1Q19lU1FmSWxpOVBaWWNSWDdRNVg0aGYwa1JXdC1xQnRTNFc2aXUwQUNzTDdNcC1QVTdqWUh1UExPVnZuUEF6YVZ1NkVGNFJUdHNzdk1qd1dxTXlOTHkwSXJuRXh5OTdvZnhNRGR3N2dSc1ZBT0dIeEdJUC1pN09yYTVYNGdPcGg4U1dyTE0?oc=5",
       "top_source": "Tobacco Reporter"
     },
     {
@@ -3384,6 +3389,16 @@
     ],
     "NLD": [
       {
+        "title_en": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
+        "title_original": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
+        "language_code": "en",
+        "published_date": "2026-07-04",
+        "source": "European Commission (EU TRIS)",
+        "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/28127",
+        "regulatory_stage": "proposed_bill",
+        "relevance_score": 95
+      },
+      {
         "title_en": "Netherlands Rules Out Disposable Vape, Filter Bans",
         "title_original": "Netherlands Rules Out Disposable Vape, Filter Bans",
         "language_code": "en",
@@ -3509,6 +3524,16 @@
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGxUbEw3blkwVm55b0ZBalZmUHBVWjY4eGtWRjJSXzI5VFg5M1ZDakdhbm1iNzlaZGtrMlB4R01Ic250WmFBT25Tbk5SSU1OT2xhLXNicWFSSXJNbzM4aXEyUWdxVTR0MjN1MjdpVHMzeXZuTDhyVGtCdld3clUtNVhBR1dKQU0yRkJR?oc=5",
         "regulatory_stage": "enacted_in_force",
         "relevance_score": 80
+      },
+      {
+        "title_en": "Poland — EU TRIS 2026/0223/PL: Bill proposing ban on non-tobacco flavours in nicotine pouches and restrictions on disposable vapes (standstill ended 6 Nov 2026)",
+        "title_original": "Poland — EU TRIS 2026/0223/PL: Bill proposing ban on non-tobacco flavours in nicotine pouches and restrictions on disposable vapes (standstill ended 6 Nov 2026)",
+        "language_code": "en",
+        "published_date": "2026-11-06",
+        "source": "European Commission (EU TRIS)",
+        "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/27925",
+        "regulatory_stage": "proposed_bill",
+        "relevance_score": 95
       },
       {
         "title_en": "Poland moves to ban disposable vapes",
@@ -4934,6 +4959,47 @@
       "title_pt": "Denver stores pulling nicotine products amid confusion over flavor ban",
       "summary_en": "Denver stores pulling nicotine products amid confusion over flavor ban The Business Journals",
       "summary_pt": "Denver stores pulling nicotine products amid confusion over flavor ban The Business Journals"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "POL",
+      "target_name_en": "Poland",
+      "target_name_pt": "Polônia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "EUR"
+      ],
+      "query_used": "official_eu_tris_2026_0223_PL",
+      "title_original": "Poland — EU TRIS 2026/0223/PL: Bill proposing ban on non-tobacco flavours in nicotine pouches and restrictions on disposable vapes (standstill ended 6 Nov 2026)",
+      "snippet_original": "Draft bill notified under EU TRIS 2026/0223/PL proposing a ban on non-tobacco flavours in nicotine pouches and restrictions on disposable e-cigarettes (with and without nicotine). Standstill ended 6 Nov 2026 following Poland's response to detailed opinions.",
+      "source": "European Commission (EU TRIS)",
+      "published_date": "2026-11-06",
+      "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/27925",
+      "is_relevant": true,
+      "relevance_score": 95,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "POL",
+      "country_name_en": "Poland",
+      "country_name_pt": "Polônia",
+      "policy_categories": [
+        "design_sensorial",
+        "sales_ban"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "nicotine_pouches",
+        "e_cigarettes"
+      ],
+      "regulatory_stage": "proposed_bill",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Poland — EU TRIS 2026/0223/PL: Bill proposing ban on non-tobacco flavours in nicotine pouches and restrictions on disposable vapes (standstill ended 6 Nov 2026)",
+      "is_translated_en": false,
+      "title_pt": "Polônia — EU TRIS 2026/0223/PL: Projeto propõe vetar sabores diferentes de tabaco em bolsas de nicotina e restringir vapes descartáveis (standstill encerrado em 06/11/2026)",
+      "summary_en": "Draft bill notified under EU TRIS 2026/0223/PL proposing a ban on non-tobacco flavours in nicotine pouches and restrictions on disposable e-cigarettes (with and without nicotine). Standstill ended 6 Nov 2026.",
+      "summary_pt": "Projeto de lei notificado no EU TRIS 2026/0223/PL propondo proibição de sabores diferentes de tabaco em bolsas de nicotina e restrições a cigarros eletrônicos descartáveis (com e sem nicotina). Standstill encerrado em 06/11/2026."
     },
     {
       "language_code": "zh",
@@ -6773,6 +6839,49 @@
       "summary_pt": "Kuwait bans tobacco, nicotine products for under-21s from January 2027 Khaleej Times"
     },
     {
+      "scout_type": "regional_watch",
+      "target_iso3": null,
+      "target_name_en": "European Union",
+      "target_name_pt": "União Europeia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "EUR"
+      ],
+      "query_used": "official_eu_tpd3_revision_2026",
+      "title_original": "European Union — TPD3 Revision: Public consultation closed 14 Aug 2026 ahead of European Commission legislative proposal on flavours, nicotine pouches, and 0 mg devices",
+      "snippet_original": "Public consultation on the revision of the EU Tobacco Products Directive (TPD3) closed on 14 Aug 2026; a European Commission legislative proposal is awaited to harmonise rules on flavours, nicotine pouches, and nicotine-free devices.",
+      "source": "European Commission",
+      "published_date": "2026-08-14",
+      "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13481-Evaluation-of-the-legislative-framework-for-tobacco-control_en",
+      "is_relevant": true,
+      "relevance_score": 95,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "EUR",
+      "country_name_en": "European Union",
+      "country_name_pt": "União Europeia",
+      "policy_categories": [
+        "design_sensorial",
+        "packaging_labelling"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes",
+        "e_cigarettes",
+        "nicotine_pouches",
+        "htp"
+      ],
+      "regulatory_stage": "proposed_bill",
+      "baseline_delta": "regional_watch",
+      "title_en": "European Union — TPD3 Revision: Public consultation closed 14 Aug 2026 ahead of European Commission legislative proposal on flavours, nicotine pouches, and 0 mg devices",
+      "is_translated_en": false,
+      "title_pt": "União Europeia — Revisão da TPD3: Consulta pública encerrada em 14/08/2026; proposta legislativa da Comissão Europeia aguardada sobre sabores, bolsas de nicotina e dispositivos sem nicotina",
+      "summary_en": "Public consultation on the revision of the EU Tobacco Products Directive (TPD3) closed on 14 Aug 2026; European Commission legislative proposal awaited to harmonise rules on flavours, nicotine pouches, and nicotine-free devices.",
+      "summary_pt": "Consulta pública da revisão da Diretiva de Produtos do Tabaco da UE (TPD3) encerrada em 14/08/2026; proposta legislativa da Comissão Europeia aguardada para harmonizar regras de sabores, bolsas de nicotina e dispositivos sem nicotina."
+    },
+    {
       "language_code": "id",
       "language_name_en": "Indonesian",
       "language_name_pt": "Indonésio",
@@ -7152,6 +7261,47 @@
       "title_pt": "Österreich: Nationalrat beschließt Verbot von Einweg-Vapes",
       "summary_en": "Österreich: Nationalrat beschließt Verbot von Einweg-Vapes EUWID Recycling und Entsorgung",
       "summary_pt": "Österreich: Nationalrat beschließt Verbot von Einweg-Vapes EUWID Recycling und Entsorgung"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "NLD",
+      "target_name_en": "Netherlands",
+      "target_name_pt": "Países Baixos",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "EUR"
+      ],
+      "query_used": "official_eu_tris_2026_0327_NL",
+      "title_original": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
+      "snippet_original": "EU TRIS notification 2026/0327/NL proposing nicotine caps for tobacco-free nicotine products and labelling alignment for 0 mg refill containers (standstill period until 4 Jan 2027).",
+      "source": "European Commission (EU TRIS)",
+      "published_date": "2026-07-04",
+      "url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/28127",
+      "is_relevant": true,
+      "relevance_score": 95,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "NLD",
+      "country_name_en": "Netherlands",
+      "country_name_pt": "Países Baixos",
+      "policy_categories": [
+        "design_functional",
+        "packaging_labelling"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "nicotine_pouches",
+        "e_cigarettes"
+      ],
+      "regulatory_stage": "proposed_bill",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
+      "is_translated_en": false,
+      "title_pt": "Países Baixos — EU TRIS 2026/0327/NL: Proposta de limites de nicotina em produtos sem tabaco e regras de rotulagem para refis 0 mg (standstill até 04/01/2027)",
+      "summary_en": "EU TRIS notification 2026/0327/NL proposing nicotine caps for tobacco-free nicotine products and labelling alignment for 0 mg refill containers (standstill until 4 Jan 2027).",
+      "summary_pt": "Notificação EU TRIS 2026/0327/NL propondo limites de nicotina em produtos sem tabaco e regras de rotulagem para recargas 0 mg (standstill até 04/01/2027)."
     },
     {
       "language_code": "ru",

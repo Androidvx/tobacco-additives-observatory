@@ -163,7 +163,7 @@ const I18N = {
     reset_zoom: 'Redefinir zoom',
     filters_toggle: 'Filtros',
     dir_title: 'Diretório Global e Matriz Comparativa (63 Jurisdições)',
-    dir_sub: 'Base consolidada de novembro de 2026 alinhada à Tabela 1 (Oliveira da Silva & Bialous, 2024) e Tabela 3.2 (OMS TRS 1066).',
+    dir_sub: 'Base consolidada de dezembro de 2026 alinhada à Tabela 1 (Oliveira da Silva & Bialous, 2024) e Tabela 3.2 (OMS TRS 1066).',
     dir_search_placeholder: 'Filtrar tabela...',
     btn_export_csv: 'Exportar CSV',
     btn_export_json: 'Exportar JSON',
@@ -211,7 +211,7 @@ const I18N = {
     th_pct_coverage: '% Cobertura',
     radar_title: 'Radar Regulatório Global',
     radar_disclaimer: 'Aviso: As notícias exibidas nesta seção são coletadas e classificadas de forma automatizada. Sua listagem tem caráter exclusivamente informativo e não representa endosso, validação ou recomendação quanto ao conteúdo das reportagens. Todas as informações, bem como a confiabilidade de suas fontes originais, devem ser verificadas de forma independente.',
-    radar_langs_heading: 'Monitoramento do tema nos 20 idiomas mais falados no mundo, além dos adotados nas jurisdições listadas no mapa.',
+    radar_langs_heading: 'Monitoramento semanal do tema nos 20 idiomas mais falados e nas línguas das jurisdições listadas no mapa.',
     radar_watchlist_heading: 'Jurisdições em Monitoramento (Potenciais Novas Jurisdições e Mudanças Legislativas)',
     radar_watchlist_sub: 'Países ainda não listados no mapa e países já mapeados com sinais de possível alteração legislativa sobre aditivos (cada país contabilizado uma única vez).',
     opt_wl_all: 'Todos os monitorados',
@@ -362,7 +362,7 @@ const I18N = {
     reset_zoom: 'Reset zoom',
     filters_toggle: 'Filters',
     dir_title: 'Global Directory & Comparison Matrix (63 Jurisdictions)',
-    dir_sub: 'Consolidated November 2026 baseline aligned with Table 1 (Oliveira da Silva & Bialous, 2024) and Table 3.2 (WHO TRS 1066).',
+    dir_sub: 'Consolidated December 2026 baseline aligned with Table 1 (Oliveira da Silva & Bialous, 2024) and Table 3.2 (WHO TRS 1066).',
     dir_search_placeholder: 'Filter table...',
     btn_export_csv: 'Export CSV',
     btn_export_json: 'Export JSON',
@@ -410,7 +410,7 @@ const I18N = {
     th_pct_coverage: '% Coverage',
     radar_title: 'Global Regulatory Radar',
     radar_disclaimer: 'Disclaimer: The news items displayed in this section are collected and classified automatically. Their listing is for informational purposes only and does not constitute endorsement, validation, or recommendation of the content of the reports. All information, as well as the reliability of its original sources, should be independently verified.',
-    radar_langs_heading: 'Monitoring of the topic across the 20 most widely spoken languages in the world, in addition to those used in the jurisdictions listed on the map.',
+    radar_langs_heading: 'Addressing the multilingual limitation noted in Oliveira da Silva & Bialous (2024), 20 autonomous scout agents conduct weekly monitoring of updates on additives, flavours, and menthol in tobacco and nicotine products across the 20 most widely spoken languages.',
     radar_watchlist_heading: 'Monitoring Watchlist (Potential New Jurisdictions & Legislative Changes)',
     radar_watchlist_sub: 'Countries not yet mapped and mapped countries showing signals of potential legislative changes on additives (each country counted once).',
     opt_wl_all: 'All monitored',
@@ -485,8 +485,36 @@ function getMentholBadgeInfo(j) {
   }
   if (j.iso3 === 'AUS') {
     return {
-      pt: 'Mentol proibido (cigarros eletrônicos isentos)',
-      en: 'Menthol banned (e-cigarettes exempted)',
+      pt: 'Mentol proibido (combustíveis; vapes sob regime terapêutico)',
+      en: 'Menthol banned (combustibles; e-cigarettes restricted via therapeutic framework)',
+      cls: 'badge-green',
+    };
+  }
+  if (j.iso3 === 'DNK') {
+    return {
+      pt: 'Mentol proibido (cigarros/HTP); tabaco e mentol em bolsas de nicotina',
+      en: 'Menthol banned (cigarettes/HTP); tobacco & menthol allowed in pouches',
+      cls: 'badge-green',
+    };
+  }
+  if (j.iso3 === 'FIN') {
+    return {
+      pt: 'Mentol proibido (cigarros/HTP); menta e mentol permitidos em bolsas',
+      en: 'Menthol banned (cigarettes/HTP); mint & menthol positive list in pouches',
+      cls: 'badge-green',
+    };
+  }
+  if (j.iso3 === 'BRA') {
+    return {
+      pt: 'Mentol proibido (suspenso aguardando STF Tema 1252)',
+      en: 'Menthol banned (suspended pending STF judgment)',
+      cls: 'badge-amber',
+    };
+  }
+  if (j.iso3 === 'NLD') {
+    return {
+      pt: 'Mentol proibido (inclusive como aditivo funcional desde abr/2025)',
+      en: 'Menthol banned (including as functional inhalation additive since Apr 2025)',
       cls: 'badge-green',
     };
   }

@@ -2,7 +2,7 @@
   "metadata": {
     "title_en": "Global Observatory on Additives in Tobacco and Nicotine Products",
     "title_pt": "Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina",
-    "baseline_date": "2026-11-30",
+    "baseline_date": "2026-12-01",
     "original_article_baseline": "2024-10-04",
     "total_mapped_jurisdictions": 63,
     "sovereign_countries_count": 62,
@@ -10,13 +10,13 @@
     "enacted_not_operative_count": 2,
     "reversed_count": 1,
     "menthol_banned_count": 47,
-    "updated_2025_2026_count": 11,
+    "updated_2025_2026_count": 14,
     "framework": {
       "sources": [
         {
           "id": "docx_2026",
-          "title": "Consolidated Global Nicotine and Tobacco Product Additive/Flavour Regulation (as of 30 Nov 2026)",
-          "role": "Primary authoritative policy inventory (62 countries + China - Hong Kong pending + 239 US local appendix rows, Refs 1–108)"
+          "title": "Consolidated Global Nicotine and Tobacco Product Additive/Flavour Regulation (as of 1 Dec 2026)",
+          "role": "Primary authoritative policy inventory (62 countries + China - Hong Kong pending + 239 US local appendix rows, Refs 1–130)"
         },
         {
           "id": "paper_2024",
@@ -309,15 +309,15 @@
         "packaging_labelling": false,
         "sales_ban": true,
         "design_sensorial": true,
-        "design_functional": false,
-        "design_health_concerns": false,
-        "health_concerns_detail": "",
-        "health_concerns_detail_pt": "",
-        "primary_category": "sales_and_design_sensorial"
+        "design_functional": true,
+        "design_health_concerns": true,
+        "health_concerns_detail": "Caffeine, taurine, vitamins, clove/eugenol, synthetic cooling agents (WS-23, WS-3)",
+        "health_concerns_detail_pt": "Cafeína, taurina, vitaminas, cravo/eugenol, agentes de resfriamento sintéticos (WS-23, WS-3)",
+        "primary_category": "sales_and_design_functional"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol banned in flavour-altering accessories/cigarettes under 2024–2025 federal provisions, but therapeutic vaping substances allow tobacco, mint or menthol (TGA July 2025).",
-      "menthol_note_pt": "Mentol proibido em acessórios e cigarros pelas regras federais de 2024–2025, mas vapes terapêuticos permitem tabaco, menta ou mentol (TGA jul/2025).",
+      "menthol_note_en": "Menthol banned in combustibles (and flavour accessories/filters) alongside WS-23/WS-3 coolants under 2025 enforcement; e-cigarettes restricted to tobacco, mint, or menthol under therapeutic framework.",
+      "menthol_note_pt": "Mentol proibido em produtos combustíveis (e em cápsulas/cartões/filtros) junto a refrigerantes sintéticos WS-23/WS-3 desde 2025; cigarros eletrônicos restritos a tabaco, menta ou mentol sob regime terapêutico (TGA).",
       "products_covered": [
         "cigarettes",
         "all_tobacco",
@@ -328,8 +328,8 @@
         "national",
         "subnational"
       ],
-      "national_summary_en": "(2024; full domestic compliance July 2025) Banned prohibited tobacco product accessories (e.g., flavour capsules) and attractive ingredients altering flavour or smell; therapeutic vaping flavours limited to tobacco, mint or menthol.",
-      "national_summary_pt": "(2024; vigência doméstica plena jul/2025) Proibiu acessórios de tabaco (ex.: cápsulas de sabor) e ingredientes atrativos que alteram sabor ou aroma; vapes terapêuticos restritos a tabaco, menta ou mentol.",
+      "national_summary_en": "Under the Public Health (Tobacco and Other Products) Act 2023 and 2025 retail enforcement (including 2025–2026 federal/state compliance measures), Australia enforces a comprehensive ban in combustible tobacco products on menthol, synthetic cooling/masking agents (explicitly WS-23 and WS-3), sugars/sweeteners, clove/eugenol, caffeine, taurine, vitamins, and flavour accessories (crush balls, flavour cards, flavoured filters/papers), while therapeutic e-cigarettes remain restricted via the TGA framework.",
+      "national_summary_pt": "Sob o Public Health (Tobacco and Other Products) Act 2023 e fiscalização no varejo em 2025–2026, a Austrália proíbe integralmente em produtos combustíveis de tabaco mentol, agentes de resfriamento/mascaramento sintéticos (explicitamente WS-23 e WS-3), açúcares/adoçantes, cravo/eugenol, cafeína, taurina, vitaminas e acessórios aromatizantes (cápsulas/esferas crush balls, cartões aromatizantes, filtros e papéis saborizados), enquanto cigarros eletrônicos terapêuticos seguem restritos pelo regime da TGA.",
       "regional_baseline_en": "",
       "regional_baseline_pt": "",
       "subnational_entries": [
@@ -366,7 +366,9 @@
         67,
         101,
         102,
-        103
+        103,
+        119,
+        120
       ]
     },
     {
@@ -598,8 +600,8 @@
         "primary_category": "design_functional"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol and all flavour/aroma-altering additives banned under Anvisa RDC 14/2012, though products remain marketed due to court injunctions.",
-      "menthol_note_pt": "Mentol e todos os aditivos que alteram sabor/aroma proibidos pela RDC Anvisa nº 14/2012; contudo, diversos produtos permanecem no mercado por força de liminares judiciais.",
+      "menthol_note_en": "Menthol banned under ANVISA RDC 14/2012, suspended in part by court injunctions pending STF Tema 1252 (ARE 1348238) judgment in the in-person Plenary.",
+      "menthol_note_pt": "Mentol proibido pela RDC Anvisa nº 14/2012, com aplicação suspensa por liminares enquanto aguarda julgamento presencial do Tema 1252 (ARE 1348238) no STF.",
       "products_covered": [
         "cigarettes",
         "all_tobacco"
@@ -607,8 +609,8 @@
       "governance_levels": [
         "national"
       ],
-      "national_summary_en": "(2012) Anvisa RDC 14/2012 banned tobacco additives that alter the flavour and aroma of smoke in all tobacco products regardless of concentration (due to court injunctions, several flavoured products remain on the market).",
-      "national_summary_pt": "(2012) RDC nº 14/2012 da Anvisa proibiu aditivos que alteram sabor e aroma da fumaça em todos os produtos fumígenos derivados do tabaco, independentemente da concentração (devido a liminares judiciais, vários produtos permanecem no mercado).",
+      "national_summary_en": "(2012) ANVISA RDC 14/2012 banned tobacco additives that alter the flavour and aroma of smoke in all tobacco products regardless of concentration. Remains under Supreme Federal Court review (STF Tema 1252 / ARE 1348238): on 12 May 2026, Justice Gilmar Mendes requested 'destaque', transferring the merits judgment to the in-person Plenary (latest procedural update: 29 Oct 2026; court injunctions still keep some flavoured products on the market).",
+      "national_summary_pt": "(2012) A RDC Anvisa nº 14/2012 proibiu aditivos que alteram o sabor e o aroma da fumaça em todos os produtos fumígenos derivados do tabaco, independentemente da concentração. Segue em julgamento no STF (Tema 1252 / ARE 1348238): em 12/05/2026, o Min. Gilmar Mendes apresentou pedido de destaque remetendo o mérito ao Plenário Presencial (última movimentação em 29/10/2026; liminares ainda mantêm produtos saborizados no mercado).",
       "regional_baseline_en": "",
       "regional_baseline_pt": "",
       "subnational_entries": [],
@@ -617,7 +619,9 @@
       "legal_notes_pt": "Litígios da indústria do tabaco e liminares judiciais têm adiado a retirada total de produtos com aditivos do mercado desde 2012 [11, 12].",
       "reference_ids": [
         11,
-        12
+        12,
+        128,
+        129
       ]
     },
     {
@@ -891,16 +895,16 @@
         "primary_category": "design_sensorial"
       },
       "menthol_status": "not_applicable",
-      "menthol_note_en": "Menthol ban enacted in 2025 Ordinance, but commencement is scheduled only after Q2 2027 (not in force as of Nov 2026).",
-      "menthol_note_pt": "Proibição do mentol promulgada em 2025, porém com entrada em vigor prevista apenas após o 2º trimestre de 2027 (não vigente em nov/2026).",
+      "menthol_note_en": "Enacted, not yet operative: non-menthol flavoured cigarettes scheduled for ban in Q2 2027, with menthol cigarettes to be banned in a subsequent phase (not in force as of Dec 2026).",
+      "menthol_note_pt": "Promulgada, ainda não vigente: cigarros com sabores não mentolados previstos para proibição no 2º trimestre de 2027, seguidos pelos cigarros mentolados em etapa posterior (não vigente em dez/2026).",
       "products_covered": [
         "cigarettes"
       ],
       "governance_levels": [
         "national"
       ],
-      "national_summary_en": "Tobacco Control Legislation (Amendment) Ordinance 2025 (gazetted 19 Sep 2025) bans flavoured conventional smoking products (including menthol), with commencement scheduled after Q2 2027.",
-      "national_summary_pt": "Legislação de Controle do Tabaco (Emenda) de 2025 (19/09/2025) proíbe produtos convencionais de fumar com sabor (incluindo mentol), com vigência prevista após o 2º trimestre de 2027.",
+      "national_summary_en": "Tobacco Control Legislation (Amendment) Ordinance 2025 (gazetted 19 Sep 2025): smoke-free and penalty phases took effect in Jan 2026, public possession of alternative smoking product (ASP) substances banned on 30 Apr 2026, and sale of non-menthol flavoured conventional cigarettes scheduled for ban in Q2 2027, followed by menthol cigarettes in a subsequent phase (flavour ban enacted, not yet operative).",
+      "national_summary_pt": "Tobacco Control Legislation (Amendment) Ordinance 2025 (publicada no diário oficial em 19/09/2025): fases de ambientes livres de fumo e penalidades entraram em vigor em jan/2026, porte público de substâncias de ASP proibido em 30/04/2026, e proibição de venda de cigarros convencionais com sabores não mentolados prevista para o 2º trimestre de 2027, seguida dos cigarros mentolados em etapa posterior (proibição promulgada, ainda não vigente).",
       "regional_baseline_en": "",
       "regional_baseline_pt": "",
       "subnational_entries": [],
@@ -910,7 +914,9 @@
       "reference_ids": [
         27,
         77,
-        78
+        78,
+        126,
+        127
       ]
     },
     {
@@ -1137,7 +1143,7 @@
       "update_2025_2026_summary_en": "Implemented 2025–2026 (Act No. 1669/2024): restricts tobacco substitutes, including nicotine pouches, to tobacco or menthol characterizing flavours; new manufacture banned from 1 Jul 2025 and sell-through ended 31 Mar 2026.",
       "update_2025_2026_summary_pt": "Implementada em 2025–2026 (Lei nº 1669/2024): restringe substitutos do tabaco, incluindo sachês de nicotina, a sabores de tabaco ou mentol; produção vedada desde 01/07/2025 e escoamento encerrado em 31/03/2026.",
       "taxonomy_2024": {
-        "packaging_labelling": false,
+        "packaging_labelling": true,
         "sales_ban": false,
         "design_sensorial": true,
         "design_functional": false,
@@ -1147,8 +1153,8 @@
         "primary_category": "design_sensorial_and_health"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol banned in cigarettes/RYO/HTPs (EUTPD), but permitted as one of two allowed flavours (tobacco/menthol) in nicotine pouches under Act 1669/2024.",
-      "menthol_note_pt": "Mentol proibido em cigarros/RYO/HTP (EUTPD), mas permitido (junto a tabaco) em sachês de nicotina pela Lei 1669/2024.",
+      "menthol_note_en": "Menthol banned in cigarettes/HTP (EU TPD); tobacco and menthol remain the two allowed flavours in nicotine pouches (9 mg cap) in force 1 Apr 2026.",
+      "menthol_note_pt": "Mentol proibido em cigarros/HTP (EUTPD); tabaco e mentol permanecem como únicos sabores permitidos em bolsas de nicotina (teto de 9 mg) desde 01/04/2026.",
       "products_covered": [
         "cigarettes",
         "ryo",
@@ -1161,8 +1167,8 @@
         "regional",
         "national"
       ],
-      "national_summary_en": "Denmark: EU TPD baseline plus Act No. 1669/2024 limiting tobacco substitutes/nicotine pouches to tobacco or menthol flavours (sell-through ended 31 Mar 2026).",
-      "national_summary_pt": "Dinamarca: base da EUTPD mais Lei nº 1669/2024 restringindo substitutos de tabaco/sachês de nicotina a sabores de tabaco ou mentol (escoamento encerrado em 31/03/2026).",
+      "national_summary_en": "Denmark: EU TPD baseline (cigarettes, RYO, HTPs) plus Act No. 1669/2024 (Bill L 53), in force 1 Apr 2026 (following sell-through ended 31 Mar 2026): prohibits sweet and fruity flavours in nicotine pouches and tobacco substitutes (permitting only tobacco and menthol flavours), alongside a 9 mg nicotine cap and standardised packaging.",
+      "national_summary_pt": "Dinamarca: base da EUTPD (cigarros, RYO, HTP) mais Lei nº 1669/2024 (PL L 53), vigente desde 01/04/2026 (após escoamento encerrado em 31/03/2026): proíbe sabores doces e frutados em bolsas de nicotina e substitutos do tabaco (permitindo apenas tabaco e mentol), com limite de 9 mg de nicotina e embalagem padronizada.",
       "regional_baseline_en": "European Union Tobacco Products Directive (EUTPD 2014/40/EU): prohibits flavour additives in cigarettes, roll-your-own tobacco, and capsules since 2014; menthol banned since May 2020; Commission Delegated Directive (EU) 2022/2100 extended the characterizing flavour ban to heated tobacco products (HTPs). Adopted by all EU Member States [33, 92].",
       "regional_baseline_pt": "Diretiva Europeia de Produtos de Tabaco (EUTPD 2014/40/UE): proibição de aditivos aromatizantes em cigarros, tabaco de enrolar e cápsulas desde 2014; mentol proibido desde maio/2020; proibição de sabores característicos em produtos de tabaco aquecido (Diretiva Delegada 2022/2100). Adotada por todos os Estados-Membros da UE [33, 92].",
       "subnational_entries": [],
@@ -1172,7 +1178,9 @@
         33,
         71,
         72,
-        92
+        92,
+        121,
+        122
       ]
     },
     {
@@ -1294,7 +1302,7 @@
       "update_2025_2026_summary_en": "Act 251/2025 brought smokeless nicotine products (including nicotine pouches) into the Tobacco Act from 1 Aug 2025; flavours limited strictly to tobacco, mint or menthol from 1 Feb 2026.",
       "update_2025_2026_summary_pt": "Lei 251/2025 incluiu produtos de nicotina sem fumaça (incluindo sachês de nicotina) na Lei do Tabaco em 01/08/2025; sabores limitados a tabaco, menta ou mentol desde 01/02/2026.",
       "taxonomy_2024": {
-        "packaging_labelling": false,
+        "packaging_labelling": true,
         "sales_ban": false,
         "design_sensorial": true,
         "design_functional": false,
@@ -1304,8 +1312,8 @@
         "primary_category": "design_sensorial_and_health"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol banned in cigarettes, RYO and HTPs (EUTPD) and non-mint/menthol e-liquids; allowed in nicotine pouches under Act 251/2025.",
-      "menthol_note_pt": "Mentol proibido em cigarros, tabaco de enrolar e HTP (EUTPD) e e-líquidos; permitido em sachês de nicotina pela Lei 251/2025.",
+      "menthol_note_en": "Menthol banned in cigarettes/HTP (EU TPD) and non-tobacco e-liquids; mint and menthol permitted under the positive flavour list in nicotine pouches (16.6 mg/g limit).",
+      "menthol_note_pt": "Mentol proibido em cigarros/HTP (EUTPD) e em e-líquidos; menta e mentol permitidos na lista positiva para bolsas de nicotina (limite de 16,6 mg/g).",
       "products_covered": [
         "cigarettes",
         "ryo",
@@ -1318,8 +1326,8 @@
         "regional",
         "national"
       ],
-      "national_summary_en": "Finland: banned all e-liquids with characterizing flavours other than tobacco (2017); Act 251/2025 restricts nicotine pouches to tobacco, mint or menthol (effective Feb 2026), plus EU TPD rules.",
-      "national_summary_pt": "Finlândia: proibiu e-líquidos com sabores característicos além de tabaco (2017); Lei 251/2025 restringe sachês de nicotina a tabaco, menta ou mentol (vigência fev/2026), além da EUTPD.",
+      "national_summary_en": "Finland: EU TPD baseline plus 2017 ban on non-tobacco characterizing flavours in e-liquids, reinforced by Tobacco Act reform (Act 251/2025, phased 2025–2026): restricts smokeless nicotine products (nicotine pouches) to a positive flavour list permitting only mint and menthol (besides tobacco), imposes a 16.6 mg/g nicotine cap, and mandates plain packaging.",
+      "national_summary_pt": "Finlândia: base da EUTPD mais proibição de sabores característicos em e-líquidos além de tabaco (2017), reforçada pela reforma da Lei do Tabaco (Lei 251/2025, escalonada em 2025–2026): restringe bolsas de nicotina a uma lista positiva com apenas menta e mentol, fixa limite de 16,6 mg/g de nicotina e exige embalagem padronizada.",
       "regional_baseline_en": "European Union Tobacco Products Directive (EUTPD 2014/40/EU): prohibits flavour additives in cigarettes, roll-your-own tobacco, and capsules since 2014; menthol banned since May 2020; Commission Delegated Directive (EU) 2022/2100 extended the characterizing flavour ban to heated tobacco products (HTPs). Adopted by all EU Member States [33, 92].",
       "regional_baseline_pt": "Diretiva Europeia de Produtos de Tabaco (EUTPD 2014/40/UE): proibição de aditivos aromatizantes em cigarros, tabaco de enrolar e cápsulas desde 2014; mentol proibido desde maio/2020; proibição de sabores característicos em produtos de tabaco aquecido (Diretiva Delegada 2022/2100). Adotada por todos os Estados-Membros da UE [33, 92].",
       "subnational_entries": [],
@@ -1330,7 +1338,8 @@
         36,
         69,
         70,
-        92
+        92,
+        123
       ]
     },
     {
@@ -1346,19 +1355,19 @@
       "needs_marker": false,
       "status": "in_force",
       "year_first_implemented": 2009,
-      "last_update_year": 2022,
-      "has_2025_2026_update": false,
+      "last_update_year": 2026,
+      "has_2025_2026_update": true,
       "update_2025_2026_summary_en": "",
       "update_2025_2026_summary_pt": "",
       "taxonomy_2024": {
         "packaging_labelling": false,
-        "sales_ban": false,
+        "sales_ban": true,
         "design_sensorial": true,
         "design_functional": false,
         "design_health_concerns": true,
         "health_concerns_detail": "CMR and nicotine uptake",
         "health_concerns_detail_pt": "CMR e absorção de nicotina",
-        "primary_category": "design_sensorial_and_health"
+        "primary_category": "sales_and_design_sensorial"
       },
       "menthol_status": "banned",
       "menthol_note_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
@@ -1366,15 +1375,16 @@
       "products_covered": [
         "cigarettes",
         "ryo",
-        "flavour_accessories",
-        "htp"
+        "htp",
+        "nicotine_pouches",
+        "flavour_accessories"
       ],
       "governance_levels": [
         "regional",
         "national"
       ],
-      "national_summary_en": "France (2009): set maximum limits for vanilla, vanillin and ethylvanillin in cigarettes and banned sweeteners applied to cigarette cuffs, in addition to EU TPD rules.",
-      "national_summary_pt": "França (2009): estabeleceu limites máximos para baunilha, vanilina e etilvanilina em cigarros e proibiu adoçantes na piteira/papel do cigarro, além da EUTPD.",
+      "national_summary_en": "France: (2009) set maximum limits for vanilla, vanillin, and ethylvanillin in cigarettes and banned sweeteners applied to cigarette paper/cuffs, alongside EU TPD flavour bans (cigarettes, RYO, capsules, HTPs). Expanded by Décret n° 2025-898 (in force 1 Apr 2026), banning the import, possession, sale, and consumption of non-medicinal oral nicotine products (nicotine pouches, beads, lozenges, and gums).",
+      "national_summary_pt": "França: (2009) fixou limites para baunilha, vanilina e etilvanilina em cigarros e proibiu adoçantes no papel/piteira, além das vedações da EUTPD (cigarros, RYO, cápsulas, HTP). Ampliada pelo Décret n° 2025-898 (vigente desde 01/04/2026), que proíbe importação, posse, venda e consumo de bolsas de nicotina e produtos orais não medicamentosos (esferas, pastilhas, gomas).",
       "regional_baseline_en": "European Union Tobacco Products Directive (EUTPD 2014/40/EU): prohibits flavour additives in cigarettes, roll-your-own tobacco, and capsules since 2014; menthol banned since May 2020; Commission Delegated Directive (EU) 2022/2100 extended the characterizing flavour ban to heated tobacco products (HTPs). Adopted by all EU Member States [33, 92].",
       "regional_baseline_pt": "Diretiva Europeia de Produtos de Tabaco (EUTPD 2014/40/UE): proibição de aditivos aromatizantes em cigarros, tabaco de enrolar e cápsulas desde 2014; mentol proibido desde maio/2020; proibição de sabores característicos em produtos de tabaco aquecido (Diretiva Delegada 2022/2100). Adotada por todos os Estados-Membros da UE [33, 92].",
       "subnational_entries": [],
@@ -1383,7 +1393,9 @@
       "reference_ids": [
         33,
         35,
-        92
+        92,
+        124,
+        125
       ]
     },
     {
@@ -1606,12 +1618,12 @@
       "needs_marker": false,
       "status": "in_force",
       "year_first_implemented": 2014,
-      "last_update_year": 2022,
-      "has_2025_2026_update": false,
+      "last_update_year": 2026,
+      "has_2025_2026_update": true,
       "update_2025_2026_summary_en": "",
       "update_2025_2026_summary_pt": "",
       "taxonomy_2024": {
-        "packaging_labelling": false,
+        "packaging_labelling": true,
         "sales_ban": false,
         "design_sensorial": true,
         "design_functional": false,
@@ -1621,20 +1633,22 @@
         "primary_category": "design_sensorial_and_health"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
-      "menthol_note_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+      "menthol_note_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD), HTPs (Directive 2022/2100), and prohibited in e-cigarettes under Act No. 38 of 2026 (only 'tobacco' and 'unflavoured' allowed; 12-month transition).",
+      "menthol_note_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD), em HTP (Diretiva 2022/2100) e proibido em cigarros eletrônicos pela Lei nº 38/2026 (permitidos apenas 'tabaco' e 'sem sabor'; transição de 12 meses).",
       "products_covered": [
         "cigarettes",
         "ryo",
+        "e_cigarettes",
         "htp",
+        "nicotine_pouches",
         "flavour_accessories"
       ],
       "governance_levels": [
         "regional",
         "national"
       ],
-      "national_summary_en": "EU Tobacco Products Directive (2014/40/EU): banned characterizing flavours in cigarettes, roll-your-own tobacco and capsules (2014; menthol banned May 2020), plus CMR/nicotine-uptake additives. Commission Delegated Directive (EU) 2022/2100 extended the characterizing flavour ban to Heated Tobacco Products (HTPs).",
-      "national_summary_pt": "Diretiva de Produtos de Tabaco da UE (2014/40/UE): proibiu sabores característicos em cigarros, tabaco de enrolar e cápsulas (2014; mentol proibido em 2020), além de aditivos CMR e que facilitam a absorção de nicotina. A Diretiva Delegada (UE) 2022/2100 estendeu a proibição de sabores característicos aos Produtos de Tabaco Aquecido (HTP).",
+      "national_summary_en": "EU Tobacco Products Directive (2014/40/EU) and Delegated Directive (EU) 2022/2100 baseline (banning characterizing flavours in cigarettes, RYO, capsules, and HTPs; menthol banned May 2020), expanded by the Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) Act 2026 (Act No. 38 of 2026, signed into law 27 Oct 2026; 12-month transition): restricts e-cigarette flavours and flavour names exclusively to 'tobacco' and 'unflavoured', prohibits promotional descriptors/packaging, and brings nicotine pouches under youth-access and advertising controls.",
+      "national_summary_pt": "Base da Diretiva de Produtos de Tabaco da UE (2014/40/UE) e Diretiva Delegada (UE) 2022/2100 (proibição de sabores característicos em cigarros, tabaco de enrolar, cápsulas e HTP; mentol proibido em maio/2020), ampliada pela Lei de Saúde Pública (Alteração) de 2026 (Act No. 38 of 2026, sancionada em 27/10/2026; transição de 12 meses): restringe sabores e descritores de cigarros eletrônicos exclusivamente a 'tabaco' e 'sem sabor', proíbe embalagens/descritores promocionais e submete bolsas de nicotina a regras de venda a menores e publicidade.",
       "regional_baseline_en": "European Union Tobacco Products Directive (EUTPD 2014/40/EU): prohibits flavour additives in cigarettes, roll-your-own tobacco, and capsules since 2014; menthol banned since May 2020; Commission Delegated Directive (EU) 2022/2100 extended the characterizing flavour ban to heated tobacco products (HTPs). Adopted by all EU Member States [33, 92].",
       "regional_baseline_pt": "Diretiva Europeia de Produtos de Tabaco (EUTPD 2014/40/UE): proibição de aditivos aromatizantes em cigarros, tabaco de enrolar e cápsulas desde 2014; mentol proibido desde maio/2020; proibição de sabores característicos em produtos de tabaco aquecido (Diretiva Delegada 2022/2100). Adotada por todos os Estados-Membros da UE [33, 92].",
       "subnational_entries": [],
@@ -1642,7 +1656,10 @@
       "legal_notes_pt": "",
       "reference_ids": [
         33,
-        92
+        92,
+        110,
+        111,
+        112
       ]
     },
     {
@@ -1804,7 +1821,7 @@
         24.6
       ],
       "needs_marker": false,
-      "status": "in_force_litigation",
+      "status": "in_force",
       "year_first_implemented": 2014,
       "last_update_year": 2025,
       "has_2025_2026_update": true,
@@ -1835,8 +1852,8 @@
         "regional",
         "national"
       ],
-      "national_summary_en": "Latvia: EU TPD baseline plus 1 Jan 2025 ban on non-tobacco flavours in e-liquids and tobacco substitutes (constitutional litigation pending).",
-      "national_summary_pt": "Letônia: base da EUTPD mais proibição desde 01/01/2025 de sabores diferentes de tabaco em e-líquidos e substitutos (sujeita a ação constitucional).",
+      "national_summary_en": "Latvia: EU TPD baseline plus 1 Jan 2025 ban on non-tobacco flavours in e-cigarette liquids and tobacco substitute products. Constitutional Court of Latvia (Case No. 2024-16-01, judgment 24 Oct 2025, published 27 Oct 2025) upheld the constitutionality of the flavour ban; status updated from Litigation/Injunctions to In force.",
+      "national_summary_pt": "Letônia: base da EUTPD mais proibição vigente desde 01/01/2025 de sabores diferentes de tabaco em líquidos para cigarros eletrônicos e substitutos do tabaco. O Tribunal Constitucional da Letônia (Caso nº 2024-16-01, decisão de 24/10/2025 publicada em 27/10/2025) confirmou a constitucionalidade do veto aos sabores; status atualizado de Litígios/Liminares para Em vigor.",
       "regional_baseline_en": "European Union Tobacco Products Directive (EUTPD 2014/40/EU): prohibits flavour additives in cigarettes, roll-your-own tobacco, and capsules since 2014; menthol banned since May 2020; Commission Delegated Directive (EU) 2022/2100 extended the characterizing flavour ban to heated tobacco products (HTPs). Adopted by all EU Member States [33, 92].",
       "regional_baseline_pt": "Diretiva Europeia de Produtos de Tabaco (EUTPD 2014/40/UE): proibição de aditivos aromatizantes em cigarros, tabaco de enrolar e cápsulas desde 2014; mentol proibido desde maio/2020; proibição de sabores característicos em produtos de tabaco aquecido (Diretiva Delegada 2022/2100). Adotada por todos os Estados-Membros da UE [33, 92].",
       "subnational_entries": [],
@@ -1846,7 +1863,9 @@
         33,
         76,
         92,
-        94
+        94,
+        117,
+        118
       ]
     },
     {
@@ -2231,21 +2250,22 @@
         "primary_category": "design_functional_and_health"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
-      "menthol_note_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+      "menthol_note_en": "Menthol banned in cigarettes/RYO (May 2020) and HTPs (EU TPD), and explicitly banned as a functional additive facilitating inhalation in combustibles since Apr 2025.",
+      "menthol_note_pt": "Mentol proibido em cigarros/RYO (maio/2020) e HTP (EUTPD), e proibido explicitamente como aditivo funcional facilitador da inalação em combustíveis desde abr/2025.",
       "products_covered": [
         "cigarettes",
         "ryo",
         "e_cigarettes",
         "htp",
-        "flavour_accessories"
+        "flavour_accessories",
+        "nicotine_pouches"
       ],
       "governance_levels": [
         "regional",
         "national"
       ],
-      "national_summary_en": "Netherlands: banned e-cigarette flavours other than tobacco (2023/2024); implemented functional, TRPM8/coolant, sugar & colourant additive prohibitions on 1 April 2025, plus EU TPD rules.",
-      "national_summary_pt": "Países Baixos: proibiu sabores em cigarros eletrônicos exceto tabaco (2023/2024); implementou proibição de aditivos funcionais, refrigerantes sintéticos/TRPM8, açúcares e corantes em 01/04/2025, além da EUTPD.",
+      "national_summary_en": "Netherlands: banned e-cigarette flavours other than tobacco (2023/2024); implemented functional additive ban on 1 Apr 2025 explicitly prohibiting menthol as a functional inhalation-facilitating additive alongside TRPM8/coolants, sugars, and colourants in combustibles, plus EU TPD rules. EU TRIS notification 2026/0327/NL (standstill until 4 Jan 2027) proposes nicotine limits for tobacco-free nicotine products and labelling alignment for 0 mg refill containers.",
+      "national_summary_pt": "Países Baixos: proibiu sabores diferentes de tabaco em cigarros eletrônicos (2023/2024); implementou em 01/04/2025 proibição de aditivos funcionais que proíbe explicitamente o mentol como aditivo funcional facilitador da inalação, além de refrigerantes sintéticos/TRPM8, açúcares e corantes em combustíveis e regras da EUTPD. Notificação EU TRIS 2026/0327/NL (standstill até 04/01/2027) propõe limites de nicotina em produtos sem tabaco e adequação de rotulagem para refis 0 mg.",
       "regional_baseline_en": "European Union Tobacco Products Directive (EUTPD 2014/40/EU): prohibits flavour additives in cigarettes, roll-your-own tobacco, and capsules since 2014; menthol banned since May 2020; Commission Delegated Directive (EU) 2022/2100 extended the characterizing flavour ban to heated tobacco products (HTPs). Adopted by all EU Member States [33, 92].",
       "regional_baseline_pt": "Diretiva Europeia de Produtos de Tabaco (EUTPD 2014/40/UE): proibição de aditivos aromatizantes em cigarros, tabaco de enrolar e cápsulas desde 2014; mentol proibido desde maio/2020; proibição de sabores característicos em produtos de tabaco aquecido (Diretiva Delegada 2022/2100). Adotada por todos os Estados-Membros da UE [33, 92].",
       "subnational_entries": [],
@@ -2256,7 +2276,8 @@
         40,
         41,
         74,
-        92
+        92,
+        130
       ]
     },
     {
@@ -3016,7 +3037,8 @@
         105,
         106,
         107,
-        108
+        108,
+        109
       ]
     },
     {
@@ -3329,8 +3351,8 @@
       "needs_marker": false,
       "status": "in_force",
       "year_first_implemented": 2016,
-      "last_update_year": 2020,
-      "has_2025_2026_update": false,
+      "last_update_year": 2026,
+      "has_2025_2026_update": true,
       "update_2025_2026_summary_en": "",
       "update_2025_2026_summary_pt": "",
       "taxonomy_2024": {
@@ -3344,17 +3366,20 @@
         "primary_category": "design_sensorial_and_health"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol banned in cigarettes and hand-rolling tobacco since May 2020.",
-      "menthol_note_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio de 2020.",
+      "menthol_note_en": "Menthol banned in cigarettes and hand-rolling tobacco since May 2020; Tobacco and Vapes Act 2026 (c. 18, s. 96) empowers secondary regulations extending substance and flavour restrictions to vapes and nicotine products.",
+      "menthol_note_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020; o Tobacco and Vapes Act 2026 (c. 18, Seção 96) autoriza regulamentos secundários para estender restrições de substâncias e sabores a vapes e produtos de nicotina.",
       "products_covered": [
         "cigarettes",
-        "ryo"
+        "ryo",
+        "e_cigarettes",
+        "nicotine_pouches",
+        "flavour_accessories"
       ],
       "governance_levels": [
         "national"
       ],
-      "national_summary_en": "(2016) Banned cigarettes and hand-rolling tobacco with characterizing flavour (initially exempting menthol), emission colourants, inhalation/nicotine-uptake facilitators and CMR additives; (2020) banned menthol.",
-      "national_summary_pt": "(2016) Proibiu cigarros e tabaco de enrolar com sabor característico (inicialmente isentando mentol), corantes de emissão, facilitadores de inalação/nicotina e aditivos CMR; (2020) proibiu o mentol.",
+      "national_summary_en": "(2016/2020) Banned cigarettes and hand-rolling tobacco with characterizing flavours (menthol banned May 2020), emission colourants, inhalation/nicotine-uptake facilitators, and CMR additives. Expanded by the Tobacco and Vapes Act 2026 (2026 c. 18, Royal Assent 29 Apr 2026): Section 96 grants broad powers to regulate or ban substances, flavours, and flavouring accessories across tobacco, vapes, and nicotine products (secondary legislation consultation launched 10 Jul 2026).",
+      "national_summary_pt": "(2016/2020) Proibiu cigarros e tabaco de enrolar com sabor característico (mentol proibido em maio/2020), corantes de emissão, facilitadores de inalação/absorção de nicotina e aditivos CMR. Ampliada pelo Tobacco and Vapes Act 2026 (2026 c. 18, sanção real em 29/04/2026): a Seção 96 cria poderes para regular ou proibir substâncias, sabores e acessórios aromatizantes em tabaco, vapes e produtos de nicotina (consulta pública secundária iniciada em 10/07/2026).",
       "regional_baseline_en": "",
       "regional_baseline_pt": "",
       "subnational_entries": [],
@@ -3363,7 +3388,11 @@
       "legal_notes_pt": "",
       "reference_ids": [
         59,
-        60
+        60,
+        113,
+        114,
+        115,
+        116
       ]
     },
     {

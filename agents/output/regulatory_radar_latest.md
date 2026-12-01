@@ -1,19 +1,19 @@
 # Global Observatory on Additives in Tobacco and Nicotine Products — 20-Language Regulatory Radar
 
-- **Generated at (UTC):** 2026-11-30T23:37:48Z
+- **Generated at (UTC):** 2026-12-01T23:41:29Z
 - **Monitoring Window:** `>= 2025-01-01`
 - **Classifier Mode:** `multilingual_lexicon`
 - **Taxonomy Baseline:** Oliveira da Silva & Bialous (*Tobacco Control* 2024; doi:10.1136/tc-2024-058622)
 - **Active Language Scouts:** 20 / 20
 - **Mapped Jurisdiction Coverage:** 45 / 63 (country scouts run: 63)
-- **Total Classified Items:** 231 (merged history: 51)
+- **Total Classified Items:** 234 (merged history: 51)
 - **Potential New Jurisdictions Flagged:** 11
 
 ## Coverage by Language (20 Scouts)
 
 | Code | Language | Native | WHO Regions | Items | Status |
 |---|---|---|---|---:|---|
-| `en` | English | English | AMR, EUR, WPR, AFR, SEAR | 130 | ok |
+| `en` | English | English | AMR, EUR, WPR, AFR, SEAR | 133 | ok |
 | `zh` | Chinese | 中文 | WPR | 3 | ok |
 | `hi` | Hindi | हिन्दी | SEAR | 4 | ok |
 | `es` | Spanish | Español | AMR, EUR | 12 | ok |
@@ -49,7 +49,7 @@
 | `ARE` | United Arab Emirates | `potential_legislative_change` | 1 | en | design_sensorial | `enforcement_update` | Mega in Freshness: NEXA ULTRA 3 Debuts at World Vape Show Dubai 2026, Redefining Flavor Longevity in the 100K Era (2026-11-20) |
 | `HUN` | Hungary | `potential_legislative_change` | 2 | en | design_sensorial | `enacted_in_force, proposed_bill` | Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government) (2026-11-19) |
 | `ALB` | Albania | `potential_legislative_change` | 4 | en | design_sensorial | `proposed_bill, enacted_in_force` | Albanian health ministry proposes new curbs on tobacco, vaping products (2026-11-18) |
-| `POL` | Poland | `potential_legislative_change` | 4 | en | design_sensorial | `enacted_in_force, proposed_bill` | Poland: The president signs the vape excise law, the sector enters a new fiscal era (2026-11-16) |
+| `POL` | Poland | `potential_legislative_change` | 5 | en | design_sensorial, sales_ban | `enacted_in_force, proposed_bill` | Poland: The president signs the vape excise law, the sector enters a new fiscal era (2026-11-16) |
 | `VNM` | Vietnam | `new_jurisdiction` | 10 | vi | design_sensorial, sales_ban | `enacted_in_force, proposed_bill` | A comprehensive legal shield from banning displays to halting new-generation tobacco products (2026-11-11) |
 | `TUR` | Türkiye | `potential_legislative_change` | 3 | tr | sales_ban | `enacted_in_force` | A historic smoking ban is coming to Türkiye: Smoking is also banned outdoors! (2026-11-05) |
 | `IRL` | Ireland | `potential_legislative_change` | 5 | en, ru | design_sensorial, packaging_labelling | `enacted_in_force, proposed_bill` | Ireland Joins Growing List of Countries Banning E-liquid Flavors (2026-11-04) |
@@ -70,8 +70,8 @@
 | `CRI` | Costa Rica | `new_jurisdiction` | 1 | zh | design_sensorial | `enacted_pending` | Costa Rica postpones comprehensive e-cigarette flavor regulations until 2027 (2026-07-14) |
 | `GBR` | United Kingdom | `potential_legislative_change` | 6 | en, fr | packaging_labelling, design_sensorial | `litigation_challenge, enacted_in_force, proposed_bill` | Vape packaging and flavouring face restrictions under UK plans to reduce appeal to children (2026-07-10) |
 | `AUT` | Austria | `potential_legislative_change` | 3 | de | design_sensorial | `enacted_in_force` | Austria: National Council passes ban on single-use vapes (2026-07-08) |
+| `NLD` | Netherlands | `potential_legislative_change` | 5 | en | design_functional, packaging_labelling, design_sensorial | `proposed_bill, enacted_in_force` | Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027) (2026-07-04) |
 | `MDA` | Moldova | `potential_legislative_change` | 2 | en | design_sensorial | `enacted_in_force` | Moldova Aligning New Smoking Bans with EU Standards (2026-06-25) |
-| `NLD` | Netherlands | `potential_legislative_change` | 4 | en | design_sensorial | `enacted_in_force` | Netherlands Rules Out Disposable Vape, Filter Bans (2026-06-12) |
 | `OMN` | Oman | `potential_legislative_change` | 2 | en | design_sensorial | `enacted_in_force` | Experts warn of rising tobacco threat, seek stronger laws (2026-06-09) |
 | `BEL` | Belgium | `potential_legislative_change` | 6 | en, id | design_sensorial, packaging_labelling | `enacted_in_force, reversed_repealed, enacted_pending` | Tobacco products, vaccines and new labour laws: What changes in Belgium on 1 June? (2026-06-01) |
 | `NGA` | Nigeria | `potential_legislative_change` | 2 | en | design_sensorial | `enacted_in_force` | WHO seeks ban on flavoured tobacco, nicotine products (2026-06-01) |
@@ -230,67 +230,67 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** The Business Journals (2026-11-09) · [Link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQUg5LTZFU0ZqWGNTbWlWWnd4cHd0T2RiaXVlanh5azQ5UFZBSlJRR1dlUFVsLWV2M05wSlZYWmlObjIxN3FoN3FKWEM5TzZRYWdzZHdjVEZNSm1ZZ1ZTT3BrbzBoNHdqcEhGeDlCWUZkaFRUWFhBaHNBbTlDWG45aHJHSlRZS1FlNkNORzRncm5CeUgyQ2lqM2s5eHFORGNqNGp6cTl3QQ?oc=5)
 
-### 28. [ZH] The Canadian Vaping Association warns that a flavor ban could expand the illegal market.
+### 28. [EN] Poland — EU TRIS 2026/0223/PL: Bill proposing ban on non-tobacco flavours in nicotine pouches and restrictions on disposable vapes (standstill ended 6 Nov 2026)
+- **Jurisdiction:** Poland (`POL`) · **Delta:** `known_jurisdiction_update` · **Stage:** `proposed_bill`
+- **2024 Taxonomy:** `design_sensorial, sales_ban` · **Menthol:** `none` · **Products:** `nicotine_pouches, e_cigarettes`
+- **Source:** European Commission (EU TRIS) (2026-11-06) · [Link](https://technical-regulation-information-system.ec.europa.eu/en/notification/27925)
+
+### 29. [ZH] The Canadian Vaping Association warns that a flavor ban could expand the illegal market.
 - **Jurisdiction:** Canada (`CAN`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** Vaping360 (2026-11-05) · [Link](https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFkwVmQxU2pRbng2Sm40dk9RcjdTdnowZVRKcC1aWmpueUM2a3M4Tk1KYmp3MmF6UGVUblM5VGh0RHRQeUlCZWlpZFlmblhvTV9zV2h1Tll0M1A3OVVCVXFJcWs0T1RReGdzYk1zRVlXXzFhdlVWUXY2ZGlXVjdNdTVvR0hKTzBORHc?oc=5)
 
-### 29. [TR] A historic smoking ban is coming to Türkiye: Smoking is also banned outdoors!
+### 30. [TR] A historic smoking ban is coming to Türkiye: Smoking is also banned outdoors!
 - **Jurisdiction:** Türkiye (`TUR`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `sales_ban` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** Sözcü Gazetesi (2026-11-05) · [Link](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHJaZGRTZlJuaDBrbDdsb2RuZm84TURvaVlLdnVkYTFzU3BLWDZTR2JpSktlLUp2UXJlanlmMEZhRW1oaE9tZWRJeWJyWXVWZDhFTC1kMnNxZ2FNV0QtdWstWFN0eVB5cEE0a2hHcXM4VFlxSW5HanRTcFdpeTRGUktyRWUwUXRQWDlETmFsZ2xmVDd5eXZLc21jY184ODk1Z3lHb1E4UlY3SVRPRm1fay1n?oc=5)
 
-### 30. [EN] Ireland Joins Growing List of Countries Banning E-liquid Flavors
+### 31. [EN] Ireland Joins Growing List of Countries Banning E-liquid Flavors
 - **Jurisdiction:** Ireland (`IRL`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** Versed Vaper (2026-11-04) · [Link](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DNVNCWjRRZGktbnA1anFIUzNleDNhdTg0X0RPXzFGaXJsRHlIMmcxaUlXZWF6WkhTZ2tiUjBrOE01bG9zSDFhRExBUGhmeEUtWjJzM3dUWjBjMHpybVJnOGFzTG43bzBo?oc=5)
 
-### 31. [EN] BAT Launches Dual-Flavor VELO Pouches in Sweden
+### 32. [EN] BAT Launches Dual-Flavor VELO Pouches in Sweden
 - **Jurisdiction:** Sweden (`SWE`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `nicotine_pouches`
 - **Source:** Tobacco Reporter (2026-11-02) · [Link](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmVja2NXYTNxcXJ4M1poR2s5RXFKVlFfYUVuMlhZVUY3dGcxaFVwUURURndVbGRSMHdzQmRWSlJNYVBkVC1ScW80RV8wR0F2WjUxRGoxMWVIY0tpd0RISVRhRDRWUXBPMnR4emVkQlZ3ME50WkNCU0RUdTVXNkNJRy0weFJhTEVqd3JxX2hSSWc?oc=5)
 
-### 32. [RU] Ban on Vapes in Kazakhstan: Fines, Excise Taxes, and Cigarette Prices in 2026
+### 33. [RU] Ban on Vapes in Kazakhstan: Fines, Excise Taxes, and Cigarette Prices in 2026
 - **Jurisdiction:** Kazakhstan (`KAZ`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, e_cigarettes, cigars`
 - **Source:** airpress.kz (2026-11-02) · [Link](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yMTVRMmw0aTRVX25BcklQdElHY2ZpYjhYdFk2MFIyMVFBNE9EMWZiV3BaQ2JsdFMyV3I4dUhhbFRPLUJPcWxWWWpPVmVEUTVocjMwbWFMUmtrdEJ4dGlZZEo3cjY?oc=5)
 
-### 33. [KO] Strengthening regulations on harmful ingredients in cigarettes, which are 'useless and harmful'... Regulating sales and distribution is a challenge
+### 34. [KO] Strengthening regulations on harmful ingredients in cigarettes, which are 'useless and harmful'... Regulating sales and distribution is a challenge
 - **Jurisdiction:** South Korea (`KOR`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_functional` · **Menthol:** `none` · **Products:** `cigarettes, cigars`
 - **Source:** 법치뉴스 (2026-10-29) · [Link](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rSF8wTGtuQW5BTWVWWVpPTTlvVXVxLUFMWFBBb29zYUY3ZlVEa3lCaEdGRVhjdm9JUXdfdV9OdndhWXdGc1hyXzJidk1ERTJDMnFLNVp4TVpEb295TzUxUUZEOGzSAWhBVV95cUxQQ3hoblRSTHZJT0pldDZjaVNwWTBYR1N3ZUNrUndVVXFybFFRbmJueEdLR0JYZHNrVTFiWVVfdE4zdHA3WWhLN1JGb1R4eFB3blp2SS1jT0RpcjV3V2EtUmdtb1NDak4wcw?oc=5)
 
-### 34. [EN] Health organizations call for immediate action on national vape flavour restrictions to protect youth
+### 35. [EN] Health organizations call for immediate action on national vape flavour restrictions to protect youth
 - **Jurisdiction:** Canada (`CAN`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** PR Newswire Canada (2026-10-27) · [Link](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQa2dBVEFkSk9ET2dJbG5XNXY0UGYwMDNXTXdNV01IQlA5RTc5T3UxTkpZTDZwWWpXbDRNLUItbWZQSGIyNVhjdkNIT3pONndfYlN1S29SeGhEQWUtcDZvempOUXhrOGRrcS14c3l5alZCanpFY21TZmdQZk9PUW1iMFlVUWVUWHlvaDlPZEdfSFF6WnQ0eWYxXzJWYkZHVHE4SWU5eGF1YUxVem5yS2JuemU0elR5Y1hDUkxETkdWdnMzMndRN1RGY1JTakdKUWJ1UkJPeENrREQxOVFtX2Z4QjVIY05mV05rclE?oc=5)
 
-### 35. [EN] Ireland Moves Towards Tobacco-Only Vape Flavours
+### 36. [EN] Ireland Moves Towards Tobacco-Only Vape Flavours
 - **Jurisdiction:** Ireland (`IRL`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** Asian Trader (2026-10-23) · [Link](https://news.google.com/rss/articles/CBMieEFVX3lxTE9tNzVEeHZTM0tkYjJVRlltS3FhUGFZR1BZTGJPTU1XdDhSV09pSEhfUFJ4djZYMzhiWkNLcU9CNDBzdDByOGJqaEp3RDB6aVNqdml3cE5RZHJtN1ZuOEpUTjV4ZGFvdzRIZFRNeFRkUzZIWDBYbGhyLQ?oc=5)
 
-### 36. [EN] Vaping - International Vaping Bans and Regulations
+### 37. [EN] Vaping - International Vaping Bans and Regulations
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes`
 - **Source:** Britannica (2026-10-23) · [Link](https://news.google.com/rss/articles/CBMikwFBVV95cUxNb0s5cVFqTkhRaWMzdHkybXhBWGJ4VDdkWlE2SGxickFIQkV0Wl83V2pPMFNPXzhZaE5vX09VNy1FdS14VTNrQ2pUZHItV0tINHhtSk1aZXMyMHJieHBVbUx2ZDBmVUhQSUVPRDE0TU5qLWdFcjV0RUJiSXdQTHU4YnR2alN4WWFBeHdLNzI2QnZGU3c?oc=5)
 
-### 37. [TH] UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes and novel tobacco products.’ They report that Thai children as young as 7 years old are starting to smoke, while the number of young people using e-cigarettes has surged to 420,000. They urge the retention of laws prohibiting the import and sale of these products to protect the health of young people. Today (October 22, 2026), at the Parliament.
+### 38. [TH] UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes and novel tobacco products.’ They report that Thai children as young as 7 years old are starting to smoke, while the number of young people using e-cigarettes has surged to 420,000. They urge the retention of laws prohibiting the import and sale of these products to protect the health of young people. Today (October 22, 2026), at the Parliament.
 - **Jurisdiction:** Thailand (`THA`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, e_cigarettes, cigars`
 - **Source:** Facebook (2026-10-22) · [Link](https://news.google.com/rss/articles/CBMihwdBVV95cUxPdkgxckhQc295dC0wRHJYTW9lQ0tOM3B1eXVmVEVDVTdXdXhNdmV6Smhwc2VHQVJIVXdlV3dOSGNEeFV5ejF3dEYzX0hjaktaQ3kzeW1GTk1Td0FPTmZtOGlWcmgyc1ZSYmFLUHowM2tjZVVVUG9ONGlJSlZ0VXk2ZHBIUkZGTW00YTJjVVBodlRBZ0ZKOHhacDVvTnQ4UlRic19FQ2lwR3NZalBXbzc2aEVPVU5hZmE5NWp4OGRyU1JrYTk4U1RZaFhkX1RlaG9QemtvekRUMlVPamdnVG9SYXh3SVlmdElBdC05dFNQT2QwX05sZFZWcWl0YlhYckJ6MHJia2tQVzhEbXRsTE1GNUZoaDRUZlpDVElsU2oycVktUmlJY3p0M3VQSjg0VTZlY0xSTlpLaU5Ia0daQUtNU3dNc2l3RENRYWRPcjZyUGdLWHF2UUdKQ3o3eDJXZGItNGlZNDA3cndMak9zRks0V3U1dlFlUzRQQXBtaGVOeTBYTkdXVTgxNnFyQ1pkbmNPNFhHYWt0SEVxWE4wQlIwYVJRdG40cHdsdURLTmhWaDFJcUdrQXBNdWFmRGt0aU5oU0QxRFE4dGtneUt0b2RfU0wwejZ6bFRxbFBEd3p1VWhiekY5OU5Qd04xZkVqS1JHR2wzM2t2MnNBeVpaQVE0ejJ1Nm5vQlFuT1AzX0RQNDJQUXZJVjJ6SDFHaE12MUpDbWphc3Bmdm0yT3BfTF9FWVVOOGsxRjRfaWp0Y1dkakRvTS1LWF9vaWZEclhPTjlTM29pNkFxcG41UjZueWN0M2pmajJsOEwxUUtrZnc2UmpNZXlfUU1SaFh1VFVpUi0tbHQxM2thNmVtWnM2bUtyUl9Kcy1pc0hUSDhoQnEzNHIzSHhjNmlJbmt6ZmIwczAyRmxXSktIUUtEZllhTi10MXJUUk1JSmpJZ1d4VlJDUnM0eWJaVmJqdy0wbDFQVngyX0ptVjdFcm11OEk2WDdsTThibXUyZlRuR0R6SnAyQTBlaVRiaUhmdjJJUHRDbUd6d1BvSV9zaTRSRDZUZ2JJS1QtSDNSTVFrNzJKRkxaZkJmbXJlOFdObXpNenkwN0YyMGVLd2k0S0RGRnNsUjFIMzBSU1gwTThEczhVTG15R3V5UDcwdjJNYW5MekYxUVFkRmY2dDdQeGc2cWIyRk5iRDZhUzJrNzQ?oc=5)
 
-### 38. [DE] Ministry error – New Tobacco Tax Act comes into force by mistake
+### 39. [DE] Ministry error – New Tobacco Tax Act comes into force by mistake
 - **Jurisdiction:** Germany (`DEU`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** Deutschlandfunk (2026-10-21) · [Link](https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDE2S29WNmlVWGlXdjRJei1jUThzd1V4QndSUHRNMGFRRzVwYkRuVWJJeUhOcDBNTmxUWnNvcW1aNGpCSVRKcklhaFR0aFFXQ21NZ0hRb1BRTW9nS2x5TTBXOFBHSVI1Unp0NG05Y0FZQldPYkZORmpNM243Z0trQWpjV2dJbXFTT3Z2VGVnckE4d3poUTBfemFTczdKRWxIQnc?oc=5)
 
-### 39. [EN] Many vapes and e-cigarettes are now banned in Pennsylvania – here’s what Philly consumers and businesses need to know
+### 40. [EN] Many vapes and e-cigarettes are now banned in Pennsylvania – here’s what Philly consumers and businesses need to know
 - **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, e_cigarettes, cigars`
 - **Source:** The Conversation (2026-10-19) · [Link](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbUhXbkhmc25JemM1bUNQNGhkVldvekVLWHFmVDZocHhfVXZmLTlTX0JmcWZINmIxY1NvUVA2TkFvWGNfdng3NHNqSnotQ1A3TjZrUHE4c1U5WllabDNxckdSU0JLcjVOOGRVRHRkb05ZQlFLUVZnTzViMWhXSEk5Q19hcmtqTG9RRmtEQWtQYllQaFpVLUxSTi1aSTlNYjBrU1UxbUZWX2FIV1BBNzd2YzMwSW05NkRCampMY05IVUgxc1hNQUxxU0NxRjFOLTFIS0ZpQjcxRkF0ZFJwZi1TUDhWWQ?oc=5)
-
-### 40. [VI] Warning about the harmful effects of e-cigarettes and "Pod Chill", and related violations of the law
-- **Jurisdiction:** Vietnam (`VNM`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `enacted_in_force`
-- **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, e_cigarettes, cigars`
-- **Source:** Công an tỉnh Lâm Đồng (2026-10-19) · [Link](https://news.google.com/rss/articles/CBMizwFBVV95cUxQcm55OWFtTEpBYXoxazFUU1ZqSEVHbUZTSk5DZWRydWUtRWJNczBLSmJZdE15X3ZpZHlWaDNPNUFKXzVjV3VWZllJSGVxR1JOLU53aS1vZ1k3WEVld3c3ZkFVZWVPaUlPanBMamlac2RQUUp0ckszaXJRc3Y0M3o1eTlIVFpCdGhNN1d5ZDdueDR5THFiR01maHBpbnRjekkzVFJDb0dSQlpqMlBDNHU5S1oxVGpvQzhzVlU4WWxXcGgzc3pxMmNfZVBMX282Tnc?oc=5)
