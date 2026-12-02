@@ -1,6 +1,6 @@
 # Global Observatory on Additives in Tobacco and Nicotine Products — 20-Language Regulatory Radar
 
-- **Generated at (UTC):** 2026-12-02T00:00:27Z
+- **Generated at (UTC):** 2026-12-02T00:18:28Z
 - **Monitoring Window:** `>= 2025-01-01`
 - **Classifier Mode:** `multilingual_lexicon`
 - **Taxonomy Baseline:** Oliveira da Silva & Bialous (*Tobacco Control* 2024; doi:10.1136/tc-2024-058622)
@@ -13,11 +13,11 @@
 
 | Code | Language | Native | WHO Regions | Items | Status |
 |---|---|---|---|---:|---|
-| `en` | English | English | AMR, EUR, WPR, AFR, SEAR | 113 | ok |
+| `en` | English | English | AMR, EUR, WPR, AFR, SEAR | 112 | ok |
 | `zh` | Chinese | 中文 | WPR | 3 | ok |
 | `hi` | Hindi | हिन्दी | SEAR | 3 | ok |
 | `es` | Spanish | Español | AMR, EUR | 10 | ok |
-| `fr` | French | Français | EUR, AFR, AMR | 12 | ok |
+| `fr` | French | Français | EUR, AFR, AMR | 13 | ok |
 | `ar` | Arabic | العربية | EMR, AFR | 3 | ok |
 | `bn` | Bengali | বাংলা | SEAR | 3 | ok |
 | `pt` | Portuguese | Português | AMR, EUR, AFR | 8 | ok |

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-02T00:00:27Z",
+    "generated_at_utc": "2026-12-02T00:18:28Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
@@ -89,7 +89,7 @@
         "AFR",
         "SEAR"
       ],
-      "items_count": 113,
+      "items_count": 112,
       "status": "ok",
       "errors": []
     },
@@ -140,7 +140,7 @@
         "AFR",
         "AMR"
       ],
-      "items_count": 12,
+      "items_count": 13,
       "status": "ok",
       "errors": []
     },
@@ -2763,9 +2763,9 @@
         "relevance_score": 80
       },
       {
-        "title_en": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine",
+        "title_en": "Hong Kong strengthens its legislation on tobacco and nicotine products",
         "title_original": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine",
-        "language_code": "en",
+        "language_code": "fr",
         "published_date": "2025-09-21",
         "source": "Génération sans tabac",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdml1QzFBVzFhRWJzd3Z2MTkwZWtGNnk5THpRR29VREZDYk82Q0hMMWt3WlZlb1VsUW01QTloMVFpRnMzVUZ5TGt6eS1WRTRoOUp6LUNrbngyblkzV2ZodExRMjMyYU9UNlFqeEJNMXlwNFdUb3pJQWpVLWFyLWV4a05rTS1tWTNqY1ZBUW5TeWZxLXZlOWhRaUUyQ1dPeTJ3YXhCcmNKSW5IQ0NFYmVKZ2h0UEZ1eERIZ1B4cEkyaXI0eWxjWC1Mamltaw?oc=5",
@@ -9959,10 +9959,10 @@
       "target_iso3": "HKG",
       "target_name_en": "China - Hong Kong",
       "target_name_pt": "China - Hong Kong",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
+      "language_code": "fr",
+      "language_name_en": "French",
+      "language_name_pt": "Francês",
+      "language_native": "Français",
       "who_regions": [
         "WPR"
       ],
@@ -9987,8 +9987,8 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine",
-      "is_translated_en": false,
+      "title_en": "Hong Kong strengthens its legislation on tobacco and nicotine products",
+      "is_translated_en": true,
       "title_pt": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine",
       "summary_en": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine Génération sans tabac",
       "summary_pt": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine Génération sans tabac"

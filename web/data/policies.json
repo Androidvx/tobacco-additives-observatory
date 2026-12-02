@@ -880,10 +880,10 @@
       "needs_marker": true,
       "status": "enacted_not_operative",
       "year_first_implemented": 2025,
-      "last_update_year": 2025,
+      "last_update_year": 2026,
       "has_2025_2026_update": true,
-      "update_2025_2026_summary_en": "Tobacco Control Legislation (Amendment) Ordinance 2025 (gazetted 19 Sep 2025): smoke-free/penalty phases took effect Jan 2026, public possession of ASP substances banned 30 Apr 2026, and sale of non-menthol flavoured conventional cigarettes is scheduled for ban in Q2 2027, followed by menthol cigarettes in a subsequent phase (not in force as of Dec 2026) [77, 78, 126, 127].",
-      "update_2025_2026_summary_pt": "Tobacco Control Legislation (Amendment) Ordinance 2025 (publicada em 19/09/2025): fases de ambientes livres de fumo e penalidades entraram em vigor em jan/2026, porte público de substâncias de ASP proibido em 30/04/2026, e venda de cigarros convencionais com sabores não mentolados prevista para proibição no 2º trim. 2027, seguida pelos cigarros mentolados em etapa posterior (não vigente em dez/2026) [77, 78, 126, 127].",
+      "update_2025_2026_summary_en": "Phased implementation of Ordinance No. 39 of 2025 (Tobacco Control Legislation (Amendment) Ordinance 2025, gazetted 19 Sep 2025): Jan 2026 expanded smoke-free zones and illicit-tobacco penalties → 30 Apr 2026 prohibited public possession of alternative smoking product (ASP) substances (e-cigarette liquids/cartridges and HTP tobacco sticks) → Q2 2027 scheduled ban on non-menthol flavoured conventional smoking products → subsequent phase for menthol [77, 78, 126, 127].",
+      "update_2025_2026_summary_pt": "Implementação escalonada da Portaria nº 39 de 2025 (Tobacco Control Legislation (Amendment) Ordinance 2025, publicada em 19/09/2025): jan/2026 ampliou áreas livres de fumo e penalidades contra tabaco ilícito → 30/04/2026 proibiu o porte público de substâncias de produtos alternativos (ASP: refis/cartuchos de vapes e refis de tabaco aquecido) → 2º trim. 2027 prevê proibição de produtos convencionais de fumar com sabores não mentolados → etapa posterior para mentol [77, 78, 126, 127].",
       "taxonomy_2024": {
         "packaging_labelling": false,
         "sales_ban": false,
@@ -895,22 +895,27 @@
         "primary_category": "design_sensorial"
       },
       "menthol_status": "not_applicable",
-      "menthol_note_en": "Enacted, not yet operative: non-menthol flavoured cigarettes scheduled for ban in Q2 2027, with menthol cigarettes to be banned in a subsequent phase (not in force as of Dec 2026).",
-      "menthol_note_pt": "Promulgada, ainda não vigente: cigarros com sabores não mentolados previstos para proibição no 2º trimestre de 2027, seguidos pelos cigarros mentolados em etapa posterior (não vigente em dez/2026).",
+      "menthol_note_en": "Carved out from Phase 1 (Q2 2027 non-menthol ban) under Ordinance No. 39 of 2025 and scheduled for prohibition in a subsequent second phase (not yet operative as of Dec 2026).",
+      "menthol_note_pt": "Separado da Fase 1 (veto a sabores não mentolados no 2º trim. 2027) pela Portaria nº 39 de 2025 e programado para proibição em segunda etapa posterior (ainda não vigente em dez/2026).",
       "products_covered": [
-        "cigarettes"
+        "cigarettes",
+        "ryo",
+        "cigars",
+        "shisha",
+        "e_cigarettes",
+        "htp"
       ],
       "governance_levels": [
         "national"
       ],
-      "national_summary_en": "Tobacco Control Legislation (Amendment) Ordinance 2025 (gazetted 19 Sep 2025): smoke-free and penalty phases took effect in Jan 2026, public possession of alternative smoking product (ASP) substances banned on 30 Apr 2026, and sale of non-menthol flavoured conventional cigarettes scheduled for ban in Q2 2027, followed by menthol cigarettes in a subsequent phase (flavour ban enacted, not yet operative).",
-      "national_summary_pt": "Tobacco Control Legislation (Amendment) Ordinance 2025 (publicada no diário oficial em 19/09/2025): fases de ambientes livres de fumo e penalidades entraram em vigor em jan/2026, porte público de substâncias de ASP proibido em 30/04/2026, e proibição de venda de cigarros convencionais com sabores não mentolados prevista para o 2º trimestre de 2027, seguida dos cigarros mentolados em etapa posterior (proibição promulgada, ainda não vigente).",
+      "national_summary_en": "China - Hong Kong prohibits the import, manufacture, sale, distribution, and (since 30 Apr 2026) public possession of Alternative Smoking Products (ASPs — e-cigarettes, heated tobacco products, and herbal cigarettes, originally enacted in force 30 Apr 2022). Under Ordinance No. 39 of 2025, Hong Kong enacted a two-stage ban on characterizing flavour additives (e.g., fruit and confectionery in Phase 1; menthol in Phase 2) across conventional smoking products — covering cigarettes, roll-your-own tobacco, cigars, and flavoured waterpipe/shisha tobacco.",
+      "national_summary_pt": "China - Hong Kong proíbe importação, fabricação, venda, distribuição e (desde 30/04/2026) porte público de Produtos Alternativos de Tabaco (ASP — cigarros eletrônicos, tabaco aquecido e cigarros de ervas, originalmente em vigor desde 30/04/2022). Pela Portaria nº 39 de 2025, Hong Kong promulgou proibição em duas etapas de aditivos aromatizantes característicos (frutas e doces na Fase 1; mentol na Fase 2) em produtos convencionais de fumar — abrangendo cigarros, tabaco de enrolar, charutos e tabaco aromatizado para narguilé/shisha.",
       "regional_baseline_en": "",
       "regional_baseline_pt": "",
       "subnational_entries": [],
       "subnational_entries_pt": [],
-      "legal_notes_en": "Flavour ban enacted in 2025 but not yet operative as of 1 Dec 2026: smoke-free/penalty phases took effect Jan 2026 and public possession of ASP substances banned 30 Apr 2026; non-menthol flavoured cigarette ban scheduled for Q2 2027, followed by menthol cigarettes [77, 78, 126, 127].",
-      "legal_notes_pt": "Proibição de sabores promulgada em 2025, ainda não vigente em 01/12/2026: fases de ambientes livres de fumo/penalidades vigoraram em jan/2026 e o porte público de substâncias de ASP foi proibido em 30/04/2026; proibição de cigarros com sabores não mentolados prevista para o 2º trim. 2027, seguida dos mentolados [77, 78, 126, 127].",
+      "legal_notes_en": "Flavour ban enacted under Ordinance No. 39 of 2025, not yet operative as of Dec 2026: Phase 1 (non-menthol flavoured conventional smoking products) is scheduled for Q2 2027, followed by menthol in a subsequent phase [77, 78, 126, 127].",
+      "legal_notes_pt": "Proibição de sabores promulgada pela Portaria nº 39 de 2025, ainda não vigente em dez/2026: a Fase 1 (produtos convencionais de fumar com sabores não mentolados) está prevista para o 2º trim. 2027, seguida pelo mentol em etapa posterior [77, 78, 126, 127].",
       "reference_ids": [
         27,
         77,

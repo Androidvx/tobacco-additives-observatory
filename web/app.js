@@ -487,6 +487,13 @@ function getMentholBadgeInfo(j) {
     };
   }
   if (j.status === 'enacted_not_operative' || j.menthol_status === 'not_applicable') {
+    if (j.iso3 === 'HKG') {
+      return {
+        pt: 'Promulgada, ainda não vigente (mentol em etapa posterior)',
+        en: 'Enacted, not yet operative (menthol banned in subsequent phase)',
+        cls: 'badge-purple',
+      };
+    }
     return {
       pt: 'Promulgada, ainda não vigente (mentol proibido)',
       en: 'Enacted, not yet operative (menthol banned)',
