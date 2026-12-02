@@ -64,3 +64,9 @@ python serve.py --port 8080
 
 - **Site publicado:** https://androidvx.github.io/tobacco-additives-observatory/
 - **Repositório de publicação:** mantido em `github_deploy/` com deploy automático via `.github/workflows/update_radar.yml` (sem etapa de build obrigatória). Consulte [`github_deploy/PASSO_A_PASSO_GITHUB.md`](github_deploy/PASSO_A_PASSO_GITHUB.md) ou [`Tutorial_Publicacao_GitHub_Observatorio.pdf`](Tutorial_Publicacao_GitHub_Observatorio.pdf).
+
+## Licença
+
+Este repositório adota licenciamento duplo detalhado em [`LICENSE`](LICENSE):
+- **Código-fonte** (`agents/*.py`, `scripts/*.py`, `web/*.{html,css,js}`, `serve.py`, `.github/workflows/*.yml`): **MIT License** (Copyright © 2026 André Luiz Oliveira da Silva).
+- **Dados curados, perfis regulatórios, textos e figuras** (`web/data/*.json`, `README.md`, documentação e relatórios exportados): **Creative Commons Attribution 4.0 International (CC BY 4.0)**, com citação recomendada ao observatório e à base metodológica de Oliveira da Silva & Bialous (*Tobacco Control*, 2024).
