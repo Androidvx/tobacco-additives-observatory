@@ -19,6 +19,7 @@ import json
 import os
 import re
 import smtplib
+import ssl
 from datetime import datetime, timedelta, timezone
 from email.header import Header
 from email.mime.multipart import MIMEMultipart
@@ -324,12 +325,34 @@ def render_html(digest: dict[str, Any]) -> str:
 """
 
 
+def _send_via_smtp(
+    smtp_host: str,
+    port: int,
+    smtp_user: str,
+    smtp_password: str,
+    msg: MIMEMultipart,
+) -> None:
+    ctx = ssl.create_default_context()
+    if port == 465:
+        with smtplib.SMTP_SSL(smtp_host, port, timeout=25, context=ctx) as server:
+            server.ehlo()
+            server.login(smtp_user, smtp_password)
+            server.send_message(msg)
+    else:
+        with smtplib.SMTP(smtp_host, port, timeout=25) as server:
+            server.ehlo()
+            server.starttls(context=ctx)
+            server.ehlo()
+            server.login(smtp_user, smtp_password)
+            server.send_message(msg)
+
+
 def send_email(to_email: str, subject: str, md_body: str, html_body: str) -> str:
-    """Send consolidated report via SMTP TLS or Resend API; return delivery method used."""
+    """Send consolidated report via SMTP TLS/SSL or Resend API; return delivery method used."""
     smtp_password = re.sub(r"\s+", "", os.environ.get("SMTP_PASSWORD", ""))
     smtp_user = (os.environ.get("SMTP_USER") or to_email).strip()
     smtp_host = (os.environ.get("SMTP_HOST") or "smtp.gmail.com").strip()
-    smtp_port = int(os.environ.get("SMTP_PORT") or "587")
+    primary_port = int(os.environ.get("SMTP_PORT") or "465")
 
     if smtp_password:
         msg = MIMEMultipart("alternative")
@@ -339,24 +362,36 @@ def send_email(to_email: str, subject: str, md_body: str, html_body: str) -> str
         msg.attach(MIMEText(md_body, "plain", "utf-8"))
         msg.attach(MIMEText(html_body, "html", "utf-8"))
 
-        try:
-            with smtplib.SMTP(smtp_host, smtp_port, timeout=25) as server:
-                server.ehlo()
-                server.starttls()
-                server.ehlo()
-                server.login(smtp_user, smtp_password)
-                server.send_message(msg)
-        except smtplib.SMTPAuthenticationError as exc:
+        ports_to_try = [primary_port]
+        if primary_port == 465:
+            ports_to_try.append(587)
+        elif primary_port == 587:
+            ports_to_try.append(465)
+
+        last_exc: Exception | None = None
+        for port in ports_to_try:
             print(
-                f"[EmailNotifier] SMTP authentication failed ({exc.smtp_code}): "
-                "Verify SMTP_PASSWORD is a 16-character Gmail App Password for "
-                f"{smtp_user} (not your regular Google account password)."
+                f"[EmailNotifier] Trying SMTP {smtp_host}:{port} as {smtp_user} "
+                f"(secret_len={len(smtp_password)})"
             )
-            raise
-        except Exception as exc:
-            print(f"[EmailNotifier] SMTP error: {type(exc).__name__}: {exc}")
-            raise
-        return f"smtp:{smtp_host}:{smtp_port}"
+            try:
+                _send_via_smtp(smtp_host, port, smtp_user, smtp_password, msg)
+                return f"smtp:{smtp_host}:{port}"
+            except smtplib.SMTPAuthenticationError as exc:
+                print(
+                    f"[EmailNotifier] SMTP authentication failed ({exc.smtp_code}): "
+                    "Verify SMTP_PASSWORD is a 16-character Gmail App Password for "
+                    f"{smtp_user} (not your regular Google account password)."
+                )
+                raise
+            except (smtplib.SMTPServerDisconnected, OSError, smtplib.SMTPConnectError) as exc:
+                print(f"[EmailNotifier] Port {port} failed ({type(exc).__name__}: {exc})")
+                last_exc = exc
+            except Exception as exc:
+                print(f"[EmailNotifier] SMTP error on port {port}: {type(exc).__name__}: {exc}")
+                raise
+        if last_exc:
+            raise last_exc
 
     resend_key = os.environ.get("RESEND_API_KEY", "").strip()
     if resend_key:
