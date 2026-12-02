@@ -17,10 +17,13 @@ import argparse
 import html as html_lib
 import json
 import os
+import re
 import smtplib
 from datetime import datetime, timedelta, timezone
+from email.header import Header
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
+from email.utils import formataddr
 from pathlib import Path
 from typing import Any
 
@@ -323,25 +326,36 @@ def render_html(digest: dict[str, Any]) -> str:
 
 def send_email(to_email: str, subject: str, md_body: str, html_body: str) -> str:
     """Send consolidated report via SMTP TLS or Resend API; return delivery method used."""
-    smtp_password = os.environ.get("SMTP_PASSWORD", "").strip()
+    smtp_password = re.sub(r"\s+", "", os.environ.get("SMTP_PASSWORD", ""))
     smtp_user = (os.environ.get("SMTP_USER") or to_email).strip()
     smtp_host = (os.environ.get("SMTP_HOST") or "smtp.gmail.com").strip()
     smtp_port = int(os.environ.get("SMTP_PORT") or "587")
 
     if smtp_password:
         msg = MIMEMultipart("alternative")
-        msg["Subject"] = subject
-        msg["From"] = f"Observatório Aditivos <{smtp_user}>"
+        msg["Subject"] = Header(subject, "utf-8")
+        msg["From"] = formataddr((str(Header("Observatório Aditivos", "utf-8")), smtp_user))
         msg["To"] = to_email
         msg.attach(MIMEText(md_body, "plain", "utf-8"))
         msg.attach(MIMEText(html_body, "html", "utf-8"))
 
-        with smtplib.SMTP(smtp_host, smtp_port, timeout=25) as server:
-            server.ehlo()
-            server.starttls()
-            server.ehlo()
-            server.login(smtp_user, smtp_password)
-            server.sendmail(smtp_user, [to_email], msg.as_string())
+        try:
+            with smtplib.SMTP(smtp_host, smtp_port, timeout=25) as server:
+                server.ehlo()
+                server.starttls()
+                server.ehlo()
+                server.login(smtp_user, smtp_password)
+                server.send_message(msg)
+        except smtplib.SMTPAuthenticationError as exc:
+            print(
+                f"[EmailNotifier] SMTP authentication failed ({exc.smtp_code}): "
+                "Verify SMTP_PASSWORD is a 16-character Gmail App Password for "
+                f"{smtp_user} (not your regular Google account password)."
+            )
+            raise
+        except Exception as exc:
+            print(f"[EmailNotifier] SMTP error: {type(exc).__name__}: {exc}")
+            raise
         return f"smtp:{smtp_host}:{smtp_port}"
 
     resend_key = os.environ.get("RESEND_API_KEY", "").strip()
