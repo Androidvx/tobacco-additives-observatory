@@ -1847,8 +1847,8 @@ function openCountryDrawer(iso) {
 
     <div class="drawer-section">
       <h3>${state.lang === 'pt'
-        ? `Alertas Recentes do Radar Regulatório (${Math.min(5, matchingNews.length)}${radarUpdatedDate ? ` · atualizado em ${radarUpdatedDate}` : ''})`
-        : `Recent Regulatory Radar Alerts (${Math.min(5, matchingNews.length)}${radarUpdatedDate ? ` · updated ${radarUpdatedDate}` : ''})`}</h3>
+        ? `Alertas Recentes do Radar Regulatório${radarUpdatedDate ? ` (atualizado em ${radarUpdatedDate})` : ''}`
+        : `Recent Regulatory Radar Alerts${radarUpdatedDate ? ` (updated ${radarUpdatedDate})` : ''}`}</h3>
       ${matchingNews.length ? `
         <ul class="ref-list">
           ${matchingNews.slice(0, 5).map((n) => {
