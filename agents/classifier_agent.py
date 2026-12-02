@@ -187,6 +187,23 @@ PRODUCT_PATTERNS = {
     "shisha": re.compile(r"(shisha|hookah|waterpipe|narguil|cachimba|chicha|кальян|الشيشة|المعسل|شیشہ|قلیان)", re.I),
 }
 
+CORE_IN_SCOPE_CUES = re.compile(
+    r"(flavou?r|menthol|additive|ingredient|sweetener|coolant|trpm8|sabor|aroma|aditivo|mentol|arôme|saveur|aromen|ароматизатор|口味|フレーバー|가향|nicotine pouch|ban on vapes|smokeless products)",
+    re.I,
+)
+OUT_OF_SCOPE_CRIME_CUES = re.compile(
+    r"(assault|injur(?:ed|ing)\s+police|mater dei|denied a cigarette|cigarette theft|smuggl|contraband|balloons from belarus|seize[d]?\s+(?:more than|over|\$)?[\d,\.]*\s*(?:million\s+)?(?:contraband\s+)?cigarettes|siezed.*cigarettes|convictions in cigarette)",
+    re.I,
+)
+OUT_OF_SCOPE_NONREG_CUES = re.compile(
+    r"(investment in icbc|agricultural bank|dismantle.*tobacco.*monopoly|motorways and tobacco|\$32\.5 billion settlement|tobacco victims|excise dispute|record tax revenue|tobacco and alcohol revenue|billion-rupee paradox|hikes cigarette prices|tobacco tax act|where couples go for their honeymoon|world no tobacco day|quit all forms of smoking|first cigarette starts as early)",
+    re.I,
+)
+OUT_OF_SCOPE_SMOKEFREE_CUES = re.compile(
+    r"(banned outdoors|smoking (?:and vaping )?on (?:outdoor )?terraces|smoking tobacco and marijuana in public spaces|prohibited in non-smoking areas|ban on smoking in open|is smoking completely banned)",
+    re.I,
+)
+
 
 class RegulatoryClassifierAgent:
     """Classifies multilingual items using Gemini LLM (optional) or deterministic rules."""
@@ -220,6 +237,20 @@ class RegulatoryClassifierAgent:
                 if any(self._needle_matches(src_low, n) for n in needles):
                     return iso3, name_en, name_pt
         return None, "Global / Regional", "Global / Regional"
+
+    def is_article_in_scope(self, article: dict[str, Any]) -> bool:
+        """Return False for crime/smuggling, pure tax/finance/monopoly, or outdoor smoke-free articles lacking additive/product-regulation cues."""
+        blob = f"{article.get('title_en') or ''} {article.get('title_original') or ''} {article.get('snippet_original') or ''}"
+        has_core = bool(CORE_IN_SCOPE_CUES.search(blob))
+        if has_core:
+            return True
+        if OUT_OF_SCOPE_CRIME_CUES.search(blob):
+            return False
+        if OUT_OF_SCOPE_NONREG_CUES.search(blob):
+            return False
+        if OUT_OF_SCOPE_SMOKEFREE_CUES.search(blob):
+            return False
+        return True
 
     def _strip_source_from_snippet(self, snippet: str, source: str) -> str:
         s = (snippet or "").strip()
@@ -457,9 +488,10 @@ class RegulatoryClassifierAgent:
                     )
             if gemini_ok_batches == 0:
                 self.mode = "multilingual_lexicon"
-            return results
+            return [r for r in results if self.is_article_in_scope(r)]
         translations = self.translator.translate_batch(items)
-        return [
+        results = [
             self._classify_rule_based(it, title_en=translations.get(idx))
             for idx, it in enumerate(items)
         ]
+        return [r for r in results if self.is_article_in_scope(r)]

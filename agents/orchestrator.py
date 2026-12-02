@@ -611,6 +611,7 @@ def run_radar(
     backfill_missing_translations(classified)
     for art in classified:
         classifier.reclassify_article_country(art)
+    classified = [a for a in classified if classifier.is_article_in_scope(a)]
     classified = deduplicate_classified_articles(classified)
 
     return _finalize_and_save_payload(
@@ -738,6 +739,7 @@ def reprocess_existing_radar(
     classifier = RegulatoryClassifierAgent(known_isos=known_isos, use_llm=use_llm)
     for art in articles:
         classifier.reclassify_article_country(art)
+    articles = [a for a in articles if classifier.is_article_in_scope(a)]
     cleaned = deduplicate_classified_articles(articles)
 
     return _finalize_and_save_payload(

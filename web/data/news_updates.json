@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-01T23:41:29Z",
+    "generated_at_utc": "2026-12-02T00:00:27Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
@@ -9,75 +9,70 @@
     "languages_with_hits": 17,
     "country_scouts_run": 63,
     "mapped_jurisdictions_total": 63,
-    "mapped_jurisdictions_with_news": 45,
-    "countries_with_5_alerts": 19,
+    "mapped_jurisdictions_with_news": 40,
+    "countries_with_5_alerts": 17,
     "country_coverage": {
       "ESP": 7,
-      "FRA": 9,
-      "URY": 5,
-      "ITA": 3,
-      "CAN": 9,
+      "FRA": 7,
+      "URY": 3,
+      "ITA": 1,
+      "CAN": 8,
       "USA": 11,
       "ARE": 1,
-      "HUN": 2,
-      "ALB": 4,
+      "ALB": 1,
       "POL": 5,
-      "TUR": 4,
+      "TUR": 2,
       "IRL": 6,
       "SWE": 1,
-      "DEU": 7,
+      "DEU": 6,
       "LKA": 5,
-      "MLT": 2,
       "BRA": 8,
       "SEN": 5,
       "UKR": 4,
-      "CHN": 3,
       "AUS": 7,
       "KWT": 3,
       "GRC": 2,
-      "MUS": 1,
       "GBR": 6,
       "AUT": 3,
       "NLD": 5,
-      "MDA": 2,
+      "MDA": 1,
       "NGA": 5,
-      "OMN": 2,
+      "OMN": 1,
+      "CHN": 2,
       "BEL": 6,
       "PRT": 3,
       "HKG": 7,
       "PHL": 6,
       "QAT": 1,
       "CYP": 4,
-      "BGR": 4,
-      "LTU": 1,
+      "BGR": 3,
       "CZE": 3,
-      "LUX": 5,
-      "LVA": 3,
-      "ROU": 2,
+      "LUX": 4,
       "SAU": 3,
       "HRV": 1,
-      "EST": 1
+      "EST": 1,
+      "LVA": 1
     },
     "history_merged_items": 51,
-    "total_items": 234,
-    "monitoring_watchlist_count": 54,
+    "total_items": 203,
+    "monitoring_watchlist_count": 49,
     "potential_new_jurisdictions_count": 11,
-    "potential_legislative_changes_count": 43,
-    "potential_new_articles_count": 41,
-    "known_jurisdiction_updates_count": 187,
+    "potential_legislative_changes_count": 38,
+    "potential_new_articles_count": 39,
+    "known_jurisdiction_updates_count": 159,
     "category_counts": {
-      "design_sensorial": 218,
-      "sales_ban": 14,
+      "design_sensorial": 189,
+      "sales_ban": 12,
       "design_functional": 6,
       "design_health_concerns": 2,
       "packaging_labelling": 5
     },
     "stage_counts": {
-      "enacted_in_force": 140,
+      "enacted_in_force": 123,
       "enacted_pending": 6,
-      "enforcement_update": 45,
-      "proposed_bill": 30,
-      "litigation_challenge": 10,
+      "enforcement_update": 42,
+      "proposed_bill": 25,
+      "litigation_challenge": 4,
       "reversed_repealed": 3
     }
   },
@@ -94,7 +89,7 @@
         "AFR",
         "SEAR"
       ],
-      "items_count": 133,
+      "items_count": 113,
       "status": "ok",
       "errors": []
     },
@@ -118,7 +113,7 @@
       "who_regions": [
         "SEAR"
       ],
-      "items_count": 4,
+      "items_count": 3,
       "status": "ok",
       "errors": []
     },
@@ -131,7 +126,7 @@
         "AMR",
         "EUR"
       ],
-      "items_count": 12,
+      "items_count": 10,
       "status": "ok",
       "errors": []
     },
@@ -145,7 +140,7 @@
         "AFR",
         "AMR"
       ],
-      "items_count": 15,
+      "items_count": 12,
       "status": "ok",
       "errors": []
     },
@@ -232,7 +227,7 @@
       "who_regions": [
         "EUR"
       ],
-      "items_count": 8,
+      "items_count": 7,
       "status": "ok",
       "errors": []
     },
@@ -268,7 +263,7 @@
       "who_regions": [
         "EUR"
       ],
-      "items_count": 6,
+      "items_count": 4,
       "status": "ok",
       "errors": []
     },
@@ -292,7 +287,7 @@
       "who_regions": [
         "WPR"
       ],
-      "items_count": 5,
+      "items_count": 4,
       "status": "ok",
       "errors": []
     },
@@ -328,7 +323,7 @@
       "who_regions": [
         "SEAR"
       ],
-      "items_count": 6,
+      "items_count": 5,
       "status": "ok",
       "errors": []
     }
@@ -368,7 +363,7 @@
       "country_name_en": "France",
       "country_name_pt": "França",
       "watch_type": "potential_legislative_change",
-      "articles_count": 8,
+      "articles_count": 6,
       "languages": [
         "en",
         "fr"
@@ -400,7 +395,7 @@
       "country_name_en": "Uruguay",
       "country_name_pt": "Uruguai",
       "watch_type": "potential_legislative_change",
-      "articles_count": 5,
+      "articles_count": 3,
       "languages": [
         "es"
       ],
@@ -415,7 +410,6 @@
       ],
       "stages": [
         "enacted_in_force",
-        "proposed_bill",
         "reversed_repealed"
       ],
       "menthol_signals": [],
@@ -461,7 +455,7 @@
       "country_name_en": "Canada",
       "country_name_pt": "Canadá",
       "watch_type": "potential_legislative_change",
-      "articles_count": 9,
+      "articles_count": 8,
       "languages": [
         "en",
         "fr",
@@ -480,8 +474,7 @@
       "stages": [
         "proposed_bill",
         "enacted_in_force",
-        "enforcement_update",
-        "litigation_challenge"
+        "enforcement_update"
       ],
       "menthol_signals": [],
       "latest_date": "2026-11-25",
@@ -496,7 +489,7 @@
       "country_name_en": "Italy",
       "country_name_pt": "Itália",
       "watch_type": "potential_legislative_change",
-      "articles_count": 3,
+      "articles_count": 1,
       "languages": [
         "en"
       ],
@@ -510,8 +503,7 @@
         "cigars"
       ],
       "stages": [
-        "proposed_bill",
-        "litigation_challenge"
+        "proposed_bill"
       ],
       "menthol_signals": [],
       "latest_date": "2026-11-25",
@@ -617,38 +609,11 @@
       "top_source": "markets.businessinsider.com"
     },
     {
-      "iso3": "HUN",
-      "country_name_en": "Hungary",
-      "country_name_pt": "Hungria",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 2,
-      "languages": [
-        "en"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes"
-      ],
-      "stages": [
-        "enacted_in_force",
-        "proposed_bill"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-11-19",
-      "max_relevance_score": 80,
-      "top_headline_en": "Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government)",
-      "top_headline_original": "Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government)",
-      "top_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdGJpbUZyZ00wdmNwejNsdXVTTkw5M213Q0I4OXRCejVQZktnSXN5bnF1RTN3Uzk5WXNPYmZzdXdWVVpmV1pYQUpWQTVjN1NXMnZWRFJ6T3gtVGlNY0RpLVZiVjNfcGstU2MzMWk4dHdKdXRBaUtMaC1GckVmakxNMjlPb0JzRDZWejZ4WlNPRmIxeVNtWk96UklHWDhRSWpPbjdHV01XVlRFSXFHYVdOaUdqdVZnQTY3QzQ2cVdjTi1DSzNPc1JueEstME44ekNkTVBrX3o1MHZ2OFhGYWhkZ2lJd09wckdkT1FPZTZPUER6cENTOGtwdGwycm9kLVJFU2M5U2FhQm91Zw?oc=5",
-      "top_source": "EUobserver"
-    },
-    {
       "iso3": "ALB",
       "country_name_en": "Albania",
       "country_name_pt": "Albânia",
       "watch_type": "potential_legislative_change",
-      "articles_count": 4,
+      "articles_count": 1,
       "languages": [
         "en"
       ],
@@ -656,13 +621,10 @@
         "design_sensorial"
       ],
       "products": [
-        "e_cigarettes",
-        "cigarettes",
-        "cigars"
+        "e_cigarettes"
       ],
       "stages": [
-        "proposed_bill",
-        "enacted_in_force"
+        "proposed_bill"
       ],
       "menthol_signals": [],
       "latest_date": "2026-11-18",
@@ -735,34 +697,6 @@
       "top_source": "Thuonghieucongluan.com.vn"
     },
     {
-      "iso3": "TUR",
-      "country_name_en": "Türkiye",
-      "country_name_pt": "Turquia",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 3,
-      "languages": [
-        "tr"
-      ],
-      "policy_categories": [
-        "sales_ban"
-      ],
-      "products": [
-        "cigarettes",
-        "e_cigarettes",
-        "cigars"
-      ],
-      "stages": [
-        "enacted_in_force"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-11-05",
-      "max_relevance_score": 65,
-      "top_headline_en": "A historic smoking ban is coming to Türkiye: Smoking is also banned outdoors!",
-      "top_headline_original": "Türkiye'ye tarihi sigara yasağı geliyor: Açık havada da sigara yasaklanıyor!",
-      "top_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHJaZGRTZlJuaDBrbDdsb2RuZm84TURvaVlLdnVkYTFzU3BLWDZTR2JpSktlLUp2UXJlanlmMEZhRW1oaE9tZWRJeWJyWXVWZDhFTC1kMnNxZ2FNV0QtdWstWFN0eVB5cEE0a2hHcXM4VFlxSW5HanRTcFdpeTRGUktyRWUwUXRQWDlETmFsZ2xmVDd5eXZLc21jY184ODk1Z3lHb1E4UlY3SVRPRm1fay1n?oc=5",
-      "top_source": "Sözcü Gazetesi"
-    },
-    {
       "iso3": "IRL",
       "country_name_en": "Ireland",
       "country_name_pt": "Irlanda",
@@ -824,7 +758,7 @@
       "country_name_en": "South Korea",
       "country_name_pt": "Coreia do Sul",
       "watch_type": "new_jurisdiction",
-      "articles_count": 5,
+      "articles_count": 4,
       "languages": [
         "ko"
       ],
@@ -853,7 +787,7 @@
       "country_name_en": "Thailand",
       "country_name_pt": "Tailândia",
       "watch_type": "new_jurisdiction",
-      "articles_count": 5,
+      "articles_count": 4,
       "languages": [
         "th"
       ],
@@ -905,33 +839,6 @@
       "top_headline_original": "Tobacco industry stands to lose from proposed tobacco-free generation – Dr. Bandara",
       "top_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUHpfZWo1VlpCa3ppYmlDcDJwQjZlOVdsdHBDT3BZc0NPWkVGS0d3eDh2bkVWc0hnQjNoN1AxTWNqenhCeU1wXzl6cWJma0FldmhjalNNeDdsZ2NqOFphbUFpVkFvQ0owZTc5cjRtOUNmRTViZmNMX0V3UXBJS1BVcnVtNndYZlVzMkVWZ09VMUs3WlNIcmhTTlF5STJYajZYSlpxdXlLalpFY2F6V2RYaEVpcVl0bFQ1Q3JaX3g1Z1o3aEFEYTB2V3c2UTI?oc=5",
       "top_source": "Daily Mirror - Sri Lanka"
-    },
-    {
-      "iso3": "MLT",
-      "country_name_en": "Malta",
-      "country_name_pt": "Malta",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 2,
-      "languages": [
-        "en"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "stages": [
-        "litigation_challenge"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-10-07",
-      "max_relevance_score": 80,
-      "top_headline_en": "Woman assaulted Mater Dei security after being denied a cigarette, court told",
-      "top_headline_original": "Woman assaulted Mater Dei security after being denied a cigarette, court told",
-      "top_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0V3R3N2Ty1yUG4xTGJUa1BuNy1MSHVMSnIzMnNZNTFLaktsaWQ2b3BJZXFvNEI5UkZ5NjM4Xy1uTVRZTmFzOHlXdUd5T0RMZTROWkFrZHhDY1R3dDFWX3lqbVVDYjFUdmhTSW5qVjh6MC1oQzJUQnJhNGJXdDVzVWZTZXI2bWJETXJKNm0wajRpbE5XekJmVFdqYWh5TU9NZlE?oc=5",
-      "top_source": "Times of Malta"
     },
     {
       "iso3": "BRA",
@@ -1055,34 +962,6 @@
       "top_source": "Судово-юридична газета"
     },
     {
-      "iso3": "CHN",
-      "country_name_en": "China",
-      "country_name_pt": "China",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 2,
-      "languages": [
-        "en"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "nicotine_pouches"
-      ],
-      "stages": [
-        "proposed_bill",
-        "enforcement_update"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-09-07",
-      "max_relevance_score": 80,
-      "top_headline_en": "China Tobacco Plans CNY 60 Billion Investment in ICBC, Agricultural Bank as Strategic Ties Extend Beyond Equity",
-      "top_headline_original": "China Tobacco Plans CNY 60 Billion Investment in ICBC, Agricultural Bank as Strategic Ties Extend Beyond Equity",
-      "top_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdXNCN3Ffbm1Ba3lMMldKQjlVcnZRT3c2YmozcDRSblZHTDFSMjVKQ2RVMUpDaFMzOHZ1cW5SbGxEdER6SkJtNFJtOFFFTjNPUjIzQVRkM1U4VGdMQjFuMVk3ZUFSR0IwcVZoVFFFSTBZR2R4SGxpZ1l4eU8wRlM1MmQwdUhKVnJIemVWcExMbWx0cC1VSjEySV9QN3hHNlMxWWdjMkk1a01OVURQY3pTemxJWHExVVA1YzJLMzNZTjhmN2hkZWNVV2oyMmNidWo5TFB5VE5B?oc=5",
-      "top_source": "2Firsts"
-    },
-    {
       "iso3": "AUS",
       "country_name_en": "Australia",
       "country_name_pt": "Austrália",
@@ -1169,32 +1048,6 @@
       "top_headline_original": "EU: Italy, Greece Oppose Irish Bill on Nicotine Products",
       "top_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYTFRaWxRenJXNXJ4SmZvN0luSkJSX0NWb0tlai12Rkh2YXpVc0hJSDVEVU1ZZWJMSXdRei05ekctMEdlbEN5UXlxUzJCbWFsN2NNZHE1MFlhMzJuQTZTNjJSR0tPeXJqR3BSUnhFVG1sdWxicVd2Tmw1U2l3VzVXZ2JZamN3U3RDU08telVOTG1ySDNiSk5NTkhR?oc=5",
       "top_source": "Tobacco Reporter"
-    },
-    {
-      "iso3": "MUS",
-      "country_name_en": "Mauritius",
-      "country_name_pt": "Maurício",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 1,
-      "languages": [
-        "en"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes"
-      ],
-      "stages": [
-        "proposed_bill"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2026-07-25",
-      "max_relevance_score": 80,
-      "top_headline_en": "Tobacco’s billion-rupee paradox : is Mauritius earning from smoking or paying for it?",
-      "top_headline_original": "Tobacco’s billion-rupee paradox : is Mauritius earning from smoking or paying for it?",
-      "top_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMDdwam5JRzRzZFJPQnV1eS10T0xuUG5mVkFjTl95dWh0Z0RXVlFGU0VjWXM5UG1jcjBLaGVHaGFvYTZ6TDVLM3d3UHhFcWNNZzN0S1FMNGJNRmJ1YjFjMXd3UE50MTJDdGJxMkJKR0d3MVB0UDZKNGt4Z1RIM3h1TVpHUkVmX2Z4NUYxaWNKSUxwNjNveURF?oc=5",
-      "top_source": "Defimedia"
     },
     {
       "iso3": "CRI",
@@ -1319,7 +1172,7 @@
       "country_name_en": "Moldova",
       "country_name_pt": "Moldávia",
       "watch_type": "potential_legislative_change",
-      "articles_count": 2,
+      "articles_count": 1,
       "languages": [
         "en"
       ],
@@ -1327,8 +1180,7 @@
         "design_sensorial"
       ],
       "products": [
-        "cigarettes",
-        "cigars"
+        "cigarettes"
       ],
       "stages": [
         "enacted_in_force"
@@ -1346,7 +1198,7 @@
       "country_name_en": "Oman",
       "country_name_pt": "Omã",
       "watch_type": "potential_legislative_change",
-      "articles_count": 2,
+      "articles_count": 1,
       "languages": [
         "en"
       ],
@@ -1662,7 +1514,7 @@
       "country_name_en": "Bulgaria",
       "country_name_pt": "Bulgária",
       "watch_type": "potential_legislative_change",
-      "articles_count": 4,
+      "articles_count": 3,
       "languages": [
         "en"
       ],
@@ -1670,9 +1522,7 @@
         "design_sensorial"
       ],
       "products": [
-        "e_cigarettes",
-        "cigarettes",
-        "cigars"
+        "e_cigarettes"
       ],
       "stages": [
         "enacted_in_force",
@@ -1687,9 +1537,9 @@
       "top_source": "Tobacco Reporter"
     },
     {
-      "iso3": "LTU",
-      "country_name_en": "Lithuania",
-      "country_name_pt": "Lituânia",
+      "iso3": "CHN",
+      "country_name_en": "China",
+      "country_name_pt": "China",
       "watch_type": "potential_legislative_change",
       "articles_count": 1,
       "languages": [
@@ -1699,19 +1549,18 @@
         "design_sensorial"
       ],
       "products": [
-        "cigarettes",
-        "cigars"
+        "nicotine_pouches"
       ],
       "stages": [
-        "litigation_challenge"
+        "enforcement_update"
       ],
       "menthol_signals": [],
-      "latest_date": "2026-02-04",
+      "latest_date": "2026-02-06",
       "max_relevance_score": 80,
-      "top_headline_en": "Lithuania: Court of Appeal confirms convictions in cigarette smuggling scheme from Belarus",
-      "top_headline_original": "Lithuania: Court of Appeal confirms convictions in cigarette smuggling scheme from Belarus",
-      "top_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbEtfNVR1Ti1EQmVQdlNyTzBfQkpHRzl4UnQwM2xtMTJZdmw0M0VxejE0dEtRaG1RUjZ0TjI2WHRxLV9FMWxGOHNwZ3JwdFlZR2xrb2RSMFBzZWxVaTRSZHNMU0NJR0RSMG5oajJ2MktuY24zbHdqblQtYXdJbEVtZy1QRGpyLU5aTmNodHFUbFR2UGVjallYQ21MYldmYjZvRWFFaDc3Yi1mNDBNT3ViXzQ0ZTVNTWszZHI4Sl9OREh0Y01SMzBJc05n?oc=5",
-      "top_source": "The independent public prosecution office of the EU"
+      "top_headline_en": "China State Tobacco Monopoly Administration Expands Oversight to Nicotine Pouches and Smokeless Products",
+      "top_headline_original": "China State Tobacco Monopoly Administration Expands Oversight to Nicotine Pouches and Smokeless Products",
+      "top_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS2MxXzh6RUJaal9MQ2hxX0gyQXVwYmtFWGx4ZGtvTF9xT0dvRlI1b0NWY3R4TnJwM0ZkS1RYNldwQnpmVlVaWG5RYkJfSVpsbFh5MVpKdGdoWmZ3RmludnU5cG1sS01GWGVxa2RoMmtuV1piN3BWNVFCRm5WZnVId2J4SnpjdUNNZHZqYmtKNkFkdUREcWpFNFo3V2UzNS1YRDdEeWxBUEpMSmVhaDNvZ29FWHlYQdIBuwFBVV95cUxNalh3RFMwZVI1NzRzcFlpZWxVV1djeGtOT05CaUxuME8wMFJoRWRlWlNSRlp3Y2s0V0dNUDM1NWg1SWd5dWNGZnlacmp1Z0htQTk5azJSamdPaFhQVHZuMU5nd1RITkFaUFFtclYwdzRKRnN6QzBjNEZBU0JweF8wai1vdmRrbXY3WVo0bG9GWHloQTUtV3pZNlFYUWtzcGNWZWw0R2JEdHlPd3MxY21VbVl2MjlZcG9aNzQ0?oc=5",
+      "top_source": "The National Law Review"
     },
     {
       "iso3": "AZE",
@@ -1775,7 +1624,7 @@
       "country_name_en": "Luxembourg",
       "country_name_pt": "Luxemburgo",
       "watch_type": "potential_legislative_change",
-      "articles_count": 5,
+      "articles_count": 4,
       "languages": [
         "en",
         "fr"
@@ -1789,8 +1638,7 @@
         "htp"
       ],
       "stages": [
-        "enacted_in_force",
-        "litigation_challenge"
+        "enacted_in_force"
       ],
       "menthol_signals": [],
       "latest_date": "2025-12-01",
@@ -1799,61 +1647,6 @@
       "top_headline_original": "Luxembourg Snus Law Draws Criticism as ‘De Facto Ban’",
       "top_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazlkYUExdnZBU280VFlNYnRlYzNGbVE2U1BiZ1B1dmFhZjFHd2gxVmhCR2hzdnMzcVkyclVPb0hPMWRYUzl6LXdTTnlfVXZRYkN5ZEhrU1VxZHVYbG05d1RFX3BhTGJsbUhzTkkyTDV5cEpxQno2NVQwYmhEVEVPdlUtQS1QbTlZUWFKaXhvU05HMEdQS3c?oc=5",
       "top_source": "Tobacco Reporter"
-    },
-    {
-      "iso3": "LVA",
-      "country_name_en": "Latvia",
-      "country_name_pt": "Letônia",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 3,
-      "languages": [
-        "en"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "cigars",
-        "e_cigarettes"
-      ],
-      "stages": [
-        "enacted_in_force"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2025-11-24",
-      "max_relevance_score": 80,
-      "top_headline_en": "Contraband cigarette balloons from Belarus reach Latvia for the first time",
-      "top_headline_original": "Contraband cigarette balloons from Belarus reach Latvia for the first time",
-      "top_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWU4SFd5UDVYWWhuN3lVcVljQTk1cEpGUi1zMXFzTTlpYThJYVNaV214YzZKQS0wRkloOG9hTG80M0NOUHg1a2VxRVlDd3A0VlZLOFBIc0NaX0ctQXVCa3c3Tk1iWW9rQXYwZVB1cEhHbG9VQzFPdkFEZ0pQaHNlM3VnRmpDVm5EbFBfdnB3LUVneWtrRXJvTHhpUnJWaW9fUEhLWEhaYw?oc=5",
-      "top_source": "Belsat"
-    },
-    {
-      "iso3": "ROU",
-      "country_name_en": "Romania",
-      "country_name_pt": "Romênia",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 2,
-      "languages": [
-        "en"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "stages": [
-        "enacted_in_force"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2025-11-14",
-      "max_relevance_score": 80,
-      "top_headline_en": "In Romania, over 186 million contraband cigarettes seized by authorities in 2025 – over three times more than in 2024",
-      "top_headline_original": "In Romania, over 186 million contraband cigarettes seized by authorities in 2025 – over three times more than in 2024",
-      "top_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbE5JRk1MVktDQ2VXSWhGcXJtSU5pQVVqdjYwMVhrYTl4N3JLVjNrR0ppMXQzb1ZfaERZQUFpZG51Y1JuVVZ4Ql9DNGlITzlHRzVoR3d6b1Z3RTdxd3NobGRmVU9jTXJ4YW1aRjFuTTZTRTBDWHlQYlYwYTd4OGgwb3RaTEdCeGZCaFNfck9QSFJJNWh4TzZQNFNocDJ6NzZjcUNOQjE3Z1ZjZjhqaWNrdXkwZ0Jxb3l5dzVxTW15Q0lTV3ZJcnltaWVSbmwwREhfdnN2a2pQVlB5UU9wUXdTR2lIOGRwZw?oc=5",
-      "top_source": "World Border Security Congress"
     },
     {
       "iso3": "SAU",
@@ -1882,6 +1675,34 @@
       "top_source": "Tobacco Reporter"
     },
     {
+      "iso3": "TUR",
+      "country_name_en": "Türkiye",
+      "country_name_pt": "Turquia",
+      "watch_type": "potential_legislative_change",
+      "articles_count": 1,
+      "languages": [
+        "tr"
+      ],
+      "policy_categories": [
+        "sales_ban"
+      ],
+      "products": [
+        "cigarettes",
+        "e_cigarettes",
+        "cigars"
+      ],
+      "stages": [
+        "enacted_in_force"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2025-05-28",
+      "max_relevance_score": 65,
+      "top_headline_en": "The e-cigarette trap in Türkiye: they're banned, but they're sold everywhere!",
+      "top_headline_original": "Türkiye'ye e-sigara tuzağı, yasak ama her yerde satılıyor!",
+      "top_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1lN0U2ZXNSQkoxcEJBZU9nTThTcnplN0MyTjhMd2xQdDgtNUFuVVhVNWx1ZzZQV3JCMHlYNzlXcnJxQkV2V0hiTHFrTXJfYS03a0h0TTlnaVpBQjRYZDlBSGVtT1BDb3RoNE9DNjk0aHJTdl9RU2YxbHRPOXF4c3ZOMzlRNXl4NnhiNjdRcDNYTHBTWkxtSmlZOA?oc=5",
+      "top_source": "Haber Global"
+    },
+    {
       "iso3": "EST",
       "country_name_en": "Estonia",
       "country_name_pt": "Estônia",
@@ -1907,6 +1728,32 @@
       "top_headline_original": "Ban on flavored heated tobacco products in Estonia does not cover vaping",
       "top_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnJIQ2NXd1NXZ3hqMVRXWFVxNVZwQmNGbmNmd2MyLVdNakMyRkc3QWZLWm8zSE5NQzFJMTZ6Q1hlWkEyTDJZRHM3UTJjME5QdHZNU0hyenJaNnBER3F2TGxkWWhvb3JyMVFVMC1uTE1iVk1HY3VONVhJVG9JWl93azRxNTc0aTZScEw4a0FlZUNmNFhnMjAyM2JBVVFLTm5IOHZ3QmhB?oc=5",
       "top_source": "ERR"
+    },
+    {
+      "iso3": "LVA",
+      "country_name_en": "Latvia",
+      "country_name_pt": "Letônia",
+      "watch_type": "potential_legislative_change",
+      "articles_count": 1,
+      "languages": [
+        "en"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "e_cigarettes"
+      ],
+      "stages": [
+        "enacted_in_force"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2025-01-21",
+      "max_relevance_score": 80,
+      "top_headline_en": "Latvia Is 9th European Country to Ban Flavored Vapes",
+      "top_headline_original": "Latvia Is 9th European Country to Ban Flavored Vapes",
+      "top_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMGYyTjRZWWtoM2treDU1TXNXbkxMdHoyR2pMOGVRY1FVbUJ0d2RBbkdyaEZTU0kwRTZCbkZhSzBlcXc3VWp3bG53Zk9yZFZ4elY4eFFWajZKd2F3VVdQR1ZGTWw1NnhkenpoakhKWTJpTnljY1dfcDdZcDRZaXJITWI1VWl3U3d1ZWZDS2tDdXFQZkV4?oc=5",
+      "top_source": "Vaping360"
     }
   ],
   "potential_new_jurisdictions": [
@@ -2036,7 +1883,7 @@
       "country_name_en": "South Korea",
       "country_name_pt": "Coreia do Sul",
       "watch_type": "new_jurisdiction",
-      "articles_count": 5,
+      "articles_count": 4,
       "languages": [
         "ko"
       ],
@@ -2065,7 +1912,7 @@
       "country_name_en": "Thailand",
       "country_name_pt": "Tailândia",
       "watch_type": "new_jurisdiction",
-      "articles_count": 5,
+      "articles_count": 4,
       "languages": [
         "th"
       ],
@@ -2242,36 +2089,6 @@
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQempXUko5NTRGeEN0N1AtMzlrSEF6ZzB0ZWN0bl9hdENVSlNjN0RKSmp0cEIwOGJDLTFNV0d3OVdxZFlRY0prd0paOWZzLTBkRmtFdWttYVZFUUF4Ri1ZdXhuSG5ISXAzMXNqcDdXUXlzNE5WUmFTQ3dPQXFXc3oydnJWOVRPWXZtdzZwY0c1OVNwREluQUNZd1dnbzFtZ0dZZlAtMG9R?oc=5",
         "regulatory_stage": "proposed_bill",
         "relevance_score": 80
-      },
-      {
-        "title_en": "World No Tobacco Day in Albania – tedNEWS Network",
-        "title_original": "World No Tobacco Day in Albania – tedNEWS Network",
-        "language_code": "en",
-        "published_date": "2025-08-05",
-        "source": "Trans-European Division",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43dzdqQ3huZ0NXanpUcGJucFNzcFpwTENsZFBCcTVLeFRhNUdScEFHd0JqUUlud1ZDdUN0dzdyZ3JubExoblF1a1ExeUZQUlJuVERmY3QycnFEVjEydE5qdzBEX3ZGdk1pWGx3aGRzZjU?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Albanian Cigarette Smuggling Case Exposes Customs Service Complicity",
-        "title_original": "Albanian Cigarette Smuggling Case Exposes Customs Service Complicity",
-        "language_code": "en",
-        "published_date": "2025-06-16",
-        "source": "Balkan Insight",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUhnRW1xc1dDWWZIaVpudUxsZk0zM0dLZG9oRlNZcVRBcGpCUFBXUHY2X0NreG1HaTduTFlJbjVrU3MzRTNubnhrZ25ZeElZZFFTNW9xWVF3VXZJRDJyRlFGRVBjRDZyTXloSUxBbFlPRTJ2YTFGT1VYV2g5eWNUVlo4bmlldHdmT0FUaXhwelhjdktVZXRRSTYzNU1URFdZSUpPY1ZUZEZNMXU5aFE?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "38.8% of Albanians are smokers, expert Shuperka: First cigarette starts as early as age 7",
-        "title_original": "38.8% of Albanians are smokers, expert Shuperka: First cigarette starts as early as age 7",
-        "language_code": "en",
-        "published_date": "2025-02-23",
-        "source": "Euronews Albania",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcGZXMF9KZzczcjlreW9vSW1WeW55SDhWUDhPNlBYaVMyX0lFRUZPb0J4S09VVWFTNzlsV2trVjUyNk1YN3pmUU5oWm9TZHdHVnd3MFY1VnZzcGtaaTNVUzZ2THBhZ01IanczdVRtME9HRnljQVptamtwNV9kUWN6c2ZOMmltNkk5YzdwMUhTQjZQN0xvTnpwMEpaZHVCZTdhQjBBNkJsbkpKNnBydG9v?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
       }
     ],
     "ARE": [
@@ -2435,16 +2252,6 @@
         "relevance_score": 80
       },
       {
-        "title_en": "EU Directive Hikes Cigarette Prices in Bulgaria",
-        "title_original": "EU Directive Hikes Cigarette Prices in Bulgaria",
-        "language_code": "en",
-        "published_date": "2025-03-18",
-        "source": "Tobacco Reporter",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkRnNUVhYWNDTFIwbWozVFFzVXpNeDVhaHZtRHM1Y1BwMjYtcGNDTTRhTVV0Y1doV2NKZUIxd1NlT3NrS0wxTGhjN05jRlA0YUo0QjN3SlNTZ19QMnFMZnhLOG1Jal9POWdVUDdPaklFMHJRUVozRnFRYV9nMnhqX3pfUXRkTXpIa2NCTWY3Y3M?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
         "title_en": "Bulgaria May Scale Down Proposed Vape Ban",
         "title_original": "Bulgaria May Scale Down Proposed Vape Ban",
         "language_code": "en",
@@ -2573,16 +2380,6 @@
     ],
     "CHN": [
       {
-        "title_en": "China Tobacco Plans CNY 60 Billion Investment in ICBC, Agricultural Bank as Strategic Ties Extend Beyond Equity",
-        "title_original": "China Tobacco Plans CNY 60 Billion Investment in ICBC, Agricultural Bank as Strategic Ties Extend Beyond Equity",
-        "language_code": "en",
-        "published_date": "2026-09-07",
-        "source": "2Firsts",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdXNCN3Ffbm1Ba3lMMldKQjlVcnZRT3c2YmozcDRSblZHTDFSMjVKQ2RVMUpDaFMzOHZ1cW5SbGxEdER6SkJtNFJtOFFFTjNPUjIzQVRkM1U4VGdMQjFuMVk3ZUFSR0IwcVZoVFFFSTBZR2R4SGxpZ1l4eU8wRlM1MmQwdUhKVnJIemVWcExMbWx0cC1VSjEySV9QN3hHNlMxWWdjMkk1a01OVURQY3pTemxJWHExVVA1YzJLMzNZTjhmN2hkZWNVV2oyMmNidWo5TFB5VE5B?oc=5",
-        "regulatory_stage": "proposed_bill",
-        "relevance_score": 80
-      },
-      {
         "title_en": "A New Disguise for Flavored E-Cigarettes: Circulation in Private Domains – The Latest Investigative Report",
         "title_original": "果味电子烟换上“新马甲”在私域流通 记者最新调查",
         "language_code": "zh",
@@ -2681,16 +2478,6 @@
     ],
     "DEU": [
       {
-        "title_en": "Ministry error – New Tobacco Tax Act comes into force by mistake",
-        "title_original": "Fehler des Ministeriums - Neues Tabaksteuer-Gesetz tritt aus Versehen bereits in Kraft",
-        "language_code": "de",
-        "published_date": "2026-10-21",
-        "source": "Deutschlandfunk",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDE2S29WNmlVWGlXdjRJei1jUThzd1V4QndSUHRNMGFRRzVwYkRuVWJJeUhOcDBNTmxUWnNvcW1aNGpCSVRKcklhaFR0aFFXQ21NZ0hRb1BRTW9nS2x5TTBXOFBHSVI1Unp0NG05Y0FZQldPYkZORmpNM243Z0trQWpjV2dJbXFTT3Z2VGVnckE4d3poUTBfemFTczdKRWxIQnc?oc=5",
-        "regulatory_stage": "enforcement_update",
-        "relevance_score": 80
-      },
-      {
         "title_en": "Germany Steps Up Enforcement Against Illegal Vapes",
         "title_original": "Germany Steps Up Enforcement Against Illegal Vapes",
         "language_code": "en",
@@ -2729,6 +2516,16 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWxpdDRWSmN4NG1fMHBTbGpROTFNNTl5eHJ2WDBwTGI0OVpEQ19YLTVMMzNHZG9EQUpuNnVycUpwWUc2OEQ5amgxUG5JR0FkWnJYNlR5V0JBbkhsUUthTkNFcWtGODRJdzJjZjNIYTNYYVBNTWg3eUY1TmM4MHktOC1DUDdYcjdRdnpFdHFvSFFWTzJ5dEQ0OWt3?oc=5",
         "regulatory_stage": "enacted_in_force",
         "relevance_score": 70
+      },
+      {
+        "title_en": "Nicotine pouches: What makes the pouches banned in Germany so dangerous | Guide",
+        "title_original": "Nikotinbeutel: Was die in Deutschland verbotenen Pouches so gefährlich macht | Ratgeber",
+        "language_code": "de",
+        "published_date": "2025-02-07",
+        "source": "ZDFheute",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdlJ4VG9VSlJuVFY3RUhBM045U2cxRW1hekQzb2x5eXVHNTREWWR6akNGcFEyVnlPcldIY1JybmNBM09QaW1pWFBhYWwtdTZFTmVkOEVsaGxyWE1YdUIzckxOUmFsbDZzVllXZnVpbDFUN2lRczE5dFBDN1NwQWtGQkhZRXJKa2c?oc=5",
+        "regulatory_stage": "enacted_in_force",
+        "relevance_score": 80
       }
     ],
     "DNK": [],
@@ -2820,26 +2617,6 @@
         "relevance_score": 80
       },
       {
-        "title_en": "Will France ban smoking and vaping on terraces, like Belgium?",
-        "title_original": "La France va-t-elle interdire la cigarette et le vapotage en terrasse comme la Belgique ?",
-        "language_code": "fr",
-        "published_date": "2026-09-12",
-        "source": "TF1 Info",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPenltRnRPcTFYU1ZzNzVMUFBmdDZDZUpFN0dDRnY2dlY1TnhZNHU5cURkYWFhQ0ZWNDJMLTJLRkpVbDVuWUVWakc0aTN0TTF2a1pEN0Zqclhla0lqTlF1eTdwMmotbERTRVdSUnRDVHNmM3VjT21WNDJsTTJsSlNfaWZCbkgzOGN1ZUdaSUt2emxGbGdXMXhnR1hpN2Nqd1hRa0YzeFVFMFVaRGJ1U3o5YktoOHhORUJnRWtPaDlpTTFFNnliQ3d0WjBiVy03SGY2bGV3STBMZDZGbnN3OTBjTE9XOWxQOTF6NWlqOXpVTUVfd25rUnc?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Should France ban smoking on outdoor terraces, like Belgium? \"We're no longer allowed to do anything\"",
-        "title_original": "La France doit-elle interdire la cigarette en terrasse comme la Belgique? \"On n'a plus le droit de rien faire\"",
-        "language_code": "fr",
-        "published_date": "2026-08-21",
-        "source": "RMC",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZUZnUkEtMDB0eU0wM09yZEZuVG1qUVlrS1NPekhvMGFZUmtUalBWNG0tcUFqSmVvTmNWUDhiUndPVzhxUEFlSk9faUR3cEVRZXNtallJbTJpNEdVckdlamNsSzY2dUtMd3ZMTFRRd0JlYkJCZHo2b2JCWmNrVWdaQ095QzE0NnJDbFF0S3gycncxSG9IXzIyX1dFdTczNVhMcDZ0UUZfajdvQnFvbWlEeU9NTWVNdGNoY2V6QzkzWEpQS1o1ZzVFNmpMR0dDN1prb2djak5INy14MjNQdmtrMlhtNE9ialFNWWhOT1FzSGJzdktTTlk5NS16amFLamRieUhvb3Zn?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
         "title_en": "Ban on the sale of cigarettes to French people born after 2009: Reactions to the Health Insurance's shocking proposal",
         "title_original": "Interdiction de la vente de cigarettes aux Français nés après 2009 : les réactions à la proposition choc de l'Assurance maladie",
         "language_code": "fr",
@@ -2848,6 +2625,26 @@
         "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNY1VwSU9KMGlHaTM2R01qbkl3Ujl1bGVHYzA2Tm9VS1pvS0dWaHdCOFFPZy1HYXYzbHBydTlLQVhrM1RCdkctSnNuM2NUX0J4YzFSTzlFbkJpa2RHa290Y0JSSlVIVDQ4dGRXRTEzUGRBNl9fU0xrM2NYcnVyTXpFWW1vM0E2aTlQY2owQTdXRVJFQm9rZEJpT25SSmFyd1g3aWo1b3hqTy1hV2ZRTlZ0X0toeEphMDVvaXRyQ1ltWnEtM05GODUzRjlkbk9PcFpDRFdOdGRFSU5XOENmaW5TcWNLbWh3S3pndTdXUTFFbjMtY0d2LUZzRHJSZE1FSE9DNG9fa3pIN3hZMk5nRlA4MUZiTGtPWndSSTN1UWhIb0NEWlFI?oc=5",
         "regulatory_stage": "proposed_bill",
         "relevance_score": 65
+      },
+      {
+        "title_en": "Why has France banned nicotine pouches, and why is Sweden angry?",
+        "title_original": "Why has France banned nicotine pouches, and why is Sweden angry?",
+        "language_code": "en",
+        "published_date": "2026-05-25",
+        "source": "Firstpost",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORTJkNVZrUi12ZWRyNVUwR0RWaUZQMDZ5MEllTm9GdFFsdXR6WDFRUmROQkZzSV9YMHpYVDJRS0pqNU43bkxkRXVfbl9oMTgycEZnelgxSTVVSmpZbk50YXN6S3ZZaTFKUUdzWEZTYmJxRkllZ2J0Y20zdVFzSzN0SzA1V0hsRmpnOFBDdnNUbzktOW1XX2J2ODNxbXZuSlFDRm9hTi12V0fSAa4BQVVfeXFMT095YUY1d3Baci1EcWJVQXpfa25WSTlmUFQwYzRvb3UzVTdxRjc3R2ZIalRRc1dYaDF4Tng0TndsOGcxaTBIc0NQMzZIZ0Z2Yk5ILXgwaXBWMTVUbmNZbXF5dlZZeHBKaHROVFZqb3dmWjBZSVJ3UHR1dTJEeGd4Rk5YbTdhbUVoNEoyeFV4cll1VkJOOUQzZlhrcmtoSWI5V29JNDZsRW9GWF9URzhR?oc=5",
+        "regulatory_stage": "enacted_in_force",
+        "relevance_score": 80
+      },
+      {
+        "title_en": "Sweden Fights Against France’s Nicotine Pouch Ban",
+        "title_original": "Sweden Fights Against France’s Nicotine Pouch Ban",
+        "language_code": "en",
+        "published_date": "2026-04-14",
+        "source": "Tobacco Reporter",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSXNIWTk1ZHFMOXhoNEktOEMzaG9YUlVDUl9vOTNQVFBDcDNGU1BqU0dyM0dIdUl4aVp5cEJvY0FsOVhrYUFpX2VmdENMQ3RCQndaaU1FNkUxTnZGRnJ6NWJKUFJ0MWRQUnJnUmVhMEJha1FxV1NqcXMzS0RhTzh6Wm9YZHJxWVBMdFk3U09TcVNrZw?oc=5",
+        "regulatory_stage": "enacted_in_force",
+        "relevance_score": 80
       }
     ],
     "GBR": [
@@ -2988,28 +2785,7 @@
         "relevance_score": 80
       }
     ],
-    "HUN": [
-      {
-        "title_en": "Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government)",
-        "title_original": "Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government)",
-        "language_code": "en",
-        "published_date": "2026-11-19",
-        "source": "EUobserver",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdGJpbUZyZ00wdmNwejNsdXVTTkw5M213Q0I4OXRCejVQZktnSXN5bnF1RTN3Uzk5WXNPYmZzdXdWVVpmV1pYQUpWQTVjN1NXMnZWRFJ6T3gtVGlNY0RpLVZiVjNfcGstU2MzMWk4dHdKdXRBaUtMaC1GckVmakxNMjlPb0JzRDZWejZ4WlNPRmIxeVNtWk96UklHWDhRSWpPbjdHV01XVlRFSXFHYVdOaUdqdVZnQTY3QzQ2cVdjTi1DSzNPc1JueEstME44ekNkTVBrX3o1MHZ2OFhGYWhkZ2lJd09wckdkT1FPZTZPUER6cENTOGtwdGwycm9kLVJFU2M5U2FhQm91Zw?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Hungary plans to dismantle Orban-era tobacco distribution monopoly, minister says",
-        "title_original": "Hungary plans to dismantle Orban-era tobacco distribution monopoly, minister says",
-        "language_code": "en",
-        "published_date": "2026-11-18",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTWowWFJ2a1kzamNUcVRGdTEtY25xZTRIS1YtNXlnNDh3ajBKVS1tc005U0phamFZU0hxVW40TWYwcU9CU1ZPMVV4VjY3SFk1QkN4MnRRVXZXVG9kdHFjTTFKWmFHcVpKZkc1N1RRdDNhUjVXWmJGczF3Zi05QnJXa0ZrVWRxT21YVkJHRmNfdWlGS3B5bE9NSWFjM0kzZ0d0bmZNakdmTWRrWXNDMWZjaUNLUzIxTl9MT3VXbUNnSGo4VV9YQ2tyQTF5SUxhQlZvYndkUUZYWkNYYUhzRjZzMjFsWWo1SWpk?oc=5",
-        "regulatory_stage": "proposed_bill",
-        "relevance_score": 80
-      }
-    ],
+    "HUN": [],
     "IRL": [
       {
         "title_en": "Ireland Joins Growing List of Countries Banning E-liquid Flavors",
@@ -3072,26 +2848,6 @@
         "source": "2Firsts",
         "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSURJTGpqQUdFUWRtN0haRlFvZXhRVFg5VzFwdWpreHVpeFU4Y0Q0bzNkS0dVYVlpOEE5dFZ5QmNvSV9zNnZkOEFMdkc5SHM5ZmVjWjEtT2pQSnNIUEJNN0RwbFVqX3IzVWRPc0UwN0g2dnU0YUJHOWtUSVVCU0xzekY1Zy1xcjhhblNoUzdKVEhFTTlPWm8tWHJSUy1WMWtaUDZGYXVuLUt0OWpqa2hlQURGR3l2ejB2ZTE1R041YWM4OXliZWpOUGtCdjE4RW5kQlRMei0yOUotaXB3dGI2MURzaWRjMy14am9mZEMwV3hPRWV6TnZ6RjFOS3BvcjhRTFdPMVpaYUFtTjdEY0lFQnBUdUd0YkhxRnAza1F6WHpVN1NMMFdFdjJJSlM?oc=5",
         "regulatory_stage": "proposed_bill",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Tobacco: record tax revenue of 15.6 billion in Italy. EU rules seek a new balance",
-        "title_original": "Tobacco: record tax revenue of 15.6 billion in Italy. EU rules seek a new balance",
-        "language_code": "en",
-        "published_date": "2026-06-30",
-        "source": "Il Sole 24 ORE",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZVd5OU85TVFKZUtPaDhfOGhneFQyQ1hYWVJpUFBiSlZuajl0bzhwUlo5QkwzRnloV1haZHQ0NEF0UzVLNHdaR1BmSlFUVXFqT1c3QzJiX0Z1WmJKTE1BYlRHMVg0cGVXQXB2ZmVWLU5yWWs4dEwwbVJYb000eTlUbkdXWWlFTV96WldGMWlrZHB5aERDRC1rUFZyRFhnaGN3YWEyTDk2QnotZDlIamF3YV8wMHdKNTlEWWdnU1l4VV94WTJYOEE?oc=5",
-        "regulatory_stage": "proposed_bill",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Italian Court Ends Six-Year Cigarette Excise Dispute, Rejecting Damages Claim",
-        "title_original": "Italian Court Ends Six-Year Cigarette Excise Dispute, Rejecting Damages Claim",
-        "language_code": "en",
-        "published_date": "2026-06-25",
-        "source": "2Firsts",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMXVhUE4tNE5wWE1vN0V2UWs1YUp6bnRDelpiYkhaNWNodVRxblR5dG9tWWV0TTR1dXhScy1wUkViTWxFRjQ5X3RFRWxSSGM2UzA0RGFWYVFJNTE1VURuTWtvY1cwTVg2ZFItaThqUlU4SjdBSGNtbEhjeU9NeUdnMDJPMXhDX1FkMGZ2Z1dQXzBMd1M5YkR1dC1kc3I3X2l2LUI0NUVkVmk?oc=5",
-        "regulatory_stage": "litigation_challenge",
         "relevance_score": 80
       }
     ],
@@ -3180,18 +2936,7 @@
         "relevance_score": 80
       }
     ],
-    "LTU": [
-      {
-        "title_en": "Lithuania: Court of Appeal confirms convictions in cigarette smuggling scheme from Belarus",
-        "title_original": "Lithuania: Court of Appeal confirms convictions in cigarette smuggling scheme from Belarus",
-        "language_code": "en",
-        "published_date": "2026-02-04",
-        "source": "The independent public prosecution office of the EU",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbEtfNVR1Ti1EQmVQdlNyTzBfQkpHRzl4UnQwM2xtMTJZdmw0M0VxejE0dEtRaG1RUjZ0TjI2WHRxLV9FMWxGOHNwZ3JwdFlZR2xrb2RSMFBzZWxVaTRSZHNMU0NJR0RSMG5oajJ2MktuY24zbHdqblQtYXdJbEVtZy1QRGpyLU5aTmNodHFUbFR2UGVjallYQ21MYldmYjZvRWFFaDc3Yi1mNDBNT3ViXzQ0ZTVNTWszZHI4Sl9OREh0Y01SMzBJc05n?oc=5",
-        "regulatory_stage": "litigation_challenge",
-        "relevance_score": 80
-      }
-    ],
+    "LTU": [],
     "LUX": [
       {
         "title_en": "Luxembourg Snus Law Draws Criticism as ‘De Facto Ban’",
@@ -3201,16 +2946,6 @@
         "source": "Tobacco Reporter",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazlkYUExdnZBU280VFlNYnRlYzNGbVE2U1BiZ1B1dmFhZjFHd2gxVmhCR2hzdnMzcVkyclVPb0hPMWRYUzl6LXdTTnlfVXZRYkN5ZEhrU1VxZHVYbG05d1RFX3BhTGJsbUhzTkkyTDV5cEpxQno2NVQwYmhEVEVPdlUtQS1QbTlZUWFKaXhvU05HMEdQS3c?oc=5",
         "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Rethinking tax policies: Court of Auditors recommends Luxembourg move away from tobacco and alcohol revenue",
-        "title_original": "Rethinking tax policies: Court of Auditors recommends Luxembourg move away from tobacco and alcohol revenue",
-        "language_code": "en",
-        "published_date": "2025-11-21",
-        "source": "RTL Today",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbUw4b3BlRmNVSU1pRlJFb3Z3ZWw0TWJTcWI2T09YOHJmbzcwcXlWUHhza0pHeFZ1NkhWRE5NXzlCdlhsV1dnYkhyZ1ozNWE0MHQwa0otZWY2WjR1UllvT0JaWVdxR2xWbl93VFpzU1ROR1EyWU04bmFFUjI0UHlOQWtCTXFsa2g2ejdqTTNCQVVvMDhNUktteTRhZnVON0NuZ3lQUnFZUV9rWWhoa2ZwcERCZXhUQ19QbGZScktKc0dRckNLRFE?oc=5",
-        "regulatory_stage": "litigation_challenge",
         "relevance_score": 80
       },
       {
@@ -3246,26 +2981,6 @@
     ],
     "LVA": [
       {
-        "title_en": "Contraband cigarette balloons from Belarus reach Latvia for the first time",
-        "title_original": "Contraband cigarette balloons from Belarus reach Latvia for the first time",
-        "language_code": "en",
-        "published_date": "2025-11-24",
-        "source": "Belsat",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWU4SFd5UDVYWWhuN3lVcVljQTk1cEpGUi1zMXFzTTlpYThJYVNaV214YzZKQS0wRkloOG9hTG80M0NOUHg1a2VxRVlDd3A0VlZLOFBIc0NaX0ctQXVCa3c3Tk1iWW9rQXYwZVB1cEhHbG9VQzFPdkFEZ0pQaHNlM3VnRmpDVm5EbFBfdnB3LUVneWtrRXJvTHhpUnJWaW9fUEhLWEhaYw?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Latvian police seize more than a million contraband cigarettes / Article",
-        "title_original": "Latvian police seize more than a million contraband cigarettes / Article",
-        "language_code": "en",
-        "published_date": "2025-09-19",
-        "source": "LSM",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQjE2c2ZoOE5rTGVPTlpyUUpRVXRIN2hfQWdDQzh5ZXMwNi1Dejdxbmkwb09ieFppb1BELTRPeGx4ZnRVanBrazRDQjFNWF9zWldmRzcxMDFIZ3FSeG1naE56c2hERnprRGlBalVPNjFIclBwY3JFNVhxbEJGSFFjc3FwOTZ3SXhGUVQ0NHVIbnBoTEJOQkRITXFCTldJSVpyQlV6cFRCNkJadXFIai03aWZOaUwwTXdWOHpXRHlXbUE?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
         "title_en": "Latvia Is 9th European Country to Ban Flavored Vapes",
         "title_original": "Latvia Is 9th European Country to Ban Flavored Vapes",
         "language_code": "en",
@@ -3286,54 +3001,12 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVpiOHlrc2E1Zy00al8yek5jU0lrRl9QenBueGlLX28wSFg2UGNpX1Z0dk45cUpoSzM5QTczNklHaml6QmEtQ2JYZkxndUtLU2MxUzBEXzYtODRrSkFaVmppNmNkZ3pKRjVwam5NNlFKWEVLZ1pBZVU1cDZDeXFFbTNndDNFQ1ZLVVNRcTg2bzBmN2xQcXc?oc=5",
         "regulatory_stage": "enacted_in_force",
         "relevance_score": 80
-      },
-      {
-        "title_en": "Cigarette smuggling scheme uncovered in northern Moldova: 12 individuals documented by law enforcement",
-        "title_original": "Cigarette smuggling scheme uncovered in northern Moldova: 12 individuals documented by law enforcement",
-        "language_code": "en",
-        "published_date": "2025-09-18",
-        "source": "Moldova 1",
-        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE91WWZ5Y0thZ0djUWh0U21oYVhzYUFxQ1BoUENHM3MxYXZRQlB5Y0RRRzl3NnFhYWFzbGJmTlNmRzA?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
       }
     ],
-    "MLT": [
-      {
-        "title_en": "Woman assaulted Mater Dei security after being denied a cigarette, court told",
-        "title_original": "Woman assaulted Mater Dei security after being denied a cigarette, court told",
-        "language_code": "en",
-        "published_date": "2026-10-07",
-        "source": "Times of Malta",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0V3R3N2Ty1yUG4xTGJUa1BuNy1MSHVMSnIzMnNZNTFLaktsaWQ2b3BJZXFvNEI5UkZ5NjM4Xy1uTVRZTmFzOHlXdUd5T0RMZTROWkFrZHhDY1R3dDFWX3lqbVVDYjFUdmhTSW5qVjh6MC1oQzJUQnJhNGJXdDVzVWZTZXI2bWJETXJKNm0wajRpbE5XekJmVFdqYWh5TU9NZlE?oc=5",
-        "regulatory_stage": "litigation_challenge",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Court questions constitutionality of €6.7m fines in cigarette theft case",
-        "title_original": "Court questions constitutionality of €6.7m fines in cigarette theft case",
-        "language_code": "en",
-        "published_date": "2025-09-19",
-        "source": "Times of Malta",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnJKOWxhSXloTmxBelJILWxHeHRFWVg2dTlMdUVzajVsNmQtTEhqdlJyWWhMdFRCMm1MQmNGN2N4UzdmRlJYcHpTRmdWVEFsRUtuTFBZUS1EM2dYLVVZVHNjemZZaUhmTnJfSU1KSjUwcEtDYm9Ybk81cWpxVFkwQ1RvVG8wY0dhSXR1WndSeTdsWk5NbVZzVXFQOFZXdndhMDJFeVllM3g?oc=5",
-        "regulatory_stage": "litigation_challenge",
-        "relevance_score": 80
-      }
-    ],
+    "MLT": [],
     "MNE": [],
     "MRT": [],
-    "MUS": [
-      {
-        "title_en": "Tobacco’s billion-rupee paradox : is Mauritius earning from smoking or paying for it?",
-        "title_original": "Tobacco’s billion-rupee paradox : is Mauritius earning from smoking or paying for it?",
-        "language_code": "en",
-        "published_date": "2026-07-25",
-        "source": "Defimedia",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMDdwam5JRzRzZFJPQnV1eS10T0xuUG5mVkFjTl95dWh0Z0RXVlFGU0VjWXM5UG1jcjBLaGVHaGFvYTZ6TDVLM3d3UHhFcWNNZzN0S1FMNGJNRmJ1YjFjMXd3UE50MTJDdGJxMkJKR0d3MVB0UDZKNGt4Z1RIM3h1TVpHUkVmX2Z4NUYxaWNKSUxwNjNveURF?oc=5",
-        "regulatory_stage": "proposed_bill",
-        "relevance_score": 80
-      }
-    ],
+    "MUS": [],
     "NER": [],
     "NGA": [
       {
@@ -3448,16 +3121,6 @@
         "published_date": "2026-06-09",
         "source": "Oman Observer",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTkwyQ21jLXlxd0dPeEh1QUFJeVNPd0dFS3Jxcm56SFVYLWJoaWRsSjc2R0RZcU5fR0pmWkhPcXBqWC1pY1NhRnhINVVqc1pnTDhvOVgyUV80bUhhNTNWRlhPNnVFSG5BYVRrSWMxVlNzSXZOMHc0OXg1UnlVTk8tTEdaelB4WGFRX1hYenJfd0dIXzBUM0VVeG9YbFJzZzNqcFZoQ3MyeEhBcjVMdkIxaXBZelZvZ9IBWkFVX3lxTFBXcFYwNno5R0xISlk5RmQxY2Q0MWNoam5UT3RZQnBYSHBvNnhLbnR3UnN4a05yNVJ4SG5udXBlRzBmY2xqeWdiVlB6a1dZczFlY3VSeTVNUGtndw?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "90% of Omanis favour raising tax on tobacco, ban on smoking in open",
-        "title_original": "90% of Omanis favour raising tax on tobacco, ban on smoking in open",
-        "language_code": "en",
-        "published_date": "2026-02-15",
-        "source": "Times of Oman",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNlFYZXNrSFVjX1JNM1ZOS2EtbWg3MW1xV1F6RkhpaENnMjVLQ2VjSUh1dkxjdXRkei0xZnFFUEY1UklZTDFmdWxsWWZ0TWRmZ2tmaUdYR3E5WUZoQk9lVEZBUlRkNkluNFNkbEhubktiS2RUSm1FeDhGNHNNZ2RDenozdEdXYlJPYUpjRjNXdTRxZTd5QzBkM3dYWllyLU5fZGhVWm1kVQ?oc=5",
         "regulatory_stage": "enacted_in_force",
         "relevance_score": 80
       }
@@ -3610,28 +3273,7 @@
         "relevance_score": 80
       }
     ],
-    "ROU": [
-      {
-        "title_en": "In Romania, over 186 million contraband cigarettes seized by authorities in 2025 – over three times more than in 2024",
-        "title_original": "In Romania, over 186 million contraband cigarettes seized by authorities in 2025 – over three times more than in 2024",
-        "language_code": "en",
-        "published_date": "2025-11-14",
-        "source": "World Border Security Congress",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbE5JRk1MVktDQ2VXSWhGcXJtSU5pQVVqdjYwMVhrYTl4N3JLVjNrR0ppMXQzb1ZfaERZQUFpZG51Y1JuVVZ4Ql9DNGlITzlHRzVoR3d6b1Z3RTdxd3NobGRmVU9jTXJ4YW1aRjFuTTZTRTBDWHlQYlYwYTd4OGgwb3RaTEdCeGZCaFNfck9QSFJJNWh4TzZQNFNocDJ6NzZjcUNOQjE3Z1ZjZjhqaWNrdXkwZ0Jxb3l5dzVxTW15Q0lTV3ZJcnltaWVSbmwwREhfdnN2a2pQVlB5UU9wUXdTR2lIOGRwZw?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Over 186 million contraband cigarettes siezed by Romanian authorities in 2025, tripling last year’s figure",
-        "title_original": "Over 186 million contraband cigarettes siezed by Romanian authorities in 2025, tripling last year’s figure",
-        "language_code": "en",
-        "published_date": "2025-11-07",
-        "source": "Business Review",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYURWdFlvZ1FpMnFrNnZPdHh3S0p2dlNsNmtSSW1TX1dSMmpGZFBVOXRYOUFnZkZKbUNwaVBRbnEtOF9CYnNfbGpmc0diNWF2OVVyUXpxenpiSWxoR21DazhXWTNWY3dpVVpiekpqOHZfM29YdlRGYlBCaEtZRWtzNjU4aVpjMUU3Vm95eDBtSDlHUFp2a3dVeTVSaEVFU3czQWxjcGlHVVBkNm94b0J4SkhvdnVMYzBPb3A4VXprSGZ2VGoxM1pWZjJfWklwaDZOa0hSODNURk8zSms?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      }
-    ],
+    "ROU": [],
     "SAU": [
       {
         "title_en": "Saudi Arabia Bans Tobacco Shops Near Schools and Mosques",
@@ -3743,26 +3385,6 @@
         "relevance_score": 65
       },
       {
-        "title_en": "A historic smoking ban is coming to Türkiye: Smoking is also banned outdoors!",
-        "title_original": "Türkiye'ye tarihi sigara yasağı geliyor: Açık havada da sigara yasaklanıyor!",
-        "language_code": "tr",
-        "published_date": "2026-11-05",
-        "source": "Sözcü Gazetesi",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHJaZGRTZlJuaDBrbDdsb2RuZm84TURvaVlLdnVkYTFzU3BLWDZTR2JpSktlLUp2UXJlanlmMEZhRW1oaE9tZWRJeWJyWXVWZDhFTC1kMnNxZ2FNV0QtdWstWFN0eVB5cEE0a2hHcXM4VFlxSW5HanRTcFdpeTRGUktyRWUwUXRQWDlETmFsZ2xmVDd5eXZLc21jY184ODk1Z3lHb1E4UlY3SVRPRm1fay1n?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 65
-      },
-      {
-        "title_en": "Is smoking completely banned in Turkey?",
-        "title_original": "Türkiye'de sigara tamamen yasaklanıyor mu?",
-        "language_code": "tr",
-        "published_date": "2026-04-10",
-        "source": "DW.com",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONnYyNUx1anVSYUlWYl94QVA0VmNubzkzSmhwX0pIRWpwMFBleEFfZVRRTGdkMFdsYkY0VzlJWGRuV0NvdmRqRW1ubEhfc0JjdC1WazBjbEZRTjJLcEVfaEpiRUhYVUh5c3hGTjEteGdoSGo5d0pzSFB5dFV2M0Y1WjMxNmdOMkZNMl9v0gGLAUFVX3lxTE5uQWZFTlNGY1BadVhlRU1SOTNJcWMwdTlpRFZ2OFpIaWdRdjROakdSbFgwMjVlNXNOZDE4SmhHSXk3RVYxMUtlc3JBYXRyTWw3a3B0VEJpWWVMTWhHdnB5WTFWOHZ5MlUtV1BlTENxUllMUk9iRjFkT1NQZnRVaW5weTY0d0U5aG1QbnM?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 65
-      },
-      {
         "title_en": "The e-cigarette trap in Türkiye: they're banned, but they're sold everywhere!",
         "title_original": "Türkiye'ye e-sigara tuzağı, yasak ama her yerde satılıyor!",
         "language_code": "tr",
@@ -3825,26 +3447,6 @@
         "source": "Uruguay Al Día",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRTYtVmk5NTd4UURnLXluZ3kyN0pjdTRmQktrMUIwdUNLMElVN2FfcXNQd0I0ZTZpVm9WbWpONFNuaVNkYXUweTNsTnhxSWhsdFBVaW4zMDlWWEFxT0wyRWxnOGI5M1NwdFR1c2YxYmliU2NXbEZZWC04RmpuNEpsa21rSTRoanN6UkFldmNmTlo1Y2wwbUtJT0hLY09qcXA4UVowSE9HbHF0aFpTdnh1bml3b3NMUmpkN1p5ajNoczAxMEFjekk4N21xYVJlbk5QTkVjcG5ocXpLdw?oc=5",
         "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Smuggled cigarettes worth $110 million were seized on Highway 14",
-        "title_original": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14",
-        "language_code": "es",
-        "published_date": "2026-11-12",
-        "source": "Diario Río Uruguay",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0thNklpcTVLNnB4OThLbUQxQk9IMEEzc1g2Uk9vYXVUMlA5Y0MxcHN0Z3AyUkZ6QnlFRDVRYS16QUxUMktyZzdxUm9oOWIwckJrbjEwZHRhd1h4UVVPSWtqX09qQms0U0FySTFwV3RzdFNHNDM1bHpjbzk0NVRNbVg5MkxtSnFib2I2dy1mVkdsRmMySVlJWGJsb21xSFpyZThYclBnc28tU1hJZzhuV1JCSnM4T1JzaGRGWHVxMznSAbcBQVVfeXFMUEpUdXp0NmZRSWVXUF9lQUlGUDNqS0Vja1ZBb180bm1hMVpVRmhUOTg5TXBKNFZ5bnNtUU5KblJ5LVd3bXlGUU5pWHl0UzRja0VSV3NQYll5RWZiSzZzelB3VFdxdUcyc1JxSHdhWWhpVVYyTms3RXhQSGczSW51QmNCVEtjZ0RqeHB1Z0M0WThDV3Bpb3I3cGdVWTRxTFpGNkpvYWo4S2hMSlhlanV2YWViVkRZSHM4?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "With support from the MSP, progress is being made on a bill that extends the ban on smoking tobacco and marijuana in public spaces",
-        "title_original": "Con apoyo del MSP, avanzan en proyecto de CA que amplía prohibición de fumar tabaco y marihuana en espacios públicos",
-        "language_code": "es",
-        "published_date": "2026-09-16",
-        "source": "EL PAÍS Uruguay",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQazBVVjVrd1d4QVh5My02YjN2SjliRFV4UTNEeHN5bTdDQWF6RUFSU0dNbmJGQ2MwRUo2R3RTNHMyT0NldlVSV19kVHRHU0pLQnB4TWdQelFJNk4yb29rQm1rdE9PaGNIRmthMlZReTZZZ01GZHlYNWFrMGJSOTAzR1lJaTRwOE5BeWQ1VkZpYU1iOVY2blk4eE5fRzFzTEhBSS1Oa1hJdWhOUzNhRXExejlYOWIyUThVVWdmZ2g5NEdJdXRSS1U3dFNQWW9vYWNIcjhXR0FyYzFkN0x4LXJLUkctRHRCYk8ycmRJVGJ3Rk9xNDg?oc=5",
-        "regulatory_stage": "proposed_bill",
         "relevance_score": 80
       },
       {
@@ -4505,45 +4107,6 @@
       "summary_pt": "Mega in Freshness: NEXA ULTRA 3 Debuts at World Vape Show Dubai 2026, Redefining Flavor Longevity in the 100K Era markets.businessinsider.com"
     },
     {
-      "scout_type": "country_targeted",
-      "target_iso3": "HUN",
-      "target_name_en": "Hungary",
-      "target_name_pt": "Hungria",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Hungary\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government)",
-      "snippet_original": "Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government) EUobserver",
-      "source": "EUobserver",
-      "published_date": "2026-11-19",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdGJpbUZyZ00wdmNwejNsdXVTTkw5M213Q0I4OXRCejVQZktnSXN5bnF1RTN3Uzk5WXNPYmZzdXdWVVpmV1pYQUpWQTVjN1NXMnZWRFJ6T3gtVGlNY0RpLVZiVjNfcGstU2MzMWk4dHdKdXRBaUtMaC1GckVmakxNMjlPb0JzRDZWejZ4WlNPRmIxeVNtWk96UklHWDhRSWpPbjdHV01XVlRFSXFHYVdOaUdqdVZnQTY3QzQ2cVdjTi1DSzNPc1JueEstME44ekNkTVBrX3o1MHZ2OFhGYWhkZ2lJd09wckdkT1FPZTZPUER6cENTOGtwdGwycm9kLVJFU2M5U2FhQm91Zw?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "HUN",
-      "country_name_en": "Hungary",
-      "country_name_pt": "Hungria",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government)",
-      "is_translated_en": false,
-      "title_pt": "Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government)",
-      "summary_en": "Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government) EUobserver",
-      "summary_pt": "Hungary’s new government claws back motorways and tobacco monopoly after years of taxpayer‑funded Orbán luxury travel (Day 191 of the Tisza government) EUobserver"
-    },
-    {
       "language_code": "en",
       "language_name_en": "English",
       "language_name_pt": "Inglês",
@@ -4617,45 +4180,6 @@
       "title_pt": "منظمة الصحة العالمية تحث على: حظر جميع أشكال منتجات النيكوتين المنكهة",
       "summary_en": "منظمة الصحة العالمية تحث على: حظر جميع أشكال منتجات النيكوتين المنكهة Tobaksfakta",
       "summary_pt": "منظمة الصحة العالمية تحث على: حظر جميع أشكال منتجات النيكوتين المنكهة Tobaksfakta"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "HUN",
-      "target_name_en": "Hungary",
-      "target_name_pt": "Hungria",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Hungary\" OR \"Magyarország\") (tobacco OR vape OR menthol OR flavour OR flavor OR \"e-cigarette\" OR dohány OR ízesített) (ban OR law OR regulation OR tilalom)",
-      "title_original": "Hungary plans to dismantle Orban-era tobacco distribution monopoly, minister says",
-      "snippet_original": "Hungary plans to dismantle Orban-era tobacco distribution monopoly, minister says Reuters",
-      "source": "Reuters",
-      "published_date": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTWowWFJ2a1kzamNUcVRGdTEtY25xZTRIS1YtNXlnNDh3ajBKVS1tc005U0phamFZU0hxVW40TWYwcU9CU1ZPMVV4VjY3SFk1QkN4MnRRVXZXVG9kdHFjTTFKWmFHcVpKZkc1N1RRdDNhUjVXWmJGczF3Zi05QnJXa0ZrVWRxT21YVkJHRmNfdWlGS3B5bE9NSWFjM0kzZ0d0bmZNakdmTWRrWXNDMWZjaUNLUzIxTl9MT3VXbUNnSGo4VV9YQ2tyQTF5SUxhQlZvYndkUUZYWkNYYUhzRjZzMjFsWWo1SWpk?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "HUN",
-      "country_name_en": "Hungary",
-      "country_name_pt": "Hungria",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "proposed_bill",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Hungary plans to dismantle Orban-era tobacco distribution monopoly, minister says",
-      "is_translated_en": false,
-      "title_pt": "Hungary plans to dismantle Orban-era tobacco distribution monopoly, minister says",
-      "summary_en": "Hungary plans to dismantle Orban-era tobacco distribution monopoly, minister says Reuters",
-      "summary_pt": "Hungary plans to dismantle Orban-era tobacco distribution monopoly, minister says Reuters"
     },
     {
       "scout_type": "country_targeted",
@@ -4810,46 +4334,6 @@
       "title_pt": "Retailers claim Denver’s flavored tobacco ban is confusing, leading to unfair fines",
       "summary_en": "Retailers claim Denver’s flavored tobacco ban is confusing, leading to unfair fines KDVR",
       "summary_pt": "Retailers claim Denver’s flavored tobacco ban is confusing, leading to unfair fines KDVR"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "URY",
-      "target_name_en": "Uruguay",
-      "target_name_pt": "Uruguai",
-      "language_code": "es",
-      "language_name_en": "Spanish",
-      "language_name_pt": "Espanhol",
-      "language_native": "Español",
-      "who_regions": [
-        "AMR"
-      ],
-      "query_used": "(\"Uruguay\") (tabaco OR cigarrillos OR aditivos OR saborizantes OR vapeo) (decreto OR ley OR prohibición)",
-      "title_original": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14",
-      "snippet_original": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14 Diario Río Uruguay",
-      "source": "Diario Río Uruguay",
-      "published_date": "2026-11-12",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0thNklpcTVLNnB4OThLbUQxQk9IMEEzc1g2Uk9vYXVUMlA5Y0MxcHN0Z3AyUkZ6QnlFRDVRYS16QUxUMktyZzdxUm9oOWIwckJrbjEwZHRhd1h4UVVPSWtqX09qQms0U0FySTFwV3RzdFNHNDM1bHpjbzk0NVRNbVg5MkxtSnFib2I2dy1mVkdsRmMySVlJWGJsb21xSFpyZThYclBnc28tU1hJZzhuV1JCSnM4T1JzaGRGWHVxMznSAbcBQVVfeXFMUEpUdXp0NmZRSWVXUF9lQUlGUDNqS0Vja1ZBb180bm1hMVpVRmhUOTg5TXBKNFZ5bnNtUU5KblJ5LVd3bXlGUU5pWHl0UzRja0VSV3NQYll5RWZiSzZzelB3VFdxdUcyc1JxSHdhWWhpVVYyTms3RXhQSGczSW51QmNCVEtjZ0RqeHB1Z0M0WThDV3Bpb3I3cGdVWTRxTFpGNkpvYWo4S2hMSlhlanV2YWViVkRZSHM4?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "URY",
-      "country_name_en": "Uruguay",
-      "country_name_pt": "Uruguai",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Smuggled cigarettes worth $110 million were seized on Highway 14",
-      "is_translated_en": true,
-      "title_pt": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14",
-      "summary_en": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14 Diario Río Uruguay",
-      "summary_pt": "Incautaron cigarrillos de contrabando valuados en $110 millones en la autovía 14 Diario Río Uruguay"
     },
     {
       "language_code": "id",
@@ -5035,45 +4519,6 @@
       "title_pt": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。",
       "summary_en": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。 Vaping360",
       "summary_pt": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。 Vaping360"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "TUR",
-      "target_name_en": "Türkiye",
-      "target_name_pt": "Turquia",
-      "language_code": "tr",
-      "language_name_en": "Turkish",
-      "language_name_pt": "Turco",
-      "language_native": "Türkçe",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Türkiye\" OR \"Turkey\") (tütün OR sigara OR mentol OR aroma OR \"elektronik sigara\") (yasak OR yönetmelik)",
-      "title_original": "Türkiye'ye tarihi sigara yasağı geliyor: Açık havada da sigara yasaklanıyor!",
-      "snippet_original": "Türkiye'ye tarihi sigara yasağı geliyor: Açık havada da sigara yasaklanıyor! Sözcü Gazetesi",
-      "source": "Sözcü Gazetesi",
-      "published_date": "2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHJaZGRTZlJuaDBrbDdsb2RuZm84TURvaVlLdnVkYTFzU3BLWDZTR2JpSktlLUp2UXJlanlmMEZhRW1oaE9tZWRJeWJyWXVWZDhFTC1kMnNxZ2FNV0QtdWstWFN0eVB5cEE0a2hHcXM4VFlxSW5HanRTcFdpeTRGUktyRWUwUXRQWDlETmFsZ2xmVDd5eXZLc21jY184ODk1Z3lHb1E4UlY3SVRPRm1fay1n?oc=5",
-      "is_relevant": true,
-      "relevance_score": 65,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "TUR",
-      "country_name_en": "Türkiye",
-      "country_name_pt": "Turquia",
-      "policy_categories": [
-        "sales_ban"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "A historic smoking ban is coming to Türkiye: Smoking is also banned outdoors!",
-      "is_translated_en": true,
-      "title_pt": "Türkiye'ye tarihi sigara yasağı geliyor: Açık havada da sigara yasaklanıyor!",
-      "summary_en": "Türkiye'ye tarihi sigara yasağı geliyor: Açık havada da sigara yasaklanıyor! Sözcü Gazetesi",
-      "summary_pt": "Türkiye'ye tarihi sigara yasağı geliyor: Açık havada da sigara yasaklanıyor! Sözcü Gazetesi"
     },
     {
       "scout_type": "country_targeted",
@@ -5381,45 +4826,6 @@
       "summary_pt": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา น Facebook"
     },
     {
-      "scout_type": "country_targeted",
-      "target_iso3": "DEU",
-      "target_name_en": "Germany",
-      "target_name_pt": "Alemanha",
-      "language_code": "de",
-      "language_name_en": "German",
-      "language_name_pt": "Alemão",
-      "language_native": "Deutsch",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Germany\" OR \"Deutschland\") (menthol OR aroma OR zusatzstoffe OR tabak OR \"e-zigarette\") (verbot OR gesetz OR verordnung)",
-      "title_original": "Fehler des Ministeriums - Neues Tabaksteuer-Gesetz tritt aus Versehen bereits in Kraft",
-      "snippet_original": "Fehler des Ministeriums - Neues Tabaksteuer-Gesetz tritt aus Versehen bereits in Kraft Deutschlandfunk",
-      "source": "Deutschlandfunk",
-      "published_date": "2026-10-21",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDE2S29WNmlVWGlXdjRJei1jUThzd1V4QndSUHRNMGFRRzVwYkRuVWJJeUhOcDBNTmxUWnNvcW1aNGpCSVRKcklhaFR0aFFXQ21NZ0hRb1BRTW9nS2x5TTBXOFBHSVI1Unp0NG05Y0FZQldPYkZORmpNM243Z0trQWpjV2dJbXFTT3Z2VGVnckE4d3poUTBfemFTczdKRWxIQnc?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "DEU",
-      "country_name_en": "Germany",
-      "country_name_pt": "Alemanha",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enforcement_update",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Ministry error – New Tobacco Tax Act comes into force by mistake",
-      "is_translated_en": true,
-      "title_pt": "Fehler des Ministeriums - Neues Tabaksteuer-Gesetz tritt aus Versehen bereits in Kraft",
-      "summary_en": "Fehler des Ministeriums - Neues Tabaksteuer-Gesetz tritt aus Versehen bereits in Kraft Deutschlandfunk",
-      "summary_pt": "Fehler des Ministeriums - Neues Tabaksteuer-Gesetz tritt aus Versehen bereits in Kraft Deutschlandfunk"
-    },
-    {
       "language_code": "en",
       "language_name_en": "English",
       "language_name_pt": "Inglês",
@@ -5644,46 +5050,6 @@
       "title_pt": "Tobacco industry stands to lose from proposed tobacco-free generation – Dr. Bandara",
       "summary_en": "Tobacco industry stands to lose from proposed tobacco-free generation – Dr. Bandara Daily Mirror - Sri Lanka",
       "summary_pt": "Tobacco industry stands to lose from proposed tobacco-free generation – Dr. Bandara Daily Mirror - Sri Lanka"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "MLT",
-      "target_name_en": "Malta",
-      "target_name_pt": "Malta",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Malta\") (tobacco OR vape OR menthol OR flavour OR flavor OR cigarette) (ban OR law OR regulation)",
-      "title_original": "Woman assaulted Mater Dei security after being denied a cigarette, court told",
-      "snippet_original": "Woman assaulted Mater Dei security after being denied a cigarette, court told Times of Malta",
-      "source": "Times of Malta",
-      "published_date": "2026-10-07",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0V3R3N2Ty1yUG4xTGJUa1BuNy1MSHVMSnIzMnNZNTFLaktsaWQ2b3BJZXFvNEI5UkZ5NjM4Xy1uTVRZTmFzOHlXdUd5T0RMZTROWkFrZHhDY1R3dDFWX3lqbVVDYjFUdmhTSW5qVjh6MC1oQzJUQnJhNGJXdDVzVWZTZXI2bWJETXJKNm0wajRpbE5XekJmVFdqYWh5TU9NZlE?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "MLT",
-      "country_name_en": "Malta",
-      "country_name_pt": "Malta",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "litigation_challenge",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Woman assaulted Mater Dei security after being denied a cigarette, court told",
-      "is_translated_en": false,
-      "title_pt": "Woman assaulted Mater Dei security after being denied a cigarette, court told",
-      "summary_en": "Woman assaulted Mater Dei security after being denied a cigarette, court told Times of Malta",
-      "summary_pt": "Woman assaulted Mater Dei security after being denied a cigarette, court told Times of Malta"
     },
     {
       "language_code": "ar",
@@ -6025,45 +5391,6 @@
       "summary_pt": "নতুন নিকোটিন পণ্যে তরুণদের আকৃষ্ট করছে কোম্পানিগুলো, নিষিদ্ধের দাবি - - publichealth24.com"
     },
     {
-      "scout_type": "country_targeted",
-      "target_iso3": "URY",
-      "target_name_en": "Uruguay",
-      "target_name_pt": "Uruguai",
-      "language_code": "es",
-      "language_name_en": "Spanish",
-      "language_name_pt": "Espanhol",
-      "language_native": "Español",
-      "who_regions": [
-        "AMR"
-      ],
-      "query_used": "(\"Uruguay\") (tabaco OR cigarrillos OR aditivos OR saborizantes OR vapeo) (decreto OR ley OR prohibición)",
-      "title_original": "Con apoyo del MSP, avanzan en proyecto de CA que amplía prohibición de fumar tabaco y marihuana en espacios públicos",
-      "snippet_original": "Con apoyo del MSP, avanzan en proyecto de CA que amplía prohibición de fumar tabaco y marihuana en espacios públicos EL PAÍS Uruguay",
-      "source": "EL PAÍS Uruguay",
-      "published_date": "2026-09-16",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQazBVVjVrd1d4QVh5My02YjN2SjliRFV4UTNEeHN5bTdDQWF6RUFSU0dNbmJGQ2MwRUo2R3RTNHMyT0NldlVSV19kVHRHU0pLQnB4TWdQelFJNk4yb29rQm1rdE9PaGNIRmthMlZReTZZZ01GZHlYNWFrMGJSOTAzR1lJaTRwOE5BeWQ1VkZpYU1iOVY2blk4eE5fRzFzTEhBSS1Oa1hJdWhOUzNhRXExejlYOWIyUThVVWdmZ2g5NEdJdXRSS1U3dFNQWW9vYWNIcjhXR0FyYzFkN0x4LXJLUkctRHRCYk8ycmRJVGJ3Rk9xNDg?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "URY",
-      "country_name_en": "Uruguay",
-      "country_name_pt": "Uruguai",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "proposed_bill",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "With support from the MSP, progress is being made on a bill that extends the ban on smoking tobacco and marijuana in public spaces",
-      "is_translated_en": true,
-      "title_pt": "Con apoyo del MSP, avanzan en proyecto de CA que amplía prohibición de fumar tabaco y marihuana en espacios públicos",
-      "summary_en": "Con apoyo del MSP, avanzan en proyecto de CA que amplía prohibición de fumar tabaco y marihuana en espacios públicos EL PAÍS Uruguay",
-      "summary_pt": "Con apoyo del MSP, avanzan en proyecto de CA que amplía prohibición de fumar tabaco y marihuana en espacios públicos EL PAÍS Uruguay"
-    },
-    {
       "language_code": "vi",
       "language_name_en": "Vietnamese",
       "language_name_pt": "Vietnamita",
@@ -6139,47 +5466,6 @@
       "title_pt": "France : une proposition de loi pour encadrer le marché de la vape sera bientôt déposée",
       "summary_en": "France : une proposition de loi pour encadrer le marché de la vape sera bientôt déposée Vaping Post",
       "summary_pt": "France : une proposition de loi pour encadrer le marché de la vape sera bientôt déposée Vaping Post"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "FRA",
-      "target_name_en": "France",
-      "target_name_pt": "França",
-      "language_code": "fr",
-      "language_name_en": "French",
-      "language_name_pt": "Francês",
-      "language_native": "Français",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"France\") (arôme OR menthol OR sachets OR vapoteuse OR tabac) (interdiction OR loi OR réglementation)",
-      "title_original": "La France va-t-elle interdire la cigarette et le vapotage en terrasse comme la Belgique ?",
-      "snippet_original": "La France va-t-elle interdire la cigarette et le vapotage en terrasse comme la Belgique ? TF1 Info",
-      "source": "TF1 Info",
-      "published_date": "2026-09-12",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPenltRnRPcTFYU1ZzNzVMUFBmdDZDZUpFN0dDRnY2dlY1TnhZNHU5cURkYWFhQ0ZWNDJMLTJLRkpVbDVuWUVWakc0aTN0TTF2a1pEN0Zqclhla0lqTlF1eTdwMmotbERTRVdSUnRDVHNmM3VjT21WNDJsTTJsSlNfaWZCbkgzOGN1ZUdaSUt2emxGbGdXMXhnR1hpN2Nqd1hRa0YzeFVFMFVaRGJ1U3o5YktoOHhORUJnRWtPaDlpTTFFNnliQ3d0WjBiVy03SGY2bGV3STBMZDZGbnN3OTBjTE9XOWxQOTF6NWlqOXpVTUVfd25rUnc?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "FRA",
-      "country_name_en": "France",
-      "country_name_pt": "França",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "e_cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Will France ban smoking and vaping on terraces, like Belgium?",
-      "is_translated_en": true,
-      "title_pt": "La France va-t-elle interdire la cigarette et le vapotage en terrasse comme la Belgique ?",
-      "summary_en": "La France va-t-elle interdire la cigarette et le vapotage en terrasse comme la Belgique ? TF1 Info",
-      "summary_pt": "La France va-t-elle interdire la cigarette et le vapotage en terrasse comme la Belgique ? TF1 Info"
     },
     {
       "scout_type": "country_targeted",
@@ -6260,45 +5546,6 @@
       "title_pt": "Luật hóa lệnh cấm thuốc lá điện tử, thuốc lá nung nóng: Rà soát quy định để tránh cách hiểu 'vừa cấm, vừa cấp phép'",
       "summary_en": "Luật hóa lệnh cấm thuốc lá điện tử, thuốc lá nung nóng: Rà soát quy định để tránh cách hiểu 'vừa cấm, vừa cấp phép' Báo Pháp Luật Việt Nam",
       "summary_pt": "Luật hóa lệnh cấm thuốc lá điện tử, thuốc lá nung nóng: Rà soát quy định để tránh cách hiểu 'vừa cấm, vừa cấp phép' Báo Pháp Luật Việt Nam"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "CHN",
-      "target_name_en": "China",
-      "target_name_pt": "China",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "WPR"
-      ],
-      "query_used": "(\"China\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "China Tobacco Plans CNY 60 Billion Investment in ICBC, Agricultural Bank as Strategic Ties Extend Beyond Equity",
-      "snippet_original": "China Tobacco Plans CNY 60 Billion Investment in ICBC, Agricultural Bank as Strategic Ties Extend Beyond Equity 2Firsts",
-      "source": "2Firsts",
-      "published_date": "2026-09-07",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdXNCN3Ffbm1Ba3lMMldKQjlVcnZRT3c2YmozcDRSblZHTDFSMjVKQ2RVMUpDaFMzOHZ1cW5SbGxEdER6SkJtNFJtOFFFTjNPUjIzQVRkM1U4VGdMQjFuMVk3ZUFSR0IwcVZoVFFFSTBZR2R4SGxpZ1l4eU8wRlM1MmQwdUhKVnJIemVWcExMbWx0cC1VSjEySV9QN3hHNlMxWWdjMkk1a01OVURQY3pTemxJWHExVVA1YzJLMzNZTjhmN2hkZWNVV2oyMmNidWo5TFB5VE5B?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "CHN",
-      "country_name_en": "China",
-      "country_name_pt": "China",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "proposed_bill",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "China Tobacco Plans CNY 60 Billion Investment in ICBC, Agricultural Bank as Strategic Ties Extend Beyond Equity",
-      "is_translated_en": false,
-      "title_pt": "China Tobacco Plans CNY 60 Billion Investment in ICBC, Agricultural Bank as Strategic Ties Extend Beyond Equity",
-      "summary_en": "China Tobacco Plans CNY 60 Billion Investment in ICBC, Agricultural Bank as Strategic Ties Extend Beyond Equity 2Firsts",
-      "summary_pt": "China Tobacco Plans CNY 60 Billion Investment in ICBC, Agricultural Bank as Strategic Ties Extend Beyond Equity 2Firsts"
     },
     {
       "language_code": "pt",
@@ -6603,46 +5850,6 @@
       "title_pt": "N.J.’s flavor ban collides with federal vape confusion | Opinion",
       "summary_en": "N.J.’s flavor ban collides with federal vape confusion | Opinion NJ.com",
       "summary_pt": "N.J.’s flavor ban collides with federal vape confusion | Opinion NJ.com"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "FRA",
-      "target_name_en": "France",
-      "target_name_pt": "França",
-      "language_code": "fr",
-      "language_name_en": "French",
-      "language_name_pt": "Francês",
-      "language_native": "Français",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"France\") (arôme OR menthol OR sachets OR vapoteuse OR tabac) (interdiction OR loi OR réglementation)",
-      "title_original": "La France doit-elle interdire la cigarette en terrasse comme la Belgique? \"On n'a plus le droit de rien faire\"",
-      "snippet_original": "La France doit-elle interdire la cigarette en terrasse comme la Belgique? \"On n'a plus le droit de rien faire\" RMC",
-      "source": "RMC",
-      "published_date": "2026-08-21",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZUZnUkEtMDB0eU0wM09yZEZuVG1qUVlrS1NPekhvMGFZUmtUalBWNG0tcUFqSmVvTmNWUDhiUndPVzhxUEFlSk9faUR3cEVRZXNtallJbTJpNEdVckdlamNsSzY2dUtMd3ZMTFRRd0JlYkJCZHo2b2JCWmNrVWdaQ095QzE0NnJDbFF0S3gycncxSG9IXzIyX1dFdTczNVhMcDZ0UUZfajdvQnFvbWlEeU9NTWVNdGNoY2V6QzkzWEpQS1o1ZzVFNmpMR0dDN1prb2djak5INy14MjNQdmtrMlhtNE9ialFNWWhOT1FzSGJzdktTTlk5NS16amFLamRieUhvb3Zn?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "FRA",
-      "country_name_en": "France",
-      "country_name_pt": "França",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Should France ban smoking on outdoor terraces, like Belgium? \"We're no longer allowed to do anything\"",
-      "is_translated_en": true,
-      "title_pt": "La France doit-elle interdire la cigarette en terrasse comme la Belgique? \"On n'a plus le droit de rien faire\"",
-      "summary_en": "La France doit-elle interdire la cigarette en terrasse comme la Belgique? \"On n'a plus le droit de rien faire\" RMC",
-      "summary_pt": "La France doit-elle interdire la cigarette en terrasse comme la Belgique? \"On n'a plus le droit de rien faire\" RMC"
     },
     {
       "scout_type": "country_targeted",
@@ -6956,45 +6163,6 @@
       "title_pt": "EU: Italy, Greece Oppose Irish Bill on Nicotine Products",
       "summary_en": "EU: Italy, Greece Oppose Irish Bill on Nicotine Products Tobacco Reporter",
       "summary_pt": "EU: Italy, Greece Oppose Irish Bill on Nicotine Products Tobacco Reporter"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "MUS",
-      "target_name_en": "Mauritius",
-      "target_name_pt": "Maurício",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "AFR"
-      ],
-      "query_used": "(\"Mauritius\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "Tobacco’s billion-rupee paradox : is Mauritius earning from smoking or paying for it?",
-      "snippet_original": "Tobacco’s billion-rupee paradox : is Mauritius earning from smoking or paying for it? Defimedia",
-      "source": "Defimedia",
-      "published_date": "2026-07-25",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMDdwam5JRzRzZFJPQnV1eS10T0xuUG5mVkFjTl95dWh0Z0RXVlFGU0VjWXM5UG1jcjBLaGVHaGFvYTZ6TDVLM3d3UHhFcWNNZzN0S1FMNGJNRmJ1YjFjMXd3UE50MTJDdGJxMkJKR0d3MVB0UDZKNGt4Z1RIM3h1TVpHUkVmX2Z4NUYxaWNKSUxwNjNveURF?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "MUS",
-      "country_name_en": "Mauritius",
-      "country_name_pt": "Maurício",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "proposed_bill",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Tobacco’s billion-rupee paradox : is Mauritius earning from smoking or paying for it?",
-      "is_translated_en": false,
-      "title_pt": "Tobacco’s billion-rupee paradox : is Mauritius earning from smoking or paying for it?",
-      "summary_en": "Tobacco’s billion-rupee paradox : is Mauritius earning from smoking or paying for it? Defimedia",
-      "summary_pt": "Tobacco’s billion-rupee paradox : is Mauritius earning from smoking or paying for it? Defimedia"
     },
     {
       "language_code": "vi",
@@ -7380,45 +6548,6 @@
     },
     {
       "scout_type": "country_targeted",
-      "target_iso3": "ITA",
-      "target_name_en": "Italy",
-      "target_name_pt": "Itália",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Italy\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "Tobacco: record tax revenue of 15.6 billion in Italy. EU rules seek a new balance",
-      "snippet_original": "Tobacco: record tax revenue of 15.6 billion in Italy. EU rules seek a new balance Il Sole 24 ORE",
-      "source": "Il Sole 24 ORE",
-      "published_date": "2026-06-30",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZVd5OU85TVFKZUtPaDhfOGhneFQyQ1hYWVJpUFBiSlZuajl0bzhwUlo5QkwzRnloV1haZHQ0NEF0UzVLNHdaR1BmSlFUVXFqT1c3QzJiX0Z1WmJKTE1BYlRHMVg0cGVXQXB2ZmVWLU5yWWs4dEwwbVJYb000eTlUbkdXWWlFTV96WldGMWlrZHB5aERDRC1rUFZyRFhnaGN3YWEyTDk2QnotZDlIamF3YV8wMHdKNTlEWWdnU1l4VV94WTJYOEE?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "ITA",
-      "country_name_en": "Italy",
-      "country_name_pt": "Itália",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "proposed_bill",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Tobacco: record tax revenue of 15.6 billion in Italy. EU rules seek a new balance",
-      "is_translated_en": false,
-      "title_pt": "Tobacco: record tax revenue of 15.6 billion in Italy. EU rules seek a new balance",
-      "summary_en": "Tobacco: record tax revenue of 15.6 billion in Italy. EU rules seek a new balance Il Sole 24 ORE",
-      "summary_pt": "Tobacco: record tax revenue of 15.6 billion in Italy. EU rules seek a new balance Il Sole 24 ORE"
-    },
-    {
-      "scout_type": "country_targeted",
       "target_iso3": "IRL",
       "target_name_en": "Ireland",
       "target_name_pt": "Irlanda",
@@ -7495,46 +6624,6 @@
       "title_pt": "Moldova Aligning New Smoking Bans with EU Standards",
       "summary_en": "Moldova Aligning New Smoking Bans with EU Standards Tobacco Reporter",
       "summary_pt": "Moldova Aligning New Smoking Bans with EU Standards Tobacco Reporter"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "ITA",
-      "target_name_en": "Italy",
-      "target_name_pt": "Itália",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Italy\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "Italian Court Ends Six-Year Cigarette Excise Dispute, Rejecting Damages Claim",
-      "snippet_original": "Italian Court Ends Six-Year Cigarette Excise Dispute, Rejecting Damages Claim 2Firsts",
-      "source": "2Firsts",
-      "published_date": "2026-06-25",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMXVhUE4tNE5wWE1vN0V2UWs1YUp6bnRDelpiYkhaNWNodVRxblR5dG9tWWV0TTR1dXhScy1wUkViTWxFRjQ5X3RFRWxSSGM2UzA0RGFWYVFJNTE1VURuTWtvY1cwTVg2ZFItaThqUlU4SjdBSGNtbEhjeU9NeUdnMDJPMXhDX1FkMGZ2Z1dQXzBMd1M5YkR1dC1kc3I3X2l2LUI0NUVkVmk?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "ITA",
-      "country_name_en": "Italy",
-      "country_name_pt": "Itália",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "litigation_challenge",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Italian Court Ends Six-Year Cigarette Excise Dispute, Rejecting Damages Claim",
-      "is_translated_en": false,
-      "title_pt": "Italian Court Ends Six-Year Cigarette Excise Dispute, Rejecting Damages Claim",
-      "summary_en": "Italian Court Ends Six-Year Cigarette Excise Dispute, Rejecting Damages Claim 2Firsts",
-      "summary_pt": "Italian Court Ends Six-Year Cigarette Excise Dispute, Rejecting Damages Claim 2Firsts"
     },
     {
       "scout_type": "country_targeted",
@@ -9206,45 +8295,6 @@
     },
     {
       "scout_type": "country_targeted",
-      "target_iso3": "TUR",
-      "target_name_en": "Türkiye",
-      "target_name_pt": "Turquia",
-      "language_code": "tr",
-      "language_name_en": "Turkish",
-      "language_name_pt": "Turco",
-      "language_native": "Türkçe",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Türkiye\" OR \"Turkey\") (tütün OR sigara OR mentol OR aroma OR \"elektronik sigara\") (yasak OR yönetmelik)",
-      "title_original": "Türkiye'de sigara tamamen yasaklanıyor mu?",
-      "snippet_original": "Türkiye'de sigara tamamen yasaklanıyor mu? DW.com",
-      "source": "DW.com",
-      "published_date": "2026-04-10",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONnYyNUx1anVSYUlWYl94QVA0VmNubzkzSmhwX0pIRWpwMFBleEFfZVRRTGdkMFdsYkY0VzlJWGRuV0NvdmRqRW1ubEhfc0JjdC1WazBjbEZRTjJLcEVfaEpiRUhYVUh5c3hGTjEteGdoSGo5d0pzSFB5dFV2M0Y1WjMxNmdOMkZNMl9v0gGLAUFVX3lxTE5uQWZFTlNGY1BadVhlRU1SOTNJcWMwdTlpRFZ2OFpIaWdRdjROakdSbFgwMjVlNXNOZDE4SmhHSXk3RVYxMUtlc3JBYXRyTWw3a3B0VEJpWWVMTWhHdnB5WTFWOHZ5MlUtV1BlTENxUllMUk9iRjFkT1NQZnRVaW5weTY0d0U5aG1QbnM?oc=5",
-      "is_relevant": true,
-      "relevance_score": 65,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "TUR",
-      "country_name_en": "Türkiye",
-      "country_name_pt": "Turquia",
-      "policy_categories": [
-        "sales_ban"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Is smoking completely banned in Turkey?",
-      "is_translated_en": true,
-      "title_pt": "Türkiye'de sigara tamamen yasaklanıyor mu?",
-      "summary_en": "Türkiye'de sigara tamamen yasaklanıyor mu? DW.com",
-      "summary_pt": "Türkiye'de sigara tamamen yasaklanıyor mu? DW.com"
-    },
-    {
-      "scout_type": "country_targeted",
       "target_iso3": "PHL",
       "target_name_en": "Philippines",
       "target_name_pt": "Filipinas",
@@ -9870,45 +8920,6 @@
       "summary_pt": "Philippines urged to follow 6 ASEAN nations in banning vapes Manila Bulletin"
     },
     {
-      "scout_type": "country_targeted",
-      "target_iso3": "OMN",
-      "target_name_en": "Oman",
-      "target_name_pt": "Omã",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EMR"
-      ],
-      "query_used": "(\"Oman\" OR \"Sultanate of Oman\" OR \"سلطنة عمان\") (tobacco OR vape OR menthol OR flavour OR cigarette OR التبغ) (ban OR law OR regulation OR حظر)",
-      "title_original": "90% of Omanis favour raising tax on tobacco, ban on smoking in open",
-      "snippet_original": "90% of Omanis favour raising tax on tobacco, ban on smoking in open Times of Oman",
-      "source": "Times of Oman",
-      "published_date": "2026-02-15",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNlFYZXNrSFVjX1JNM1ZOS2EtbWg3MW1xV1F6RkhpaENnMjVLQ2VjSUh1dkxjdXRkei0xZnFFUEY1UklZTDFmdWxsWWZ0TWRmZ2tmaUdYR3E5WUZoQk9lVEZBUlRkNkluNFNkbEhubktiS2RUSm1FeDhGNHNNZ2RDenozdEdXYlJPYUpjRjNXdTRxZTd5QzBkM3dYWllyLU5fZGhVWm1kVQ?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "OMN",
-      "country_name_en": "Oman",
-      "country_name_pt": "Omã",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "90% of Omanis favour raising tax on tobacco, ban on smoking in open",
-      "is_translated_en": false,
-      "title_pt": "90% of Omanis favour raising tax on tobacco, ban on smoking in open",
-      "summary_en": "90% of Omanis favour raising tax on tobacco, ban on smoking in open Times of Oman",
-      "summary_pt": "90% of Omanis favour raising tax on tobacco, ban on smoking in open Times of Oman"
-    },
-    {
       "language_code": "pt",
       "language_name_en": "Portuguese",
       "language_name_pt": "Português",
@@ -10026,46 +9037,6 @@
       "summary_pt": "Germany Proposes Ban on Menthol Vapes Despite Their Proven Effectivity for Smoking Cessation Vaping Post"
     },
     {
-      "scout_type": "country_targeted",
-      "target_iso3": "LTU",
-      "target_name_en": "Lithuania",
-      "target_name_pt": "Lituânia",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Lithuania\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "Lithuania: Court of Appeal confirms convictions in cigarette smuggling scheme from Belarus",
-      "snippet_original": "Lithuania: Court of Appeal confirms convictions in cigarette smuggling scheme from Belarus The independent public prosecution office of the EU",
-      "source": "The independent public prosecution office of the EU",
-      "published_date": "2026-02-04",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbEtfNVR1Ti1EQmVQdlNyTzBfQkpHRzl4UnQwM2xtMTJZdmw0M0VxejE0dEtRaG1RUjZ0TjI2WHRxLV9FMWxGOHNwZ3JwdFlZR2xrb2RSMFBzZWxVaTRSZHNMU0NJR0RSMG5oajJ2MktuY24zbHdqblQtYXdJbEVtZy1QRGpyLU5aTmNodHFUbFR2UGVjallYQ21MYldmYjZvRWFFaDc3Yi1mNDBNT3ViXzQ0ZTVNTWszZHI4Sl9OREh0Y01SMzBJc05n?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "LTU",
-      "country_name_en": "Lithuania",
-      "country_name_pt": "Lituânia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "litigation_challenge",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Lithuania: Court of Appeal confirms convictions in cigarette smuggling scheme from Belarus",
-      "is_translated_en": false,
-      "title_pt": "Lithuania: Court of Appeal confirms convictions in cigarette smuggling scheme from Belarus",
-      "summary_en": "Lithuania: Court of Appeal confirms convictions in cigarette smuggling scheme from Belarus The independent public prosecution office of the EU",
-      "summary_pt": "Lithuania: Court of Appeal confirms convictions in cigarette smuggling scheme from Belarus The independent public prosecution office of the EU"
-    },
-    {
       "language_code": "fr",
       "language_name_en": "French",
       "language_name_pt": "Francês",
@@ -10102,41 +9073,6 @@
       "title_pt": "Analyse des ventes de produits de vapotage et de tabac au Québec à la suite de l’interdiction des liquides aromatisés de vapotage",
       "summary_en": "Analyse des ventes de produits de vapotage et de tabac au Québec à la suite de l’interdiction des liquides aromatisés de vapotage Institut national de santé publique du Québec",
       "summary_pt": "Analyse des ventes de produits de vapotage et de tabac au Québec à la suite de l’interdiction des liquides aromatisés de vapotage Institut national de santé publique du Québec"
-    },
-    {
-      "language_code": "ko",
-      "language_name_en": "Korean",
-      "language_name_pt": "Coreano",
-      "language_native": "한국어",
-      "who_regions": [
-        "WPR"
-      ],
-      "query_used": "가향담배 멘솔 규제 금지 법안",
-      "title_original": "4월 24일부터 모든 담배제품 금연구역 사용금지",
-      "snippet_original": "4월 24일부터 모든 담배제품 금연구역 사용금지 OhmyNews",
-      "source": "OhmyNews",
-      "published_date": "2026-02-03",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tUmd3Y0ltVW9rYTY4WjlOclhieWhlN2s0dE9vTWtQSHJPenEwUG5GdmJkdU5XTERWd2g4bldHaExMNFBpbDFMVGpoenotWTJjVVZwWFpBLWtMdVJQXzBnOVZua2ZnRlZlZVFyeTJMNFA1VFlqM05z?oc=5",
-      "is_relevant": true,
-      "relevance_score": 70,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "KOR",
-      "country_name_en": "South Korea",
-      "country_name_pt": "Coreia do Sul",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enforcement_update",
-      "baseline_delta": "potential_new_jurisdiction",
-      "title_en": "From April 24, all tobacco products are prohibited in non-smoking areas.",
-      "is_translated_en": true,
-      "title_pt": "4월 24일부터 모든 담배제품 금연구역 사용금지",
-      "summary_en": "4월 24일부터 모든 담배제품 금연구역 사용금지 OhmyNews",
-      "summary_pt": "4월 24일부터 모든 담배제품 금연구역 사용금지 OhmyNews"
     },
     {
       "scout_type": "country_targeted",
@@ -10642,85 +9578,6 @@
       "summary_pt": "সুগন্ধি সিগারেটে ধুঁকছে তরুণরা www.bangladesherkhabor.net"
     },
     {
-      "scout_type": "country_targeted",
-      "target_iso3": "LVA",
-      "target_name_en": "Latvia",
-      "target_name_pt": "Letônia",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Latvia\" OR \"Latvija\") (menthol OR flavour OR flavor OR vape OR tobacco) (ban OR court OR law)",
-      "title_original": "Contraband cigarette balloons from Belarus reach Latvia for the first time",
-      "snippet_original": "Contraband cigarette balloons from Belarus reach Latvia for the first time Belsat",
-      "source": "Belsat",
-      "published_date": "2025-11-24",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWU4SFd5UDVYWWhuN3lVcVljQTk1cEpGUi1zMXFzTTlpYThJYVNaV214YzZKQS0wRkloOG9hTG80M0NOUHg1a2VxRVlDd3A0VlZLOFBIc0NaX0ctQXVCa3c3Tk1iWW9rQXYwZVB1cEhHbG9VQzFPdkFEZ0pQaHNlM3VnRmpDVm5EbFBfdnB3LUVneWtrRXJvTHhpUnJWaW9fUEhLWEhaYw?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "LVA",
-      "country_name_en": "Latvia",
-      "country_name_pt": "Letônia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Contraband cigarette balloons from Belarus reach Latvia for the first time",
-      "is_translated_en": false,
-      "title_pt": "Contraband cigarette balloons from Belarus reach Latvia for the first time",
-      "summary_en": "Contraband cigarette balloons from Belarus reach Latvia for the first time Belsat",
-      "summary_pt": "Contraband cigarette balloons from Belarus reach Latvia for the first time Belsat"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "LUX",
-      "target_name_en": "Luxembourg",
-      "target_name_pt": "Luxemburgo",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Luxembourg\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "Rethinking tax policies: Court of Auditors recommends Luxembourg move away from tobacco and alcohol revenue",
-      "snippet_original": "Rethinking tax policies: Court of Auditors recommends Luxembourg move away from tobacco and alcohol revenue RTL Today",
-      "source": "RTL Today",
-      "published_date": "2025-11-21",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbUw4b3BlRmNVSU1pRlJFb3Z3ZWw0TWJTcWI2T09YOHJmbzcwcXlWUHhza0pHeFZ1NkhWRE5NXzlCdlhsV1dnYkhyZ1ozNWE0MHQwa0otZWY2WjR1UllvT0JaWVdxR2xWbl93VFpzU1ROR1EyWU04bmFFUjI0UHlOQWtCTXFsa2g2ejdqTTNCQVVvMDhNUktteTRhZnVON0NuZ3lQUnFZUV9rWWhoa2ZwcERCZXhUQ19QbGZScktKc0dRckNLRFE?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "LUX",
-      "country_name_en": "Luxembourg",
-      "country_name_pt": "Luxemburgo",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "litigation_challenge",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Rethinking tax policies: Court of Auditors recommends Luxembourg move away from tobacco and alcohol revenue",
-      "is_translated_en": false,
-      "title_pt": "Rethinking tax policies: Court of Auditors recommends Luxembourg move away from tobacco and alcohol revenue",
-      "summary_en": "Rethinking tax policies: Court of Auditors recommends Luxembourg move away from tobacco and alcohol revenue RTL Today",
-      "summary_pt": "Rethinking tax policies: Court of Auditors recommends Luxembourg move away from tobacco and alcohol revenue RTL Today"
-    },
-    {
       "language_code": "ko",
       "language_name_en": "Korean",
       "language_name_pt": "Coreano",
@@ -10871,46 +9728,6 @@
       "summary_pt": "Czech Republic Bans Sugar & Cannabinoid E-Cigarettes Prague Daily News"
     },
     {
-      "scout_type": "country_targeted",
-      "target_iso3": "ROU",
-      "target_name_en": "Romania",
-      "target_name_pt": "Romênia",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Romania\" OR \"România\") (tobacco OR vape OR menthol OR flavour OR flavor OR tutun OR \"țigări electronice\") (ban OR law OR regulation OR interzicere)",
-      "title_original": "In Romania, over 186 million contraband cigarettes seized by authorities in 2025 – over three times more than in 2024",
-      "snippet_original": "In Romania, over 186 million contraband cigarettes seized by authorities in 2025 – over three times more than in 2024 World Border Security Congress",
-      "source": "World Border Security Congress",
-      "published_date": "2025-11-14",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbE5JRk1MVktDQ2VXSWhGcXJtSU5pQVVqdjYwMVhrYTl4N3JLVjNrR0ppMXQzb1ZfaERZQUFpZG51Y1JuVVZ4Ql9DNGlITzlHRzVoR3d6b1Z3RTdxd3NobGRmVU9jTXJ4YW1aRjFuTTZTRTBDWHlQYlYwYTd4OGgwb3RaTEdCeGZCaFNfck9QSFJJNWh4TzZQNFNocDJ6NzZjcUNOQjE3Z1ZjZjhqaWNrdXkwZ0Jxb3l5dzVxTW15Q0lTV3ZJcnltaWVSbmwwREhfdnN2a2pQVlB5UU9wUXdTR2lIOGRwZw?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "ROU",
-      "country_name_en": "Romania",
-      "country_name_pt": "Romênia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "In Romania, over 186 million contraband cigarettes seized by authorities in 2025 – over three times more than in 2024",
-      "is_translated_en": false,
-      "title_pt": "In Romania, over 186 million contraband cigarettes seized by authorities in 2025 – over three times more than in 2024",
-      "summary_en": "In Romania, over 186 million contraband cigarettes seized by authorities in 2025 – over three times more than in 2024 World Border Security Congress",
-      "summary_pt": "In Romania, over 186 million contraband cigarettes seized by authorities in 2025 – over three times more than in 2024 World Border Security Congress"
-    },
-    {
       "language_code": "pt",
       "language_name_en": "Portuguese",
       "language_name_pt": "Português",
@@ -10981,82 +9798,6 @@
       "title_pt": "В России собираются полностью запретить вейпы. Что за этим стоит?",
       "summary_en": "В России собираются полностью запретить вейпы. Что за этим стоит? Вёрстка",
       "summary_pt": "В России собираются полностью запретить вейпы. Что за этим стоит? Вёрстка"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "ROU",
-      "target_name_en": "Romania",
-      "target_name_pt": "Romênia",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Romania\" OR \"România\") (tobacco OR vape OR menthol OR flavour OR flavor OR tutun OR \"țigări electronice\") (ban OR law OR regulation OR interzicere)",
-      "title_original": "Over 186 million contraband cigarettes siezed by Romanian authorities in 2025, tripling last year’s figure",
-      "snippet_original": "Over 186 million contraband cigarettes siezed by Romanian authorities in 2025, tripling last year’s figure Business Review",
-      "source": "Business Review",
-      "published_date": "2025-11-07",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYURWdFlvZ1FpMnFrNnZPdHh3S0p2dlNsNmtSSW1TX1dSMmpGZFBVOXRYOUFnZkZKbUNwaVBRbnEtOF9CYnNfbGpmc0diNWF2OVVyUXpxenpiSWxoR21DazhXWTNWY3dpVVpiekpqOHZfM29YdlRGYlBCaEtZRWtzNjU4aVpjMUU3Vm95eDBtSDlHUFp2a3dVeTVSaEVFU3czQWxjcGlHVVBkNm94b0J4SkhvdnVMYzBPb3A4VXprSGZ2VGoxM1pWZjJfWklwaDZOa0hSODNURk8zSms?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "ROU",
-      "country_name_en": "Romania",
-      "country_name_pt": "Romênia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Over 186 million contraband cigarettes siezed by Romanian authorities in 2025, tripling last year’s figure",
-      "is_translated_en": false,
-      "title_pt": "Over 186 million contraband cigarettes siezed by Romanian authorities in 2025, tripling last year’s figure",
-      "summary_en": "Over 186 million contraband cigarettes siezed by Romanian authorities in 2025, tripling last year’s figure Business Review",
-      "summary_pt": "Over 186 million contraband cigarettes siezed by Romanian authorities in 2025, tripling last year’s figure Business Review"
-    },
-    {
-      "language_code": "hi",
-      "language_name_en": "Hindi",
-      "language_name_pt": "Hindi",
-      "language_native": "हिन्दी",
-      "who_regions": [
-        "SEAR"
-      ],
-      "query_used": "तंबाकू फ्लेवर प्रतिबंध OR ई-सिगरेट नियम",
-      "title_original": "जहां हनीमून मनाने जाते हैं कपल, वहां इस उम्र के लोगों के लिए बैन हुई सिगरेट, बेइज्जती ना हो पत्नी के आगे जान लें",
-      "snippet_original": "जहां हनीमून मनाने जाते हैं कपल, वहां इस उम्र के लोगों के लिए बैन हुई सिगरेट, बेइज्जती ना हो पत्नी के आगे जान लें Navbharat Times",
-      "source": "Navbharat Times",
-      "published_date": "2025-11-07",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObVQxbEJodzJYQlZQbGloUEdBdVVlNEpUaVdKSWtwMDhSaFA1MVdUVHpwcmQteFRUTG0xVFBzRnhZajRqV05rMDg1a2Z5LWZFVnFPVFZ0VU9zREpsYzJuWTU5c2daZHRFU3dic0poSlFZclJLekZpdmJvM0tlbTZ1azl2RjNVOW9MTjAwWENFYkVmSlEwX3lYOVdrM3NQMXV3QkVQdF9zSUxqQ2N6LWw4WlVQdU1lUTZkcl8xRVBfdy02UmZZaEVVQ1UxSlJadzl3MThxTDV4TXJ2N3l2djhCU0k0QlotTU5ITW1NaERqZGjSAfYBQVVfeXFMT1pOcmoxTUN3U0dZQVJGUDYyMWZ2bmR1a0pRMXNwU3FNWWJYTEk0RURaR0RwNXRNbk5ZLV8teU5qOS1TbHl4eElfTmpzLWJTaS1TMndobWJTREYyLUd2M3p6NUhKM21WQzhRcUtaa2ZPc2liVmRNOHp3X1gyR016cWhBeUxKU0xVUjVXVVRkNHRqaFh0MnVkN2xZNDN0eWN0cWgwVy1NMXVjQ3g0NkFMd1EtYXZOQzByLUpIbzhZTVYxOElhcnp2NXZfZlRXZXlfakc2N2hJdzN5bXNPRXRuaHhSOEgtVTN1eVNiQXpNNTRrSEFIVkxB?oc=5",
-      "is_relevant": true,
-      "relevance_score": 70,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": null,
-      "country_name_en": "Global / Regional",
-      "country_name_pt": "Global / Regional",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "regional_watch",
-      "title_en": "Cigarettes are banned for people of this age at the place where couples go for their honeymoon. Don't embarrass yourself in front of your wife, take note.",
-      "is_translated_en": true,
-      "title_pt": "जहां हनीमून मनाने जाते हैं कपल, वहां इस उम्र के लोगों के लिए बैन हुई सिगरेट, बेइज्जती ना हो पत्नी के आगे जान लें",
-      "summary_en": "जहां हनीमून मनाने जाते हैं कपल, वहां इस उम्र के लोगों के लिए बैन हुई सिगरेट, बेइज्जती ना हो पत्नी के आगे जान लें Navbharat Times",
-      "summary_pt": "जहां हनीमून मनाने जाते हैं कपल, वहां इस उम्र के लोगों के लिए बैन हुई सिगरेट, बेइज्जती ना हो पत्नी के आगे जान लें Navbharat Times"
     },
     {
       "scout_type": "country_targeted",
@@ -11253,86 +9994,6 @@
       "summary_pt": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine Génération sans tabac"
     },
     {
-      "scout_type": "country_targeted",
-      "target_iso3": "LVA",
-      "target_name_en": "Latvia",
-      "target_name_pt": "Letônia",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Latvia\" OR \"Latvija\") (menthol OR flavour OR flavor OR vape OR tobacco) (ban OR court OR law)",
-      "title_original": "Latvian police seize more than a million contraband cigarettes / Article",
-      "snippet_original": "Latvian police seize more than a million contraband cigarettes / Article LSM",
-      "source": "LSM",
-      "published_date": "2025-09-19",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQjE2c2ZoOE5rTGVPTlpyUUpRVXRIN2hfQWdDQzh5ZXMwNi1Dejdxbmkwb09ieFppb1BELTRPeGx4ZnRVanBrazRDQjFNWF9zWldmRzcxMDFIZ3FSeG1naE56c2hERnprRGlBalVPNjFIclBwY3JFNVhxbEJGSFFjc3FwOTZ3SXhGUVQ0NHVIbnBoTEJOQkRITXFCTldJSVpyQlV6cFRCNkJadXFIai03aWZOaUwwTXdWOHpXRHlXbUE?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "LVA",
-      "country_name_en": "Latvia",
-      "country_name_pt": "Letônia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Latvian police seize more than a million contraband cigarettes / Article",
-      "is_translated_en": false,
-      "title_pt": "Latvian police seize more than a million contraband cigarettes / Article",
-      "summary_en": "Latvian police seize more than a million contraband cigarettes / Article LSM",
-      "summary_pt": "Latvian police seize more than a million contraband cigarettes / Article LSM"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "MLT",
-      "target_name_en": "Malta",
-      "target_name_pt": "Malta",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Malta\") (tobacco OR vape OR menthol OR flavour OR flavor OR cigarette) (ban OR law OR regulation)",
-      "title_original": "Court questions constitutionality of €6.7m fines in cigarette theft case",
-      "snippet_original": "Court questions constitutionality of €6.7m fines in cigarette theft case Times of Malta",
-      "source": "Times of Malta",
-      "published_date": "2025-09-19",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMnJKOWxhSXloTmxBelJILWxHeHRFWVg2dTlMdUVzajVsNmQtTEhqdlJyWWhMdFRCMm1MQmNGN2N4UzdmRlJYcHpTRmdWVEFsRUtuTFBZUS1EM2dYLVVZVHNjemZZaUhmTnJfSU1KSjUwcEtDYm9Ybk81cWpxVFkwQ1RvVG8wY0dhSXR1WndSeTdsWk5NbVZzVXFQOFZXdndhMDJFeVllM3g?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "MLT",
-      "country_name_en": "Malta",
-      "country_name_pt": "Malta",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "litigation_challenge",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Court questions constitutionality of €6.7m fines in cigarette theft case",
-      "is_translated_en": false,
-      "title_pt": "Court questions constitutionality of €6.7m fines in cigarette theft case",
-      "summary_en": "Court questions constitutionality of €6.7m fines in cigarette theft case Times of Malta",
-      "summary_pt": "Court questions constitutionality of €6.7m fines in cigarette theft case Times of Malta"
-    },
-    {
       "language_code": "hi",
       "language_name_en": "Hindi",
       "language_name_pt": "Hindi",
@@ -11366,46 +10027,6 @@
       "title_pt": "हरियाणा में गुटखा, पान मसाला और तंबाकू पर प्रतिबंध बढ़ा, उत्पाद किसी भी नाम से नहीं बेचे जा सकेंगे",
       "summary_en": "हरियाणा में गुटखा, पान मसाला और तंबाकू पर प्रतिबंध बढ़ा, उत्पाद किसी भी नाम से नहीं बेचे जा सकेंगे Jagran",
       "summary_pt": "हरियाणा में गुटखा, पान मसाला और तंबाकू पर प्रतिबंध बढ़ा, उत्पाद किसी भी नाम से नहीं बेचे जा सकेंगे Jagran"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "MDA",
-      "target_name_en": "Moldova",
-      "target_name_pt": "Moldávia",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Moldova\") (tobacco OR vape OR menthol OR flavour OR cigarette) (ban OR law OR regulation)",
-      "title_original": "Cigarette smuggling scheme uncovered in northern Moldova: 12 individuals documented by law enforcement",
-      "snippet_original": "Cigarette smuggling scheme uncovered in northern Moldova: 12 individuals documented by law enforcement Moldova 1",
-      "source": "Moldova 1",
-      "published_date": "2025-09-18",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE91WWZ5Y0thZ0djUWh0U21oYVhzYUFxQ1BoUENHM3MxYXZRQlB5Y0RRRzl3NnFhYWFzbGJmTlNmRzA?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "MDA",
-      "country_name_en": "Moldova",
-      "country_name_pt": "Moldávia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Cigarette smuggling scheme uncovered in northern Moldova: 12 individuals documented by law enforcement",
-      "is_translated_en": false,
-      "title_pt": "Cigarette smuggling scheme uncovered in northern Moldova: 12 individuals documented by law enforcement",
-      "summary_en": "Cigarette smuggling scheme uncovered in northern Moldova: 12 individuals documented by law enforcement Moldova 1",
-      "summary_pt": "Cigarette smuggling scheme uncovered in northern Moldova: 12 individuals documented by law enforcement Moldova 1"
     },
     {
       "language_code": "ja",
@@ -11520,45 +10141,6 @@
       "title_pt": "Poland Bans Flavoured Heated Tobacco Products, Soon Voting on Significant Tax Increase in Major Health Policy Shift",
       "summary_en": "Poland Bans Flavoured Heated Tobacco Products, Soon Voting on Significant Tax Increase in Major Health Policy Shift AT Schweiz",
       "summary_pt": "Poland Bans Flavoured Heated Tobacco Products, Soon Voting on Significant Tax Increase in Major Health Policy Shift AT Schweiz"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "ALB",
-      "target_name_en": "Albania",
-      "target_name_pt": "Albânia",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Albania\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "World No Tobacco Day in Albania – tedNEWS Network",
-      "snippet_original": "World No Tobacco Day in Albania – tedNEWS Network Trans-European Division",
-      "source": "Trans-European Division",
-      "published_date": "2025-08-05",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43dzdqQ3huZ0NXanpUcGJucFNzcFpwTENsZFBCcTVLeFRhNUdScEFHd0JqUUlud1ZDdUN0dzdyZ3JubExoblF1a1ExeUZQUlJuVERmY3QycnFEVjEydE5qdzBEX3ZGdk1pWGx3aGRzZjU?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "ALB",
-      "country_name_en": "Albania",
-      "country_name_pt": "Albânia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "World No Tobacco Day in Albania – tedNEWS Network",
-      "is_translated_en": false,
-      "title_pt": "World No Tobacco Day in Albania – tedNEWS Network",
-      "summary_en": "World No Tobacco Day in Albania – tedNEWS Network Trans-European Division",
-      "summary_pt": "World No Tobacco Day in Albania – tedNEWS Network Trans-European Division"
     },
     {
       "scout_type": "country_targeted",
@@ -11754,46 +10336,6 @@
       "title_pt": "Saudi Arabia Bans Tobacco Sales in Small Stores",
       "summary_en": "Saudi Arabia Bans Tobacco Sales in Small Stores Tobacco Reporter",
       "summary_pt": "Saudi Arabia Bans Tobacco Sales in Small Stores Tobacco Reporter"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "ALB",
-      "target_name_en": "Albania",
-      "target_name_pt": "Albânia",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Albania\" OR \"Shqipëria\") (tobacco OR vape OR menthol OR flavour OR cigarette) (ban OR law OR regulation)",
-      "title_original": "Albanian Cigarette Smuggling Case Exposes Customs Service Complicity",
-      "snippet_original": "Albanian Cigarette Smuggling Case Exposes Customs Service Complicity Balkan Insight",
-      "source": "Balkan Insight",
-      "published_date": "2025-06-16",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUhnRW1xc1dDWWZIaVpudUxsZk0zM0dLZG9oRlNZcVRBcGpCUFBXUHY2X0NreG1HaTduTFlJbjVrU3MzRTNubnhrZ25ZeElZZFFTNW9xWVF3VXZJRDJyRlFGRVBjRDZyTXloSUxBbFlPRTJ2YTFGT1VYV2g5eWNUVlo4bmlldHdmT0FUaXhwelhjdktVZXRRSTYzNU1URFdZSUpPY1ZUZEZNMXU5aFE?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "ALB",
-      "country_name_en": "Albania",
-      "country_name_pt": "Albânia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Albanian Cigarette Smuggling Case Exposes Customs Service Complicity",
-      "is_translated_en": false,
-      "title_pt": "Albanian Cigarette Smuggling Case Exposes Customs Service Complicity",
-      "summary_en": "Albanian Cigarette Smuggling Case Exposes Customs Service Complicity Balkan Insight",
-      "summary_pt": "Albanian Cigarette Smuggling Case Exposes Customs Service Complicity Balkan Insight"
     },
     {
       "language_code": "ko",
@@ -12422,85 +10964,6 @@
       "who_regions": [
         "EUR"
       ],
-      "query_used": "(\"Bulgaria\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "EU Directive Hikes Cigarette Prices in Bulgaria",
-      "snippet_original": "EU Directive Hikes Cigarette Prices in Bulgaria Tobacco Reporter",
-      "source": "Tobacco Reporter",
-      "published_date": "2025-03-18",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkRnNUVhYWNDTFIwbWozVFFzVXpNeDVhaHZtRHM1Y1BwMjYtcGNDTTRhTVV0Y1doV2NKZUIxd1NlT3NrS0wxTGhjN05jRlA0YUo0QjN3SlNTZ19QMnFMZnhLOG1Jal9POWdVUDdPaklFMHJRUVozRnFRYV9nMnhqX3pfUXRkTXpIa2NCTWY3Y3M?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "BGR",
-      "country_name_en": "Bulgaria",
-      "country_name_pt": "Bulgária",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "EU Directive Hikes Cigarette Prices in Bulgaria",
-      "is_translated_en": false,
-      "title_pt": "EU Directive Hikes Cigarette Prices in Bulgaria",
-      "summary_en": "EU Directive Hikes Cigarette Prices in Bulgaria Tobacco Reporter",
-      "summary_pt": "EU Directive Hikes Cigarette Prices in Bulgaria Tobacco Reporter"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "CAN",
-      "target_name_en": "Canada",
-      "target_name_pt": "Canadá",
-      "language_code": "fr",
-      "language_name_en": "French",
-      "language_name_pt": "Francês",
-      "language_native": "Français",
-      "who_regions": [
-        "AMR"
-      ],
-      "query_used": "(\"Canada\" OR \"Santé Canada\" OR \"Québec\") (arômes OR menthol OR tabac OR vapoteuse OR \"sachets de nicotine\") (interdiction OR règlement)",
-      "title_original": "Victimes du tabac | Un tribunal de l’Ontario approuve un règlement de 32,5 milliards",
-      "snippet_original": "Victimes du tabac | Un tribunal de l’Ontario approuve un règlement de 32,5 milliards La Presse",
-      "source": "La Presse",
-      "published_date": "2025-03-06",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVVJyaFQ1a0g1U2ZFUDBhZ0xpZHdoazJvUzdPU2pGeDF4SzIyMG1Rb01wUGZlaXU4Nmd6MlhKUXZHbGdYZUtJRHR6ZXVzb2x0SkxuemxiMHpQaGx6ZEREc1JqT2doT1FtSGpJaWZhV0xuNmZpRHQtQkxBRzhQdHhaa244VEFreUpJTm04bzZZSlNNZ1pVMlh1dFJuSHdjX3BRZXlBRWQzNXpGa3g4MnVSR19ucU9ubm93bElzZWtQamNHWXA2cFF0WTd6RWhqRWxhY3E4R2FFTDdJYnYzMHpYR3pXTE9pMXpHSnFrRg?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "CAN",
-      "country_name_en": "Canada",
-      "country_name_pt": "Canadá",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "litigation_challenge",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Tobacco Victims | An Ontario court approves a $32.5 billion settlement",
-      "is_translated_en": true,
-      "title_pt": "Victimes du tabac | Un tribunal de l’Ontario approuve un règlement de 32,5 milliards",
-      "summary_en": "Victimes du tabac | Un tribunal de l’Ontario approuve un règlement de 32,5 milliards La Presse",
-      "summary_pt": "Victimes du tabac | Un tribunal de l’Ontario approuve un règlement de 32,5 milliards La Presse"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "BGR",
-      "target_name_en": "Bulgaria",
-      "target_name_pt": "Bulgária",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
       "query_used": "(\"Bulgaria\") (menthol OR flavored OR flavour OR additive OR additives) (tobacco OR cigarette OR vape OR nicotine) (ban OR law OR regulation OR policy)",
       "title_original": "Bulgaria May Scale Down Proposed Vape Ban",
       "snippet_original": "Bulgaria May Scale Down Proposed Vape Ban Vaping360",
@@ -12566,46 +11029,6 @@
       "title_pt": "Promised Canada-wide ban on vaping flavours increasingly unlikely, health groups warn",
       "summary_en": "Promised Canada-wide ban on vaping flavours increasingly unlikely, health groups warn CBC",
       "summary_pt": "Promised Canada-wide ban on vaping flavours increasingly unlikely, health groups warn CBC"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "ALB",
-      "target_name_en": "Albania",
-      "target_name_pt": "Albânia",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Albania\" OR \"Shqipëria\") (tobacco OR vape OR menthol OR flavour OR cigarette) (ban OR law OR regulation)",
-      "title_original": "38.8% of Albanians are smokers, expert Shuperka: First cigarette starts as early as age 7",
-      "snippet_original": "38.8% of Albanians are smokers, expert Shuperka: First cigarette starts as early as age 7 Euronews Albania",
-      "source": "Euronews Albania",
-      "published_date": "2025-02-23",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcGZXMF9KZzczcjlreW9vSW1WeW55SDhWUDhPNlBYaVMyX0lFRUZPb0J4S09VVWFTNzlsV2trVjUyNk1YN3pmUU5oWm9TZHdHVnd3MFY1VnZzcGtaaTNVUzZ2THBhZ01IanczdVRtME9HRnljQVptamtwNV9kUWN6c2ZOMmltNkk5YzdwMUhTQjZQN0xvTnpwMEpaZHVCZTdhQjBBNkJsbkpKNnBydG9v?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "ALB",
-      "country_name_en": "Albania",
-      "country_name_pt": "Albânia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "38.8% of Albanians are smokers, expert Shuperka: First cigarette starts as early as age 7",
-      "is_translated_en": false,
-      "title_pt": "38.8% of Albanians are smokers, expert Shuperka: First cigarette starts as early as age 7",
-      "summary_en": "38.8% of Albanians are smokers, expert Shuperka: First cigarette starts as early as age 7 Euronews Albania",
-      "summary_pt": "38.8% of Albanians are smokers, expert Shuperka: First cigarette starts as early as age 7 Euronews Albania"
     },
     {
       "scout_type": "country_targeted",
@@ -12721,41 +11144,6 @@
       "title_pt": "Nikotinbeutel: Was die in Deutschland verbotenen Pouches so gefährlich macht | Ratgeber",
       "summary_en": "Nikotinbeutel: Was die in Deutschland verbotenen Pouches so gefährlich macht | Ratgeber ZDFheute",
       "summary_pt": "Nikotinbeutel: Was die in Deutschland verbotenen Pouches so gefährlich macht | Ratgeber ZDFheute"
-    },
-    {
-      "language_code": "th",
-      "language_name_en": "Thai",
-      "language_name_pt": "Tailandês",
-      "language_native": "ไทย",
-      "who_regions": [
-        "SEAR"
-      ],
-      "query_used": "บุหรี่ไฟฟ้า สารแต่งกลิ่น นิโคติน ควบคุม",
-      "title_original": "ชวน ลด ละ เลิก การสูบบุหรี่ทุกชนิด เพื่อสุขภาพของตนเองและคนใกล้ชิด",
-      "snippet_original": "ชวน ลด ละ เลิก การสูบบุหรี่ทุกชนิด เพื่อสุขภาพของตนเองและคนใกล้ชิด TNN Thailand",
-      "source": "TNN Thailand",
-      "published_date": "2025-02-01",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tbnBpZk1JN0FiZXpRai04bXp5LVNfOHY2NkhZNDU1OThDelhCdTFKMXZGS3lZZXQyQ2RCOWtIOUhkX1RBcXE3RUZSQjF2WFFEZUNBWA?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "THA",
-      "country_name_en": "Thailand",
-      "country_name_pt": "Tailândia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enforcement_update",
-      "baseline_delta": "potential_new_jurisdiction",
-      "title_en": "Encourage people to reduce, cut down, and quit all forms of smoking for their own health and the health of those close to them.",
-      "is_translated_en": true,
-      "title_pt": "ชวน ลด ละ เลิก การสูบบุหรี่ทุกชนิด เพื่อสุขภาพของตนเองและคนใกล้ชิด",
-      "summary_en": "ชวน ลด ละ เลิก การสูบบุหรี่ทุกชนิด เพื่อสุขภาพของตนเองและคนใกล้ชิด TNN Thailand",
-      "summary_pt": "ชวน ลด ละ เลิก การสูบบุหรี่ทุกชนิด เพื่อสุขภาพของตนเองและคนใกล้ชิด TNN Thailand"
     },
     {
       "language_code": "es",
