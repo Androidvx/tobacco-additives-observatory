@@ -2,7 +2,7 @@
   "metadata": {
     "title_en": "Global Observatory on Additives in Tobacco and Nicotine Products",
     "title_pt": "Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina",
-    "baseline_date": "2026-12-01",
+    "baseline_date": "2026-12-02",
     "original_article_baseline": "2024-10-04",
     "total_mapped_jurisdictions": 63,
     "sovereign_countries_count": 62,
@@ -15,8 +15,8 @@
       "sources": [
         {
           "id": "docx_2026",
-          "title": "Consolidated Global Nicotine and Tobacco Product Additive/Flavour Regulation (as of 1 Dec 2026)",
-          "role": "Primary authoritative policy inventory (62 countries + China - Hong Kong pending + 239 US local appendix rows, Refs 1–130)"
+          "title": "Consolidated Global Nicotine and Tobacco Product Additive/Flavour Regulation (as of 2 Dec 2026)",
+          "role": "Primary authoritative policy inventory (62 countries + China - Hong Kong pending + 453 exhaustive US subnational rows, Refs 1–133)"
         },
         {
           "id": "paper_2024",
@@ -369,7 +369,8 @@
         103,
         119,
         120
-      ]
+      ],
+      "has_local_litigation": false
     },
     {
       "iso3": "AUT",
@@ -816,7 +817,8 @@
         98,
         99,
         100
-      ]
+      ],
+      "has_local_litigation": false
     },
     {
       "iso3": "CHN",
@@ -3415,8 +3417,8 @@
       "year_first_implemented": 2009,
       "last_update_year": 2026,
       "has_2025_2026_update": true,
-      "update_2025_2026_summary_en": "January 2025: FDA withdrew its 2022 proposed product standards on menthol cigarettes and flavoured cigars; menthol cigarettes remain federally permitted. Subnational restrictions expand across 17 states/DC (437 jurisdictions counted by Truth Initiative (2026), including CA AB 3218/SB 1230 Unflavored Tobacco List & Denver 2026 ban; litigation active in Ohio and Oregon).",
-      "update_2025_2026_summary_pt": "Janeiro/2025: FDA retirou as propostas de 2022 para proibir cigarros mentolados e charutos saborizados; mentol segue permitido em nível federal. Restrições subnacionais avançam em 17 estados/DC (437 jurisdições pela Truth Initiative (2026), incluindo a Lista da Califórnia e Denver 2026; litígios em Ohio e Oregon).",
+      "update_2025_2026_summary_en": "January 2025: FDA withdrew its 2022 proposed product standards on menthol cigarettes and flavoured cigars; menthol cigarettes remain federally permitted. Subnationally, the consolidated Truth Initiative (437 jurisdictions + 3 tribes), CTFK, and ANRF union spans 453 named entries across 19 states/DC + 3 tribal nations (including CA AB 3218/SB 1230 Unflavored Tobacco List & Denver 2026 ban). Active local litigation remains pending at the Ohio Supreme Court (Columbus v. State, Case No. 2025-1057, oral argument 9 June 2026), while Oregon court challenges resolved in May/Oct 2026.",
+      "update_2025_2026_summary_pt": "Janeiro de 2025: a FDA retirou as propostas de padrões federais de 2022 sobre cigarros mentolados e charutos aromatizados; cigarros mentolados seguem permitidos em nível federal. Na esfera subnacional, a consolidação entre Truth Initiative (437 jurisdições + 3 tribos), CTFK e ANRF reúne 453 registros nominais em 19 estados/DC + 3 nações tribais (incluindo a Unflavored Tobacco List na CA e a proibição de Denver em 2026). Litígio local segue ativo na Suprema Corte de Ohio (Columbus v. State, nº 2025-1057, sustentação oral em 09/06/2026), enquanto as ações no Oregon foram encerradas em maio/out de 2026.",
       "taxonomy_2024": {
         "packaging_labelling": false,
         "sales_ban": true,
@@ -3445,9 +3447,10 @@
       "regional_baseline_en": "",
       "regional_baseline_pt": "",
       "subnational_entries": [
-        "California — Statewide comprehensive sale restriction (with defined exemptions for hookah and premium cigars); menthol cigarettes are restricted. Laws AB 3218 and SB 1230 took effect on 1 January 2025; the Unflavored Tobacco List was published on 31 December 2025. Local examples: Berkeley, Oakland, San Francisco, Los Angeles County, Alameda County, San Mateo County, and Sacramento. [80, 82, 84–85] (2026)",
+        "California — Statewide comprehensive sale restriction (AB 3218 / SB 1230 Unflavored Tobacco List enforced Jan 2026; narrow exemptions for licensed-lounge hookah and ≥$12 wholesale premium cigars); menthol cigarettes restricted. In Rocky Patel Premium Cigars, Inc. et al. v. Bonta, E.D. Cal. (Dec 2025) and the 9th Cir. (Jan 2026) denied injunctions against UTL enforcement while merits appeal proceeds. Consolidated local appendix: 160 cities/counties + 1 statewide rule. [80–85, 132] (2026)",
         "Colorado — No comprehensive statewide flavour-sales ban. Local rules differ: Aspen, Breckenridge, Carbondale, Dillon, Eagle, Edgewater, Frisco, Glenwood Springs, Golden, and Snowmass Village enforce broad restrictions; Denver Ordinance 24-1765 prohibits most flavoured tobacco/nicotine retail sales (including menthol, with a hookah exemption), enforced since 1 January 2026. Boulder and Keystone retain narrower exemptions. [80, 82, 86] (2026)",
         "Georgia — Local restriction reported in Watkinsville; menthol cigarette sales are not subject to a comprehensive ban. No broad statewide flavour prohibition. [80, 82] (2026)",
+        "Hawaii — Hawaii County, Honolulu, and Maui County enacted county flavoured tobacco ordinances structured as trigger laws blocked by state preemption; each takes effect 42 days after state preemption is formally repealed or suspended (3 entries in appendix). [80, 81] (2026)",
         "Illinois — Local policies vary: Evanston has a comprehensive ban; Chicago prohibits flavoured e-cigarettes and restricts other flavoured tobacco sales near secondary schools (with retailer exemptions); Cook County, River Forest, and Skokie maintain limited or mixed-scope restrictions. No comprehensive statewide ban. [80, 82] (2026)",
         "Maine — Statewide restriction covers flavoured non-premium cigars (premium cigars exempt); not a statewide all-products ban. Localities include Bangor, Bar Harbor, Brunswick, Falmouth, Hallowell, Portland, South Portland, and Rockland, with differing product and flavour coverage. [80, 82, 90] (2026)",
         "Maryland — No active statewide ban on all flavoured e-cigarettes (a 2020 enforcement priority against unauthorized flavoured products was not sustained). Local example: Montgomery County restricts sales within designated youth-oriented buffer zones, without a blanket countywide menthol-cigarette ban. [80, 82] (2026)",
@@ -3457,16 +3460,19 @@
         "New Jersey — Statewide ban on flavoured vaping products, without a blanket statewide ban on menthol cigarettes. Municipalities include Hanover Township, Jersey City, Paterson, Vineland, and Westfield, with varying product and buffer-zone exemptions. [80, 82, 95] (2026)",
         "New York — Statewide restriction on flavoured e-cigarettes, exempting FDA marketing-authorized products; menthol cigarettes are not banned statewide. Localities include New York City, Babylon, Hempstead, Nassau County, and Yonkers, with additional school/park buffer-zone rules in several jurisdictions. [80, 82, 95] (2026)",
         "North Dakota — Local restrictions reported in Cando and Linton; menthol cigarettes are generally exempted. No comprehensive statewide flavour ban. [80, 82] (2026)",
-        "Ohio — Local ordinances and Ohio's 2024 state-preemption law remain under litigation (Columbus v. State). The Ohio Supreme Court held a hearing on 27 October 2026, with a final merits decision still pending. Local examples include Columbus, Bexley, Grandview Heights, Toledo, and Worthington, with varying local scopes. [80, 82, 89] (2026)",
-        "Oregon — Washington County Ordinance 878 was upheld by the Oregon Supreme Court on 7 May 2026 (enforcement timeline distinct from the ruling). Multnomah County Ordinance 1311 cleared litigation in October 2026, with its retail sales ban scheduled to take effect in 2027 (not yet operative as of Nov 2026). No statewide flavour ban. [80, 87–88] (2026)",
+        "Ohio — Active municipal Home Rule litigation: City of Columbus et al. v. State of Ohio (Ohio Supreme Court Case No. 2025-1057). Lower courts issued permanent injunctions declaring state preemption R.C. 9.681 unconstitutional, keeping local bans operative; oral argument held 9 June 2026 (final decision pending Dec 2026). Coalition comprises 21 Ohio cities; 6 enforce local flavour/ENDS restrictions listed in appendix (Bexley, Columbus, Grandview Heights, Heath, Toledo, Worthington). [80–82, 87, 131] (2026)",
+        "Oregon — County bans litigation resolved in 2026: Washington County Ordinance 878 (comprehensive no-exemption ban) was upheld by the Oregon Supreme Court on 7 May 2026; Multnomah County Ordinance 1311 cleared remaining court challenges in October 2026 with merchant education beginning January 2027 and enforcement mid-2027. Separately, 12 Clackamas County cities urged a countywide ban in Aug–Fall 2026. [80–82, 88, 89, 133] (2026)",
         "Rhode Island — Statewide restriction on flavoured ENDS/vaping products generally exempts menthol from the characterizing-flavour definition and does not ban menthol cigarettes statewide. Local examples include Central Falls, Johnston, Providence, and Barrington, with venue-based exemptions. [80, 82, 91] (2026)",
+        "Utah — State-level restrictions target flavoured e-cigarette products with exemptions; menthol vapes and menthol cigarettes are not subject to a comprehensive statewide ban (verify retail specialty-store and authorization exceptions under current statute). [80, 82, 95] (2026)",
         "Washington, DC — District of Columbia maintains broad flavoured-tobacco sales restrictions covering menthol, with a defined hookah-bar exception and geographically specific provisions; counted separately from the 13-state municipal list. [80, 82] (2026)",
-        "Utah — State-level restrictions target flavoured e-cigarette products with exemptions; menthol vapes and menthol cigarettes are not subject to a comprehensive statewide ban (verify retail specialty-store and authorization exceptions under current statute). [80, 82, 95] (2026)"
+        "Wyoming — Local flavoured e-cigarette restriction in Pinedale, WY (exempts menthol-flavoured e-cigarettes). [82] (2026)",
+        "Tribal Nations (Sovereign) — Three sovereign Native American tribal nations enforce flavoured tobacco or full e-cigarette restrictions within tribal territory (Truth Initiative Q2 2026): Oglala Sioux Tribe (bans all e-cigarettes), Saint Regis Mohawk Tribe, and Turtle Mountain Band of Chippewa Indians Tribe (bans all e-cigarettes). [80] (2026)"
       ],
       "subnational_entries_pt": [
-        "California — Restrição estadual abrangente de vendas (com exceções definidas para narguilé e charutos premium); cigarros mentolados restritos. Leis AB 3218 e SB 1230 reforçadas a partir de 1º/01/2025; Lista de Tabaco sem Sabor publicada em 31/12/2025. Exemplos locais: Berkeley, Oakland, San Francisco, Condado de Los Angeles, Condado de Alameda, Condado de San Mateo e Sacramento. [80, 82, 84–85] (2026)",
+        "California — Restrição estadual abrangente (Lista de Tabaco sem Sabor AB 3218 / SB 1230 em vigor desde jan/2026; exceções restritas para narguilé em lounges 21+ e charutos premium ≥ US$ 12); cigarros mentolados proibidos. Em Rocky Patel v. Bonta, liminares contra a UTL foram negadas (E.D. Cal. dez/2025; 9º Circuito jan/2026) durante recurso de mérito. Apêndice consolidado: 160 cidades/condados + 1 norma estadual. [80–85, 132] (2026)",
         "Colorado — Sem proibição estadual abrangente de venda de sabores. Regras locais variam: Aspen, Breckenridge, Carbondale, Dillon, Eagle, Edgewater, Frisco, Glenwood Springs, Golden e Snowmass Village adotam restrições amplas; a Portaria 24-1765 de Denver proíbe a maioria das vendas de tabaco/nicotina com sabor (incluindo mentol, com exceção para narguilé), com fiscalização desde 1º/01/2026. Boulder e Keystone têm exceções mais específicas. [80, 82, 86] (2026)",
         "Georgia — Restrição local registrada em Watkinsville; cigarros mentolados não são proibidos de forma abrangente. Sem proibição estadual ampla. [80, 82] (2026)",
+        "Hawaii — Condado de Hawaii, Honolulu e Condado de Maui aprovaram normas municipais em formato de lei gatilho (trigger law) atualmente bloqueadas pela preempção estadual; entram em vigor 42 dias após revogação ou suspensão da preempção estadual (3 registros no apêndice). [80, 81] (2026)",
         "Illinois — Políticas locais variam: Evanston possui proibição abrangente; Chicago proíbe cigarros eletrônicos com sabor e restringe a venda de outros produtos saborizados perto de escolas secundárias (com exceções para varejistas); Condado de Cook, River Forest e Skokie adotam escopo limitado ou misto. Sem proibição estadual abrangente. [80, 82] (2026)",
         "Maine — Restrição estadual abrange charutos não premium com sabor (charutos premium isentos); não é uma proibição estadual para todos os produtos. Localidades incluem Bangor, Bar Harbor, Brunswick, Falmouth, Hallowell, Portland, South Portland e Rockland, com escopos variados. [80, 82, 90] (2026)",
         "Maryland — Sem proibição estadual ativa para todos os cigarros eletrônicos com sabor (prioridade de fiscalização de 2020 não mantida). Exemplo local: Condado de Montgomery restringe vendas em zonas de proteção próximas a áreas frequentadas por jovens, sem proibição geral de mentol em todo o condado. [80, 82] (2026)",
@@ -3476,14 +3482,16 @@
         "New Jersey — Proibição estadual de produtos de vaporização (vapes) com sabor, sem proibição geral estadual de cigarros mentolados. Municípios incluem Hanover Township, Jersey City, Paterson, Vineland e Westfield, com escopos e exceções distintas. [80, 82, 95] (2026)",
         "New York — Restrição estadual a cigarros eletrônicos com sabor, com exceção para produtos autorizados pela FDA; cigarros mentolados não são proibidos em nível estadual. Localidades incluem a cidade de Nova York, Babylon, Hempstead, Condado de Nassau e Yonkers, com regras adicionais em áreas próximas a escolas/parques. [80, 82, 95] (2026)",
         "North Dakota — Restrições locais registradas em Cando e Linton; cigarros mentolados geralmente isentos. Sem proibição estadual abrangente de sabores. [80, 82] (2026)",
-        "Ohio — Leis locais e a lei estadual de preempção de 2024 seguem em litígio (Columbus v. State). A Suprema Corte de Ohio realizou audiência em 27/10/2026, com decisão final de mérito ainda pendente. Exemplos locais incluem Columbus, Bexley, Grandview Heights, Toledo e Worthington, com escopos variados. [80, 82, 89] (2026)",
-        "Oregon — A Portaria 878 do Condado de Washington foi mantida pela Suprema Corte do Oregon em 07/05/2026 (com cronograma de fiscalização distinto da decisão). A Portaria 1311 do Condado de Multnomah superou o litígio em outubro de 2026, mas a proibição de venda está prevista apenas para 2027 (ainda não vigente em nov/2026). Sem proibição estadual. [80, 87–88] (2026)",
+        "Ohio — Litígio municipal ativo sob Home Rule constitucional: City of Columbus et al. v. State of Ohio (Suprema Corte de Ohio nº 2025-1057). Instâncias inferiores concederam liminar permanente declarando inconstitucional a preempção estadual R.C. 9.681; sustentação oral em 09/06/2026 (decisão final pendente em dez/2026). Coalizão reúne 21 municípios; 6 mantêm restrições locais listadas no apêndice (Bexley, Columbus, Grandview Heights, Heath, Toledo, Worthington). [80–82, 87, 131] (2026)",
+        "Oregon — Contencioso judicial encerrado em 2026 nos condados do Oregon: a Ordinance 878 do Condado de Washington (proibição abrangente sem exceções) foi confirmada pela Suprema Corte do Oregon em 07/05/2026; a Ordinance 1311 do Condado de Multnomah teve ações encerradas em out/2026, com educação em jan/2027 e fiscalização em meados de 2027. Em ago–nov/2026, 12 cidades do Condado de Clackamas propuseram proibição condadal. [80–82, 88, 89, 133] (2026)",
         "Rhode Island — Restrição estadual a cigarros eletrônicos/ENDS com sabor, em geral isentando o sabor mentol da definição estadual de sabor característico; não proíbe cigarros mentolados em nível estadual. Exemplos locais: Central Falls, Johnston, Providence e Barrington, com exceções por tipo de estabelecimento. [80, 82, 91] (2026)",
+        "Utah — Restrições estaduais direcionadas a cigarros eletrônicos com sabor, com exceções; produtos mentolados (vapes e cigarros) não estão sujeitos a proibição estadual abrangente (verificar exceções de lojas especializadas e autorizações na legislação vigente). [80, 82, 95] (2026)",
         "Washington, DC — O Distrito de Colúmbia possui restrições amplas à venda de produtos de tabaco com sabor, incluindo mentol, com exceção definida para bares de narguilé e regras geográficas específicas; contabilizado separadamente da lista dos 13 estados. [80, 82] (2026)",
-        "Utah — Restrições estaduais direcionadas a cigarros eletrônicos com sabor, com exceções; produtos mentolados (vapes e cigarros) não estão sujeitos a proibição estadual abrangente (verificar exceções de lojas especializadas e autorizações na legislação vigente). [80, 82, 95] (2026)"
+        "Wyoming — Restrição local a cigarros eletrônicos com sabor em Pinedale, WY (isenta cigarros eletrônicos sabor mentol). [82] (2026)",
+        "Tribal Nations (Sovereign) — Três nações tribais indígenas soberanas mantêm proibições de tabaco aromatizado ou de cigarros eletrônicos em seus territórios (Truth Initiative Q2 2026): Oglala Sioux Tribe (proíbe todos os cigarros eletrônicos), Saint Regis Mohawk Tribe e Turtle Mountain Band of Chippewa Indians Tribe (proíbe todos os cigarros eletrônicos). [80] (2026)"
       ],
-      "legal_notes_en": "Subnational enforcement/preemption litigation active in Ohio (Columbus v. State, Ohio Supreme Court hearing 27 Oct 2026) and Oregon (Washington County upheld May 2026; Multnomah County ban scheduled 2027) [87, 88, 89].",
-      "legal_notes_pt": "Litígios subnacionais de fiscalização/preempção ativos em Ohio (Columbus v. State, audiência na Suprema Corte de Ohio em 27/10/2026) e Oregon (Condado de Washington mantido em maio/2026; proibição no Condado de Multnomah prevista para 2027) [87, 88, 89].",
+      "legal_notes_en": "Active local Home Rule preemption litigation in Ohio (City of Columbus et al. v. State of Ohio, Supreme Court of Ohio Case No. 2025-1057; oral argument 9 June 2026, final ruling pending Dec 2026; lower-court permanent injunctions against R.C. 9.681 keep municipal bans in force). Separately, in California (Rocky Patel v. Bonta), UTL preliminary injunctions were denied (Dec 2025 / Jan 2026); in Oregon, Washington County was upheld (7 May 2026) and Multnomah County cleared remaining challenges (Oct 2026, rollout 2027). [87, 88, 89, 131, 132, 133]",
+      "legal_notes_pt": "Litígio municipal ativo em Ohio sob Home Rule constitucional (City of Columbus et al. v. State of Ohio, Suprema Corte de Ohio nº 2025-1057; sustentação oral em 09/06/2026, julgamento de mérito pendente em dez/2026; liminares permanentes mantêm as proibições municipais vigentes contra a preempção R.C. 9.681). Na Califórnia (Rocky Patel v. Bonta), liminares contra a UTL foram negadas (dez/2025 e jan/2026); no Oregon, o Condado de Washington foi confirmado (07/05/2026) e o de Multnomah teve ações encerradas (out/2026, vigência em 2027). [87, 88, 89, 131, 132, 133]",
       "reference_ids": [
         61,
         62,
@@ -3503,8 +3511,14 @@
         90,
         91,
         93,
-        95
-      ]
+        95,
+        131,
+        132,
+        133
+      ],
+      "has_local_litigation": true,
+      "local_litigation_note_en": "Active local Home Rule preemption litigation in Ohio (City of Columbus et al. v. State of Ohio, Supreme Court of Ohio Case No. 2025-1057; oral argument 9 June 2026, final ruling pending Dec 2026; lower-court permanent injunctions against R.C. 9.681 keep municipal bans in force). Separately, in California (Rocky Patel v. Bonta), UTL preliminary injunctions were denied (Dec 2025 / Jan 2026); in Oregon, Washington County was upheld (7 May 2026) and Multnomah County cleared remaining challenges (Oct 2026, rollout 2027).",
+      "local_litigation_note_pt": "Litígio municipal ativo em Ohio sob Home Rule constitucional (City of Columbus et al. v. State of Ohio, Suprema Corte de Ohio nº 2025-1057; sustentação oral em 09/06/2026, julgamento de mérito pendente em dez/2026; liminares permanentes mantêm as proibições municipais vigentes contra a preempção R.C. 9.681). Na Califórnia (Rocky Patel v. Bonta), liminares contra a UTL foram negadas (dez/2025 e jan/2026); no Oregon, o Condado de Washington foi confirmado (07/05/2026) e o de Multnomah teve ações encerradas (out/2026, vigência em 2027)."
     },
     {
       "iso3": "URY",

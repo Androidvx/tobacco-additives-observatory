@@ -22,6 +22,7 @@ const state = {
   },
   dirSort: { key: 'name', asc: true },
   dirSearch: '',
+  dirStatusFilter: 'all',
   dirSelectedIsos: new Set(),
   dirVisibleIsos: [],
   radarLang: 'all',
@@ -157,8 +158,11 @@ const I18N = {
     opt_prod_smokeless: 'Tabaco sem fumaça',
     filter_status: 'Situação legal',
     opt_status_all: 'Todas',
+    opt_dir_status_all: 'Todas as situações legais',
     opt_status_in_force: 'Em vigor',
     opt_status_litigation: 'Litígios / Liminares',
+    opt_status_local_litigation: 'Litígios / Liminares Locais',
+    badge_local_litigation: 'Litígios / Liminares Locais',
     opt_status_pending: 'Promulgada, ainda não vigente',
     opt_status_reversed: 'Revogada',
     only_updates_2025: 'Somente atualizações 2025–2026',
@@ -186,16 +190,17 @@ const I18N = {
     th_action: 'Ação',
     sub_title: 'Explorador Subnacional (EUA, Canadá e Austrália)',
     sub_sub: 'Regulações estaduais, provinciais e municipais',
-    subtab_usa: 'EUA (17 Estados + 239 Locais)',
+    subtab_usa: 'EUA (19 Estados/DC + 453 Registros)',
     subtab_canada: 'Canadá (10 Províncias + 3 Territórios)',
     subtab_australia: 'Austrália (6 Estados + 2 Territórios)',
     usa_states_heading: 'Resumo Consolidado por Estado / Distrito (2026)',
-    usa_local_heading: 'Apêndice Nominal de Jurisdições Locais dos EUA (239 Registros)',
+    usa_local_heading: 'Apêndice Exaustivo Estadual, Local e Tribal dos EUA (453 Registros)',
     opt_usa_cat_all: 'Todas as categorias',
     opt_usa_cat_comp: 'Abrangente / Sem exceções (ANRF / Truth Initiative L6)',
     opt_usa_cat_partial: 'Parcial / Com exceções',
     opt_usa_cat_pending: 'Promulgada, ainda não vigente',
     opt_usa_cat_lit: 'Em litígio / Contestada',
+    opt_usa_cat_trigger: 'Lei gatilho (bloqueada por preempção estadual)',
     usa_local_search_placeholder: 'Buscar município...',
     th_state: 'Estado',
     th_municipality: 'Município / Condado',
@@ -360,8 +365,11 @@ const I18N = {
     opt_prod_smokeless: 'Smokeless tobacco',
     filter_status: 'Legal Status',
     opt_status_all: 'All',
+    opt_dir_status_all: 'All legal statuses',
     opt_status_in_force: 'In force',
     opt_status_litigation: 'Litigation / Injunctions',
+    opt_status_local_litigation: 'Local Litigation / Injunctions',
+    badge_local_litigation: 'Local Litigation / Injunctions',
     opt_status_pending: 'Enacted, not yet operative',
     opt_status_reversed: 'Reversed',
     only_updates_2025: '2025–2026 updates only',
@@ -389,16 +397,17 @@ const I18N = {
     th_action: 'Action',
     sub_title: 'Subnational Explorer (USA, Canada & Australia)',
     sub_sub: 'State, provincial and municipal regulations',
-    subtab_usa: 'USA (17 States + 239 Local)',
+    subtab_usa: 'USA (19 States/DC + 453 Entries)',
     subtab_canada: 'Canada (10 Provinces + 3 Territories)',
     subtab_australia: 'Australia (6 States + 2 Territories)',
     usa_states_heading: 'Consolidated Summary by US State / District (2026)',
-    usa_local_heading: 'Named US Local Jurisdictions Appendix (239 Entries)',
+    usa_local_heading: 'Exhaustive US State, Local & Tribal Appendix (453 Entries)',
     opt_usa_cat_all: 'All categories',
     opt_usa_cat_comp: 'Comprehensive / No exemptions (ANRF / Truth Initiative L6)',
     opt_usa_cat_partial: 'Partial / With exemptions',
     opt_usa_cat_pending: 'Enacted, not yet operative',
     opt_usa_cat_lit: 'Litigation-contested',
+    opt_usa_cat_trigger: 'Trigger law (blocked by state preemption)',
     usa_local_search_placeholder: 'Search municipality...',
     th_state: 'State',
     th_municipality: 'Municipality / County',
@@ -750,6 +759,10 @@ function matchesFilters(j) {
       j.update_2025_2026_summary_en,
       j.update_2025_2026_summary_pt,
       j.legal_notes_en,
+      j.legal_notes_pt,
+      j.local_litigation_note_en || '',
+      j.local_litigation_note_pt || '',
+      j.has_local_litigation ? 'local litigation injunctions litígios liminares locais' : '',
       (j.subnational_entries || []).join(' '),
       (j.products_covered || []).join(' '),
     ]
@@ -765,7 +778,11 @@ function matchesFilters(j) {
   if (f.menthol !== 'all' && j.menthol_status !== f.menthol) return false;
   if (f.who !== 'all' && j.who_region !== f.who) return false;
   if (f.product !== 'all' && !(j.products_covered || []).includes(f.product)) return false;
-  if (f.status !== 'all' && j.status !== f.status) return false;
+  if (f.status === 'local_litigation') {
+    if (!j.has_local_litigation) return false;
+  } else if (f.status !== 'all' && j.status !== f.status) {
+    return false;
+  }
   if (f.only2025 && !j.has_2025_2026_update) return false;
   if (state.legendFocus) {
     if (state.legendFocus === 'in_force_litigation') {
@@ -1695,6 +1712,7 @@ function openCountryDrawer(iso) {
     <span class="badge badge-navy">${j.who_region}</span>
     ${blocLabel ? `<span class="badge badge-blue">${blocLabel}</span>` : ''}
     <span class="badge ${stInfo.cls}">${escapeHtml(stInfo[state.lang])}</span>
+    ${j.has_local_litigation ? `<span class="badge badge-local-lit">${escapeHtml(t('badge_local_litigation'))}</span>` : ''}
     ${j.has_2025_2026_update ? `<span class="badge badge-amber">${updateBadgeText}</span>` : ''}
   `;
 
@@ -1845,9 +1863,17 @@ window.jumpToSubnational = function (iso) {
 function getDirectoryFilteredRows() {
   if (!state.policies) return [];
   const q = state.dirSearch.toLowerCase();
+  const stFilter = state.dirStatusFilter || 'all';
   const rows = [...state.policies.jurisdictions].filter((j) => {
+    if (stFilter === 'local_litigation') {
+      if (!j.has_local_litigation) return false;
+    } else if (stFilter !== 'all' && j.status !== stFilter) {
+      return false;
+    }
     if (!q) return true;
-    return `${j.iso3} ${j.name_en} ${j.name_pt} ${j.who_region} ${j.national_summary_pt} ${j.national_summary_en}`
+    const stInfo = STATUS_LABELS[j.status] || { pt: j.status, en: j.status };
+    const localLitWords = j.has_local_litigation ? 'local litigation injunctions litígios liminares locais' : '';
+    return `${j.iso3} ${j.name_en} ${j.name_pt} ${j.who_region} ${j.regional_bloc || ''} ${stInfo.en} ${stInfo.pt} ${localLitWords} ${j.legal_notes_en || ''} ${j.legal_notes_pt || ''} ${j.local_litigation_note_en || ''} ${j.local_litigation_note_pt || ''} ${j.national_summary_pt} ${j.national_summary_en}`
       .toLowerCase()
       .includes(q);
   });
@@ -1913,7 +1939,9 @@ function renderDirectory() {
           </td>
           <td><strong>${escapeHtml(jurName)}</strong><br/><span class="muted-note">${j.iso3}${blocLabel ? ' · ' + blocLabel : ''}</span></td>
           <td>${j.who_region}</td>
-          <td><span class="badge ${st.cls}">${escapeHtml(st[state.lang])}</span></td>
+          <td>${j.has_local_litigation
+            ? `<div class="status-badge-stack"><span class="badge ${st.cls}">${escapeHtml(st[state.lang])}</span><span class="badge badge-local-lit">${escapeHtml(t('badge_local_litigation'))}</span></div>`
+            : `<span class="badge ${st.cls}">${escapeHtml(st[state.lang])}</span>`}</td>
           <td>${mark(tx.packaging_labelling)}</td>
           <td>${mark(tx.sales_ban)}</td>
           <td>${mark(tx.design_sensorial)}</td>
@@ -2019,7 +2047,10 @@ function buildExportPayload(rows) {
       who_region: j.who_region,
       regional_bloc: j.regional_bloc || '',
       status: j.status,
-      status_label: stInfo[lang] || j.status,
+      has_local_litigation: Boolean(j.has_local_litigation),
+      status_label: j.has_local_litigation
+        ? `${stInfo[lang] || j.status} · ${t('badge_local_litigation')}`
+        : (stInfo[lang] || j.status),
       year_first_implemented: j.year_first_implemented,
       last_update_year: j.last_update_year,
       has_2025_2026_update: Boolean(j.has_2025_2026_update),
@@ -2508,7 +2539,7 @@ async function exportDirectory(format) {
       `# Jurisdictions exported: ${m.jurisdictions_count} | References cited: ${m.references_count}`,
     ];
     const header = [
-      'iso3', 'name_en', 'name_pt', 'who_region', 'regional_bloc', 'status', 'status_label',
+      'iso3', 'name_en', 'name_pt', 'who_region', 'regional_bloc', 'status', 'has_local_litigation', 'status_label',
       'year_first_implemented', 'last_update_year', 'has_2025_2026_update',
       'packaging_labelling', 'sales_ban', 'design_sensorial', 'design_functional', 'design_health_concerns',
       'health_concerns_detail', 'menthol_status', 'menthol_badge', 'menthol_note',
@@ -2525,7 +2556,7 @@ async function exportDirectory(format) {
         .map((r) => `[${r.id}] ${r.citation}${r.url ? ' (' + r.url + ')' : ''}`)
         .join(' | ');
       lines.push([
-        j.iso3, j.name_en, j.name_pt, j.who_region, j.regional_bloc, j.status, j.status_label,
+        j.iso3, j.name_en, j.name_pt, j.who_region, j.regional_bloc, j.status, j.has_local_litigation, j.status_label,
         j.year_first_implemented, j.last_update_year, j.has_2025_2026_update,
         j.taxonomy_2024.packaging_labelling, j.taxonomy_2024.sales_ban, j.taxonomy_2024.design_sensorial,
         j.taxonomy_2024.design_functional, j.taxonomy_2024.design_health_concerns,
@@ -2545,6 +2576,21 @@ async function exportDirectory(format) {
 function renderSubnational() {
   if (!state.usLocal || !state.policies) return;
   const us = state.usLocal;
+  const totalEntries = us.local_jurisdictions.length;
+  const stateGroupCount = us.surveillance_totals?.states_districts_covered || us.states.length || 19;
+  const subtabUsaBtn = document.getElementById('subtab-btn-usa');
+  if (subtabUsaBtn) {
+    subtabUsaBtn.textContent = state.lang === 'pt'
+      ? `EUA (${stateGroupCount} Estados/Grupos + ${totalEntries} Registros)`
+      : `USA (${stateGroupCount} States/Groups + ${totalEntries} Entries)`;
+  }
+  const localHeadingEl = document.getElementById('usa-local-heading');
+  if (localHeadingEl) {
+    localHeadingEl.textContent = state.lang === 'pt'
+      ? `Apêndice Exaustivo Estadual, Local e Tribal dos EUA (${totalEntries} Registros)`
+      : `Exhaustive US State, Local & Tribal Appendix (${totalEntries} Entries)`;
+  }
+
   document.getElementById('usa-methodology-alert').innerHTML =
     `<strong>${state.lang === 'pt' ? 'Nota Metodológica:' : 'Methodological Note:'}</strong> ` +
     escapeHtml(state.lang === 'pt' ? us.methodology_note_pt : us.methodology_note_en);
@@ -2655,8 +2701,17 @@ function renderSubnational() {
     ? aus.subnational_entries_pt
     : aus.subnational_entries;
 
+  const canLitAudit = state.lang === 'pt'
+    ? 'Verificação de Litígios Locais (dez/2026): Não há liminares judiciais ativas suspendendo proibições provinciais ou territoriais de sabores no Canadá (pedidos liminares anteriores na Nova Escócia e em New Brunswick foram negados pelos tribunais; as ações recentes concentram-se em responsabilidade civil / ressarcimento ao sistema de saúde contra fabricantes).'
+    : 'Local Litigation Audit (Dec 2026): No active judicial injunctions suspend provincial or territorial flavour bans in Canada (prior injunction requests in Nova Scotia and New Brunswick were denied by courts; active litigation involves class-action and healthcare cost-recovery suits rather than injunctions blocking flavour bans).';
+
+  const ausLitAudit = state.lang === 'pt'
+    ? 'Verificação de Litígios Subnacionais (dez/2026): Não há liminares judiciais ativas suspendendo proibições federais, estaduais ou territoriais de aromatizantes e mentol na Austrália; os conflitos recentes envolvem fiscalização administrativa e policial contra o comércio ilícito.'
+    : 'Subnational Litigation Audit (Dec 2026): No active judicial injunctions suspend federal, state, or territory flavour or menthol bans in Australia; recent disputes center on administrative and law-enforcement crackdowns against the illicit market.';
+
   document.getElementById('canada-sub-content').innerHTML = `
     <div class="alert-box alert-info">${escapeHtml(state.lang === 'pt' ? can.update_2025_2026_summary_pt : can.update_2025_2026_summary_en)}</div>
+    <div class="alert-box alert-info" style="margin-top:8px;">${escapeHtml(canLitAudit)}</div>
     <div class="cards-grid">
       ${canEntries.map(renderSubCard).join('')}
     </div>
@@ -2664,6 +2719,7 @@ function renderSubnational() {
 
   document.getElementById('australia-sub-content').innerHTML = `
     <div class="alert-box alert-info">${escapeHtml(state.lang === 'pt' ? aus.update_2025_2026_summary_pt : aus.update_2025_2026_summary_en)}</div>
+    <div class="alert-box alert-info" style="margin-top:8px;">${escapeHtml(ausLitAudit)}</div>
     <div class="cards-grid">
       ${ausEntries.map(renderSubCard).join('')}
     </div>
@@ -2680,19 +2736,30 @@ function renderUsaLocalTable() {
     partial_exemptions: { pt: 'Parcial / Exceções', en: 'Partial / Exemptions', cls: 'badge-amber' },
     enacted_not_operative: { pt: 'Promulgada (2027)', en: 'Enacted (2027)', cls: 'badge-purple' },
     litigation_contested: { pt: 'Em litígio', en: 'Litigation-contested', cls: 'badge-red' },
+    trigger_law_preempted: { pt: 'Lei gatilho (preempção)', en: 'Trigger law (preempted)', cls: 'badge-slate' },
+  };
+
+  const levelBadge = (lvl) => {
+    if (lvl === 'state') {
+      return ` <span class="badge badge-sky">${state.lang === 'pt' ? 'Estadual' : 'Statewide'}</span>`;
+    }
+    if (lvl === 'tribal') {
+      return ` <span class="badge badge-navy">${state.lang === 'pt' ? 'Tribal' : 'Tribal'}</span>`;
+    }
+    return '';
   };
 
   const rows = state.usLocal.local_jurisdictions.filter((r) => {
     if (stFilter !== 'all' && r.state !== stFilter) return false;
     if (catFilter !== 'all' && r.category !== catFilter) return false;
-    if (q && !`${r.state} ${r.municipality} ${r.description} ${r.description_pt || ''}`.toLowerCase().includes(q)) return false;
+    if (q && !`${r.state} ${r.municipality} ${r.jurisdiction_level || ''} ${r.source || ''} ${r.description} ${r.description_pt || ''}`.toLowerCase().includes(q)) return false;
     return true;
   });
 
   document.getElementById('usa-local-count').textContent =
     state.lang === 'pt'
-      ? `Exibindo ${rows.length} de ${state.usLocal.local_jurisdictions.length} jurisdições locais`
-      : `Showing ${rows.length} of ${state.usLocal.local_jurisdictions.length} local jurisdictions`;
+      ? `Exibindo ${rows.length} de ${state.usLocal.local_jurisdictions.length} registros subnacionais`
+      : `Showing ${rows.length} of ${state.usLocal.local_jurisdictions.length} subnational entries`;
 
   document.getElementById('usa-local-tbody').innerHTML = rows
     .map((r) => {
@@ -2702,7 +2769,7 @@ function renderUsaLocalTable() {
         <tr>
           <td>${r.id}</td>
           <td><strong>${escapeHtml(r.state)}</strong></td>
-          <td>${escapeHtml(r.municipality)}</td>
+          <td>${escapeHtml(r.municipality)}${levelBadge(r.jurisdiction_level)}</td>
           <td><span class="badge ${catInfo.cls}">${escapeHtml(catInfo[state.lang])}</span></td>
           <td>${escapeHtml(r.source)}</td>
           <td>${escapeHtml(descText)}</td>
@@ -3722,6 +3789,10 @@ function bindEvents() {
 
   document.getElementById('dir-search').addEventListener('input', (e) => {
     state.dirSearch = e.target.value;
+    renderDirectory();
+  });
+  document.getElementById('dir-status-filter').addEventListener('change', (e) => {
+    state.dirStatusFilter = e.target.value;
     renderDirectory();
   });
   document.querySelectorAll('#directory-table th[data-sort]').forEach((th) => {

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261201a" />
+  <link rel="stylesheet" href="styles.css?v=20261202a" />
 </head>
 <body>
   <header class="topbar">
@@ -155,6 +155,7 @@
               <option value="all" data-i18n="opt_status_all">All</option>
               <option value="in_force" data-i18n="opt_status_in_force">In force</option>
               <option value="in_force_litigation" data-i18n="opt_status_litigation">Litigation / Injunctions</option>
+              <option value="local_litigation" data-i18n="opt_status_local_litigation">Local Litigation / Injunctions</option>
               <option value="enacted_not_operative" data-i18n="opt_status_pending">Enacted, not yet operative</option>
               <option value="reversed" data-i18n="opt_status_reversed">Reversed</option>
             </select>
@@ -208,6 +209,14 @@
             <h2 data-i18n="dir_title">Global Directory &amp; Comparison Matrix (63 Jurisdictions)</h2>
           </div>
           <div class="panel-actions">
+            <select id="dir-status-filter" class="input-control input-sm" data-i18n-aria="filter_status" aria-label="Legal Status">
+              <option value="all" data-i18n="opt_dir_status_all">All legal statuses</option>
+              <option value="in_force" data-i18n="opt_status_in_force">In force</option>
+              <option value="in_force_litigation" data-i18n="opt_status_litigation">Litigation / Injunctions</option>
+              <option value="local_litigation" data-i18n="opt_status_local_litigation">Local Litigation / Injunctions</option>
+              <option value="enacted_not_operative" data-i18n="opt_status_pending">Enacted, not yet operative</option>
+              <option value="reversed" data-i18n="opt_status_reversed">Reversed</option>
+            </select>
             <input id="dir-search" type="search" class="input-control input-sm" data-i18n-placeholder="dir_search_placeholder" placeholder="Filter table..." />
             <span id="dir-selected-count" class="dir-selected-pill" aria-live="polite"></span>
             <button id="btn-export-pdf" class="btn-primary" type="button" data-i18n="btn_export_pdf">Export PDF</button>
@@ -255,7 +264,7 @@
             </p>
           </div>
           <div class="subtab-bar" role="tablist">
-            <button class="subtab-btn active" data-subtab="usa" data-i18n="subtab_usa">USA (17 States + 239 Local)</button>
+            <button id="subtab-btn-usa" class="subtab-btn active" data-subtab="usa" data-i18n="subtab_usa">USA (19 States/DC + 453 Entries)</button>
             <button class="subtab-btn" data-subtab="canada" data-i18n="subtab_canada">Canada (10 Provinces + 3 Territories)</button>
             <button class="subtab-btn" data-subtab="australia" data-i18n="subtab_australia">Australia (6 States + 2 Territories)</button>
           </div>
@@ -271,7 +280,7 @@
           <div class="cards-grid" id="usa-states-grid"></div>
 
           <div class="panel-header mt-24">
-            <h3 class="section-heading" data-i18n="usa_local_heading">Named US Local Jurisdictions Appendix (239 Entries)</h3>
+            <h3 id="usa-local-heading" class="section-heading" data-i18n="usa_local_heading">Exhaustive US State, Local &amp; Tribal Appendix (453 Entries)</h3>
             <div class="panel-actions">
               <select id="usa-state-filter" class="input-control input-sm"></select>
               <select id="usa-cat-filter" class="input-control input-sm">
@@ -280,6 +289,7 @@
                 <option value="partial_exemptions" data-i18n="opt_usa_cat_partial">Partial / With exemptions</option>
                 <option value="enacted_not_operative" data-i18n="opt_usa_cat_pending">Enacted, not yet operative</option>
                 <option value="litigation_contested" data-i18n="opt_usa_cat_lit">Litigation-contested</option>
+                <option value="trigger_law_preempted" data-i18n="opt_usa_cat_trigger">Trigger law (blocked by state preemption)</option>
               </select>
               <input id="usa-local-search" type="search" class="input-control input-sm" data-i18n-placeholder="usa_local_search_placeholder" placeholder="Search municipality..." />
             </div>
@@ -626,6 +636,6 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261201c"></script>
+  <script src="app.js?v=20261202a"></script>
 </body>
 </html>
