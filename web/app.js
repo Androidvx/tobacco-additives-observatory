@@ -76,6 +76,8 @@ const I18N = {
     about_dates_heading: 'Publicação e Atualizações',
     date_original_label: 'Publicação original',
     date_updated_label: 'Última atualização',
+    about_license_heading: 'Licença',
+    license_label: 'Licença',
     about_methodology_heading: 'Base Metodológica',
     about_methodology_intro: 'Este mapa baseia-se nos dados, na nomenclatura e na classificação apresentados em:',
     btn_all_references: 'Referências',
@@ -283,6 +285,8 @@ const I18N = {
     about_dates_heading: 'Publication & Updates',
     date_original_label: 'Original publication',
     date_updated_label: 'Last updated',
+    about_license_heading: 'License',
+    license_label: 'License',
     about_methodology_heading: 'Methodological Basis',
     about_methodology_intro: 'This map is based on the data, nomenclature, and classification presented in:',
     btn_all_references: 'References',
@@ -2132,6 +2136,9 @@ function buildExportPayload(rows) {
       original_publication_formatted: formatDateLong(ORIGINAL_PUBLICATION_DATE, lang),
       last_updated_date: lastUpdatedIso,
       last_updated_formatted: formatDateLong(lastUpdatedIso, lang),
+      license: lang === 'pt'
+        ? 'Dados e Conteúdo: CC BY 4.0 (Atribuição obrigatória) | Código-fonte: MIT'
+        : 'Data & Content: CC BY 4.0 (Attribution required) | Source Code: MIT',
       update_recommendation: t('export_refresh_note'),
       jurisdictions_count: jurisdictions.length,
       references_count: bibliography.length,
@@ -2441,7 +2448,7 @@ function buildPdfDocDefinition(payload) {
     }),
     footer: (currentPage, pageCount) => ({
       columns: [
-        { text: `${lbl.dlDate}: ${m.downloaded_at_iso} · ${m.observatory_url}`, fontSize: 7.5, color: '#64748b' },
+        { text: `${lbl.dlDate}: ${m.downloaded_at_iso} · CC BY 4.0 (Data) / MIT (Code) · ${m.observatory_url}`, fontSize: 7.2, color: '#64748b' },
         { text: `${lbl.pageWord} ${currentPage} / ${pageCount}`, fontSize: 7.5, color: '#64748b', alignment: 'right' },
       ],
       margin: [34, 10, 34, 0],
@@ -2573,6 +2580,7 @@ async function exportDirectory(format) {
       `# ${m.title} (${m.observatory_url})`,
       `# Download date: ${m.downloaded_at_iso} (${m.downloaded_at_formatted})`,
       `# Original publication: ${m.original_publication_date} | Last updated: ${m.last_updated_date}`,
+      `# ${m.license}`,
       `# ${m.update_recommendation}`,
       `# Jurisdictions exported: ${m.jurisdictions_count} | References cited: ${m.references_count}`,
     ];
@@ -3520,9 +3528,13 @@ function formatDateLong(isoDate, lang) {
   return `${enMonths[monthIdx]} ${day}, ${year}`;
 }
 
+const REPO_LICENSE_URL = 'https://github.com/Androidvx/tobacco-additives-observatory/blob/main/LICENSE';
+const CC_BY_URL = 'https://creativecommons.org/licenses/by/4.0/';
+
 function renderSiteDates() {
   const origLabel = t('date_original_label');
   const updLabel = t('date_updated_label');
+  const licLabel = t('license_label');
   const origFormatted = formatDateLong(ORIGINAL_PUBLICATION_DATE, state.lang);
   const updFormatted = formatDateLong(getLastUpdatedDateIso(), state.lang);
 
@@ -3531,6 +3543,11 @@ function renderSiteDates() {
     footerEl.innerHTML = `
       <span class="site-footer-item"><strong>${escapeHtml(origLabel)}:</strong> ${escapeHtml(origFormatted)}</span>
       <span class="site-footer-item"><strong>${escapeHtml(updLabel)}:</strong> ${escapeHtml(updFormatted)}</span>
+      <span class="site-footer-item"><strong>${escapeHtml(licLabel)}:</strong> ${
+        state.lang === 'pt'
+          ? `Dados e conteúdo <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> · Código <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a>`
+          : `Data &amp; content <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a>`
+      }</span>
     `;
   }
 
@@ -3542,11 +3559,29 @@ function renderSiteDates() {
     `;
   }
 
+  const aboutLicenseEl = document.getElementById('about-license-list');
+  if (aboutLicenseEl) {
+    aboutLicenseEl.innerHTML = state.lang === 'pt'
+      ? `
+        <li><strong>Dados, perfis regulatórios, textos e figuras:</strong> <a href="${CC_BY_URL}" target="_blank" rel="noopener">Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</a> — reprodução e adaptação permitidas mediante citação obrigatória da autoria.</li>
+        <li><strong>Código-fonte da plataforma e agentes:</strong> <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">Licença MIT</a> (Copyright &copy; 2026 André Luiz Oliveira da Silva).</li>
+      `
+      : `
+        <li><strong>Datasets, regulatory profiles, texts &amp; figures:</strong> <a href="${CC_BY_URL}" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> — free to share and adapt with required author attribution.</li>
+        <li><strong>Platform &amp; agent source code:</strong> <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT License</a> (Copyright &copy; 2026 André Luiz Oliveira da Silva).</li>
+      `;
+  }
+
   const citeMetaEl = document.getElementById('cite-dates-meta');
   if (citeMetaEl) {
     citeMetaEl.innerHTML = `
       <span class="cite-date-pill"><strong>${escapeHtml(origLabel)}:</strong> ${escapeHtml(origFormatted)}</span>
       <span class="cite-date-pill"><strong>${escapeHtml(updLabel)}:</strong> ${escapeHtml(updFormatted)}</span>
+      <span class="cite-date-pill"><strong>${escapeHtml(licLabel)}:</strong> ${
+        state.lang === 'pt'
+          ? `<a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> (dados) · <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a> (código)`
+          : `<a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> (data) · <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a> (code)`
+      }</span>
     `;
   }
 }
