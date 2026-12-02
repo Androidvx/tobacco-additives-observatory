@@ -1,0 +1,58 @@
+name: Weekly Consolidated Email Digest
+
+on:
+  schedule:
+    - cron: '45 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      to_email:
+        description: 'Recipient email (defaults to NOTIFY_EMAIL secret or androidvx@gmail.com)'
+        required: false
+        default: ''
+      window_days:
+        description: 'News lookback window in days'
+        required: false
+        default: '7'
+
+permissions:
+  contents: write
+
+jobs:
+  send-weekly-email:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build and send consolidated Monday email digest
+        env:
+          NOTIFY_EMAIL: ${{ github.event.inputs.to_email || secrets.NOTIFY_EMAIL || 'androidvx@gmail.com' }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST || 'smtp.gmail.com' }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT || '587' }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          RESEND_FROM: ${{ secrets.RESEND_FROM }}
+          INPUT_WINDOW: ${{ github.event.inputs.window_days }}
+        run: |
+          WIN="${INPUT_WINDOW:-7}"
+          python -m agents.email_notifier --to "$NOTIFY_EMAIL" --window-days "$WIN"
+
+      - name: Persist weekly digest snapshot and delivery state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add agents/output/weekly_digest_latest.md agents/output/weekly_digest_latest.html agents/output/email_digest_state.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(digest): record weekly Monday email digest"
+            git pull --rebase || true
+            git push || true
+          fi

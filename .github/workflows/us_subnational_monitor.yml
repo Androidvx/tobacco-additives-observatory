@@ -1,0 +1,74 @@
+name: Weekly US Subnational Tobacco Monitor
+
+on:
+  schedule:
+    - cron: '15 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      lookback_days:
+        description: 'News lookback window in days'
+        required: false
+        default: '14'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  monitor-us-subnational:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run US Subnational Regulatory Monitor Agent
+        id: us_agent
+        env:
+          INPUT_LOOKBACK: ${{ github.event.inputs.lookback_days }}
+        run: |
+          DAYS="${INPUT_LOOKBACK:-14}"
+          python -m agents.us_subnational_agent --lookback-days "$DAYS"
+          HAS_TRACKER_CHANGES=$(python -c "import json; d=json.load(open('agents/output/us_subnational_latest.json', encoding='utf-8')); print('true' if d.get('has_tracker_changes') else 'false')")
+          NEW_LOCS=$(python -c "import json; d=json.load(open('agents/output/us_subnational_latest.json', encoding='utf-8')); print(len(d.get('new_localities_detected', [])))")
+          echo "has_tracker_changes=$HAS_TRACKER_CHANGES" >> "$GITHUB_OUTPUT"
+          echo "new_localities=$NEW_LOCS" >> "$GITHUB_OUTPUT"
+
+      - name: Commit updated US subnational monitoring state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add agents/output/us_subnational_state.json agents/output/us_subnational_latest.json agents/output/us_subnational_latest.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(us-subnational): weekly US state & local surveillance check"
+            git pull --rebase || true
+            git push || true
+          fi
+
+      - name: Open Review Pull Request if official US trackers or locality list changed
+        if: steps.us_agent.outputs.has_tracker_changes == 'true' || steps.us_agent.outputs.new_localities != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="radar/us-subnational-updates"
+          git checkout -B "$BRANCH"
+          git push -f origin "$BRANCH"
+          EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --body-file agents/output/us_subnational_latest.md
+          else
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "US Subnational Monitor: Official Tracker or Municipality Updates Detected" \
+              --body-file agents/output/us_subnational_latest.md
+          fi
