@@ -606,8 +606,8 @@ code {
 .country-drawer {
   position: fixed;
   top: 0;
-  right: -520px;
-  width: 500px;
+  right: -780px;
+  width: min(740px, 94vw);
   max-width: 96vw;
   height: 100vh;
   background: #fff;
@@ -623,7 +623,7 @@ code {
 }
 
 .drawer-header {
-  padding: 16px 20px;
+  padding: 13px 20px;
   background: var(--navy);
   color: #fff;
   display: flex;
@@ -634,7 +634,7 @@ code {
 
 .drawer-header h2 {
   margin: 6px 0 0;
-  font-size: 1.2rem;
+  font-size: 1.18rem;
 }
 
 .drawer-badges {
@@ -656,23 +656,117 @@ code {
 }
 
 .drawer-body {
-  padding: 18px 20px 32px;
+  padding: 14px 20px 24px;
   overflow-y: auto;
   flex: 1;
 }
 
 .drawer-section {
-  margin-bottom: 16px;
-  padding-bottom: 14px;
+  margin-bottom: 12px;
+  padding-bottom: 11px;
   border-bottom: 1px solid var(--border-light);
 }
 
-.drawer-section h3 {
-  margin: 0 0 8px;
-  font-size: 0.85rem;
+.drawer-section h3,
+.drawer-meta-card h3 {
+  margin: 0 0 6px;
+  font-size: 0.83rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--navy-mid);
+}
+
+.drawer-meta-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.drawer-meta-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.drawer-meta-card {
+  background: #f8fafc;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.drawer-chrono-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.drawer-para {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.chrono-year {
+  display: inline-block;
+  font-weight: 700;
+  color: var(--navy);
+  background: #e0f2fe;
+  border: 1px solid #bae6fd;
+  border-radius: 4px;
+  padding: 0 6px;
+  margin-right: 6px;
+  font-size: 0.77rem;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+
+.alert-box .drawer-chrono-list {
+  margin-top: 6px;
+  gap: 5px;
+}
+
+.alert-box .drawer-para {
+  font-size: 0.83rem;
+  line-height: 1.45;
+  color: inherit;
+}
+
+.alert-warn .chrono-year {
+  background: #fef3c7;
+  border-color: #fcd34d;
+  color: #78350f;
+}
+
+.drawer-sub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.drawer-sub-card {
+  background: #f8fafc;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.8rem;
+  line-height: 1.42;
+}
+
+.drawer-sub-title {
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 4px;
+  font-size: 0.82rem;
+}
+
+.drawer-sub-card .drawer-para {
+  font-size: 0.79rem;
+  line-height: 1.42;
 }
 
 /* BADGES & TAGS */
@@ -1446,6 +1540,18 @@ code {
   .topbar-info-btn {
     padding: 5px 9px;
     font-size: 0.76rem;
+  }
+  .country-drawer {
+    width: 100vw;
+    max-width: 100vw;
+    right: -100vw;
+  }
+}
+
+@media (max-width: 640px) {
+  .drawer-meta-grid,
+  .drawer-sub-grid {
+    grid-template-columns: 1fr;
   }
 }
 

@@ -1745,18 +1745,50 @@ function openCountryDrawer(iso) {
   const subEntries = (state.lang === 'pt' && j.subnational_entries_pt && j.subnational_entries_pt.length)
     ? j.subnational_entries_pt
     : (j.subnational_entries || []);
-  const formatEntryHtml = (raw) =>
-    String(raw || '')
+
+  const formatChronoParagraphsHtml = (raw) => {
+    const lines = String(raw || '')
       .split(/\n+/)
-      .map((line) => escapeHtml(line).replace(/^(\d{4}(?:[–-]\d{4})?(?:\s*\/\s*\d{4})?:)/, '<strong>$1</strong>'))
-      .join('<br/>');
+      .map((line) => line.trim())
+      .filter(Boolean);
+    if (!lines.length) return '';
+    return `<div class="drawer-chrono-list">${lines
+      .map((line) => {
+        const htmlLine = escapeHtml(line).replace(
+          /^(\d{4}(?:[–/-]\d{4})?:)\s*/,
+          '<span class="chrono-year">$1</span>'
+        );
+        return `<p class="drawer-para">${htmlLine}</p>`;
+      })
+      .join('')}</div>`;
+  };
+
+  const formatSubnationalDrawerCardHtml = (raw, isUsa) => {
+    const text = String(raw || '').trim();
+    const sepIdx = text.indexOf(' — ');
+    if (sepIdx !== -1) {
+      const title = text.slice(0, sepIdx).trim();
+      const body = text.slice(sepIdx + 3).trim();
+      const bodyHtml = isUsa
+        ? body
+            .split(/\n+/)
+            .map((p) => p.trim())
+            .filter(Boolean)
+            .map((p) => `<p class="drawer-para">${escapeHtml(p)}</p>`)
+            .join('')
+        : formatChronoParagraphsHtml(body);
+      return `<div class="drawer-sub-card"><div class="drawer-sub-title">${escapeHtml(title)}</div>${bodyHtml}</div>`;
+    }
+    return `<div class="drawer-sub-card">${isUsa ? `<p class="drawer-para">${escapeHtml(text)}</p>` : formatChronoParagraphsHtml(text)}</div>`;
+  };
+
   const subSectionHtml = subEntries.length
     ? `
       <div class="drawer-section">
         <h3>${state.lang === 'pt' ? 'Nível Subnacional' : 'Subnational Level'} (${subEntries.length})</h3>
-        <ul class="ref-list">
-          ${subEntries.slice(0, 6).map((s) => `<li>${formatEntryHtml(s)}</li>`).join('')}
-        </ul>
+        <div class="drawer-sub-grid">
+          ${subEntries.slice(0, 6).map((s) => formatSubnationalDrawerCardHtml(s, j.iso3 === 'USA')).join('')}
+        </div>
         <button class="btn-secondary mt-8" type="button" onclick="jumpToSubnational('${j.iso3}')">
           ${state.lang === 'pt' ? 'Abrir no Explorador Subnacional →' : 'Open in Subnational Explorer →'}
         </button>
@@ -1765,44 +1797,50 @@ function openCountryDrawer(iso) {
     : '';
 
   const legalNote = state.lang === 'pt' ? (j.legal_notes_pt || j.legal_notes_en) : j.legal_notes_en;
+  const updateSummaryText = state.lang === 'pt' ? j.update_2025_2026_summary_pt : j.update_2025_2026_summary_en;
+  const nationalSummaryText = state.lang === 'pt' ? j.national_summary_pt : j.national_summary_en;
   const healthDetail = state.lang === 'pt' ? (tx.health_concerns_detail_pt || tx.health_concerns_detail) : tx.health_concerns_detail;
   const regionalBase = state.lang === 'pt' ? (j.regional_baseline_pt || j.regional_baseline_en) : j.regional_baseline_en;
 
   document.getElementById('drawer-body').innerHTML = `
-    ${legalNote ? `<div class="alert-box alert-warn"><strong>${state.lang === 'pt' ? 'Nota Jurídica / Vigência:' : 'Legal / Enforcement Note:'}</strong> ${escapeHtml(legalNote)}</div>` : ''}
+    ${legalNote ? `<div class="alert-box alert-warn"><strong>${state.lang === 'pt' ? 'Nota Jurídica / Vigência:' : 'Legal / Enforcement Note:'}</strong>${formatChronoParagraphsHtml(legalNote)}</div>` : ''}
 
-    ${j.has_2025_2026_update ? `
+    ${j.has_2025_2026_update && updateSummaryText ? `
       <div class="alert-box alert-info">
         <strong>${state.lang === 'pt' ? 'Atualização 2025–2026:' : '2025–2026 Update:'}</strong>
-        ${escapeHtml(state.lang === 'pt' ? j.update_2025_2026_summary_pt : j.update_2025_2026_summary_en)}
+        ${formatChronoParagraphsHtml(updateSummaryText)}
       </div>
     ` : ''}
 
-    <div class="drawer-section">
-      <h3>${state.lang === 'pt' ? 'Taxonomia (Oliveira da Silva & Bialous, 2024)' : 'Taxonomy (Oliveira da Silva & Bialous, 2024)'}</h3>
-      <div class="tax-grid">
-        ${taxItems
-          .map(([k, lbl]) => `<div class="tax-pill ${tx[k] ? 'active' : ''}">${tx[k] ? '✓ ' : '— '}${escapeHtml(lbl)}</div>`)
-          .join('')}
+    <div class="drawer-meta-grid">
+      <div class="drawer-meta-card">
+        <h3>${state.lang === 'pt' ? 'Taxonomia (Oliveira da Silva & Bialous, 2024)' : 'Taxonomy (Oliveira da Silva & Bialous, 2024)'}</h3>
+        <div class="tax-grid">
+          ${taxItems
+            .map(([k, lbl]) => `<div class="tax-pill ${tx[k] ? 'active' : ''}">${tx[k] ? '✓ ' : '— '}${escapeHtml(lbl)}</div>`)
+            .join('')}
+        </div>
+        ${healthDetail ? `<p class="muted-note mt-8"><strong>${state.lang === 'pt' ? 'Foco de Risco à Saúde:' : 'Health Concern Focus:'}</strong> ${escapeHtml(healthDetail)}</p>` : ''}
       </div>
-      ${healthDetail ? `<p class="muted-note mt-8"><strong>${state.lang === 'pt' ? 'Foco de Risco à Saúde:' : 'Health Concern Focus:'}</strong> ${escapeHtml(healthDetail)}</p>` : ''}
-    </div>
 
-    <div class="drawer-section">
-      <h3>${state.lang === 'pt' ? 'Status do Mentol' : 'Menthol Status'}</h3>
-      <span class="badge ${menInfo.cls}">${escapeHtml(menInfo[state.lang])}</span>
-      <p class="mt-8" style="font-size:0.86rem;">${escapeHtml(state.lang === 'pt' ? j.menthol_note_pt : j.menthol_note_en)}</p>
+      <div class="drawer-meta-stack">
+        <div class="drawer-meta-card">
+          <h3>${state.lang === 'pt' ? 'Status do Mentol' : 'Menthol Status'}</h3>
+          <span class="badge ${menInfo.cls}">${escapeHtml(menInfo[state.lang])}</span>
+          <p class="drawer-para mt-6">${escapeHtml(state.lang === 'pt' ? j.menthol_note_pt : j.menthol_note_en)}</p>
+        </div>
+
+        <div class="drawer-meta-card">
+          <h3>${state.lang === 'pt' ? 'Produtos Abrangidos' : 'Products Covered'}</h3>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;">${productsHtml}</div>
+        </div>
+      </div>
     </div>
 
     <div class="drawer-section">
       <h3>${state.lang === 'pt' ? 'Regulação Nacional' : 'National Regulation'} (${j.year_first_implemented === j.last_update_year ? j.year_first_implemented : `${j.year_first_implemented}–${j.last_update_year}`})</h3>
-      <p style="font-size:0.87rem;">${escapeHtml(state.lang === 'pt' ? j.national_summary_pt : j.national_summary_en)}</p>
+      ${formatChronoParagraphsHtml(nationalSummaryText)}
       ${regionalBase ? `<p class="muted-note mt-8"><strong>${state.lang === 'pt' ? 'Base Regional:' : 'Regional Baseline:'}</strong> ${escapeHtml(regionalBase)}</p>` : ''}
-    </div>
-
-    <div class="drawer-section">
-      <h3>${state.lang === 'pt' ? 'Produtos Abrangidos' : 'Products Covered'}</h3>
-      <div style="display:flex;gap:6px;flex-wrap:wrap;">${productsHtml}</div>
     </div>
 
     ${subSectionHtml}
