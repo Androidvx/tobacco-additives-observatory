@@ -1654,3 +1654,44 @@ code {
 .cite-date-pill strong {
   color: var(--navy);
 }
+
+.th-select-col,
+.td-select-col {
+  width: 68px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.dir-select-all-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-weight: 700;
+  text-transform: none;
+}
+
+.dir-row-chk,
+#dir-select-all {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--navy);
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.dir-selected-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #e0f2fe;
+  color: #0369a1;
+  font-size: 0.76rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#directory-tbody tr.row-selected {
+  background: #f0f9ff;
+}

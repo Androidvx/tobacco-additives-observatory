@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261130p" />
+  <link rel="stylesheet" href="styles.css?v=20261201a" />
 </head>
 <body>
   <header class="topbar">
@@ -206,12 +206,11 @@
         <div class="panel-header">
           <div>
             <h2 data-i18n="dir_title">Global Directory &amp; Comparison Matrix (63 Jurisdictions)</h2>
-            <p class="panel-sub" data-i18n="dir_sub">
-              Consolidated December 2026 baseline aligned with Table 1 (Oliveira da Silva &amp; Bialous, 2024) and Table 3.2 (WHO TRS 1066).
-            </p>
           </div>
           <div class="panel-actions">
             <input id="dir-search" type="search" class="input-control input-sm" data-i18n-placeholder="dir_search_placeholder" placeholder="Filter table..." />
+            <span id="dir-selected-count" class="dir-selected-pill" aria-live="polite"></span>
+            <button id="btn-export-pdf" class="btn-primary" type="button" data-i18n="btn_export_pdf">Export PDF</button>
             <button id="btn-export-csv" class="btn-secondary" type="button" data-i18n="btn_export_csv">Export CSV</button>
             <button id="btn-export-json" class="btn-secondary" type="button" data-i18n="btn_export_json">Export JSON</button>
           </div>
@@ -220,6 +219,12 @@
           <table class="data-table" id="directory-table">
             <thead>
               <tr>
+                <th class="th-select-col">
+                  <label class="dir-select-all-label">
+                    <input type="checkbox" id="dir-select-all" data-i18n-aria="dir_select_all_aria" aria-label="Select all jurisdictions" />
+                    <span data-i18n="dir_select_all">All</span>
+                  </label>
+                </th>
                 <th data-sort="name" data-i18n="th_jurisdiction">Jurisdiction</th>
                 <th data-sort="who_region" data-i18n="th_who">WHO</th>
                 <th data-sort="status" data-i18n="th_status">Status</th>
@@ -621,6 +626,6 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261201a"></script>
+  <script src="app.js?v=20261201b"></script>
 </body>
 </html>
