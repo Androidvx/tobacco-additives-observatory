@@ -334,12 +334,16 @@ def _send_via_smtp(
 ) -> None:
     ctx = ssl.create_default_context()
     if port == 465:
-        with smtplib.SMTP_SSL(smtp_host, port, timeout=25, context=ctx) as server:
+        with smtplib.SMTP_SSL(
+            smtp_host, port, local_hostname="localhost", timeout=25, context=ctx
+        ) as server:
             server.ehlo()
             server.login(smtp_user, smtp_password)
             server.send_message(msg)
     else:
-        with smtplib.SMTP(smtp_host, port, timeout=25) as server:
+        with smtplib.SMTP(
+            smtp_host, port, local_hostname="localhost", timeout=25
+        ) as server:
             server.ehlo()
             server.starttls(context=ctx)
             server.ehlo()
@@ -348,7 +352,32 @@ def _send_via_smtp(
 
 
 def send_email(to_email: str, subject: str, md_body: str, html_body: str) -> str:
-    """Send consolidated report via SMTP TLS/SSL or Resend API; return delivery method used."""
+    """Send consolidated report via Resend HTTPS API (preferred) or SMTP SSL/TLS."""
+    resend_key = os.environ.get("RESEND_API_KEY", "").strip()
+    if resend_key:
+        from_addr = os.environ.get(
+            "RESEND_FROM", "Observatório Aditivos <onboarding@resend.dev>"
+        ).strip()
+        resp = requests.post(
+            "https://api.resend.com/emails",
+            headers={
+                "Authorization": f"Bearer {resend_key}",
+                "Content-Type": "application/json",
+            },
+            json={
+                "from": from_addr,
+                "to": [to_email],
+                "subject": subject,
+                "text": md_body,
+                "html": html_body,
+            },
+            timeout=20,
+        )
+        if not resp.ok:
+            print(f"[EmailNotifier] Resend API error {resp.status_code}: {resp.text[:300]}")
+            resp.raise_for_status()
+        return "resend_api"
+
     smtp_password = re.sub(r"\s+", "", os.environ.get("SMTP_PASSWORD", ""))
     smtp_user = (os.environ.get("SMTP_USER") or to_email).strip()
     smtp_host = (os.environ.get("SMTP_HOST") or "smtp.gmail.com").strip()
@@ -381,7 +410,7 @@ def send_email(to_email: str, subject: str, md_body: str, html_body: str) -> str
                 print(
                     f"[EmailNotifier] SMTP authentication failed ({exc.smtp_code}): "
                     "Verify SMTP_PASSWORD is a 16-character Gmail App Password for "
-                    f"{smtp_user} (not your regular Google account password)."
+                    f"{smtp_user}."
                 )
                 raise
             except (smtplib.SMTPServerDisconnected, OSError, smtplib.SMTPConnectError) as exc:
@@ -391,28 +420,11 @@ def send_email(to_email: str, subject: str, md_body: str, html_body: str) -> str
                 print(f"[EmailNotifier] SMTP error on port {port}: {type(exc).__name__}: {exc}")
                 raise
         if last_exc:
+            print(
+                "[EmailNotifier] Hint: Google frequently drops SMTP AUTH from GitHub Actions cloud IPs. "
+                "Add RESEND_API_KEY in GitHub Secrets for reliable HTTPS email delivery."
+            )
             raise last_exc
-
-    resend_key = os.environ.get("RESEND_API_KEY", "").strip()
-    if resend_key:
-        from_addr = os.environ.get("RESEND_FROM", "Observatorio Aditivos <onboarding@resend.dev>").strip()
-        resp = requests.post(
-            "https://api.resend.com/emails",
-            headers={
-                "Authorization": f"Bearer {resend_key}",
-                "Content-Type": "application/json",
-            },
-            json={
-                "from": from_addr,
-                "to": [to_email],
-                "subject": subject,
-                "text": md_body,
-                "html": html_body,
-            },
-            timeout=20,
-        )
-        resp.raise_for_status()
-        return "resend_api"
 
     return "none_configured"
 
