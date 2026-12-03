@@ -82,7 +82,7 @@ const I18N = {
     about_methodology_intro: 'Este mapa baseia-se nos dados, na nomenclatura e na classificação apresentados em:',
     btn_all_references: 'Referências',
     report_title: 'Reportar Erro ou Atualização Regulatória',
-    report_intro: 'Encontrou uma imprecisão, link quebrado ou nova norma sobre aditivos/sabores? Preencha os campos abaixo e clique em Enviar — sua mensagem será enviada diretamente para nossa equipe.',
+    report_intro: 'Encontrou uma imprecisão, link quebrado ou nova norma sobre aditivos/sabores? Preencha os campos abaixo e clique em Enviar, e sua mensagem será enviada diretamente para nossa equipe.',
     report_type_label: 'Tipo de envio',
     report_opt_error: 'Correção / Erro nos dados',
     report_opt_update: 'Atualização regulatória / Nova lei',
@@ -296,7 +296,7 @@ const I18N = {
     about_methodology_intro: 'This map is based on the data, nomenclature, and classification presented in:',
     btn_all_references: 'References',
     report_title: 'Report Error or Regulatory Update',
-    report_intro: 'Found an inaccuracy, broken link, or new additive/flavour regulation? Fill in the fields below and click Send — your message will be delivered directly to the observatory team.',
+    report_intro: 'Found an inaccuracy, broken link, or new additive/flavour regulation? Fill in the fields below and click Send, and your message will be delivered directly to the observatory team.',
     report_type_label: 'Submission type',
     report_opt_error: 'Error / Data correction',
     report_opt_update: 'Regulatory update / New law',
@@ -3106,7 +3106,7 @@ function buildFrameworkDeepGuideHtml(lang) {
       <div class="fw-intro-box">
         <p><strong>Classificação das abordagens regulatórias de aditivos em produtos de tabaco e nicotina:</strong> a regulação de aditivos constitui uma estratégia central de saúde pública para reduzir a atratividade dos produtos, prevenir a iniciação ao consumo e limitar o desenvolvimento e a manutenção da dependência de nicotina.</p>
         <p>As políticas regulatórias podem atuar sobre a <strong>rotulagem e apresentação dos produtos</strong> (comunicação com o consumidor), as <strong>condições de comercialização</strong> (proibições de venda no varejo) e a própria <strong>composição e concepção dos produtos (<em>product design</em>)</strong>, que interfere diretamente nas características físicas e químicas do produto e em seu processo de fabricação.</p>
-        <p>Conforme a taxonomia proposta por <strong>Oliveira da Silva &amp; Bialous (2024)</strong> e incorporada ao décimo relatório do Grupo de Estudos da OMS sobre Regulação de Produtos de Tabaco (<strong>WHO TobReg, 2025</strong> — <em>WHO TRS 1066</em>), as políticas voltadas ao <em>product design</em> dividem-se em três abordagens principais — <strong>Funcional</strong>, <strong>Sensorial</strong> e baseada em <strong>Preocupações com a Saúde</strong> — que são distintas, complementares e frequentemente combinadas em um mesmo marco legal [1, 2].</p>
+        <p>Conforme a taxonomia proposta por <strong>Oliveira da Silva &amp; Bialous (2024)</strong> e incorporada ao décimo relatório do Grupo de Estudos da OMS sobre Regulação de Produtos de Tabaco (<strong>WHO TobReg, 2025</strong>, <em>WHO TRS 1066</em>), as políticas voltadas ao <em>product design</em> dividem-se em três abordagens principais, <strong>Funcional</strong>, <strong>Sensorial</strong> e baseada em <strong>Preocupações com a Saúde</strong>, que são distintas, complementares e frequentemente combinadas em um mesmo marco legal [1, 2].</p>
       </div>
 
       <div class="fw-scheme-block">
@@ -3136,14 +3136,14 @@ function buildFrameworkDeepGuideHtml(lang) {
           <h4>1. Abordagem Funcional (<em>Function-focused</em>)</h4>
           <p>Fundamenta-se na função desempenhada pelo aditivo no produto, independentemente da quantidade utilizada ou da capacidade de o consumidor perceber sua presença.</p>
           <p>Restringe ou proíbe categorias de substâncias em razão de suas propriedades para conferir, modificar, intensificar ou melhorar o sabor e o aroma, aumentar a palatabilidade ou tornar o consumo mais agradável, podendo apoiar-se em listas técnicas como as do <strong>JECFA</strong> (FAO/OMS) e da <strong>FEMA</strong>.</p>
-          <p>Por não depender de um sabor característico no produto final, alcança substâncias aromatizantes — como o <strong>mentol</strong> — mesmo em concentrações subliminares, abaixo do limiar de percepção, que reduzem a irritação e suavizam o tabaco.</p>
+          <p>Por não depender de um sabor característico no produto final, alcança substâncias aromatizantes, como o <strong>mentol</strong>, mesmo em concentrações subliminares, abaixo do limiar de percepção, que reduzem a irritação e suavizam o tabaco.</p>
           <p><strong>Desafios:</strong> exige elevada capacidade técnico-científica para identificar aditivos e funções e mitigar declarações de fabricantes que atribuam outra função tecnológica a um aromatizante.</p>
           <div class="fw-principle-box"><strong>Princípio central:</strong> regula-se o que o aditivo faz ou pode fazer no produto, e não apenas aquilo que o consumidor consegue perceber.</div>
         </article>
 
         <article class="fw-approach-card">
           <h4>2. Abordagem Sensorial (<em>Sensory-focused</em>)</h4>
-          <p>Fundamenta-se nas características perceptíveis do produto final — especialmente na presença de um <strong>sabor ou aroma característico</strong> claramente identificável e distinto do tabaco, antes ou durante o consumo (ex.: frutas, baunilha ou mentol).</p>
+          <p>Fundamenta-se nas características perceptíveis do produto final, especialmente na presença de um <strong>sabor ou aroma característico</strong> claramente identificável e distinto do tabaco, antes ou durante o consumo (ex.: frutas, baunilha ou mentol).</p>
           <p>Diferentemente da abordagem funcional, a simples presença da substância não configura infração se não houver efeito sensorial identificável; assim, concentrações abaixo do limiar de percepção podem permanecer permitidas e continuar alterando a palatabilidade.</p>
           <p><strong>Desafios:</strong> variabilidade individual e cultural na percepção sensorial, necessidade de painéis e infraestrutura laboratorial, além de inovações como <strong>agentes refrescantes sintéticos</strong> (ex.: agonistas de TRPM8) que causam sensação de frescor sem aroma ou sabor tradicional.</p>
           <div class="fw-principle-box"><strong>Princípio central:</strong> regula-se o resultado sensorial produzido pelo aditivo ou pela combinação de aditivos no produto final.</div>
@@ -3251,8 +3251,8 @@ function buildFrameworkDeepGuideHtml(lang) {
 
       <div class="fw-summary-box">
         <h3 class="fw-sub-block-title">Complementaridade, Abrangência e Recomendações do WHO TobReg (2025)</h3>
-        <p>As três abordagens não são mutuamente excludentes nem representam uma hierarquia rígida: podem ser combinadas em um mesmo marco regulatório. Além do tipo de restrição, a efetividade depende da abrangência sobre todas as categorias de produtos de tabaco e nicotina e sobre formas alternativas de incorporação — como <strong>cápsulas, filtros, papéis aromatizados e acessórios adicionados posteriormente pelo consumidor</strong>.</p>
-        <p>O relatório <strong>WHO TobReg (2025)</strong> recomenda definições amplas o suficiente para acompanhar inovações tecnológicas — incluindo substâncias sintéticas e análogos que produzem efeitos sensoriais sem aroma ou sabor tradicional — e preconiza a <strong>proibição abrangente de sabores (exceto tabaco)</strong> em todos os produtos de tabaco, nicotina e relacionados, abrangendo acessórios aromatizantes. Em síntese, a regulação eficaz deve integrar três dimensões: <strong>atratividade</strong>, <strong>dependência</strong> e <strong>toxicidade</strong>, especialmente para prevenir a iniciação entre crianças e adolescentes.</p>
+        <p>As três abordagens não são mutuamente excludentes nem representam uma hierarquia rígida: podem ser combinadas em um mesmo marco regulatório. Além do tipo de restrição, a efetividade depende da abrangência sobre todas as categorias de produtos de tabaco e nicotina e sobre formas alternativas de incorporação, como <strong>cápsulas, filtros, papéis aromatizados e acessórios adicionados posteriormente pelo consumidor</strong>.</p>
+        <p>O relatório <strong>WHO TobReg (2025)</strong> recomenda definições amplas o suficiente para acompanhar inovações tecnológicas, incluindo substâncias sintéticas e análogos que produzem efeitos sensoriais sem aroma ou sabor tradicional, e preconiza a <strong>proibição abrangente de sabores (exceto tabaco)</strong> em todos os produtos de tabaco, nicotina e relacionados, abrangendo acessórios aromatizantes. Em síntese, a regulação eficaz deve integrar três dimensões: <strong>atratividade</strong>, <strong>dependência</strong> e <strong>toxicidade</strong>, especialmente para prevenir a iniciação entre crianças e adolescentes.</p>
         <ol class="fw-refs-list">
           <li>Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies. <em>Tobacco Control</em>. 2024. <a href="https://doi.org/10.1136/tc-2024-058622" target="_blank" rel="noopener">doi:10.1136/tc-2024-058622</a> (pp. 2–4 e Tabela 3).</li>
           <li>World Health Organization. <em>WHO study group on tobacco product regulation: tenth report (WHO Technical Report Series, No. 1066)</em>. Geneva: WHO; 2025. Chapter 3: Flavours in tobacco and nicotine products: new developments, implications and regulation (pp. 63–110, seções 3.4, 3.7, 3.8 e 3.10).</li>
@@ -3265,7 +3265,7 @@ function buildFrameworkDeepGuideHtml(lang) {
     <div class="fw-intro-box">
       <p><strong>Classification of regulatory approaches to additives in tobacco and nicotine products:</strong> regulating additives is a core public health strategy to reduce product attractiveness, prevent initiation, and curb the development and maintenance of nicotine dependence.</p>
       <p>Regulatory policies act across three complementary domains: <strong>packaging and labelling</strong> (consumer communication), <strong>retail sales conditions</strong> (sales bans), and <strong>product composition and design</strong> (directly shaping physical/chemical properties and manufacturing). While the first two target commercial presentation and availability, product design interventions modify the product itself.</p>
-      <p>Following the taxonomy proposed by <strong>Oliveira da Silva &amp; Bialous (2024)</strong> and adopted in the Tenth Report of the WHO Study Group on Tobacco Product Regulation (<strong>WHO TobReg, 2025</strong> — <em>WHO TRS 1066</em>), product design measures fall into three primary approaches — <strong>Functional</strong>, <strong>Sensorial</strong>, and <strong>Health Concerns</strong> — which are distinct, complementary, and frequently combined within the same legal framework [1, 2].</p>
+      <p>Following the taxonomy proposed by <strong>Oliveira da Silva &amp; Bialous (2024)</strong> and adopted in the Tenth Report of the WHO Study Group on Tobacco Product Regulation (<strong>WHO TobReg, 2025</strong>, <em>WHO TRS 1066</em>), product design measures fall into three primary approaches, <strong>Functional</strong>, <strong>Sensorial</strong>, and <strong>Health Concerns</strong>, which are distinct, complementary, and frequently combined within the same legal framework [1, 2].</p>
     </div>
 
     <div class="fw-scheme-block">
@@ -3294,7 +3294,7 @@ function buildFrameworkDeepGuideHtml(lang) {
       <article class="fw-approach-card">
         <h4>1. Function-Focused Regulation (<em>Functional</em>)</h4>
         <p>Based on the technological role an additive plays in the product, regardless of the quantity used or whether the consumer can consciously detect it.</p>
-        <p>Regulations restrict or prohibit substance classes defined by their properties to impart, modify, enhance, or improve flavour/aroma, increase palatability, or make use more pleasant — often referencing authoritative lists such as <strong>JECFA</strong> (FAO/WHO) and <strong>FEMA</strong>.</p>
+        <p>Regulations restrict or prohibit substance classes defined by their properties to impart, modify, enhance, or improve flavour/aroma, increase palatability, or make use more pleasant, often referencing authoritative lists such as <strong>JECFA</strong> (FAO/WHO) and <strong>FEMA</strong>.</p>
         <p>Because prohibition does not require a noticeable characterizing flavour in the finished product, compounds such as <strong>menthol</strong> are captured even at subliminal levels below human sensory detection where they still mask harshness and modify tobacco taste.</p>
         <p><strong>Challenges:</strong> requires substantial technical-scientific capacity to verify additive identity and function and prevent manufacturers from declaring flavouring agents under alternative functional purposes.</p>
         <div class="fw-principle-box"><strong>Core principle:</strong> regulates what the additive does or can do in the product, not merely what consumers perceive.</div>
@@ -3302,7 +3302,7 @@ function buildFrameworkDeepGuideHtml(lang) {
 
       <article class="fw-approach-card">
         <h4>2. Sensory-Focused Regulation (<em>Sensorial</em>)</h4>
-        <p>Based on perceptible sensory attributes of the finished product — notably the presence of a clearly noticeable <strong>characterizing flavour or aroma</strong> other than tobacco, before or during consumption (e.g., fruit, vanilla, or menthol).</p>
+        <p>Based on perceptible sensory attributes of the finished product, notably the presence of a clearly noticeable <strong>characterizing flavour or aroma</strong> other than tobacco, before or during consumption (e.g., fruit, vanilla, or menthol).</p>
         <p>Unlike functional bans, merely adding a flavouring substance does not necessarily breach the rule unless a recognizable sensory effect is produced; consequently, subliminal concentrations may remain permitted while still improving palatability.</p>
         <p><strong>Challenges:</strong> subjective sensory perception across individuals and populations requiring specialized testing panels and laboratories, plus technological workarounds such as <strong>synthetic cooling agents</strong> (e.g., TRPM8 agonists) that impart cooling sensations without traditional aroma or taste.</p>
         <div class="fw-principle-box"><strong>Core principle:</strong> regulates the perceptible sensory outcome produced by the additive or additive blend in the final product.</div>
@@ -3410,8 +3410,8 @@ function buildFrameworkDeepGuideHtml(lang) {
 
     <div class="fw-summary-box">
       <h3 class="fw-sub-block-title">Complementarity, Scope &amp; WHO TobReg (2025) Recommendations</h3>
-      <p>These approaches are neither mutually exclusive nor strictly hierarchical and are often combined in comprehensive tobacco control laws. Beyond design rules, effectiveness relies on covering all tobacco and nicotine product categories as well as delivery workarounds — including <strong>flavour capsules, flavoured filters/papers, and post-purchase flavour accessories</strong>.</p>
-      <p>The <strong>WHO TobReg (2025)</strong> report recommends adopting broad, future-proof legal definitions covering synthetic coolants and chemical analogues that create sensory sensations without traditional flavours, and advocates a <strong>comprehensive ban on all flavours (except tobacco)</strong> across tobacco, nicotine, and related products, including flavour accessories. Overall, additive regulation must address three core dimensions — <strong>attractiveness</strong>, <strong>addictiveness</strong>, and <strong>toxicity</strong> — particularly to prevent youth initiation.</p>
+      <p>These approaches are neither mutually exclusive nor strictly hierarchical and are often combined in comprehensive tobacco control laws. Beyond design rules, effectiveness relies on covering all tobacco and nicotine product categories as well as delivery workarounds, including <strong>flavour capsules, flavoured filters/papers, and post-purchase flavour accessories</strong>.</p>
+      <p>The <strong>WHO TobReg (2025)</strong> report recommends adopting broad, future-proof legal definitions covering synthetic coolants and chemical analogues that create sensory sensations without traditional flavours, and advocates a <strong>comprehensive ban on all flavours (except tobacco)</strong> across tobacco, nicotine, and related products, including flavour accessories. Overall, additive regulation must address three core dimensions, <strong>attractiveness</strong>, <strong>addictiveness</strong>, and <strong>toxicity</strong>, particularly to prevent youth initiation.</p>
       <ol class="fw-refs-list">
         <li>Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies. <em>Tobacco Control</em>. 2024. <a href="https://doi.org/10.1136/tc-2024-058622" target="_blank" rel="noopener">doi:10.1136/tc-2024-058622</a> (pp. 2–4 &amp; Table 3).</li>
         <li>World Health Organization. <em>WHO study group on tobacco product regulation: tenth report (WHO Technical Report Series, No. 1066)</em>. Geneva: WHO; 2025. Chapter 3: Flavours in tobacco and nicotine products: new developments, implications and regulation (pp. 63–110, Sections 3.4, 3.7, 3.8 &amp; 3.10).</li>
@@ -4109,11 +4109,11 @@ function renderSiteDates() {
   if (aboutLicenseEl) {
     aboutLicenseEl.innerHTML = state.lang === 'pt'
       ? `
-        <li><strong>Dados, perfis regulatórios, textos e figuras:</strong> <a href="${CC_BY_URL}" target="_blank" rel="noopener">Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</a> — reprodução e adaptação permitidas mediante citação obrigatória da autoria.</li>
+        <li><strong>Dados, perfis regulatórios, textos e figuras:</strong> <a href="${CC_BY_URL}" target="_blank" rel="noopener">Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</a>, reprodução e adaptação permitidas mediante citação obrigatória da autoria.</li>
         <li><strong>Código-fonte da plataforma e agentes:</strong> <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">Licença MIT</a> (Copyright &copy; 2026 André Luiz Oliveira da Silva).</li>
       `
       : `
-        <li><strong>Datasets, regulatory profiles, texts &amp; figures:</strong> <a href="${CC_BY_URL}" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International (CC BY 4.0)</a> — free to share and adapt with required author attribution.</li>
+        <li><strong>Datasets, regulatory profiles, texts &amp; figures:</strong> <a href="${CC_BY_URL}" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>, free to share and adapt with required author attribution.</li>
         <li><strong>Platform &amp; agent source code:</strong> <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT License</a> (Copyright &copy; 2026 André Luiz Oliveira da Silva).</li>
       `;
   }
