@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261203b" />
+  <link rel="stylesheet" href="styles.css?v=20261203c" />
 </head>
 <body>
   <header class="topbar">
@@ -476,7 +476,10 @@
     <div class="drawer-header">
       <div>
         <div class="drawer-badges" id="drawer-badges"></div>
-        <h2 id="drawer-title" data-i18n="th_jurisdiction">Jurisdiction</h2>
+        <div class="drawer-title-row">
+          <img id="drawer-flag" class="drawer-flag" alt="" width="36" height="27" hidden />
+          <h2 id="drawer-title" data-i18n="th_jurisdiction">Jurisdiction</h2>
+        </div>
       </div>
       <button id="drawer-close" class="drawer-close-btn" type="button" data-i18n-aria="drawer_close_aria" aria-label="Close panel">✕</button>
     </div>
@@ -657,6 +660,6 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261203b"></script>
+  <script src="app.js?v=20261203c"></script>
 </body>
 </html>

@@ -1732,6 +1732,40 @@ function getCountryRecentAlerts(j) {
     .slice(0, 5);
 }
 
+const ISO3_TO_ISO2 = {
+  ALB: 'al', ATG: 'ag', AUS: 'au', AUT: 'at', BHR: 'bh',
+  BEL: 'be', BMU: 'bm', BRA: 'br', BGR: 'bg', CPV: 'cv',
+  CAN: 'ca', CHN: 'cn', HKG: 'hk', COG: 'cg', HRV: 'hr',
+  CYP: 'cy', CZE: 'cz', DNK: 'dk', EST: 'ee', ETH: 'et',
+  FIN: 'fi', FRA: 'fr', DEU: 'de', GRC: 'gr', HUN: 'hu',
+  IRN: 'ir', IRL: 'ie', ITA: 'it', KIR: 'ki', KWT: 'kw',
+  LVA: 'lv', LTU: 'lt', LUX: 'lu', MLT: 'mt', MRT: 'mr',
+  MUS: 'mu', MDA: 'md', MNE: 'me', NLD: 'nl', NER: 'ne',
+  NGA: 'ng', NOR: 'no', OMN: 'om', PHL: 'ph', POL: 'pl',
+  PRT: 'pt', QAT: 'qa', ROU: 'ro', SAU: 'sa', SEN: 'sn',
+  SLE: 'sl', SVK: 'sk', SVN: 'si', ESP: 'es', LKA: 'lk',
+  SWE: 'se', TUR: 'tr', UGA: 'ug', UKR: 'ua', ARE: 'ae',
+  GBR: 'gb', USA: 'us', URY: 'uy',
+  EUR: 'eu', ARG: 'ar', CHL: 'cl', COL: 'co', MEX: 'mx',
+  NZL: 'nz', SGP: 'sg', JPN: 'jp', KOR: 'kr', IND: 'in',
+  ZAF: 'za', CHE: 'ch', ISL: 'is', THA: 'th', VNM: 'vn',
+  IDN: 'id', MYS: 'my', TWN: 'tw', MAC: 'mo', RUS: 'ru',
+  ISR: 'il', EGY: 'eg', KEN: 'ke', PER: 'pe', ECU: 'ec',
+  CRI: 'cr', PAN: 'pa', SRB: 'rs', BIH: 'ba', MKD: 'mk',
+  GEO: 'ge', ARM: 'am', AZE: 'az', KAZ: 'kz', BLR: 'by',
+  PRI: 'pr',
+};
+
+function getCountryFlagUrls(j) {
+  const iso2 = (j?.iso2 || ISO3_TO_ISO2[j?.iso3] || '').toLowerCase();
+  if (!iso2) return null;
+  return {
+    iso2,
+    primary: `https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/flags/4x3/${iso2}.svg`,
+    fallback: `https://flagcdn.com/${iso2}.svg`,
+  };
+}
+
 function openCountryDrawer(iso) {
   const j = state.policies.jurisdictions.find((x) => x.iso3 === iso);
   if (!j) return;
@@ -1742,7 +1776,29 @@ function openCountryDrawer(iso) {
   const updateBadgeText = state.lang === 'pt' ? 'Atualização 2025–2026' : '2025–2026 Update';
   const blocLabel = j.regional_bloc === 'EU' && state.lang === 'pt' ? 'UE' : j.regional_bloc;
 
-  document.getElementById('drawer-title').textContent = `${getJurisdictionName(j)} · ${j.iso3}`;
+  const jName = getJurisdictionName(j);
+  document.getElementById('drawer-title').textContent = `${jName} · ${j.iso3}`;
+  const flagEl = document.getElementById('drawer-flag');
+  const flagUrls = getCountryFlagUrls(j);
+  if (flagEl && flagUrls) {
+    flagEl.dataset.fallbackTried = '';
+    flagEl.onerror = () => {
+      if (!flagEl.dataset.fallbackTried) {
+        flagEl.dataset.fallbackTried = '1';
+        flagEl.src = flagUrls.fallback;
+      } else {
+        flagEl.hidden = true;
+      }
+    };
+    flagEl.alt = state.lang === 'pt' ? `Bandeira de ${jName}` : `${jName} flag`;
+    flagEl.src = flagUrls.primary;
+    flagEl.hidden = false;
+  } else if (flagEl) {
+    flagEl.onerror = null;
+    flagEl.hidden = true;
+    flagEl.removeAttribute('src');
+    flagEl.alt = '';
+  }
   document.getElementById('drawer-badges').innerHTML = `
     <span class="badge badge-navy">${j.who_region}</span>
     ${blocLabel ? `<span class="badge badge-blue">${blocLabel}</span>` : ''}
