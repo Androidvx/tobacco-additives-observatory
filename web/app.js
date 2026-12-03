@@ -3128,7 +3128,7 @@ function buildFrameworkDeepGuideHtml(lang) {
             <div class="fw-scheme-card-q">“Quais riscos a substância apresenta?”</div>
           </div>
         </div>
-        <p class="fw-caption">Abordagens regulatórias distintas, complementares e não mutuamente excludentes. Elaboração com base em Oliveira da Silva &amp; Bialous (2024) e WHO TobReg (2025).</p>
+        <p class="fw-caption">Abordagens regulatórias distintas, complementares e não mutuamente excludentes. Elaboração com base em Oliveira da Silva &amp; Bialous (2024)</p>
       </div>
 
       <div class="fw-approach-grid">
@@ -3287,7 +3287,7 @@ function buildFrameworkDeepGuideHtml(lang) {
           <div class="fw-scheme-card-q">“What harms or risks does the substance pose?”</div>
         </div>
       </div>
-      <p class="fw-caption">Distinct, complementary, and non-mutually exclusive regulatory approaches. Based on Oliveira da Silva &amp; Bialous (2024) and WHO TobReg (2025).</p>
+      <p class="fw-caption">Distinct, complementary, and non-mutually exclusive regulatory approaches. Based on Oliveira da Silva &amp; Bialous (2024)</p>
     </div>
 
     <div class="fw-approach-grid">
