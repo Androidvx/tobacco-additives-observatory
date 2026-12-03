@@ -3464,7 +3464,7 @@ function renderTaxonomyGuideModal() {
         <strong>Como ler as cores do mapa (“Perfil Regulatório”):</strong> como um mesmo país pode adotar várias medidas, o mapa colore cada jurisdição pela camada mais abrangente em vigor (ex.: <em>Funcional</em> supera <em>Sensorial</em>, pois bloqueia também concentrações subliminares), enquanto a gaveta do país e o Diretório mostram todas as 5 marcações individuais.
       </div>
       <div class="guide-cta-bar">
-        <span class="muted-note">Quer ver a comparação completa, o exemplo prático do mentol, vantagens/desvantagens (OMS) e referências?</span>
+        <span class="muted-note">Quer ver a explicação científica completa, matriz comparativa, exemplos, tabela de vantagens/desvantagens, citações e referências?</span>
         <button id="btn-go-full-framework" class="btn-primary" type="button" onclick="jumpToFullFramework()">
           ${escapeHtml(t('btn_open_full_framework'))}
         </button>
@@ -3509,7 +3509,7 @@ function renderTaxonomyGuideModal() {
         <strong>How to read the Map (“Regulatory Profile”):</strong> because countries frequently combine policies, each country is coloured on the map by its broadest active layer (e.g., <em>Functional</em> blocks even subliminal levels, whereas <em>Sensorial</em> targets noticeable flavours). Open any country drawer or the Directory to see all five categories individually.
       </div>
       <div class="guide-cta-bar">
-        <span class="muted-note">Need the full scientific explanation, comparison matrix, menthol example, WHO pros/cons table &amp; citations?</span>
+        <span class="muted-note">Need the full scientific explanation, comparison matrix, examples, pros/cons table &amp; citations and references?</span>
         <button id="btn-go-full-framework" class="btn-primary" type="button" onclick="jumpToFullFramework()">
           ${escapeHtml(t('btn_open_full_framework'))}
         </button>
