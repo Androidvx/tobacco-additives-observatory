@@ -3371,9 +3371,20 @@ function renderTaxonomyGuideModal() {
   bodyEl.innerHTML = isPt
     ? `
       <p class="guide-lead">
-        Sem precisar recorrer ao artigo original, este resumo explica o que significa cada categoria exibida nas legendas do mapa, nas colunas do Diretório e nas gavetas dos países. Um país pode combinar várias categorias ao mesmo tempo (elas são <strong>complementares</strong>).
+        Guia rápido das categorias regulatórias.
       </p>
       <div class="guide-quick-grid">
+        <div class="guide-quick-card">
+          <span class="badge badge-slate">1 · Comunicação</span>
+          <h4>Embalagem e Rotulagem (<em>Packaging &amp; Labelling</em>)</h4>
+          <p>Proíbe palavras, imagens ou descritores de sabores/alimentos na embalagem e no rótulo, sem necessariamente proibir o ingrediente dentro do produto.</p>
+        </div>
+        <div class="guide-quick-card">
+          <span class="badge badge-green">2 · Comércio / Varejo</span>
+          <h4>Proibição de Venda (<em>Sales Ban</em>)</h4>
+          <p>Veda que lojas e pontos de venda comercializem produtos aromatizados ao consumidor (modelo muito comum em leis estaduais e municipais, como nos EUA e Canadá).</p>
+          <p class="guide-quick-q">Foco: disponibilidade comercial no varejo.</p>
+        </div>
         <div class="guide-quick-card">
           <span class="badge badge-navy">3A · Design do Produto</span>
           <h4>Funcional (<em>Functional</em>)</h4>
@@ -3386,22 +3397,11 @@ function renderTaxonomyGuideModal() {
           <p>Proíbe produtos com <strong>sabor ou aroma característico claramente perceptível</strong> diferente de tabaco (ex.: frutas, baunilha, mentol forte).</p>
           <p class="guide-quick-q">Pergunta-chave: qual sabor ou aroma é percebido?</p>
         </div>
-        <div class="guide-quick-card">
+        <div class="guide-quick-card" style="grid-column: 1 / -1;">
           <span class="badge badge-amber">3C · Design do Produto</span>
           <h4>Riscos à Saúde (<em>Health Concerns</em>)</h4>
           <p>Restringe compostos <strong>carcinogênicos/mutagênicos/tóxicos à reprodução (CMR)</strong>, corantes de emissão, estimulantes ou aditivos que <strong>aumentam a absorção de nicotina</strong>.</p>
           <p class="guide-quick-q">Pergunta-chave: quais riscos tóxicos ou de dependência apresenta?</p>
-        </div>
-        <div class="guide-quick-card">
-          <span class="badge badge-green">2 · Comércio / Varejo</span>
-          <h4>Proibição de Venda (<em>Sales Ban</em>)</h4>
-          <p>Veda que lojas e pontos de venda comercializem produtos aromatizados ao consumidor (modelo muito comum em leis estaduais e municipais, como nos EUA e Canadá).</p>
-          <p class="guide-quick-q">Foco: disponibilidade comercial no varejo.</p>
-        </div>
-        <div class="guide-quick-card" style="grid-column: 1 / -1;">
-          <span class="badge badge-slate">1 · Comunicação</span>
-          <h4>Embalagem e Rotulagem (<em>Packaging &amp; Labelling</em>)</h4>
-          <p>Proíbe palavras, imagens ou descritores de sabores/alimentos na embalagem e no rótulo, sem necessariamente proibir o ingrediente dentro do produto.</p>
         </div>
       </div>
       <div class="guide-map-note">
@@ -3416,9 +3416,20 @@ function renderTaxonomyGuideModal() {
     `
     : `
       <p class="guide-lead">
-        Without needing to read the 2024 paper first, this quick guide explains the five regulatory categories shown in the map legend, Directory columns, and Country Drawers. Categories are <strong>complementary</strong> — one country often combines several at once.
+        Quick guide of regulatory categories.
       </p>
       <div class="guide-quick-grid">
+        <div class="guide-quick-card">
+          <span class="badge badge-slate">1 · Consumer Communication</span>
+          <h4>Packaging &amp; Labelling</h4>
+          <p>Prohibits flavour wording, imagery, or descriptors on packs and labels without necessarily banning the internal additive itself.</p>
+        </div>
+        <div class="guide-quick-card">
+          <span class="badge badge-green">2 · Retail Sales</span>
+          <h4>Sales Ban</h4>
+          <p>Prohibits retailers from selling flavoured products to consumers (especially common across subnational state, provincial, and city laws such as the US and Canada).</p>
+          <p class="guide-quick-q">Focus: commercial retail availability.</p>
+        </div>
         <div class="guide-quick-card">
           <span class="badge badge-navy">3A · Product Design</span>
           <h4>Functional</h4>
@@ -3431,22 +3442,11 @@ function renderTaxonomyGuideModal() {
           <p>Bans products with a <strong>clearly noticeable characterizing taste or aroma</strong> other than tobacco (e.g., fruit, vanilla, or noticeable menthol).</p>
           <p class="guide-quick-q">Core question: which taste or aroma is perceived?</p>
         </div>
-        <div class="guide-quick-card">
+        <div class="guide-quick-card" style="grid-column: 1 / -1;">
           <span class="badge badge-amber">3C · Product Design</span>
           <h4>Health Concerns</h4>
           <p>Restricts <strong>carcinogenic, mutagenic, or reprotoxic (CMR)</strong> chemicals, emission colourants, stimulants, or additives that <strong>boost nicotine uptake</strong>.</p>
           <p class="guide-quick-q">Core question: what toxic or dependence risks does it pose?</p>
-        </div>
-        <div class="guide-quick-card">
-          <span class="badge badge-green">2 · Retail Sales</span>
-          <h4>Sales Ban</h4>
-          <p>Prohibits retailers from selling flavoured products to consumers (especially common across subnational state, provincial, and city laws such as the US and Canada).</p>
-          <p class="guide-quick-q">Focus: commercial retail availability.</p>
-        </div>
-        <div class="guide-quick-card" style="grid-column: 1 / -1;">
-          <span class="badge badge-slate">1 · Consumer Communication</span>
-          <h4>Packaging &amp; Labelling</h4>
-          <p>Prohibits flavour wording, imagery, or descriptors on packs and labels without necessarily banning the internal additive itself.</p>
         </div>
       </div>
       <div class="guide-map-note">
