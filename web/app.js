@@ -209,8 +209,8 @@ const I18N = {
     th_category: 'Categoria',
     th_source: 'Fonte',
     th_scope: 'Escopo e Notas',
-    btn_cat_guide: '? Entender categorias',
-    btn_cat_guide_short: '? Guia',
+    btn_cat_guide: 'Entender categorias',
+    btn_cat_guide_short: 'Guia',
     btn_cat_guide_title: 'Abrir guia rápido das categorias regulatórias',
     tax_guide_modal_title: 'Guia Rápido — Categorias Regulatórias',
     btn_open_full_framework: 'Ver explicação completa da Classificação Regulatória →',
@@ -423,8 +423,8 @@ const I18N = {
     th_category: 'Category',
     th_source: 'Source',
     th_scope: 'Scope & Notes',
-    btn_cat_guide: '? Understand categories',
-    btn_cat_guide_short: '? Guide',
+    btn_cat_guide: 'Understand categories',
+    btn_cat_guide_short: 'Guide',
     btn_cat_guide_title: 'Open quick guide to regulatory categories',
     tax_guide_modal_title: 'Quick Guide — Regulatory Categories',
     btn_open_full_framework: 'Read full Regulatory Classification Guide →',
@@ -1907,7 +1907,7 @@ function openCountryDrawer(iso) {
       <div class="drawer-meta-card">
         <div class="drawer-heading-row">
           <h3>${state.lang === 'pt' ? 'Taxonomia (Oliveira da Silva & Bialous, 2024)' : 'Taxonomy (Oliveira da Silva & Bialous, 2024)'}</h3>
-          <button type="button" class="help-pill-btn" onclick="openTaxonomyGuideModal()" title="${escapeHtml(t('btn_cat_guide_title'))}">${escapeHtml(t('btn_cat_guide_short'))}</button>
+          <button type="button" class="help-pill-btn" onclick="openTaxonomyGuideModal()" title="${escapeHtml(t('btn_cat_guide_title'))}"><svg class="help-pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg><span>${escapeHtml(t('btn_cat_guide_short'))}</span></button>
         </div>
         <div class="tax-grid">
           ${taxItems

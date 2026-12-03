@@ -1070,9 +1070,9 @@ code {
 .help-pill-btn {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 5px;
   padding: 2px 9px;
-  border-radius: 999px;
+  border-radius: 5px;
   border: 1px solid #b91c1c;
   background: #dc2626;
   color: #ffffff;
@@ -1089,6 +1089,13 @@ code {
 .help-pill-btn:hover {
   background: #b91c1c;
   border-color: #991b1b;
+}
+
+.help-pill-icon {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  display: block;
 }
 
 .legend-help-btn {
