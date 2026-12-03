@@ -3110,7 +3110,7 @@ function buildFrameworkDeepGuideHtml(lang) {
       </div>
 
       <div class="fw-scheme-block">
-        <h3>Esquema 1 — Abordagens de Concepção do Produto (<em>Product Design</em>)</h3>
+        <h3>Abordagens de Concepção do Produto (<em>Product Design</em>)</h3>
         <div class="fw-scheme-grid">
           <div class="fw-scheme-card">
             <div class="fw-scheme-card-title">1. Funcional</div>
@@ -3269,7 +3269,7 @@ function buildFrameworkDeepGuideHtml(lang) {
     </div>
 
     <div class="fw-scheme-block">
-      <h3>Schematic 1 — Product Design Regulatory Approaches</h3>
+      <h3>Product Design Regulatory Approaches</h3>
       <div class="fw-scheme-grid">
         <div class="fw-scheme-card">
           <div class="fw-scheme-card-title">1. Functional</div>
