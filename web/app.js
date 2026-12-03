@@ -1299,7 +1299,7 @@ function renderLegend() {
       : 'Prohibits flavour wording or imagery on packaging without banning internal additives.',
   };
   const helpBtnHtml = showOverlayKeys
-    ? `<button type="button" class="legend-help-btn" onclick="openTaxonomyGuideModal()">${state.lang === 'pt' ? '? O que significam?' : '? What do these mean?'}</button>`
+    ? `<button type="button" class="legend-help-btn" onclick="openTaxonomyGuideModal()">${state.lang === 'pt' ? 'O que significam?' : 'What do these mean?'}</button>`
     : '';
 
   el.innerHTML = `
