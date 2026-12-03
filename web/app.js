@@ -209,6 +209,11 @@ const I18N = {
     th_category: 'Categoria',
     th_source: 'Fonte',
     th_scope: 'Escopo e Notas',
+    btn_cat_guide: '? Entender categorias',
+    btn_cat_guide_short: '? Guia',
+    btn_cat_guide_title: 'Abrir guia rápido das categorias regulatórias',
+    tax_guide_modal_title: 'Guia Rápido — Categorias Regulatórias',
+    btn_open_full_framework: 'Ver explicação completa da Classificação Regulatória →',
     fw_title: 'Estrutura de Classificação Regulatória',
     fw_sub: 'Taxonomia proposta por Oliveira da Silva & Bialous (Tobacco Control, 2024) e adotada pelo Grupo de Estudos da OMS (2025) para subsidiar os Artigos 9 e 10 da CQCT.',
     fw_t33_title: 'Vantagens e Desvantagens por Tipo de Política',
@@ -418,6 +423,11 @@ const I18N = {
     th_category: 'Category',
     th_source: 'Source',
     th_scope: 'Scope & Notes',
+    btn_cat_guide: '? Understand categories',
+    btn_cat_guide_short: '? Guide',
+    btn_cat_guide_title: 'Open quick guide to regulatory categories',
+    tax_guide_modal_title: 'Quick Guide — Regulatory Categories',
+    btn_open_full_framework: 'Read full Regulatory Classification Guide →',
     fw_title: 'Regulatory Classification Framework',
     fw_sub: 'Taxonomy proposed by Oliveira da Silva & Bialous (Tobacco Control, 2024) and adopted by the WHO Study Group (2025) to support WHO FCTC Articles 9 & 10.',
     fw_t33_title: 'Advantages & Disadvantages by Policy Type',
@@ -1271,18 +1281,39 @@ function renderLegend() {
   const hint = state.lang === 'pt' ? 'clique para filtrar' : 'click to isolate';
   const el = document.getElementById('map-legend');
   const showOverlayKeys = state.layer === 'taxonomy';
+  const legendTipByKey = {
+    functional: state.lang === 'pt'
+      ? 'Proíbe aditivos pela sua função no produto (ex.: aromatizar ou mascarar sabor), independentemente da concentração percebida.'
+      : 'Bans additives by technological function (e.g., flavouring or palatability) regardless of whether taste is noticeable.',
+    sensorial_health: state.lang === 'pt'
+      ? 'Combina proibição de sabores característicos perceptíveis (Sensorial) com restrições a substâncias tóxicas CMR ou que facilitam absorção de nicotina (Riscos à Saúde).'
+      : 'Combines bans on noticeable characterizing flavours (Sensorial) with limits on CMR toxicants or nicotine-uptake additives (Health Concerns).',
+    sensorial_sales: state.lang === 'pt'
+      ? 'Veda produtos com odor/sabor característico perceptível diferente de tabaco e/ou proíbe sua venda no varejo.'
+      : 'Prohibits characterizing smells/tastes other than tobacco and/or bans retail sales of flavoured products.',
+    health_only: state.lang === 'pt'
+      ? 'Restringe aditivos tóxicos (CMR), corantes de emissão, estimulantes ou facilitadores da absorção de nicotina.'
+      : 'Restricts CMR toxicants, emission colourants, stimulants, or additives enhancing nicotine uptake.',
+    packaging_only: state.lang === 'pt'
+      ? 'Proíbe menções ou imagens de sabores apenas na embalagem/rotulagem, sem vetar o ingrediente interno.'
+      : 'Prohibits flavour wording or imagery on packaging without banning internal additives.',
+  };
+  const helpBtnHtml = showOverlayKeys
+    ? `<button type="button" class="legend-help-btn" onclick="openTaxonomyGuideModal()">${state.lang === 'pt' ? '? O que significam?' : '? What do these mean?'}</button>`
+    : '';
 
   el.innerHTML = `
     <div class="legend-title">
-      <span>${escapeHtml(title)}</span>
+      <span>${escapeHtml(title)}${helpBtnHtml ? ` · ${helpBtnHtml}` : ''}</span>
       <span class="legend-hint">${hint}</span>
     </div>
     <div class="legend-list">
       ${cfg.categories
         .map((c) => {
           const dimmed = state.legendFocus && state.legendFocus !== c.key ? 'dimmed' : '';
+          const tip = legendTipByKey[c.key] ? ` title="${escapeHtml(legendTipByKey[c.key])}"` : '';
           return `
-            <div class="legend-item ${dimmed}" data-key="${c.key}">
+            <div class="legend-item ${dimmed}" data-key="${c.key}"${tip}>
               <span class="legend-swatch" style="${buildSwatchCssStyle(c.color, c.hatch || null)}"></span>
               <span>${escapeHtml(state.lang === 'pt' ? c.pt : c.en)}</span>
             </div>
@@ -1818,7 +1849,10 @@ function openCountryDrawer(iso) {
 
     <div class="drawer-meta-grid">
       <div class="drawer-meta-card">
-        <h3>${state.lang === 'pt' ? 'Taxonomia (Oliveira da Silva & Bialous, 2024)' : 'Taxonomy (Oliveira da Silva & Bialous, 2024)'}</h3>
+        <div class="drawer-heading-row">
+          <h3>${state.lang === 'pt' ? 'Taxonomia (Oliveira da Silva & Bialous, 2024)' : 'Taxonomy (Oliveira da Silva & Bialous, 2024)'}</h3>
+          <button type="button" class="help-pill-btn" onclick="openTaxonomyGuideModal()" title="${escapeHtml(t('btn_cat_guide_title'))}">${escapeHtml(t('btn_cat_guide_short'))}</button>
+        </div>
         <div class="tax-grid">
           ${taxItems
             .map(([k, lbl]) => `<div class="tax-pill ${tx[k] ? 'active' : ''}">${tx[k] ? '✓ ' : '— '}${escapeHtml(lbl)}</div>`)
@@ -2889,6 +2923,11 @@ function renderFramework() {
     )
     .join('');
 
+  const deepGuideEl = document.getElementById('framework-deep-guide');
+  if (deepGuideEl) {
+    deepGuideEl.innerHTML = buildFrameworkDeepGuideHtml(state.lang);
+  }
+
   document.getElementById('table-3-3-tbody').innerHTML = fw.table_3_3_comparison
     .map((row) => {
       const pros = state.lang === 'pt' ? row.pros_pt : row.pros_en;
@@ -2974,10 +3013,13 @@ function renderFramework() {
           <div><strong>CMR:</strong> Substâncias Carcinogênicas, Mutagênicas e Tóxicas à Reprodução</div>
           <div><strong>CQCT / FCTC:</strong> Convenção-Quadro para o Controle do Tabaco da OMS</div>
           <div><strong>EUTPD:</strong> European Union Tobacco Products Directive (Diretiva 2014/40/UE)</div>
+          <div><strong>FEMA:</strong> Flavour and Extract Manufacturers Association</div>
           <div><strong>GCC / GSO:</strong> Conselho de Cooperação do Golfo / Organização de Padronização do Golfo</div>
           <div><strong>HTP:</strong> Heated Tobacco Products (Produtos de Tabaco Aquecido)</div>
+          <div><strong>JECFA:</strong> Comitê Conjunto FAO/OMS de Especialistas em Aditivos Alimentares</div>
           <div><strong>RYO:</strong> Roll-Your-Own (Tabaco para enrolar)</div>
           <div><strong>TRPM8:</strong> Receptor sensorial de frio (alvo de agentes refrigerantes sintéticos)</div>
+          <div><strong>WHO TobReg:</strong> Grupo de Estudos da OMS sobre Regulação de Produtos de Tabaco</div>
           <div><strong>CTFK / ANRF / PHLC:</strong> Campaign for Tobacco-Free Kids / American Nonsmokers' Rights Foundation / Public Health Law Center</div>
           <div><strong>ENDS:</strong> Electronic Nicotine Delivery Systems (cigarros eletrônicos / vapes)</div>
         </div>
@@ -2988,16 +3030,461 @@ function renderFramework() {
           <div><strong>CMR:</strong> Carcinogenic, Mutagenic and Reprotoxic substances</div>
           <div><strong>FCTC:</strong> WHO Framework Convention on Tobacco Control</div>
           <div><strong>EUTPD:</strong> European Union Tobacco Products Directive (2014/40/EU)</div>
+          <div><strong>FEMA:</strong> Flavour and Extract Manufacturers Association</div>
           <div><strong>GCC / GSO:</strong> Gulf Cooperation Council / GCC Standardization Organization</div>
           <div><strong>HTP:</strong> Heated Tobacco Products</div>
+          <div><strong>JECFA:</strong> Joint FAO/WHO Expert Committee on Food Additives</div>
           <div><strong>RYO:</strong> Roll-Your-Own tobacco</div>
           <div><strong>TRPM8:</strong> Cold-sensing receptor (targeted by synthetic cooling agents)</div>
+          <div><strong>WHO TobReg:</strong> WHO Study Group on Tobacco Product Regulation</div>
           <div><strong>CTFK / ANRF / PHLC:</strong> Campaign for Tobacco-Free Kids / American Nonsmokers' Rights Foundation / Public Health Law Center</div>
           <div><strong>ENDS:</strong> Electronic Nicotine Delivery Systems (e-cigarettes / vapes)</div>
         </div>
       `;
   }
 }
+
+function buildFrameworkDeepGuideHtml(lang) {
+  if (lang === 'pt') {
+    return `
+      <div class="fw-intro-box">
+        <p><strong>Classificação das abordagens regulatórias de aditivos em produtos de tabaco e nicotina:</strong> a regulação de aditivos constitui uma estratégia central de saúde pública para reduzir a atratividade dos produtos, prevenir a iniciação ao consumo e limitar o desenvolvimento e a manutenção da dependência de nicotina.</p>
+        <p>As políticas regulatórias podem atuar sobre a <strong>rotulagem e apresentação dos produtos</strong> (comunicação com o consumidor), as <strong>condições de comercialização</strong> (proibições de venda no varejo) e a própria <strong>composição e concepção dos produtos (<em>product design</em>)</strong>, que interfere diretamente nas características físicas e químicas do produto e em seu processo de fabricação.</p>
+        <p>Conforme a taxonomia proposta por <strong>Oliveira da Silva &amp; Bialous (2024)</strong> e incorporada ao décimo relatório do Grupo de Estudos da OMS sobre Regulação de Produtos de Tabaco (<strong>WHO TobReg, 2025</strong> — <em>WHO TRS 1066</em>), as políticas voltadas ao <em>product design</em> dividem-se em três abordagens principais — <strong>Funcional</strong>, <strong>Sensorial</strong> e baseada em <strong>Preocupações com a Saúde</strong> — que são distintas, complementares e frequentemente combinadas em um mesmo marco legal [1, 2].</p>
+      </div>
+
+      <div class="fw-scheme-block">
+        <h3>Esquema 1 — Abordagens de Concepção do Produto (<em>Product Design</em>)</h3>
+        <div class="fw-scheme-grid">
+          <div class="fw-scheme-card">
+            <div class="fw-scheme-card-title">1. Funcional</div>
+            <div class="fw-scheme-card-focus">Função do aditivo</div>
+            <div class="fw-scheme-card-q">“O que a substância faz no produto?”</div>
+          </div>
+          <div class="fw-scheme-card">
+            <div class="fw-scheme-card-title">2. Sensorial</div>
+            <div class="fw-scheme-card-focus">Percepção do consumidor</div>
+            <div class="fw-scheme-card-q">“Qual sabor ou aroma é percebido?”</div>
+          </div>
+          <div class="fw-scheme-card">
+            <div class="fw-scheme-card-title">3. Preocupações com a Saúde</div>
+            <div class="fw-scheme-card-focus">Efeitos sobre a saúde</div>
+            <div class="fw-scheme-card-q">“Quais riscos a substância apresenta?”</div>
+          </div>
+        </div>
+        <p class="fw-caption">Abordagens regulatórias distintas, complementares e não mutuamente excludentes. Elaboração com base em Oliveira da Silva &amp; Bialous (2024) e WHO TobReg (2025).</p>
+      </div>
+
+      <div class="fw-approach-grid">
+        <article class="fw-approach-card">
+          <h4>1. Abordagem Funcional (<em>Function-focused</em>)</h4>
+          <p>Fundamenta-se na função desempenhada pelo aditivo no produto, independentemente da quantidade utilizada ou da capacidade de o consumidor perceber sua presença.</p>
+          <p>Restringe ou proíbe categorias de substâncias em razão de suas propriedades para conferir, modificar, intensificar ou melhorar o sabor e o aroma, aumentar a palatabilidade ou tornar o consumo mais agradável, podendo apoiar-se em listas técnicas como as do <strong>JECFA</strong> (FAO/OMS) e da <strong>FEMA</strong>.</p>
+          <p>Por não depender de um sabor característico no produto final, alcança substâncias aromatizantes — como o <strong>mentol</strong> — mesmo em concentrações subliminares, abaixo do limiar de percepção, que reduzem a irritação e suavizam o tabaco.</p>
+          <p><strong>Desafios:</strong> exige elevada capacidade técnico-científica para identificar aditivos e funções e mitigar declarações de fabricantes que atribuam outra função tecnológica a um aromatizante.</p>
+          <div class="fw-principle-box"><strong>Princípio central:</strong> regula-se o que o aditivo faz ou pode fazer no produto, e não apenas aquilo que o consumidor consegue perceber.</div>
+        </article>
+
+        <article class="fw-approach-card">
+          <h4>2. Abordagem Sensorial (<em>Sensory-focused</em>)</h4>
+          <p>Fundamenta-se nas características perceptíveis do produto final — especialmente na presença de um <strong>sabor ou aroma característico</strong> claramente identificável e distinto do tabaco, antes ou durante o consumo (ex.: frutas, baunilha ou mentol).</p>
+          <p>Diferentemente da abordagem funcional, a simples presença da substância não configura infração se não houver efeito sensorial identificável; assim, concentrações abaixo do limiar de percepção podem permanecer permitidas e continuar alterando a palatabilidade.</p>
+          <p><strong>Desafios:</strong> variabilidade individual e cultural na percepção sensorial, necessidade de painéis e infraestrutura laboratorial, além de inovações como <strong>agentes refrescantes sintéticos</strong> (ex.: agonistas de TRPM8) que causam sensação de frescor sem aroma ou sabor tradicional.</p>
+          <div class="fw-principle-box"><strong>Princípio central:</strong> regula-se o resultado sensorial produzido pelo aditivo ou pela combinação de aditivos no produto final.</div>
+        </article>
+
+        <article class="fw-approach-card">
+          <h4>3. Preocupações com a Saúde (<em>Health concerns</em>)</h4>
+          <p>Fundamenta-se nas propriedades toxicológicas das substâncias e em seus potenciais efeitos nocivos e sobre a dependência de nicotina, independentemente de conferirem sabor ou aroma. Abrange especialmente:</p>
+          <ul>
+            <li>Substâncias <strong>carcinogênicas</strong>, <strong>mutagênicas</strong> e <strong>tóxicas à reprodução ou teratogênicas (CMR)</strong>;</li>
+            <li>Aditivos que <strong>aumentam a absorção de nicotina</strong> (ex.: compostos alcalinizantes/amônia) ou reforçam o potencial de dependência.</li>
+          </ul>
+          <p>Alcança compostos prejudiciais antes mesmo da combustão, mas, isoladamente, pode não restringir aditivos que elevam a atratividade e a iniciação sem aumento direto de toxicidade demonstrada.</p>
+          <div class="fw-principle-box"><strong>Princípio central:</strong> regula-se o aditivo em razão de suas propriedades prejudiciais à saúde ou de sua contribuição para a absorção de nicotina.</div>
+        </article>
+      </div>
+
+      <div>
+        <h3 class="fw-sub-block-title">Quadro 1 — Comparação Didática entre as Três Abordagens de Design</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Característica</th>
+                <th>Funcional</th>
+                <th>Sensorial</th>
+                <th>Preocupações com a Saúde</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Objeto principal</strong></td>
+                <td>Função do aditivo</td>
+                <td>Características sensoriais do produto final</td>
+                <td>Propriedades e efeitos sobre a saúde</td>
+              </tr>
+              <tr>
+                <td><strong>Critério de restrição</strong></td>
+                <td>Propriedades e funções da substância</td>
+                <td>Presença de sabor ou aroma característico</td>
+                <td>Toxicidade ou aumento da absorção de nicotina</td>
+              </tr>
+              <tr>
+                <td><strong>Dependência da percepção do consumidor</strong></td>
+                <td>Não</td>
+                <td>Sim, na abordagem tradicional</td>
+                <td>Não</td>
+              </tr>
+              <tr>
+                <td><strong>Restrição em concentrações não perceptíveis</strong></td>
+                <td>Sim</td>
+                <td>Geralmente não</td>
+                <td>Sim, quando atendidos os critérios de saúde</td>
+              </tr>
+              <tr>
+                <td><strong>Necessidade de demonstrar toxicidade</strong></td>
+                <td>Não</td>
+                <td>Não</td>
+                <td>Depende do fundamento (pode envolver absorção de nicotina)</td>
+              </tr>
+              <tr>
+                <td><strong>Foco predominante</strong></td>
+                <td>Atratividade e palatabilidade</td>
+                <td>Sabores e aromas característicos</td>
+                <td>Toxicidade e dependência</td>
+              </tr>
+              <tr>
+                <td><strong>Principal desafio</strong></td>
+                <td>Identificação das substâncias e de suas funções</td>
+                <td>Determinação objetiva do sabor característico</td>
+                <td>Identificação e avaliação dos efeitos prejudiciais à saúde</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="fw-sub-block-title">Exemplo Prático — Aplicação das Três Abordagens ao Mentol</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th style="width:220px;">Abordagem</th>
+                <th>Aplicação ao Mentol</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Funcional</strong></td>
+                <td>Pode proibir sua adição em qualquer concentração, em razão de suas propriedades aromatizantes e modificadoras da experiência de consumo.</td>
+              </tr>
+              <tr>
+                <td><strong>Sensorial</strong></td>
+                <td>Pode proibir seu uso quando confere ao produto um sabor ou aroma característico de mentol, sem necessariamente restringir concentrações inferiores ao limiar de percepção.</td>
+              </tr>
+              <tr>
+                <td><strong>Preocupações com a Saúde</strong></td>
+                <td>Uma eventual restrição dependerá de suas propriedades e efeitos se enquadrarem nos critérios toxicológicos ou de facilitação de inalação/nicotina definidos na norma.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="fw-summary-box">
+        <h3 class="fw-sub-block-title">Complementaridade, Abrangência e Recomendações do WHO TobReg (2025)</h3>
+        <p>As três abordagens não são mutuamente excludentes nem representam uma hierarquia rígida: podem ser combinadas em um mesmo marco regulatório. Além do tipo de restrição, a efetividade depende da abrangência sobre todas as categorias de produtos de tabaco e nicotina e sobre formas alternativas de incorporação — como <strong>cápsulas, filtros, papéis aromatizados e acessórios adicionados posteriormente pelo consumidor</strong>.</p>
+        <p>O relatório <strong>WHO TobReg (2025)</strong> recomenda definições amplas o suficiente para acompanhar inovações tecnológicas — incluindo substâncias sintéticas e análogos que produzem efeitos sensoriais sem aroma ou sabor tradicional — e preconiza a <strong>proibição abrangente de sabores (exceto tabaco)</strong> em todos os produtos de tabaco, nicotina e relacionados, abrangendo acessórios aromatizantes. Em síntese, a regulação eficaz deve integrar três dimensões: <strong>atratividade</strong>, <strong>dependência</strong> e <strong>toxicidade</strong>, especialmente para prevenir a iniciação entre crianças e adolescentes.</p>
+        <ol class="fw-refs-list">
+          <li>Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies. <em>Tobacco Control</em>. 2024. <a href="https://doi.org/10.1136/tc-2024-058622" target="_blank" rel="noopener">doi:10.1136/tc-2024-058622</a> (pp. 2–4 e Tabela 3).</li>
+          <li>World Health Organization. <em>WHO study group on tobacco product regulation: tenth report (WHO Technical Report Series, No. 1066)</em>. Geneva: WHO; 2025. Chapter 3: Flavours in tobacco and nicotine products: new developments, implications and regulation (pp. 63–110, seções 3.4, 3.7, 3.8 e 3.10).</li>
+        </ol>
+      </div>
+    `;
+  }
+
+  return `
+    <div class="fw-intro-box">
+      <p><strong>Classification of regulatory approaches to additives in tobacco and nicotine products:</strong> regulating additives is a core public health strategy to reduce product attractiveness, prevent initiation, and curb the development and maintenance of nicotine dependence.</p>
+      <p>Regulatory policies act across three complementary domains: <strong>packaging and labelling</strong> (consumer communication), <strong>retail sales conditions</strong> (sales bans), and <strong>product composition and design</strong> (directly shaping physical/chemical properties and manufacturing). While the first two target commercial presentation and availability, product design interventions modify the product itself.</p>
+      <p>Following the taxonomy proposed by <strong>Oliveira da Silva &amp; Bialous (2024)</strong> and adopted in the Tenth Report of the WHO Study Group on Tobacco Product Regulation (<strong>WHO TobReg, 2025</strong> — <em>WHO TRS 1066</em>), product design measures fall into three primary approaches — <strong>Functional</strong>, <strong>Sensorial</strong>, and <strong>Health Concerns</strong> — which are distinct, complementary, and frequently combined within the same legal framework [1, 2].</p>
+    </div>
+
+    <div class="fw-scheme-block">
+      <h3>Schematic 1 — Product Design Regulatory Approaches</h3>
+      <div class="fw-scheme-grid">
+        <div class="fw-scheme-card">
+          <div class="fw-scheme-card-title">1. Functional</div>
+          <div class="fw-scheme-card-focus">Additive function</div>
+          <div class="fw-scheme-card-q">“What does the substance do in the product?”</div>
+        </div>
+        <div class="fw-scheme-card">
+          <div class="fw-scheme-card-title">2. Sensorial</div>
+          <div class="fw-scheme-card-focus">Consumer perception</div>
+          <div class="fw-scheme-card-q">“Which taste or aroma is perceived?”</div>
+        </div>
+        <div class="fw-scheme-card">
+          <div class="fw-scheme-card-title">3. Health Concerns</div>
+          <div class="fw-scheme-card-focus">Health &amp; toxicity effects</div>
+          <div class="fw-scheme-card-q">“What harms or risks does the substance pose?”</div>
+        </div>
+      </div>
+      <p class="fw-caption">Distinct, complementary, and non-mutually exclusive regulatory approaches. Based on Oliveira da Silva &amp; Bialous (2024) and WHO TobReg (2025).</p>
+    </div>
+
+    <div class="fw-approach-grid">
+      <article class="fw-approach-card">
+        <h4>1. Function-Focused Regulation (<em>Functional</em>)</h4>
+        <p>Based on the technological role an additive plays in the product, regardless of the quantity used or whether the consumer can consciously detect it.</p>
+        <p>Regulations restrict or prohibit substance classes defined by their properties to impart, modify, enhance, or improve flavour/aroma, increase palatability, or make use more pleasant — often referencing authoritative lists such as <strong>JECFA</strong> (FAO/WHO) and <strong>FEMA</strong>.</p>
+        <p>Because prohibition does not require a noticeable characterizing flavour in the finished product, compounds such as <strong>menthol</strong> are captured even at subliminal levels below human sensory detection where they still mask harshness and modify tobacco taste.</p>
+        <p><strong>Challenges:</strong> requires substantial technical-scientific capacity to verify additive identity and function and prevent manufacturers from declaring flavouring agents under alternative functional purposes.</p>
+        <div class="fw-principle-box"><strong>Core principle:</strong> regulates what the additive does or can do in the product, not merely what consumers perceive.</div>
+      </article>
+
+      <article class="fw-approach-card">
+        <h4>2. Sensory-Focused Regulation (<em>Sensorial</em>)</h4>
+        <p>Based on perceptible sensory attributes of the finished product — notably the presence of a clearly noticeable <strong>characterizing flavour or aroma</strong> other than tobacco, before or during consumption (e.g., fruit, vanilla, or menthol).</p>
+        <p>Unlike functional bans, merely adding a flavouring substance does not necessarily breach the rule unless a recognizable sensory effect is produced; consequently, subliminal concentrations may remain permitted while still improving palatability.</p>
+        <p><strong>Challenges:</strong> subjective sensory perception across individuals and populations requiring specialized testing panels and laboratories, plus technological workarounds such as <strong>synthetic cooling agents</strong> (e.g., TRPM8 agonists) that impart cooling sensations without traditional aroma or taste.</p>
+        <div class="fw-principle-box"><strong>Core principle:</strong> regulates the perceptible sensory outcome produced by the additive or additive blend in the final product.</div>
+      </article>
+
+      <article class="fw-approach-card">
+        <h4>3. Health Concerns-Focused Regulation (<em>Health Concerns</em>)</h4>
+        <p>Based on the toxicological properties of substances and their harmful health impacts or contribution to nicotine dependence, irrespective of flavouring effects. It specifically covers:</p>
+        <ul>
+          <li>Substances with <strong>carcinogenic, mutagenic, or reprotoxic / teratogenic (CMR)</strong> properties;</li>
+          <li>Additives that <strong>facilitate or increase nicotine uptake</strong> (e.g., ammonia/alkalinizing agents) and dependence potential.</li>
+        </ul>
+        <p>Captures unburnt toxicants even prior to combustion, though relying exclusively on toxicological endpoints may miss compounds that drive initiation by increasing product appeal without demonstrated direct toxicity.</p>
+        <div class="fw-principle-box"><strong>Core principle:</strong> regulates additives due to their harmful health properties or their contribution to nicotine delivery and dependence.</div>
+      </article>
+    </div>
+
+    <div>
+      <h3 class="fw-sub-block-title">Table 1 — Side-by-Side Comparison of the Three Product Design Approaches</h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>Functional</th>
+              <th>Sensorial</th>
+              <th>Health Concerns</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Primary object</strong></td>
+              <td>Function of the additive</td>
+              <td>Sensory traits of the finished product</td>
+              <td>Health properties and biological effects</td>
+            </tr>
+            <tr>
+              <td><strong>Restriction criterion</strong></td>
+              <td>Properties and functions of the substance</td>
+              <td>Presence of characterizing taste or aroma</td>
+              <td>Toxicity (CMR) or enhanced nicotine uptake</td>
+            </tr>
+            <tr>
+              <td><strong>Relies on consumer perception</strong></td>
+              <td>No</td>
+              <td>Yes (traditional approach)</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td><strong>Captures sub-threshold levels</strong></td>
+              <td>Yes</td>
+              <td>Generally no</td>
+              <td>Yes (when health criteria are met)</td>
+            </tr>
+            <tr>
+              <td><strong>Requires proving additive toxicity</strong></td>
+              <td>No</td>
+              <td>No</td>
+              <td>Depends on legal basis (may rely on nicotine uptake)</td>
+            </tr>
+            <tr>
+              <td><strong>Predominant focus</strong></td>
+              <td>Attractiveness &amp; palatability</td>
+              <td>Characterizing flavours &amp; aromas</td>
+              <td>Toxicity &amp; addictiveness</td>
+            </tr>
+            <tr>
+              <td><strong>Key enforcement challenge</strong></td>
+              <td>Identifying substances and declared functions</td>
+              <td>Objective determination of characterizing flavour</td>
+              <td>Evaluating toxicological &amp; health effects</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div>
+      <h3 class="fw-sub-block-title">Practical Example — Applying the Three Approaches to Menthol</h3>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width:220px;">Approach</th>
+              <th>Application to Menthol</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Functional</strong></td>
+              <td>Prohibits addition of menthol at any concentration due to its flavouring, soothing, and sensory-modifying properties.</td>
+            </tr>
+            <tr>
+              <td><strong>Sensorial</strong></td>
+              <td>Prohibits menthol when it imparts a clearly noticeable characterizing menthol taste or smell, without necessarily banning subliminal levels.</td>
+            </tr>
+            <tr>
+              <td><strong>Health Concerns</strong></td>
+              <td>Restriction depends on whether menthol's biological properties meet statutory criteria (e.g., inhalation facilitation or toxicological thresholds).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="fw-summary-box">
+      <h3 class="fw-sub-block-title">Complementarity, Scope &amp; WHO TobReg (2025) Recommendations</h3>
+      <p>These approaches are neither mutually exclusive nor strictly hierarchical and are often combined in comprehensive tobacco control laws. Beyond design rules, effectiveness relies on covering all tobacco and nicotine product categories as well as delivery workarounds — including <strong>flavour capsules, flavoured filters/papers, and post-purchase flavour accessories</strong>.</p>
+      <p>The <strong>WHO TobReg (2025)</strong> report recommends adopting broad, future-proof legal definitions covering synthetic coolants and chemical analogues that create sensory sensations without traditional flavours, and advocates a <strong>comprehensive ban on all flavours (except tobacco)</strong> across tobacco, nicotine, and related products, including flavour accessories. Overall, additive regulation must address three core dimensions — <strong>attractiveness</strong>, <strong>addictiveness</strong>, and <strong>toxicity</strong> — particularly to prevent youth initiation.</p>
+      <ol class="fw-refs-list">
+        <li>Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies. <em>Tobacco Control</em>. 2024. <a href="https://doi.org/10.1136/tc-2024-058622" target="_blank" rel="noopener">doi:10.1136/tc-2024-058622</a> (pp. 2–4 &amp; Table 3).</li>
+        <li>World Health Organization. <em>WHO study group on tobacco product regulation: tenth report (WHO Technical Report Series, No. 1066)</em>. Geneva: WHO; 2025. Chapter 3: Flavours in tobacco and nicotine products: new developments, implications and regulation (pp. 63–110, Sections 3.4, 3.7, 3.8 &amp; 3.10).</li>
+      </ol>
+    </div>
+  `;
+}
+
+function renderTaxonomyGuideModal() {
+  const bodyEl = document.getElementById('taxonomy-guide-body');
+  if (!bodyEl) return;
+  const isPt = state.lang === 'pt';
+  bodyEl.innerHTML = isPt
+    ? `
+      <p class="guide-lead">
+        Sem precisar recorrer ao artigo original, este resumo explica o que significa cada categoria exibida nas legendas do mapa, nas colunas do Diretório e nas gavetas dos países. Um país pode combinar várias categorias ao mesmo tempo (elas são <strong>complementares</strong>).
+      </p>
+      <div class="guide-quick-grid">
+        <div class="guide-quick-card">
+          <span class="badge badge-navy">3A · Design do Produto</span>
+          <h4>Funcional (<em>Functional</em>)</h4>
+          <p>Proíbe o aditivo pela sua <strong>função</strong> (dar sabor, suavizar ou melhorar a palatabilidade), <strong>mesmo em doses baixas/imperceptíveis</strong> (subliminares).</p>
+          <p class="guide-quick-q">Pergunta-chave: o que a substância faz no produto?</p>
+        </div>
+        <div class="guide-quick-card">
+          <span class="badge badge-blue">3B · Design do Produto</span>
+          <h4>Sensorial (<em>Sensorial</em>)</h4>
+          <p>Proíbe produtos com <strong>sabor ou aroma característico claramente perceptível</strong> diferente de tabaco (ex.: frutas, baunilha, mentol forte).</p>
+          <p class="guide-quick-q">Pergunta-chave: qual sabor ou aroma é percebido?</p>
+        </div>
+        <div class="guide-quick-card">
+          <span class="badge badge-amber">3C · Design do Produto</span>
+          <h4>Riscos à Saúde (<em>Health Concerns</em>)</h4>
+          <p>Restringe compostos <strong>carcinogênicos/mutagênicos/tóxicos à reprodução (CMR)</strong>, corantes de emissão, estimulantes ou aditivos que <strong>aumentam a absorção de nicotina</strong>.</p>
+          <p class="guide-quick-q">Pergunta-chave: quais riscos tóxicos ou de dependência apresenta?</p>
+        </div>
+        <div class="guide-quick-card">
+          <span class="badge badge-green">2 · Comércio / Varejo</span>
+          <h4>Proibição de Venda (<em>Sales Ban</em>)</h4>
+          <p>Veda que lojas e pontos de venda comercializem produtos aromatizados ao consumidor (modelo muito comum em leis estaduais e municipais, como nos EUA e Canadá).</p>
+          <p class="guide-quick-q">Foco: disponibilidade comercial no varejo.</p>
+        </div>
+        <div class="guide-quick-card" style="grid-column: 1 / -1;">
+          <span class="badge badge-slate">1 · Comunicação</span>
+          <h4>Embalagem e Rotulagem (<em>Packaging &amp; Labelling</em>)</h4>
+          <p>Proíbe palavras, imagens ou descritores de sabores/alimentos na embalagem e no rótulo, sem necessariamente proibir o ingrediente dentro do produto.</p>
+        </div>
+      </div>
+      <div class="guide-map-note">
+        <strong>Como ler as cores do mapa (“Perfil Regulatório”):</strong> como um mesmo país pode adotar várias medidas, o mapa colore cada jurisdição pela camada mais abrangente em vigor (ex.: <em>Funcional</em> supera <em>Sensorial</em>, pois bloqueia também concentrações subliminares), enquanto a gaveta do país e o Diretório mostram todas as 5 marcações individuais.
+      </div>
+      <div class="guide-cta-bar">
+        <span class="muted-note">Quer ver a comparação completa, o exemplo prático do mentol, vantagens/desvantagens (OMS) e referências?</span>
+        <button id="btn-go-full-framework" class="btn-primary" type="button" onclick="jumpToFullFramework()">
+          ${escapeHtml(t('btn_open_full_framework'))}
+        </button>
+      </div>
+    `
+    : `
+      <p class="guide-lead">
+        Without needing to read the 2024 paper first, this quick guide explains the five regulatory categories shown in the map legend, Directory columns, and Country Drawers. Categories are <strong>complementary</strong> — one country often combines several at once.
+      </p>
+      <div class="guide-quick-grid">
+        <div class="guide-quick-card">
+          <span class="badge badge-navy">3A · Product Design</span>
+          <h4>Functional</h4>
+          <p>Bans additives by what they <strong>do</strong> (impart flavour, enhance palatability, reduce harshness), capturing even <strong>imperceptible / subliminal doses</strong>.</p>
+          <p class="guide-quick-q">Core question: what does the substance do in the product?</p>
+        </div>
+        <div class="guide-quick-card">
+          <span class="badge badge-blue">3B · Product Design</span>
+          <h4>Sensorial</h4>
+          <p>Bans products with a <strong>clearly noticeable characterizing taste or aroma</strong> other than tobacco (e.g., fruit, vanilla, or noticeable menthol).</p>
+          <p class="guide-quick-q">Core question: which taste or aroma is perceived?</p>
+        </div>
+        <div class="guide-quick-card">
+          <span class="badge badge-amber">3C · Product Design</span>
+          <h4>Health Concerns</h4>
+          <p>Restricts <strong>carcinogenic, mutagenic, or reprotoxic (CMR)</strong> chemicals, emission colourants, stimulants, or additives that <strong>boost nicotine uptake</strong>.</p>
+          <p class="guide-quick-q">Core question: what toxic or dependence risks does it pose?</p>
+        </div>
+        <div class="guide-quick-card">
+          <span class="badge badge-green">2 · Retail Sales</span>
+          <h4>Sales Ban</h4>
+          <p>Prohibits retailers from selling flavoured products to consumers (especially common across subnational state, provincial, and city laws such as the US and Canada).</p>
+          <p class="guide-quick-q">Focus: commercial retail availability.</p>
+        </div>
+        <div class="guide-quick-card" style="grid-column: 1 / -1;">
+          <span class="badge badge-slate">1 · Consumer Communication</span>
+          <h4>Packaging &amp; Labelling</h4>
+          <p>Prohibits flavour wording, imagery, or descriptors on packs and labels without necessarily banning the internal additive itself.</p>
+        </div>
+      </div>
+      <div class="guide-map-note">
+        <strong>How to read the Map (“Regulatory Profile”):</strong> because countries frequently combine policies, each country is coloured on the map by its broadest active layer (e.g., <em>Functional</em> blocks even subliminal levels, whereas <em>Sensorial</em> targets noticeable flavours). Open any country drawer or the Directory to see all five categories individually.
+      </div>
+      <div class="guide-cta-bar">
+        <span class="muted-note">Need the full scientific explanation, comparison matrix, menthol example, WHO pros/cons table &amp; citations?</span>
+        <button id="btn-go-full-framework" class="btn-primary" type="button" onclick="jumpToFullFramework()">
+          ${escapeHtml(t('btn_open_full_framework'))}
+        </button>
+      </div>
+    `;
+}
+
+window.openTaxonomyGuideModal = function () {
+  const modal = document.getElementById('taxonomy-guide-modal');
+  if (!modal) return;
+  renderTaxonomyGuideModal();
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+};
+
+window.closeTaxonomyGuideModal = function () {
+  const modal = document.getElementById('taxonomy-guide-modal');
+  if (!modal) return;
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+};
+
+window.jumpToFullFramework = function () {
+  window.closeTaxonomyGuideModal();
+  const drawer = document.getElementById('country-drawer');
+  if (drawer && drawer.classList.contains('open')) {
+    closeCountryDrawer();
+  }
+  switchView('framework');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+};
 
 /* 20-LANGUAGE RADAR */
 function getMonitoringWatchlist() {
@@ -3460,6 +3947,9 @@ function applyLanguage() {
   renderAllReferencesModal();
   renderSiteDates();
   renderCiteModal();
+  if (document.getElementById('taxonomy-guide-modal')?.classList.contains('open')) {
+    renderTaxonomyGuideModal();
+  }
   if (state.selectedIso && document.getElementById('country-drawer').classList.contains('open')) {
     openCountryDrawer(state.selectedIso);
   }
@@ -3910,6 +4400,7 @@ function bindEvents() {
   const referencesModal = document.getElementById('references-modal');
   const reportModal = document.getElementById('report-modal');
   const citeModal = document.getElementById('cite-modal');
+  const taxonomyGuideModal = document.getElementById('taxonomy-guide-modal');
   const openAuthorship = () => {
     authorshipModal.classList.add('open');
     authorshipModal.setAttribute('aria-hidden', 'false');
@@ -4044,6 +4535,12 @@ function bindEvents() {
   document.getElementById('btn-report-submit').addEventListener('click', submitReport);
   document.getElementById('btn-cite-map').addEventListener('click', openCiteModal);
   document.getElementById('cite-close').addEventListener('click', closeCiteModal);
+  document.getElementById('btn-help-taxonomy-sidebar')?.addEventListener('click', window.openTaxonomyGuideModal);
+  document.getElementById('btn-help-taxonomy-dir')?.addEventListener('click', window.openTaxonomyGuideModal);
+  document.getElementById('taxonomy-guide-close')?.addEventListener('click', window.closeTaxonomyGuideModal);
+  taxonomyGuideModal?.addEventListener('click', (e) => {
+    if (e.target === taxonomyGuideModal) window.closeTaxonomyGuideModal();
+  });
   authorshipModal.addEventListener('click', (e) => {
     if (e.target === authorshipModal) closeAuthorship();
   });
@@ -4062,6 +4559,7 @@ function bindEvents() {
       if (authorshipModal.classList.contains('open')) closeAuthorship();
       if (reportModal.classList.contains('open')) closeReportModal();
       if (citeModal.classList.contains('open')) closeCiteModal();
+      if (taxonomyGuideModal?.classList.contains('open')) window.closeTaxonomyGuideModal();
     }
   });
 }
