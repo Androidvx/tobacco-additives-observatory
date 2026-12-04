@@ -198,7 +198,7 @@ const I18N = {
     usa_states_heading: 'Resumo Consolidado por Estado / Distrito (2026)',
     usa_local_heading: 'Apêndice Exaustivo Estadual, Local e Tribal dos EUA (453 Registros)',
     opt_usa_cat_all: 'Todas as categorias',
-    opt_usa_cat_comp: 'Abrangente / Sem exceções (ANRF / Truth Initiative L6)',
+    opt_usa_cat_comp: 'Abrangente / Sem isenções',
     opt_usa_cat_partial: 'Parcial / Com exceções',
     opt_usa_cat_pending: 'Promulgada, ainda não vigente',
     opt_usa_cat_lit: 'Em litígio / Contestada',
@@ -412,7 +412,7 @@ const I18N = {
     usa_states_heading: 'Consolidated Summary by US State / District (2026)',
     usa_local_heading: 'Exhaustive US State, Local & Tribal Appendix (453 Entries)',
     opt_usa_cat_all: 'All categories',
-    opt_usa_cat_comp: 'Comprehensive / No exemptions (ANRF / Truth Initiative L6)',
+    opt_usa_cat_comp: 'Comprehensive / No exemptions',
     opt_usa_cat_partial: 'Partial / With exemptions',
     opt_usa_cat_pending: 'Enacted, not yet operative',
     opt_usa_cat_lit: 'Litigation-contested',
@@ -2739,7 +2739,7 @@ function renderSubnational() {
         <div><strong>CTFK:</strong> Campaign for Tobacco-Free Kids</div>
         <div><strong>ANRF:</strong> American Nonsmokers' Rights Foundation</div>
         <div><strong>PHLC:</strong> Public Health Law Center</div>
-        <div><strong>Truth L6:</strong> Truth Initiative — Nível 6 (restrição abrangente de sabores)</div>
+        <div><strong>Truth Initiative:</strong> Flavored Tobacco Policy Tracker (monitoramento de restrições abrangentes de sabores nos EUA)</div>
         <div><strong>FDA:</strong> U.S. Food and Drug Administration</div>
         <div><strong>ENDS:</strong> Electronic Nicotine Delivery Systems (cigarros eletrônicos / vapes)</div>
         <div><strong>SLATI:</strong> State Legislated Actions on Tobacco Issues (American Lung Association)</div>
@@ -2751,7 +2751,7 @@ function renderSubnational() {
         <div><strong>CTFK:</strong> Campaign for Tobacco-Free Kids</div>
         <div><strong>ANRF:</strong> American Nonsmokers' Rights Foundation</div>
         <div><strong>PHLC:</strong> Public Health Law Center</div>
-        <div><strong>Truth L6:</strong> Truth Initiative — Level 6 (comprehensive flavour restriction)</div>
+        <div><strong>Truth Initiative:</strong> Flavored Tobacco Policy Tracker (tracking comprehensive US flavour restrictions)</div>
         <div><strong>FDA:</strong> U.S. Food and Drug Administration</div>
         <div><strong>ENDS:</strong> Electronic Nicotine Delivery Systems (e-cigarettes / vapes)</div>
         <div><strong>SLATI:</strong> State Legislated Actions on Tobacco Issues (American Lung Association)</div>
