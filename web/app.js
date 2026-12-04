@@ -196,7 +196,7 @@ const I18N = {
     subtab_canada: 'Canadá (10 Províncias + 3 Territórios)',
     subtab_australia: 'Austrália (6 Estados + 2 Territórios)',
     usa_states_heading: 'Resumo Consolidado por Estado / Distrito (2026)',
-    usa_local_heading: 'Apêndice Exaustivo Estadual, Local e Tribal dos EUA (453 Registros)',
+    usa_local_heading: 'Apêndice Estadual, Local e Tribal dos EUA (453 Registros)',
     opt_usa_cat_all: 'Todas as categorias',
     opt_usa_cat_comp: 'Abrangente / Sem isenções',
     opt_usa_cat_partial: 'Parcial / Com exceções',
@@ -410,7 +410,7 @@ const I18N = {
     subtab_canada: 'Canada (10 Provinces + 3 Territories)',
     subtab_australia: 'Australia (6 States + 2 Territories)',
     usa_states_heading: 'Consolidated Summary by US State / District (2026)',
-    usa_local_heading: 'Exhaustive US State, Local & Tribal Appendix (453 Entries)',
+    usa_local_heading: 'US State, Local & Tribal Appendix (453 Entries)',
     opt_usa_cat_all: 'All categories',
     opt_usa_cat_comp: 'Comprehensive / No exemptions',
     opt_usa_cat_partial: 'Partial / With exemptions',
@@ -2723,8 +2723,8 @@ function renderSubnational() {
   const localHeadingEl = document.getElementById('usa-local-heading');
   if (localHeadingEl) {
     localHeadingEl.textContent = state.lang === 'pt'
-      ? `Apêndice Exaustivo Estadual, Local e Tribal dos EUA (${totalEntries} Registros)`
-      : `Exhaustive US State, Local & Tribal Appendix (${totalEntries} Entries)`;
+      ? `Apêndice Estadual, Local e Tribal dos EUA (${totalEntries} Registros)`
+      : `US State, Local & Tribal Appendix (${totalEntries} Entries)`;
   }
 
   document.getElementById('usa-methodology-alert').innerHTML =
