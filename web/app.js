@@ -188,7 +188,7 @@ const I18N = {
     th_functional: 'Funcional',
     th_health: 'Riscos à Saúde',
     th_menthol: 'Mentol',
-    th_year: 'Ano',
+    th_year: 'Última atualização',
     th_action: 'Ação',
     sub_title: 'Explorador Subnacional (EUA, Canadá e Austrália)',
     sub_sub: 'Regulações estaduais, provinciais e municipais',
@@ -215,8 +215,10 @@ const I18N = {
     tax_guide_modal_title: 'Guia Rápido — Categorias Regulatórias',
     btn_open_full_framework: 'Ver explicação completa da Classificação Regulatória →',
     fw_title: 'Estrutura de Classificação Regulatória',
-    fw_sub: 'Taxonomia proposta por Oliveira da Silva & Bialous (Tobacco Control, 2024) e adotada pelo Grupo de Estudos da OMS (2025) para subsidiar os Artigos 9 e 10 da CQCT.',
+    fw_sub: 'Taxonomia proposta por Oliveira da Silva & Bialous (Tobacco Control, 2024) e incorporada ao décimo relatório do Grupo de Estudos da OMS (2025) para subsidiar os Artigos 9 e 10 da CQCT.',
     fw_t33_title: 'Vantagens e Desvantagens por Tipo de Política',
+    fw_t33_note: 'Nota: políticas baseadas em Riscos à Saúde não constam da tabela original (WHO Technical Report Series 1066, Tabela 3.3).',
+    fw_who_note: 'A cobertura é calculada apenas sobre os Estados-Membros da OMS; Bermudas e Hong Kong (RAE) são jurisdições mapeadas, mas não são Estados-Membros, e por isso aparecem em separado.',
     th_policy_type: 'Tipo de Política',
     th_target_audience: 'Público-Alvo',
     th_pros: 'Vantagens',
@@ -402,7 +404,7 @@ const I18N = {
     th_functional: 'Functional',
     th_health: 'Health Concerns',
     th_menthol: 'Menthol',
-    th_year: 'Year',
+    th_year: 'Last update',
     th_action: 'Action',
     sub_title: 'Subnational Explorer (USA, Canada & Australia)',
     sub_sub: 'State, provincial and municipal regulations',
@@ -429,8 +431,10 @@ const I18N = {
     tax_guide_modal_title: 'Quick Guide — Regulatory Categories',
     btn_open_full_framework: 'Read full Regulatory Classification Guide →',
     fw_title: 'Regulatory Classification Framework',
-    fw_sub: 'Taxonomy proposed by Oliveira da Silva & Bialous (Tobacco Control, 2024) and adopted by the WHO Study Group (2025) to support WHO FCTC Articles 9 & 10.',
+    fw_sub: 'Taxonomy proposed by Oliveira da Silva & Bialous (Tobacco Control, 2024) and incorporated in the Tenth Report of the WHO Study Group (2025) to support WHO FCTC Articles 9 & 10.',
     fw_t33_title: 'Advantages & Disadvantages by Policy Type',
+    fw_t33_note: 'Note: Health Concerns-focused policies are not covered in the source table (WHO Technical Report Series 1066, Table 3.3).',
+    fw_who_note: 'Coverage is calculated over WHO Member States only; Bermuda and Hong Kong SAR are mapped jurisdictions but not WHO Member States, so they are shown separately.',
     th_policy_type: 'Policy Type',
     th_target_audience: 'Target Audience',
     th_pros: 'Advantages',
@@ -490,7 +494,7 @@ const PRODUCT_LABELS = {
 const STATUS_LABELS = {
   in_force: { pt: 'Em vigor', en: 'In force', cls: 'badge-green' },
   in_force_litigation: { pt: 'Litígios / Liminares', en: 'Litigation / Injunctions', cls: 'badge-amber' },
-  enacted_not_operative: { pt: 'Promulgada (não vigente)', en: 'Enacted (not yet in force)', cls: 'badge-purple' },
+  enacted_not_operative: { pt: 'Promulgada, ainda não vigente', en: 'Enacted (not yet in force)', cls: 'badge-purple' },
   reversed: { pt: 'Revogada', en: 'Reversed', cls: 'badge-red' },
 };
 
@@ -532,22 +536,22 @@ function getMentholBadgeInfo(j) {
   }
   if (j.iso3 === 'DNK') {
     return {
-      pt: 'Mentol proibido (cigarros/HTP); tabaco e mentol em bolsas de nicotina',
+      pt: 'Mentol proibido (cigarros/HTP); tabaco e mentol em sachês de nicotina',
       en: 'Menthol banned (cigarettes/HTP); tobacco & menthol allowed in pouches',
       cls: 'badge-green',
     };
   }
   if (j.iso3 === 'FIN') {
     return {
-      pt: 'Mentol proibido (cigarros/HTP); menta e mentol permitidos em bolsas',
+      pt: 'Mentol proibido (cigarros/HTP); menta e mentol permitidos em sachês',
       en: 'Menthol banned (cigarettes/HTP); mint & menthol positive list in pouches',
       cls: 'badge-green',
     };
   }
   if (j.iso3 === 'BRA') {
     return {
-      pt: 'Mentol proibido (suspenso aguardando STF Tema 1252)',
-      en: 'Menthol banned (suspended pending STF judgment)',
+      pt: 'Mentol proibido (parcialmente suspenso por liminares, aguardando STF Tema 1252)',
+      en: 'Menthol banned (partially suspended by injunctions pending STF judgment)',
       cls: 'badge-amber',
     };
   }
@@ -606,8 +610,8 @@ const LAYER_CONFIGS = {
     title_en: 'Regulatory Profile',
     categories: [
       { key: 'functional', color: '#0f766e', pt: 'Funcional', en: 'Functional' },
-      { key: 'sensorial_health', color: '#2563eb', pt: 'Sensorial + Riscos à Saúde', en: 'Sensorial + Health Concerns' },
-      { key: 'sensorial_sales', color: '#0284c7', pt: 'Sensorial / Proibição de Venda', en: 'Sensorial / Sales Ban' },
+      { key: 'sensorial_health', color: '#2563eb', pt: 'Sensorial e Riscos à Saúde', en: 'Sensorial and Health Concerns' },
+      { key: 'sensorial_sales', color: '#0284c7', pt: 'Sensorial ou Proibição de Venda', en: 'Sensorial or Sales Ban' },
       { key: 'health_only', color: '#d97706', pt: 'Riscos à Saúde', en: 'Health Concerns' },
       { key: 'packaging_only', color: '#ea580c', pt: 'Apenas Embalagem e Rotulagem', en: 'Packaging & Labelling Only' },
       { key: 'reversed', color: '#dc2626', pt: 'Política revogada', en: 'Reversed policy' },
@@ -855,7 +859,7 @@ function updateKpis() {
     const revN = meta.reversed_count;
     pendingEl.textContent =
       state.lang === 'pt'
-        ? `${pendN} ${pendN === 1 ? 'promulgada não vigente' : 'promulgadas não vigentes'} · ${revN} ${revN === 1 ? 'revogada' : 'revogadas'}`
+        ? `${pendN} ${pendN === 1 ? 'promulgada, ainda não vigente' : 'promulgadas, ainda não vigentes'} · ${revN} ${revN === 1 ? 'revogada' : 'revogadas'}`
         : `${pendN} enacted (not yet in force) · ${revN} reversed`;
   }
 
@@ -1816,9 +1820,13 @@ function openCountryDrawer(iso) {
     ['packaging_labelling', state.lang === 'pt' ? 'Embalagem/Rotulagem' : 'Packaging/Labelling'],
   ];
 
-  const productsHtml = (j.products_covered || [])
+  const productKeys = (j.products_covered || []).includes('all_tobacco')
+    ? (j.products_covered || []).filter((p) => p !== 'cigarettes')
+    : (j.products_covered || []);
+  const productsNote = state.lang === 'pt' ? j.products_note_pt : j.products_note_en;
+  const productsHtml = productKeys
     .map((p) => `<span class="badge badge-slate">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
-    .join(' ');
+    .join(' ') + (productsNote ? `<p class="muted-note mt-8">${escapeHtml(productsNote)}</p>` : '');
 
   const matchingNews = getCountryRecentAlerts(j);
   const radarUpdatedDate = (state.newsData?.metadata?.generated_at_utc || '').slice(0, 10);
@@ -1829,7 +1837,7 @@ function openCountryDrawer(iso) {
       const r = state.referencesById[rid];
       if (!r) return '';
       const link = r.url ? ` <a href="${escapeHtml(r.url)}" target="_blank" rel="noopener">[link]</a>` : '';
-      return `<li><strong>[${r.id}]</strong> ${escapeHtml(r.citation)}${link}</li>`;
+      return `<li><strong>[${r.id}]</strong> ${escapeHtml(citeText(r))}${link}</li>`;
     })
     .join('');
 
@@ -1932,7 +1940,7 @@ function openCountryDrawer(iso) {
     </div>
 
     <div class="drawer-section">
-      <h3>${state.lang === 'pt' ? 'Regulação Nacional' : 'National Regulation'} (${j.year_first_implemented === j.last_update_year ? j.year_first_implemented : `${j.year_first_implemented}–${j.last_update_year}`})</h3>
+      <h3>${j.iso3 === 'HKG' ? (state.lang === 'pt' ? 'Regulação Territorial' : 'Territory-wide Regulation') : (state.lang === 'pt' ? 'Regulação Nacional' : 'National Regulation')} (${j.year_first_implemented === j.last_update_year ? j.year_first_implemented : `${j.year_first_implemented}–${j.last_update_year}`})</h3>
       ${formatChronoParagraphsHtml(nationalSummaryText)}
       ${regionalBase ? `<p class="muted-note mt-8"><strong>${state.lang === 'pt' ? 'Base Regional:' : 'Regional Baseline:'}</strong> ${escapeHtml(regionalBase)}</p>` : ''}
     </div>
@@ -2166,9 +2174,9 @@ function buildExportPayload(rows) {
       .filter(Boolean)
       .map((r) => {
         if (!bibMap.has(r.id)) {
-          bibMap.set(r.id, { id: r.id, citation: r.citation || '', url: r.url || '' });
+          bibMap.set(r.id, { id: r.id, citation: citeText(r), url: r.url || '' });
         }
-        return { id: r.id, citation: r.citation || '', url: r.url || '' };
+        return { id: r.id, citation: citeText(r), url: r.url || '' };
       });
 
     return {
@@ -2358,7 +2366,7 @@ function buildPdfDocDefinition(payload) {
       { text: 'Func.', style: 'tblHead', alignment: 'center' },
       { text: isPt ? 'Saúde' : 'Health', style: 'tblHead', alignment: 'center' },
       { text: isPt ? 'Mentol' : 'Menthol', style: 'tblHead' },
-      { text: isPt ? 'Ano' : 'Year', style: 'tblHead', alignment: 'center' },
+      { text: isPt ? 'Atualiz.' : 'Updated', style: 'tblHead', alignment: 'center' },
     ],
     ...payload.jurisdictions.map((j) => [
       { text: `${j.name} (${j.iso3})`, style: 'tblCell', bold: true },
@@ -2760,14 +2768,14 @@ function renderSubnational() {
 
   document.getElementById('usa-surveillance-cards').innerHTML = state.lang === 'pt'
     ? `
-      <div class="kpi-card"><span class="kpi-label">Truth Initiative (2026)</span><strong class="kpi-value">${st.truth_q2_2026_total}</strong><span class="kpi-foot">${st.truth_statewide} estaduais + locais</span></div>
-      <div class="kpi-card"><span class="kpi-label">CTFK — Campaign for Tobacco-Free Kids (mai/2026)</span><strong class="kpi-value">${st.ctfk_2026}</strong><span class="kpi-foot">Critérios distintos</span></div>
+      <div class="kpi-card"><span class="kpi-label">Truth Initiative (2026)</span><strong class="kpi-value">${st.truth_q2_2026_total}</strong><span class="kpi-foot">${st.truth_statewide} estados + localidades</span></div>
+      <div class="kpi-card"><span class="kpi-label">CTFK — Campaign for Tobacco-Free Kids (mai/2026)</span><strong class="kpi-value">${state.lang === 'pt' ? String(st.ctfk_2026).replace('listed', 'listadas') : st.ctfk_2026}</strong><span class="kpi-foot">Critérios distintos</span></div>
       <div class="kpi-card"><span class="kpi-label">ANRF — American Nonsmokers' Rights Foundation (jul/2026)</span><strong class="kpi-value">${st.anrf_total}</strong><span class="kpi-foot">${st.anrf_no_exemptions} sem exceções</span></div>
       <div class="kpi-card"><span class="kpi-label">Apêndice Nominal</span><strong class="kpi-value">${st.appendix_named_rows}</strong><span class="kpi-foot">Registros na tabela abaixo</span></div>
     `
     : `
-      <div class="kpi-card"><span class="kpi-label">Truth Initiative (2026)</span><strong class="kpi-value">${st.truth_q2_2026_total}</strong><span class="kpi-foot">${st.truth_statewide} statewide + local</span></div>
-      <div class="kpi-card"><span class="kpi-label">CTFK — Campaign for Tobacco-Free Kids (May 2026)</span><strong class="kpi-value">${st.ctfk_2026}</strong><span class="kpi-foot">Distinct criteria</span></div>
+      <div class="kpi-card"><span class="kpi-label">Truth Initiative (2026)</span><strong class="kpi-value">${st.truth_q2_2026_total}</strong><span class="kpi-foot">${st.truth_statewide} states + localities</span></div>
+      <div class="kpi-card"><span class="kpi-label">CTFK — Campaign for Tobacco-Free Kids (May 2026)</span><strong class="kpi-value">${state.lang === 'pt' ? String(st.ctfk_2026).replace('listed', 'listadas') : st.ctfk_2026}</strong><span class="kpi-foot">Distinct criteria</span></div>
       <div class="kpi-card"><span class="kpi-label">ANRF — American Nonsmokers' Rights Foundation (Jul 2026)</span><strong class="kpi-value">${st.anrf_total}</strong><span class="kpi-foot">${st.anrf_no_exemptions} no exemptions</span></div>
       <div class="kpi-card"><span class="kpi-label">Named Appendix</span><strong class="kpi-value">${st.appendix_named_rows}</strong><span class="kpi-foot">Entries in table below</span></div>
     `;
@@ -3003,10 +3011,17 @@ function renderFramework() {
     })
     .join('');
 
+  const NON_MEMBER_TERRITORIES = new Set(['BMU', 'HKG']);
   const byWho2026 = {};
+  const byWhoTerr = {};
   for (const j of state.policies.jurisdictions) {
-    byWho2026[j.who_region] = (byWho2026[j.who_region] || 0) + 1;
+    if (NON_MEMBER_TERRITORIES.has(j.iso3)) byWhoTerr[j.who_region] = (byWhoTerr[j.who_region] || 0) + 1;
+    else byWho2026[j.who_region] = (byWho2026[j.who_region] || 0) + 1;
   }
+  const terrNote = (n) => (n
+    ? ` <span class="muted-note">(+${n} ${state.lang === 'pt' ? (n === 1 ? 'território' : 'territórios') : (n === 1 ? 'territory' : 'territories')})</span>`
+    : '');
+  let totalTerr = 0;
 
   const formatBaselineMonthYear = (isoDate, lang) => {
     if (!isoDate) return '';
@@ -3033,27 +3048,29 @@ function renderFramework() {
   const regionHtml = whoRows
     .map((r) => {
       const mapped = byWho2026[r.region] || 0;
-      const pct = r.total ? ((mapped / r.total) * 100).toFixed(1) : '0.0';
+      const terr = byWhoTerr[r.region] || 0;
+      totalTerr += terr;
+      const pct = (r.total ? ((mapped / r.total) * 100).toFixed(1) : '0.0').replace('.', state.lang === 'pt' ? ',' : '.');
       totalCountries += Number(r.total || 0);
       totalMapped += mapped;
       return `
       <tr>
         <td><strong>${escapeHtml(state.lang === 'pt' ? r.name_pt : r.name_en)}</strong></td>
         <td>${r.total}</td>
-        <td><strong>${mapped}</strong></td>
+        <td><strong>${mapped}</strong>${terrNote(terr)}</td>
         <td>${pct}%</td>
       </tr>
     `;
     })
     .join('');
 
-  const totalPct = totalCountries ? ((totalMapped / totalCountries) * 100).toFixed(1) : '0.0';
+  const totalPct = (totalCountries ? ((totalMapped / totalCountries) * 100).toFixed(1) : '0.0').replace('.', state.lang === 'pt' ? ',' : '.');
   const totalLabel = state.lang === 'pt' ? 'Total' : 'Total';
   const totalRowHtml = `
     <tr>
       <td><strong>${totalLabel}</strong></td>
       <td><strong>${totalCountries}</strong></td>
-      <td><strong>${totalMapped}</strong></td>
+      <td><strong>${totalMapped}</strong>${terrNote(totalTerr)}</td>
       <td><strong>${totalPct}%</strong></td>
     </tr>
   `;
@@ -3066,7 +3083,7 @@ function renderFramework() {
       ? `
         <div class="acronyms-title">Glossário de Siglas</div>
         <div class="acronyms-grid">
-          <div><strong>CMR:</strong> Substâncias Carcinogênicas, Mutagênicas e Tóxicas à Reprodução</div>
+          <div><strong>CMR:</strong> Substâncias Carcinogênicas, Mutagênicas ou Tóxicas à Reprodução</div>
           <div><strong>CQCT / FCTC:</strong> Convenção-Quadro para o Controle do Tabaco da OMS</div>
           <div><strong>EUTPD:</strong> European Union Tobacco Products Directive (Diretiva 2014/40/UE)</div>
           <div><strong>FEMA:</strong> Flavour and Extract Manufacturers Association</div>
@@ -3074,7 +3091,7 @@ function renderFramework() {
           <div><strong>HTP:</strong> Heated Tobacco Products (Produtos de Tabaco Aquecido)</div>
           <div><strong>JECFA:</strong> Comitê Conjunto FAO/OMS de Especialistas em Aditivos Alimentares</div>
           <div><strong>RYO:</strong> Roll-Your-Own (Tabaco para enrolar)</div>
-          <div><strong>TRPM8:</strong> Receptor sensorial de frio (alvo de agentes refrigerantes sintéticos)</div>
+          <div><strong>TRPM8:</strong> Receptor sensorial de frio (alvo de agentes refrescantes sintéticos)</div>
           <div><strong>WHO TobReg:</strong> Grupo de Estudos da OMS sobre Regulação de Produtos de Tabaco</div>
           <div><strong>CTFK / ANRF / PHLC:</strong> Campaign for Tobacco-Free Kids / American Nonsmokers' Rights Foundation / Public Health Law Center</div>
           <div><strong>ENDS:</strong> Electronic Nicotine Delivery Systems (cigarros eletrônicos / vapes)</div>
@@ -3083,7 +3100,7 @@ function renderFramework() {
       : `
         <div class="acronyms-title">Glossary of Acronyms</div>
         <div class="acronyms-grid">
-          <div><strong>CMR:</strong> Carcinogenic, Mutagenic and Reprotoxic substances</div>
+          <div><strong>CMR:</strong> Carcinogenic, Mutagenic or Reprotoxic substances</div>
           <div><strong>FCTC:</strong> WHO Framework Convention on Tobacco Control</div>
           <div><strong>EUTPD:</strong> European Union Tobacco Products Directive (2014/40/EU)</div>
           <div><strong>FEMA:</strong> Flavour and Extract Manufacturers Association</div>
@@ -3153,7 +3170,7 @@ function buildFrameworkDeepGuideHtml(lang) {
           <h4>3. Preocupações com a Saúde (<em>Health concerns</em>)</h4>
           <p>Fundamenta-se nas propriedades toxicológicas das substâncias e em seus potenciais efeitos nocivos e sobre a dependência de nicotina, independentemente de conferirem sabor ou aroma. Abrange especialmente:</p>
           <ul>
-            <li>Substâncias <strong>carcinogênicas</strong>, <strong>mutagênicas</strong> e <strong>tóxicas à reprodução ou teratogênicas (CMR)</strong>;</li>
+            <li>Substâncias <strong>carcinogênicas</strong>, <strong>mutagênicas</strong> e <strong>tóxicas à reprodução (CMR)</strong>, incluindo efeitos teratogênicos;</li>
             <li>Aditivos que <strong>aumentam a absorção de nicotina</strong> (ex.: compostos alcalinizantes/amônia) ou reforçam o potencial de dependência.</li>
           </ul>
           <p>Alcança compostos prejudiciais antes mesmo da combustão, mas, isoladamente, pode não restringir aditivos que elevam a atratividade e a iniciação sem aumento direto de toxicidade demonstrada.</p>
@@ -3265,7 +3282,7 @@ function buildFrameworkDeepGuideHtml(lang) {
     <div class="fw-intro-box">
       <p><strong>Classification of regulatory approaches to additives in tobacco and nicotine products:</strong> regulating additives is a core public health strategy to reduce product attractiveness, prevent initiation, and curb the development and maintenance of nicotine dependence.</p>
       <p>Regulatory policies act across three complementary domains: <strong>packaging and labelling</strong> (consumer communication), <strong>retail sales conditions</strong> (sales bans), and <strong>product composition and design</strong> (directly shaping physical/chemical properties and manufacturing). While the first two target commercial presentation and availability, product design interventions modify the product itself.</p>
-      <p>Following the taxonomy proposed by <strong>Oliveira da Silva &amp; Bialous (2024)</strong> and adopted in the Tenth Report of the WHO Study Group on Tobacco Product Regulation (<strong>WHO TobReg, 2025</strong>, <em>WHO Technical Report Series 1066</em>), product design measures fall into three primary approaches, <strong>Functional</strong>, <strong>Sensorial</strong>, and <strong>Health Concerns</strong>, which are distinct, complementary, and frequently combined within the same legal framework [1, 2].</p>
+      <p>Following the taxonomy proposed by <strong>Oliveira da Silva &amp; Bialous (2024)</strong> and incorporated in the Tenth Report of the WHO Study Group on Tobacco Product Regulation (<strong>WHO TobReg, 2025</strong>, <em>WHO Technical Report Series 1066</em>), product design measures fall into three primary approaches, <strong>Functional</strong>, <strong>Sensorial</strong>, and <strong>Health Concerns</strong>, which are distinct, complementary, and frequently combined within the same legal framework [1, 2].</p>
     </div>
 
     <div class="fw-scheme-block">
@@ -3312,7 +3329,7 @@ function buildFrameworkDeepGuideHtml(lang) {
         <h4>3. Health Concerns-Focused Regulation (<em>Health Concerns</em>)</h4>
         <p>Based on the toxicological properties of substances and their harmful health impacts or contribution to nicotine dependence, irrespective of flavouring effects. It specifically covers:</p>
         <ul>
-          <li>Substances with <strong>carcinogenic, mutagenic, or reprotoxic / teratogenic (CMR)</strong> properties;</li>
+          <li>Substances with <strong>carcinogenic, mutagenic, or reprotoxic (CMR)</strong> properties, including teratogenic effects;</li>
           <li>Additives that <strong>facilitate or increase nicotine uptake</strong> (e.g., ammonia/alkalinizing agents) and dependence potential.</li>
         </ul>
         <p>Captures unburnt toxicants even prior to combustion, though relying exclusively on toxicological endpoints may miss compounds that drive initiation by increasing product appeal without demonstrated direct toxicity.</p>
@@ -3449,8 +3466,8 @@ function renderTaxonomyGuideModal() {
         </div>
         <div class="guide-quick-card">
           <span class="badge badge-blue">3B · Design do Produto</span>
-          <h4>Sensorial (<em>Sensorial</em>)</h4>
-          <p>Proíbe produtos com <strong>sabor ou aroma característico claramente perceptível</strong> diferente de tabaco (ex.: frutas, baunilha, mentol forte).</p>
+          <h4>Sensorial</h4>
+          <p>Proíbe produtos com <strong>sabor ou aroma característico claramente perceptível</strong> diferente de tabaco (ex.: frutas, baunilha, mentol perceptível).</p>
           <p class="guide-quick-q">Pergunta-chave: qual sabor ou aroma é percebido?</p>
         </div>
         <div class="guide-quick-card" style="grid-column: 1 / -1;">
@@ -3483,7 +3500,7 @@ function renderTaxonomyGuideModal() {
         <div class="guide-quick-card">
           <span class="badge badge-green">2 · Retail Sales</span>
           <h4>Sales Ban</h4>
-          <p>Prohibits retailers from selling flavoured products to consumers (especially common across subnational state, provincial, and city laws such as the US and Canada).</p>
+          <p>Prohibits retailers from selling flavoured products to consumers (especially common in state, provincial, and city laws in countries such as the US and Canada).</p>
           <p class="guide-quick-q">Focus: commercial retail availability.</p>
         </div>
         <div class="guide-quick-card">
@@ -3682,8 +3699,8 @@ function renderRadar() {
     meta.classifier_mode === 'gemini_llm'
       ? 'Gemini LLM'
       : state.lang === 'pt'
-      ? 'Léxico multilíngue'
-      : 'Multilingual lexicon';
+      ? 'Busca por palavras-chave'
+      : 'Keyword search';
   const newJurisdictionsPill = state.lang === 'pt'
     ? (uniqueNewCount === 1 ? '1 potencial nova jurisdição' : `${uniqueNewCount} potenciais novas jurisdições`)
     : (uniqueNewCount === 1 ? '1 potential new jurisdiction' : `${uniqueNewCount} potential new jurisdictions`);
@@ -3696,32 +3713,32 @@ function renderRadar() {
   const sinceBadgeEn = `Since ${escapeHtml(minYear)}`;
 
   const coveragePillPt = meta.mapped_jurisdictions_with_news != null
-    ? `<span class="badge badge-blue">${meta.mapped_jurisdictions_with_news}/${meta.mapped_jurisdictions_total || 63} jurisdições mapeadas</span>`
+    ? `<span class="badge badge-blue">Alertas para ${meta.mapped_jurisdictions_with_news} de ${meta.mapped_jurisdictions_total || 63} jurisdições mapeadas</span>`
     : '';
   const coveragePillEn = meta.mapped_jurisdictions_with_news != null
-    ? `<span class="badge badge-blue">${meta.mapped_jurisdictions_with_news}/${meta.mapped_jurisdictions_total || 63} mapped jurisdictions</span>`
+    ? `<span class="badge badge-blue">Alerts for ${meta.mapped_jurisdictions_with_news} of ${meta.mapped_jurisdictions_total || 63} mapped jurisdictions</span>`
     : '';
 
   document.getElementById('radar-meta-pills').innerHTML = state.lang === 'pt'
     ? `
       <span class="badge badge-navy">${meta.languages_succeeded}/${meta.languages_configured} idiomas</span>
       ${coveragePillPt}
-      <span class="badge badge-blue">Modo: ${escapeHtml(modeLabel)}</span>
+      <span class="badge badge-blue">Método: ${escapeHtml(modeLabel)}</span>
       <span class="badge badge-green">${meta.total_items} notícias</span>
       <span class="badge badge-amber">${newJurisdictionsPill}</span>
       <span class="badge badge-purple">${changesPill}</span>
       <span class="badge badge-slate">${sinceBadgePt}</span>
-      <span class="badge badge-slate">UTC: ${escapeHtml(meta.generated_at_utc.slice(0, 16))}</span>
+      <span class="badge badge-slate">Última varredura: ${escapeHtml(meta.generated_at_utc.slice(0, 16).replace('T', ' '))} UTC</span>
     `
     : `
       <span class="badge badge-navy">${meta.languages_succeeded}/${meta.languages_configured} languages</span>
       ${coveragePillEn}
-      <span class="badge badge-blue">Mode: ${escapeHtml(modeLabel)}</span>
+      <span class="badge badge-blue">Method: ${escapeHtml(modeLabel)}</span>
       <span class="badge badge-green">${meta.total_items} articles</span>
       <span class="badge badge-amber">${newJurisdictionsPill}</span>
       <span class="badge badge-purple">${changesPill}</span>
       <span class="badge badge-slate">${sinceBadgeEn}</span>
-      <span class="badge badge-slate">UTC: ${escapeHtml(meta.generated_at_utc.slice(0, 16))}</span>
+      <span class="badge badge-slate">Last scan: ${escapeHtml(meta.generated_at_utc.slice(0, 16).replace('T', ' '))} UTC</span>
     `;
 
   const allTitle = state.lang === 'pt' ? 'Todos (20)' : 'All (20)';
@@ -4036,7 +4053,7 @@ function renderAllReferencesModal() {
   listEl.innerHTML = filtered
     .map((r) => {
       const link = r.url ? `<a href="${escapeHtml(r.url)}" target="_blank" rel="noopener">[link]</a>` : '';
-      return `<li value="${r.id}">${escapeHtml(r.citation)}${link}</li>`;
+      return `<li value="${r.id}">${escapeHtml(citeText(r))}${link}</li>`;
     })
     .join('');
 }
@@ -4044,10 +4061,29 @@ function renderAllReferencesModal() {
 const OBSERVATORY_URL = 'https://androidvx.github.io/tobacco-additives-observatory/';
 const ORIGINAL_PUBLICATION_DATE = '2026-11-27';
 
+const PT_MONTHS_TO_EN = {
+  janeiro: 'Jan', fevereiro: 'Feb', 'março': 'Mar', abril: 'Apr', maio: 'May', junho: 'Jun',
+  julho: 'Jul', agosto: 'Aug', setembro: 'Sep', outubro: 'Oct', novembro: 'Nov', dezembro: 'Dec',
+};
+
+function citeText(r) {
+  const raw = (r && r.citation) || '';
+  if (state.lang !== 'en') return raw;
+  return raw
+    .replace(/\[citado (\d{1,2}) de ([a-zç]+) de (\d{4})\]/gi, (m, d, mo, y) => {
+      const en = PT_MONTHS_TO_EN[mo.toLowerCase()];
+      return en ? `[cited ${y} ${en} ${d}]` : m;
+    })
+    .replace(/Disponível em:/g, 'Available from:')
+    .replace(/(janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro) de (\d{4})/gi,
+      (m, mo, y) => `${PT_MONTHS_TO_EN[mo.toLowerCase()]} ${y}`);
+}
+
 function getLastUpdatedDateIso() {
   const candidates = [
     ORIGINAL_PUBLICATION_DATE,
     (state.policies?.metadata?.baseline_date || '').slice(0, 10),
+    (state.policies?.metadata?.content_updated || '').slice(0, 10),
     (state.newsData?.metadata?.generated_at_utc || '').slice(0, 10),
   ].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d));
   candidates.sort();
