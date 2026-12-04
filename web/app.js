@@ -130,7 +130,7 @@ const I18N = {
     filter_taxonomy: 'Tipo de Regulação',
     cat_functional: 'Design — Funcional',
     cat_sensorial: 'Design — Sensorial',
-    cat_health: 'Design — Riscos à Saúde (CMR/Nicotina)',
+    cat_health: 'Design — Riscos à Saúde (Tóxicos/Nicotina)',
     cat_sales: 'Proibição de Venda',
     cat_packaging: 'Embalagem e Rotulagem',
     filter_menthol: 'Status do Mentol',
@@ -202,7 +202,7 @@ const I18N = {
     opt_usa_cat_partial: 'Parcial / Com exceções',
     opt_usa_cat_pending: 'Promulgada, ainda não vigente',
     opt_usa_cat_lit: 'Em litígio / Contestada',
-    opt_usa_cat_trigger: 'Lei gatilho (bloqueada por preempção estadual)',
+    opt_usa_cat_trigger: 'Bloqueada por lei estadual (lei gatilho)',
     usa_local_search_placeholder: 'Buscar município...',
     th_state: 'Estado',
     th_municipality: 'Município / Condado',
@@ -275,7 +275,7 @@ const I18N = {
     cite_copied: 'Copied!',
     zoom_in: 'Zoom in',
     zoom_out: 'Zoom out',
-    legend_enacted_hatch: 'Enacted, not yet operative',
+    legend_enacted_hatch: 'Enacted (not yet in force)',
     legend_litigation_hatch: 'Litigation / Injunctions',
     toggle_sidebar_title: 'Show/hide filters panel',
     drawer_close_aria: 'Close panel',
@@ -344,7 +344,7 @@ const I18N = {
     filter_taxonomy: 'Type of Regulation',
     cat_functional: 'Design — Functional',
     cat_sensorial: 'Design — Sensorial',
-    cat_health: 'Design — Health Concerns (CMR/Nicotine)',
+    cat_health: 'Design — Health Concerns (Toxic/Nicotine)',
     cat_sales: 'Sales Ban',
     cat_packaging: 'Packaging & Labelling',
     filter_menthol: 'Menthol Status',
@@ -352,7 +352,7 @@ const I18N = {
     opt_menthol_banned: 'Banned nationally',
     opt_menthol_partial: 'Partial (e-cigarettes / subnational)',
     opt_menthol_exempted: 'Exempted / Allowed',
-    opt_menthol_pending: 'Enacted, not yet operative',
+    opt_menthol_pending: 'Enacted (not yet in force)',
     filter_who: 'WHO Region',
     opt_who_all: 'All regions',
     opt_who_EUR: 'EUR — European Region',
@@ -379,7 +379,7 @@ const I18N = {
     opt_status_litigation: 'Litigation / Injunctions',
     opt_status_local_litigation: 'Local Litigation / Injunctions',
     badge_local_litigation: 'Local Litigation / Injunctions',
-    opt_status_pending: 'Enacted, not yet operative',
+    opt_status_pending: 'Enacted (not yet in force)',
     opt_status_reversed: 'Reversed',
     only_updates_2025: '2025–2026 updates only',
     reset_zoom: 'Reset zoom',
@@ -414,9 +414,9 @@ const I18N = {
     opt_usa_cat_all: 'All categories',
     opt_usa_cat_comp: 'Comprehensive / No exemptions',
     opt_usa_cat_partial: 'Partial / With exemptions',
-    opt_usa_cat_pending: 'Enacted, not yet operative',
+    opt_usa_cat_pending: 'Enacted (not yet in force)',
     opt_usa_cat_lit: 'Litigation-contested',
-    opt_usa_cat_trigger: 'Trigger law (blocked by state preemption)',
+    opt_usa_cat_trigger: 'Blocked by state law (trigger law)',
     usa_local_search_placeholder: 'Search municipality...',
     th_state: 'State',
     th_municipality: 'Municipality / County',
@@ -490,7 +490,7 @@ const PRODUCT_LABELS = {
 const STATUS_LABELS = {
   in_force: { pt: 'Em vigor', en: 'In force', cls: 'badge-green' },
   in_force_litigation: { pt: 'Litígios / Liminares', en: 'Litigation / Injunctions', cls: 'badge-amber' },
-  enacted_not_operative: { pt: 'Promulgada (não vigente)', en: 'Enacted (not operative)', cls: 'badge-purple' },
+  enacted_not_operative: { pt: 'Promulgada (não vigente)', en: 'Enacted (not yet in force)', cls: 'badge-purple' },
   reversed: { pt: 'Revogada', en: 'Reversed', cls: 'badge-red' },
 };
 
@@ -498,7 +498,7 @@ const MENTHOL_LABELS = {
   banned: { pt: 'Mentol proibido', en: 'Menthol banned', cls: 'badge-green' },
   partial_or_product_specific: { pt: 'Parcial (produto / subnacional)', en: 'Partial (product / subnational)', cls: 'badge-blue' },
   exempted: { pt: 'Mentol isento / permitido', en: 'Menthol exempted / allowed', cls: 'badge-amber' },
-  not_applicable: { pt: 'Promulgada, ainda não vigente (mentol proibido)', en: 'Enacted, not yet operative (menthol banned)', cls: 'badge-purple' },
+  not_applicable: { pt: 'Promulgada, ainda não vigente (mentol proibido)', en: 'Enacted (not yet in force; menthol banned)', cls: 'badge-purple' },
 };
 
 function getMentholBadgeInfo(j) {
@@ -513,13 +513,13 @@ function getMentholBadgeInfo(j) {
     if (j.iso3 === 'HKG') {
       return {
         pt: 'Promulgada, ainda não vigente (mentol em etapa posterior)',
-        en: 'Enacted, not yet operative (menthol banned in subsequent phase)',
+        en: 'Enacted (not yet in force; menthol banned in subsequent phase)',
         cls: 'badge-purple',
       };
     }
     return {
       pt: 'Promulgada, ainda não vigente (mentol proibido)',
-      en: 'Enacted, not yet operative (menthol banned)',
+      en: 'Enacted (not yet in force; menthol banned)',
       cls: 'badge-purple',
     };
   }
@@ -620,7 +620,7 @@ const LAYER_CONFIGS = {
       { key: 'banned', color: '#0f766e', pt: 'Mentol proibido nacionalmente / por bloco', en: 'Menthol banned nationally / bloc-wide' },
       { key: 'partial_or_product_specific', color: '#2563eb', pt: 'Parcial (cigarros eletrônicos / subnacional)', en: 'Partial (e-cigarettes / subnational)' },
       { key: 'exempted', color: '#d97706', pt: 'Mentol isento / permitido', en: 'Menthol exempted / allowed' },
-      { key: 'not_applicable', color: '#7c3aed', hatch: 'enacted', pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative' },
+      { key: 'not_applicable', color: '#7c3aed', hatch: 'enacted', pt: 'Promulgada, ainda não vigente', en: 'Enacted (not yet in force)' },
       { key: 'reversed', color: '#dc2626', pt: 'Regulação revogada', en: 'Regulation reversed' },
     ],
   },
@@ -630,7 +630,7 @@ const LAYER_CONFIGS = {
     categories: [
       { key: 'in_force', color: '#0f766e', pt: 'Em vigor', en: 'In force' },
       { key: 'in_force_litigation', color: '#d97706', hatch: 'litigation', pt: 'Litígios / Liminares', en: 'Litigation / Injunctions' },
-      { key: 'enacted_not_operative', color: '#7c3aed', hatch: 'enacted', pt: 'Promulgada, ainda não vigente', en: 'Enacted, not yet operative' },
+      { key: 'enacted_not_operative', color: '#7c3aed', hatch: 'enacted', pt: 'Promulgada, ainda não vigente', en: 'Enacted (not yet in force)' },
       { key: 'reversed', color: '#dc2626', pt: 'Revogada', en: 'Reversed' },
     ],
   },
@@ -856,7 +856,7 @@ function updateKpis() {
     pendingEl.textContent =
       state.lang === 'pt'
         ? `${pendN} ${pendN === 1 ? 'promulgada não vigente' : 'promulgadas não vigentes'} · ${revN} ${revN === 1 ? 'revogada' : 'revogadas'}`
-        : `${pendN} enacted, not operative · ${revN} reversed`;
+        : `${pendN} enacted (not yet in force) · ${revN} reversed`;
   }
 
   const radarCount = state.newsData ? state.newsData.metadata.total_items : 0;
@@ -2872,7 +2872,7 @@ function renderUsaLocalTable() {
     partial_exemptions: { pt: 'Parcial / Exceções', en: 'Partial / Exemptions', cls: 'badge-amber' },
     enacted_not_operative: { pt: 'Promulgada (2027)', en: 'Enacted (2027)', cls: 'badge-purple' },
     litigation_contested: { pt: 'Em litígio', en: 'Litigation-contested', cls: 'badge-red' },
-    trigger_law_preempted: { pt: 'Lei gatilho (preempção)', en: 'Trigger law (preempted)', cls: 'badge-slate' },
+    trigger_law_preempted: { pt: 'Bloqueada por lei estadual (lei gatilho)', en: 'Blocked by state law (trigger law)', cls: 'badge-slate' },
   };
 
   const levelBadge = (lvl) => {
@@ -3106,7 +3106,7 @@ function buildFrameworkDeepGuideHtml(lang) {
       <div class="fw-intro-box">
         <p><strong>Classificação das abordagens regulatórias de aditivos em produtos de tabaco e nicotina:</strong> a regulação de aditivos constitui uma estratégia central de saúde pública para reduzir a atratividade dos produtos, prevenir a iniciação ao consumo e limitar o desenvolvimento e a manutenção da dependência de nicotina.</p>
         <p>As políticas regulatórias podem atuar sobre a <strong>rotulagem e apresentação dos produtos</strong> (comunicação com o consumidor), as <strong>condições de comercialização</strong> (proibições de venda no varejo) e a própria <strong>composição e concepção dos produtos (<em>product design</em>)</strong>, que interfere diretamente nas características físicas e químicas do produto e em seu processo de fabricação.</p>
-        <p>Conforme a taxonomia proposta por <strong>Oliveira da Silva &amp; Bialous (2024)</strong> e incorporada ao décimo relatório do Grupo de Estudos da OMS sobre Regulação de Produtos de Tabaco (<strong>WHO TobReg, 2025</strong>, <em>WHO TRS 1066</em>), as políticas voltadas ao <em>product design</em> dividem-se em três abordagens principais, <strong>Funcional</strong>, <strong>Sensorial</strong> e baseada em <strong>Preocupações com a Saúde</strong>, que são distintas, complementares e frequentemente combinadas em um mesmo marco legal [1, 2].</p>
+        <p>Conforme a taxonomia proposta por <strong>Oliveira da Silva &amp; Bialous (2024)</strong> e incorporada ao décimo relatório do Grupo de Estudos da OMS sobre Regulação de Produtos de Tabaco (<strong>WHO TobReg, 2025</strong>, <em>WHO Technical Report Series 1066</em>), as políticas voltadas ao <em>product design</em> dividem-se em três abordagens principais, <strong>Funcional</strong>, <strong>Sensorial</strong> e baseada em <strong>Preocupações com a Saúde</strong>, que são distintas, complementares e frequentemente combinadas em um mesmo marco legal [1, 2].</p>
       </div>
 
       <div class="fw-scheme-block">
@@ -3135,7 +3135,7 @@ function buildFrameworkDeepGuideHtml(lang) {
         <article class="fw-approach-card">
           <h4>1. Abordagem Funcional (<em>Function-focused</em>)</h4>
           <p>Fundamenta-se na função desempenhada pelo aditivo no produto, independentemente da quantidade utilizada ou da capacidade de o consumidor perceber sua presença.</p>
-          <p>Restringe ou proíbe categorias de substâncias em razão de suas propriedades para conferir, modificar, intensificar ou melhorar o sabor e o aroma, aumentar a palatabilidade ou tornar o consumo mais agradável, podendo apoiar-se em listas técnicas como as do <strong>JECFA</strong> (FAO/OMS) e da <strong>FEMA</strong>.</p>
+          <p>Restringe ou proíbe categorias de substâncias em razão de suas propriedades para conferir, modificar, intensificar ou melhorar o sabor e o aroma, aumentar a palatabilidade ou tornar o consumo mais agradável, podendo apoiar-se em listas técnicas como as do <strong>JECFA</strong> (Comitê Conjunto FAO/OMS de Aditivos Alimentares) e da <strong>FEMA</strong> (lista de substâncias aromatizantes).</p>
           <p>Por não depender de um sabor característico no produto final, alcança substâncias aromatizantes, como o <strong>mentol</strong>, mesmo em concentrações subliminares, abaixo do limiar de percepção, que reduzem a irritação e suavizam o tabaco.</p>
           <p><strong>Desafios:</strong> exige elevada capacidade técnico-científica para identificar aditivos e funções e mitigar declarações de fabricantes que atribuam outra função tecnológica a um aromatizante.</p>
           <div class="fw-principle-box"><strong>Princípio central:</strong> regula-se o que o aditivo faz ou pode fazer no produto, e não apenas aquilo que o consumidor consegue perceber.</div>
@@ -3265,7 +3265,7 @@ function buildFrameworkDeepGuideHtml(lang) {
     <div class="fw-intro-box">
       <p><strong>Classification of regulatory approaches to additives in tobacco and nicotine products:</strong> regulating additives is a core public health strategy to reduce product attractiveness, prevent initiation, and curb the development and maintenance of nicotine dependence.</p>
       <p>Regulatory policies act across three complementary domains: <strong>packaging and labelling</strong> (consumer communication), <strong>retail sales conditions</strong> (sales bans), and <strong>product composition and design</strong> (directly shaping physical/chemical properties and manufacturing). While the first two target commercial presentation and availability, product design interventions modify the product itself.</p>
-      <p>Following the taxonomy proposed by <strong>Oliveira da Silva &amp; Bialous (2024)</strong> and adopted in the Tenth Report of the WHO Study Group on Tobacco Product Regulation (<strong>WHO TobReg, 2025</strong>, <em>WHO TRS 1066</em>), product design measures fall into three primary approaches, <strong>Functional</strong>, <strong>Sensorial</strong>, and <strong>Health Concerns</strong>, which are distinct, complementary, and frequently combined within the same legal framework [1, 2].</p>
+      <p>Following the taxonomy proposed by <strong>Oliveira da Silva &amp; Bialous (2024)</strong> and adopted in the Tenth Report of the WHO Study Group on Tobacco Product Regulation (<strong>WHO TobReg, 2025</strong>, <em>WHO Technical Report Series 1066</em>), product design measures fall into three primary approaches, <strong>Functional</strong>, <strong>Sensorial</strong>, and <strong>Health Concerns</strong>, which are distinct, complementary, and frequently combined within the same legal framework [1, 2].</p>
     </div>
 
     <div class="fw-scheme-block">
@@ -3294,7 +3294,7 @@ function buildFrameworkDeepGuideHtml(lang) {
       <article class="fw-approach-card">
         <h4>1. Function-Focused Regulation (<em>Functional</em>)</h4>
         <p>Based on the technological role an additive plays in the product, regardless of the quantity used or whether the consumer can consciously detect it.</p>
-        <p>Regulations restrict or prohibit substance classes defined by their properties to impart, modify, enhance, or improve flavour/aroma, increase palatability, or make use more pleasant, often referencing authoritative lists such as <strong>JECFA</strong> (FAO/WHO) and <strong>FEMA</strong>.</p>
+        <p>Regulations restrict or prohibit substance classes defined by their properties to impart, modify, enhance, or improve flavour/aroma, increase palatability, or make use more pleasant, often referencing authoritative lists such as <strong>JECFA</strong> (FAO/WHO food additives committee) and <strong>FEMA</strong> (flavouring substances list).</p>
         <p>Because prohibition does not require a noticeable characterizing flavour in the finished product, compounds such as <strong>menthol</strong> are captured even at subliminal levels below human sensory detection where they still mask harshness and modify tobacco taste.</p>
         <p><strong>Challenges:</strong> requires substantial technical-scientific capacity to verify additive identity and function and prevent manufacturers from declaring flavouring agents under alternative functional purposes.</p>
         <div class="fw-principle-box"><strong>Core principle:</strong> regulates what the additive does or can do in the product, not merely what consumers perceive.</div>

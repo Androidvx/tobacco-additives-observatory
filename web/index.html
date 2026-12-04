@@ -52,7 +52,7 @@
     <div class="kpi-card">
       <span class="kpi-label" data-i18n="kpi_in_force">Rules in force</span>
       <strong class="kpi-value" id="kpi-in-force">60</strong>
-      <span class="kpi-foot" id="kpi-pending-note">2 enacted, not operative · 1 reversed</span>
+      <span class="kpi-foot" id="kpi-pending-note">2 enacted (not yet in force) · 1 reversed</span>
     </div>
     <div class="kpi-card">
       <span class="kpi-label" data-i18n="kpi_menthol">Menthol banned (national)</span>
@@ -106,7 +106,7 @@
             <div class="checkbox-group" id="filter-taxonomy-group">
               <label class="chk-item"><input type="checkbox" value="design_functional" /> <span data-i18n="cat_functional">Design — Functional</span></label>
               <label class="chk-item"><input type="checkbox" value="design_sensorial" /> <span data-i18n="cat_sensorial">Design — Sensorial</span></label>
-              <label class="chk-item"><input type="checkbox" value="design_health_concerns" /> <span data-i18n="cat_health">Design — Health Concerns (CMR/Nicotine)</span></label>
+              <label class="chk-item"><input type="checkbox" value="design_health_concerns" /> <span data-i18n="cat_health">Design — Health Concerns (Toxic/Nicotine)</span></label>
               <label class="chk-item"><input type="checkbox" value="sales_ban" /> <span data-i18n="cat_sales">Sales Ban</span></label>
               <label class="chk-item"><input type="checkbox" value="packaging_labelling" /> <span data-i18n="cat_packaging">Packaging &amp; Labelling</span></label>
             </div>
@@ -119,7 +119,7 @@
               <option value="banned" data-i18n="opt_menthol_banned">Banned nationally</option>
               <option value="partial_or_product_specific" data-i18n="opt_menthol_partial">Partial (e-cigarettes / subnational)</option>
               <option value="exempted" data-i18n="opt_menthol_exempted">Exempted / Allowed</option>
-              <option value="not_applicable" data-i18n="opt_menthol_pending">Enacted, not yet operative</option>
+              <option value="not_applicable" data-i18n="opt_menthol_pending">Enacted (not yet in force)</option>
             </select>
           </div>
 
@@ -159,7 +159,7 @@
               <option value="in_force" data-i18n="opt_status_in_force">In force</option>
               <option value="in_force_litigation" data-i18n="opt_status_litigation">Litigation / Injunctions</option>
               <option value="local_litigation" data-i18n="opt_status_local_litigation">Local Litigation / Injunctions</option>
-              <option value="enacted_not_operative" data-i18n="opt_status_pending">Enacted, not yet operative</option>
+              <option value="enacted_not_operative" data-i18n="opt_status_pending">Enacted (not yet in force)</option>
               <option value="reversed" data-i18n="opt_status_reversed">Reversed</option>
             </select>
             <label class="chk-item mt-6">
@@ -218,7 +218,7 @@
               <option value="in_force" data-i18n="opt_status_in_force">In force</option>
               <option value="in_force_litigation" data-i18n="opt_status_litigation">Litigation / Injunctions</option>
               <option value="local_litigation" data-i18n="opt_status_local_litigation">Local Litigation / Injunctions</option>
-              <option value="enacted_not_operative" data-i18n="opt_status_pending">Enacted, not yet operative</option>
+              <option value="enacted_not_operative" data-i18n="opt_status_pending">Enacted (not yet in force)</option>
               <option value="reversed" data-i18n="opt_status_reversed">Reversed</option>
             </select>
             <input id="dir-search" type="search" class="input-control input-sm" data-i18n-placeholder="dir_search_placeholder" placeholder="Filter table..." />
@@ -291,9 +291,9 @@
                 <option value="all" data-i18n="opt_usa_cat_all">All categories</option>
                 <option value="comprehensive_no_exemption" data-i18n="opt_usa_cat_comp">Comprehensive / No exemptions</option>
                 <option value="partial_exemptions" data-i18n="opt_usa_cat_partial">Partial / With exemptions</option>
-                <option value="enacted_not_operative" data-i18n="opt_usa_cat_pending">Enacted, not yet operative</option>
+                <option value="enacted_not_operative" data-i18n="opt_usa_cat_pending">Enacted (not yet in force)</option>
                 <option value="litigation_contested" data-i18n="opt_usa_cat_lit">Litigation-contested</option>
-                <option value="trigger_law_preempted" data-i18n="opt_usa_cat_trigger">Trigger law (blocked by state preemption)</option>
+                <option value="trigger_law_preempted" data-i18n="opt_usa_cat_trigger">Blocked by state law (trigger law)</option>
               </select>
               <input id="usa-local-search" type="search" class="input-control input-sm" data-i18n-placeholder="usa_local_search_placeholder" placeholder="Search municipality..." />
             </div>
@@ -437,7 +437,7 @@
             <option value="all" data-i18n="opt_radar_cat_all">All regulatory categories</option>
             <option value="design_sensorial" data-i18n="cat_sensorial">Design — Sensorial</option>
             <option value="design_functional" data-i18n="cat_functional">Design — Functional</option>
-            <option value="design_health_concerns" data-i18n="cat_health">Design — Health Concerns (CMR/Nicotine)</option>
+            <option value="design_health_concerns" data-i18n="cat_health">Design — Health Concerns (Toxic/Nicotine)</option>
             <option value="sales_ban" data-i18n="cat_sales">Sales Ban</option>
             <option value="packaging_labelling" data-i18n="cat_packaging">Packaging &amp; Labelling</option>
           </select>
@@ -660,6 +660,6 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261203k"></script>
+  <script src="app.js?v=20261203l"></script>
 </body>
 </html>
