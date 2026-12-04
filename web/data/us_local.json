@@ -367,7 +367,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -383,7 +383,7 @@
       "menthol_restricted": false,
       "source": "CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: exempts certain retailers (adult-only tobacco stores, smoking/tobacco bars, vape shops, or liquor stores); flavour restrictions apply only to e-cigarettes. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas); restrições de sabor aplicam-se apenas a cigarros eletrônicos. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas); restrições de sabor aplicam-se apenas a cigarros eletrônicos. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -417,7 +417,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes; exempts products with an FDA marketing order. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos; isenta produtos com autorização de comercialização da FDA. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos; isenta produtos com autorização de comercialização da FDA. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -434,7 +434,7 @@
       "menthol_restricted": false,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -539,7 +539,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts certain retailers (adult-only tobacco stores, smoking/tobacco bars, vape shops, or liquor stores). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -572,7 +572,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: exempts certain retailers (adult-only tobacco stores, smoking/tobacco bars, vape shops, or liquor stores). Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -642,7 +642,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -659,7 +659,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars; exempts pipe tobacco; exempts premium cigars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -675,7 +675,7 @@
       "menthol_restricted": false,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -708,7 +708,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts certain retailers (adult-only tobacco stores, smoking/tobacco bars, vape shops, or liquor stores). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -724,7 +724,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: exempts hookah tobacco and/or hookah bars; exempts premium cigars. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: isenta tabaco/bares de narguilé; isenta charutos premium. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: isenta tabaco/bares de narguilé; isenta charutos premium. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -794,7 +794,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts certain retailers (adult-only tobacco stores, smoking/tobacco bars, vape shops, or liquor stores). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -828,7 +828,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes; exempts products with an FDA marketing order. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos; isenta produtos com autorização de comercialização da FDA. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos; isenta produtos com autorização de comercialização da FDA. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -863,7 +863,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -915,7 +915,7 @@
       "menthol_restricted": false,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -983,7 +983,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1016,7 +1016,7 @@
       "menthol_restricted": true,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts certain retailers (adult-only tobacco stores, smoking/tobacco bars, vape shops, or liquor stores). Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -1068,7 +1068,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars; exempts pipe tobacco; exempts premium cigars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1191,7 +1191,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1241,7 +1241,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1275,7 +1275,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1327,7 +1327,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars; exempts pipe tobacco; exempts premium cigars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1343,7 +1343,7 @@
       "menthol_restricted": false,
       "source": "CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1359,7 +1359,7 @@
       "menthol_restricted": true,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts certain retailers (adult-only tobacco stores, smoking/tobacco bars, vape shops, or liquor stores). Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -1376,7 +1376,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1570,7 +1570,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1621,7 +1621,7 @@
       "menthol_restricted": true,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -1638,7 +1638,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: exempts smokeless tobacco. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: isenta tabaco sem fumaça (smokeless). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: isenta tabaco sem fumaça (smokeless). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -1655,7 +1655,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars; exempts pipe tobacco; exempts premium cigars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1778,7 +1778,7 @@
       "menthol_restricted": true,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -1795,7 +1795,7 @@
       "menthol_restricted": false,
       "source": "CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1918,7 +1918,7 @@
       "menthol_restricted": false,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -1934,7 +1934,7 @@
       "menthol_restricted": true,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars; exempts pipe tobacco; exempts premium cigars. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -1987,7 +1987,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2020,7 +2020,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts certain retailers (adult-only tobacco stores, smoking/tobacco bars, vape shops, or liquor stores). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2036,7 +2036,7 @@
       "menthol_restricted": true,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -2178,7 +2178,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars; exempts pipe tobacco; exempts premium cigars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2194,7 +2194,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: applies only to unincorporated areas of the county; exempts hookah tobacco and/or hookah bars; exempts pipe tobacco; exempts premium cigars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: aplica-se apenas às áreas não incorporadas do condado; isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: aplica-se apenas às áreas não incorporadas do condado; isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2228,7 +2228,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars; exempts pipe tobacco; exempts premium cigars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé; isenta tabaco de cachimbo; isenta charutos premium. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2244,7 +2244,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2278,7 +2278,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes; exempts products with an FDA marketing order. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos; isenta produtos com autorização de comercialização da FDA. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos; isenta produtos com autorização de comercialização da FDA. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -2295,7 +2295,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: applies only to unincorporated areas of the county; flavour restrictions apply only to e-cigarettes; exempts products with an FDA marketing order. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: aplica-se apenas às áreas não incorporadas do condado; restrições de sabor aplicam-se apenas a cigarros eletrônicos; isenta produtos com autorização de comercialização da FDA. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: aplica-se apenas às áreas não incorporadas do condado; restrições de sabor aplicam-se apenas a cigarros eletrônicos; isenta produtos com autorização de comercialização da FDA. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -2438,7 +2438,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2631,7 +2631,7 @@
       "menthol_restricted": false,
       "source": "CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2664,7 +2664,7 @@
       "menthol_restricted": true,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -2681,7 +2681,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2732,7 +2732,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2818,7 +2818,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco sales restriction documented in US surveillance monitoring (contains product, menthol, or retailer exemptions). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local de venda de produtos com sabor documentada no monitoramento dos EUA (com exceções de produtos, mentol ou estabelecimentos). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2834,7 +2834,7 @@
       "menthol_restricted": false,
       "source": "CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: applies only to unincorporated areas of the county; flavour restrictions apply only to e-cigarettes. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: aplica-se apenas às áreas não incorporadas do condado; restrições de sabor aplicam-se apenas a cigarros eletrônicos. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: aplica-se apenas às áreas não incorporadas do condado; restrições de sabor aplicam-se apenas a cigarros eletrônicos. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -2885,7 +2885,7 @@
       "menthol_restricted": true,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -2920,7 +2920,7 @@
       "menthol_restricted": true,
       "source": "CTFK [82]",
       "description": "Local flavoured tobacco restriction covering menthol cigarettes, with codified scope limits: exempts hookah tobacco and/or hookah bars. Note: stricter California statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Nota: regras estaduais mais rigorosas (California) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco com sabor incluindo cigarros mentolados, com limites de escopo em código municipal: isenta tabaco/bares de narguilé. Nota: regras estaduais mais rigorosas (Califórnia) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
@@ -7018,7 +7018,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes. Truth Initiative classifies menthol/mint/wintergreen as exempted across one or more product classes. Also prohibits sales of all e-cigarettes (flavoured or unflavoured). Note: stricter New Jersey statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (New Jersey) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Também proíbe a venda de todos os cigarros eletrônicos (com ou sem sabor). Nota: regras estaduais mais rigorosas (Nova Jersey) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -7034,7 +7034,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes. Truth Initiative classifies menthol/mint/wintergreen as exempted across one or more product classes. Note: stricter New Jersey statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (New Jersey) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (Nova Jersey) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -7050,7 +7050,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80]",
       "description": "Local flavoured tobacco/e-cigarette restriction exempting menthol-flavoured products. Truth Initiative classifies menthol/mint/wintergreen as exempted across one or more product classes. Note: stricter New Jersey statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco/cigarros eletrônicos com sabor mantendo isenção para produtos sabor mentol. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (New Jersey) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco/cigarros eletrônicos com sabor mantendo isenção para produtos sabor mentol. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (Nova Jersey) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80
@@ -7065,7 +7065,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes. Truth Initiative classifies menthol/mint/wintergreen as exempted across one or more product classes. Note: stricter New Jersey statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (New Jersey) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (Nova Jersey) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -7081,7 +7081,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes. Truth Initiative classifies menthol/mint/wintergreen as exempted across one or more product classes. Note: stricter New Jersey statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (New Jersey) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (Nova Jersey) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -7113,7 +7113,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80]",
       "description": "Local flavoured tobacco/e-cigarette restriction exempting menthol-flavoured products. Truth Initiative classifies menthol/mint/wintergreen as exempted across one or more product classes. Note: stricter New York statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco/cigarros eletrônicos com sabor mantendo isenção para produtos sabor mentol. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (New York) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco/cigarros eletrônicos com sabor mantendo isenção para produtos sabor mentol. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (Nova York) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80
@@ -7128,7 +7128,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80]",
       "description": "Local flavoured tobacco/e-cigarette restriction exempting menthol-flavoured products. Truth Initiative classifies menthol/mint/wintergreen as exempted across one or more product classes. Note: stricter New York statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco/cigarros eletrônicos com sabor mantendo isenção para produtos sabor mentol. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (New York) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco/cigarros eletrônicos com sabor mantendo isenção para produtos sabor mentol. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (Nova York) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80
@@ -7158,7 +7158,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80]",
       "description": "Local flavoured tobacco/e-cigarette restriction exempting menthol-flavoured products. Truth Initiative classifies menthol/mint/wintergreen as exempted across one or more product classes. Note: stricter New York statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local ao tabaco/cigarros eletrônicos com sabor mantendo isenção para produtos sabor mentol. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (New York) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local ao tabaco/cigarros eletrônicos com sabor mantendo isenção para produtos sabor mentol. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (Nova York) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80
@@ -7173,7 +7173,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: exempts certain retailers (adult-only tobacco stores, smoking/tobacco bars, vape shops, or liquor stores). Truth Initiative classifies menthol/mint/wintergreen as exempted across one or more product classes. Note: stricter New York statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (New York) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: isenta determinados estabelecimentos (tabacarias exclusivas para adultos, smoking bars, lojas de vapes ou distribuidoras de bebidas). A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (Nova York) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,
@@ -7189,7 +7189,7 @@
       "menthol_restricted": false,
       "source": "Truth Initiative [80] · CTFK [82]",
       "description": "Partial local flavoured tobacco/e-cigarette restriction: flavour restrictions apply only to e-cigarettes. Truth Initiative classifies menthol/mint/wintergreen as exempted across one or more product classes. Note: stricter New York statewide rules supersede weaker local exemptions.",
-      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (New York) prevalecem sobre eventuais exceções locais.",
+      "description_pt": "Restrição local parcial ao tabaco/cigarros eletrônicos com sabor: restrições de sabor aplicam-se apenas a cigarros eletrônicos. A Truth Initiative classifica mentol/menta/wintergreen como isentos em uma ou mais categorias de produto. Nota: regras estaduais mais rigorosas (Nova York) prevalecem sobre eventuais exceções locais.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80,

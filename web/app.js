@@ -2792,7 +2792,7 @@ function renderSubnational() {
     .map(
       (s) => `
       <div class="info-card">
-        <h4><span>${escapeHtml(s.state)}</span></h4>
+        <h4><span>${escapeHtml(usStateLabel(s.state))}</span></h4>
         <p>${escapeHtml(state.lang === 'pt' ? (s.summary_pt || cleanUsSummary(s.summary)) : cleanUsSummary(s.summary))}</p>
       </div>
     `
@@ -2806,7 +2806,7 @@ function renderSubnational() {
     ? `Todos os estados (${statesList.length})`
     : `All states (${statesList.length})`;
   stateSelect.innerHTML = `<option value="all">${allStatesLabel}</option>` +
-    statesList.map((stName) => `<option value="${escapeHtml(stName)}">${escapeHtml(stName)}</option>`).join('');
+    statesList.map((stName) => `<option value="${escapeHtml(stName)}">${escapeHtml(usStateLabel(stName))}</option>`).join('');
   stateSelect.value = statesList.includes(prevState) ? prevState : 'all';
 
   renderUsaLocalTable();
@@ -2870,6 +2870,20 @@ function renderSubnational() {
   `;
 }
 
+const US_STATE_PT = {
+  California: 'Califórnia', Georgia: 'Geórgia', Hawaii: 'Havaí', 'New Jersey': 'Nova Jersey',
+  'New York': 'Nova York', 'North Dakota': 'Dakota do Norte', 'Tribal Nations (Sovereign)': 'Nações Tribais (Soberanas)',
+};
+
+function usStateLabel(name) {
+  return state.lang === 'pt' ? (US_STATE_PT[name] || name) : name;
+}
+
+function usMunicipalityLabel(r) {
+  if (state.lang !== 'pt') return r.municipality;
+  return String(r.municipality || '').replace(r.state, usStateLabel(r.state)).replace('(Statewide)', '(estadual)');
+}
+
 function renderUsaLocalTable() {
   const stFilter = document.getElementById('usa-state-filter').value;
   const catFilter = document.getElementById('usa-cat-filter').value;
@@ -2896,7 +2910,7 @@ function renderUsaLocalTable() {
   const rows = state.usLocal.local_jurisdictions.filter((r) => {
     if (stFilter !== 'all' && r.state !== stFilter) return false;
     if (catFilter !== 'all' && r.category !== catFilter) return false;
-    if (q && !`${r.state} ${r.municipality} ${r.jurisdiction_level || ''} ${r.source || ''} ${r.description} ${r.description_pt || ''}`.toLowerCase().includes(q)) return false;
+    if (q && !`${r.state} ${usStateLabel(r.state)} ${r.municipality} ${r.jurisdiction_level || ''} ${r.source || ''} ${r.description} ${r.description_pt || ''}`.toLowerCase().includes(q)) return false;
     return true;
   });
 
@@ -2912,8 +2926,8 @@ function renderUsaLocalTable() {
       return `
         <tr>
           <td>${r.id}</td>
-          <td><strong>${escapeHtml(r.state)}</strong></td>
-          <td>${escapeHtml(r.municipality)}${levelBadge(r.jurisdiction_level)}</td>
+          <td><strong>${escapeHtml(usStateLabel(r.state))}</strong></td>
+          <td>${escapeHtml(usMunicipalityLabel(r))}${levelBadge(r.jurisdiction_level)}</td>
           <td><span class="badge ${catInfo.cls}">${escapeHtml(catInfo[state.lang])}</span></td>
           <td>${escapeHtml(r.source)}</td>
           <td>${escapeHtml(descText)}</td>
