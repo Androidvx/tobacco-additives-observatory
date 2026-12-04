@@ -242,8 +242,8 @@
       "state": "Tribal Nations (Sovereign)",
       "status_category": "partial_or_local",
       "truth_q2_2026_count": "3 tribes",
-      "summary": "Three sovereign Native American tribal nations enforce flavoured tobacco or full e-cigarette restrictions within tribal territory (Truth Initiative Q2 2026): Oglala Sioux Tribe (bans all e-cigarettes), Saint Regis Mohawk Tribe, and Turtle Mountain Band of Chippewa Indians Tribe (bans all e-cigarettes). [80] (2026)",
-      "summary_pt": "Três nações tribais indígenas soberanas mantêm proibições de tabaco aromatizado ou de cigarros eletrônicos em seus territórios (Truth Initiative Q2 2026): Oglala Sioux Tribe (proíbe todos os cigarros eletrônicos), Saint Regis Mohawk Tribe e Turtle Mountain Band of Chippewa Indians Tribe (proíbe todos os cigarros eletrônicos). [80] (2026)",
+      "summary": "Three sovereign Native American tribal nations enforce flavoured tobacco or full e-cigarette restrictions within tribal territory (Truth Initiative 2026): Oglala Sioux Tribe (bans all e-cigarettes), Saint Regis Mohawk Tribe, and Turtle Mountain Band of Chippewa Indians Tribe (bans all e-cigarettes). [80] (2026)",
+      "summary_pt": "Três nações tribais indígenas soberanas mantêm proibições de tabaco aromatizado ou de cigarros eletrônicos em seus territórios (Truth Initiative 2026): Oglala Sioux Tribe (proíbe todos os cigarros eletrônicos), Saint Regis Mohawk Tribe e Turtle Mountain Band of Chippewa Indians Tribe (proíbe todos os cigarros eletrônicos). [80] (2026)",
       "reference_ids": [
         80
       ]
@@ -7506,8 +7506,8 @@
       "category": "partial_exemptions",
       "menthol_restricted": false,
       "source": "Truth Initiative [80]",
-      "description": "Sovereign tribal jurisdiction (Pine Ridge Reservation, SD): bans all electronic cigarette / vaping products (whether flavoured or unflavoured) and exempts menthol cigarettes/cigars/other combustible tobacco within tribal territory. Truth Initiative Q2 2026 [80].",
-      "description_pt": "Jurisdição tribal soberana (Reserva Pine Ridge, Dakota do Sul): proíbe todos os cigarros eletrônicos / vapes (com ou sem sabor) e mantém isenção de mentol para cigarros convencionais/charutos/outros produtos no território tribal. Truth Initiative Q2 2026 [80].",
+      "description": "Sovereign tribal jurisdiction (Pine Ridge Reservation, SD): bans all electronic cigarette / vaping products (whether flavoured or unflavoured) and exempts menthol cigarettes/cigars/other combustible tobacco within tribal territory. Truth Initiative 2026 [80].",
+      "description_pt": "Jurisdição tribal soberana (Reserva Pine Ridge, Dakota do Sul): proíbe todos os cigarros eletrônicos / vapes (com ou sem sabor) e mantém isenção de mentol para cigarros convencionais/charutos/outros produtos no território tribal. Truth Initiative 2026 [80].",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80
@@ -7521,8 +7521,8 @@
       "category": "partial_exemptions",
       "menthol_restricted": false,
       "source": "Truth Initiative [80]",
-      "description": "Sovereign tribal jurisdiction (Akwesasne, NY): restricts flavoured tobacco/e-cigarette sales within tribal territory while exempting menthol-flavoured products. Truth Initiative Q2 2026 [80].",
-      "description_pt": "Jurisdição tribal soberana (Akwesasne, Nova York): restringe a venda de tabaco/cigarros eletrônicos com sabor em território tribal com isenção para produtos sabor mentol. Truth Initiative Q2 2026 [80].",
+      "description": "Sovereign tribal jurisdiction (Akwesasne, NY): restricts flavoured tobacco/e-cigarette sales within tribal territory while exempting menthol-flavoured products. Truth Initiative 2026 [80].",
+      "description_pt": "Jurisdição tribal soberana (Akwesasne, Nova York): restringe a venda de tabaco/cigarros eletrônicos com sabor em território tribal com isenção para produtos sabor mentol. Truth Initiative 2026 [80].",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80
@@ -7536,8 +7536,8 @@
       "category": "partial_exemptions",
       "menthol_restricted": false,
       "source": "Truth Initiative [80]",
-      "description": "Sovereign tribal jurisdiction (North Dakota): bans all electronic cigarette / vaping products (whether flavoured or unflavoured) and exempts menthol cigarettes/cigars/other combustible tobacco within tribal territory. Truth Initiative Q2 2026 [80].",
-      "description_pt": "Jurisdição tribal soberana (Dakota do Norte): proíbe todos os cigarros eletrônicos / vapes (com ou sem sabor) e mantém isenção de mentol para cigarros convencionais/charutos/outros produtos no território tribal. Truth Initiative Q2 2026 [80].",
+      "description": "Sovereign tribal jurisdiction (North Dakota): bans all electronic cigarette / vaping products (whether flavoured or unflavoured) and exempts menthol cigarettes/cigars/other combustible tobacco within tribal territory. Truth Initiative 2026 [80].",
+      "description_pt": "Jurisdição tribal soberana (Dakota do Norte): proíbe todos os cigarros eletrônicos / vapes (com ou sem sabor) e mantém isenção de mentol para cigarros convencionais/charutos/outros produtos no território tribal. Truth Initiative 2026 [80].",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         80
