@@ -1,15 +1,208 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-02T00:00:27Z",
-    "baseline_date": "2026-12-01",
-    "since_date": "2026-12-01",
+    "generated_at_utc": "2026-12-07T20:00:21Z",
+    "baseline_date": "2026-12-02",
+    "since_date": "2026-12-02",
     "min_score": 65,
-    "llm_synthesis_used": false,
+    "llm_synthesis_used": true,
     "draft_applied_isos": [],
-    "proposals_count": 0,
-    "mapped_updates_count": 0,
-    "new_jurisdictions_count": 0,
-    "confidence_counts": {}
+    "proposals_count": 4,
+    "mapped_updates_count": 3,
+    "new_jurisdictions_count": 1,
+    "confidence_counts": {
+      "medium": 1,
+      "low": 3
+    }
   },
-  "proposals": []
+  "proposals": [
+    {
+      "iso3": "FRA",
+      "country_name_en": "France",
+      "country_name_pt": "França",
+      "proposal_type": "mapped_update",
+      "confidence": "medium",
+      "latest_evidence_date": "2026-12-04",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2026,
+        "has_2025_2026_update": true,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": true,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR and nicotine uptake",
+          "health_concerns_detail_pt": "CMR e absorção de nicotina",
+          "primary_category": "sales_and_design_sensorial"
+        }
+      },
+      "detected_stages": [
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-04, Ouest-France): \"We are enforcing the law\": Parks, bus stops, stadiums… Smoking is now prohibited in the vicinity of many public places in Quimper",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-04, Ouest-France): \"We are enforcing the law\": Parks, bus stops, stadiums… Smoking is now prohibited in the vicinity of many public places in Quimper",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-04",
+          "language": "fr",
+          "title_en": "\"We are enforcing the law\": Parks, bus stops, stadiums… Smoking is now prohibited in the vicinity of many public places in Quimper",
+          "source": "Ouest-France",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOcUVzNVpuMTBnTFBMTHhacmdydmdRejFxcGNlSXpiSjRERldYZHpYNXBHME01TTdsalNHYnVLNENGcGR1YjQtRWFZajNRZ1Y5ZDFncmstcWFrZTJKdmd2UGdpM1lBYzBRa25fVmpmTHhFQjlLWkNaWnVZSUtEa2kzcF9QakZTMEYtRGtlbzNKVVpNczVUS1dlQXI1Wmdycngta2tvRXVHaUp2UjVzMndLcVM1MThtUG9FN3RmUWpMYTJ4OWRKUmxhRXhlQ3NfX3dpSUR6Vi1KNU9aSVNBQjMwbGVCVHNSRjYtWDEzNDQ1MXdLdWY2anZndEFuN0dDSTkxTkplWUFKSWtDYzNQN2RkRGxfY08yZmdJOHpXNHZWT20tMHRPMndyd204WFBLaTZyWTEzTFZsa1E?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "QAT",
+      "country_name_en": "Qatar",
+      "country_name_pt": "Catar",
+      "proposal_type": "mapped_update",
+      "confidence": "low",
+      "latest_evidence_date": "2026-12-06",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "exempted",
+        "last_update_year": 2014,
+        "has_2025_2026_update": false,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": false,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR / toxic compounds (GSO 2390 positive list)",
+          "health_concerns_detail_pt": "Compostos CMR / tóxicos (lista positiva GSO 2390)",
+          "primary_category": "design_health_only"
+        }
+      },
+      "detected_stages": [
+        "enforcement_update"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-06, The Peninsula Qatar): Qatar Customs seizes over 86.5kg of prohibited tobacco at land border",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-06, The Peninsula Qatar): Qatar Customs seizes over 86.5kg of prohibited tobacco at land border",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-06",
+          "language": "en",
+          "title_en": "Qatar Customs seizes over 86.5kg of prohibited tobacco at land border",
+          "source": "The Peninsula Qatar",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT1pTUHFxZC0zdnEybWZ0eEp2dnA3dG45RWJVSmtpcG5KeTVNLTM2QXZrclFmTVhSVkprN2dBVjhiTENaaUZfUGsyeHBwd1A3QUlncGdLc2x1dmVGOUZqY1V5b0tXbU84SEpTSmVjQWdYV3pGS2dEOFJIZjVGSG5MRUx0eGwtcFBQZnhvX0tnNWgwVk9EOU1PRUphcUltbzFEb1hTUHh5UURCOWpuYWg2bnVXZUM3VDh5?oc=5",
+          "regulatory_stage": "enforcement_update",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "IDN",
+      "country_name_en": "Indonesia",
+      "country_name_pt": "Indonésia",
+      "proposal_type": "new_jurisdiction",
+      "confidence": "low",
+      "latest_evidence_date": "2026-12-05",
+      "current_snapshot": null,
+      "detected_stages": [
+        "proposed_bill"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Verify primary legislation text before adding jurisdiction to policies.json."
+      ],
+      "suggested_review_actions_pt": [
+        "Confirmar o texto legal primário antes de adicionar a jurisdição ao policies.json."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-05, AyoJakarta.com): The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic Cigarettes",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-05, AyoJakarta.com): The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic Cigarettes",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-05",
+          "language": "id",
+          "title_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic Cigarettes",
+          "source": "AyoJakarta.com",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXBmbkVGODFLSjhZdWVObnFUYkxkcnZaeTZOQnNoQ243TVFZdHYyTzd0NllWbDh6ZE9NLUw1UEs2ZjFtY2FnNVRDMG5vbVVxMW9MMF9uM0c0NFhFNFZ1NXR1b1AycUJOTjM1SFVHSmJ6U1hrNnVYM1Q3b1ByWjl2c2laWXZWcWoyN3Zna3dWb0JUdXJsUl9oT0otSFRqMkVsX0MzYm43eGZiR0pubFJBY21RdWZMNjVWQUxBTEhXZ2swZHRad1JTX25yNWN0T0hjLU1LSlpjeWNFTVFBNzRQUGFR?oc=5",
+          "regulatory_stage": "proposed_bill",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "AUS",
+      "country_name_en": "Australia",
+      "country_name_pt": "Austrália",
+      "proposal_type": "mapped_update",
+      "confidence": "low",
+      "latest_evidence_date": "2026-12-02",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2026,
+        "has_2025_2026_update": true,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": true,
+          "design_sensorial": true,
+          "design_functional": true,
+          "design_health_concerns": true,
+          "health_concerns_detail": "Caffeine, taurine, vitamins, clove/eugenol, synthetic cooling agents (WS-23, WS-3)",
+          "health_concerns_detail_pt": "Cafeína, taurina, vitaminas, cravo/eugenol, agentes de resfriamento sintéticos (WS-23, WS-3)",
+          "primary_category": "sales_and_design_functional"
+        }
+      },
+      "detected_stages": [
+        "proposed_bill"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Track bill progression or subnational adoption status."
+      ],
+      "suggested_review_actions_pt": [
+        "Acompanhar tramitação do projeto ou adoção subnacional."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-02, 2Firsts): Australian Study Raises Illicit Tobacco Cost Estimate From A$4 Billion to A$10.3 Billion; A$1.6 Billion Illicit Vape Market Accounts for About 95% of Sector",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-02, 2Firsts): Australian Study Raises Illicit Tobacco Cost Estimate From A$4 Billion to A$10.3 Billion; A$1.6 Billion Illicit Vape Market Accounts for About 95% of Sector",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-02",
+          "language": "en",
+          "title_en": "Australian Study Raises Illicit Tobacco Cost Estimate From A$4 Billion to A$10.3 Billion; A$1.6 Billion Illicit Vape Market Accounts for About 95% of Sector",
+          "source": "2Firsts",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPX2V0cU92Vm9yOVZjRlZ1Rm5mVDZzWEJBRHloUEpsLUNCR181UXJMa2lRR2NQLW1OZS1tdUVXR3hwbjB4emd1dzVLajRiV0p0OVFKR3NYczZsOGk2RGxVZm84RDAzbHEyWGJjNTQ0Tm1zNnQ3VXpNMmVQT1RiRGg3UXYwMktYYVY2eDk4ZXBWOW5UYUhnRlJlckVSdHc2cmdkeWRkUlpucFFVc3lxbW1ldTZVc3pTYkVXd2V4U2R3VW5VZFhxRWhSYk9hZllCRUMtakNHcXM5dVNobHVUWEVTSVVwSUN2bDh1S2lnZVJ6UzNCaUpJeER4S25EUmRkbXNsX05jLTNaVE04UQ?oc=5",
+          "regulatory_stage": "proposed_bill",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    }
+  ]
 }
