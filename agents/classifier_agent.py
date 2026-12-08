@@ -227,15 +227,23 @@ CORE_IN_SCOPE_CUES = re.compile(
     re.I,
 )
 OUT_OF_SCOPE_CRIME_CUES = re.compile(
-    r"(assault|injur(?:ed|ing)\s+police|mater dei|denied a cigarette|cigarette theft|smuggl|contraband|balloons from belarus|seize[d]?\s+(?:more than|over|\$)?[\d,\.]*\s*(?:million\s+)?(?:contraband\s+)?cigarettes|siezed.*cigarettes|convictions in cigarette)",
+    r"(assault|injur(?:ed|ing)\s+police|mater dei|denied a cigarette|cigarette theft|smuggl|contraband|balloons from belarus|seize[d]?\s+(?:more than|over|\$)?[\d,\.]*\s*(?:million\s+)?(?:contraband\s+)?cigarettes|siezed.*cigarettes|convictions in cigarette|customs seizes|seizes?\s+(?:over|more than)?\s*[\d,\.]*\s*(?:kg|ton|prohibited)|cpa seizes|illicit tobacco cost estimate)",
     re.I,
 )
 OUT_OF_SCOPE_NONREG_CUES = re.compile(
-    r"(investment in icbc|agricultural bank|dismantle.*tobacco.*monopoly|motorways and tobacco|\$32\.5 billion settlement|tobacco victims|excise dispute|record tax revenue|tobacco and alcohol revenue|billion-rupee paradox|hikes cigarette prices|tobacco tax act|where couples go for their honeymoon|world no tobacco day|quit all forms of smoking|first cigarette starts as early)",
+    r"(investment in icbc|agricultural bank|dismantle.*tobacco.*monopoly|motorways and tobacco|\$32\.5 billion settlement|tobacco victims|excise dispute|record tax revenue|tobacco and alcohol revenue|billion-rupee paradox|hikes cigarette prices|tobacco tax act|where couples go for their honeymoon|world no tobacco day|quit all forms of smoking|first cigarette starts as early|fdi ban on tobacco manufacturing|eu tobacco tax directive|vape excise law|shoring up banks|cigarette butt(?:s)?\s+(?:pollution|on playgrounds)|5 harms of e-cigarettes|age quickly,\s*die young)",
     re.I,
 )
 OUT_OF_SCOPE_SMOKEFREE_CUES = re.compile(
-    r"(banned outdoors|smoking (?:and vaping )?on (?:outdoor )?terraces|smoking tobacco and marijuana in public spaces|prohibited in non-smoking areas|ban on smoking in open|is smoking completely banned)",
+    r"(banned outdoors|smoking (?:and vaping )?on (?:outdoor )?terraces|smoking tobacco and marijuana in public spaces|prohibited in non-smoking areas|ban on smoking in open|is smoking completely banned|parks,\s*bus stops,\s*stadiums|smoking is now prohibited in)",
+    re.I,
+)
+OUT_OF_SCOPE_HEALTH_PSA_CUES = re.compile(
+    r"(risk of ['\"]?popcorn lung['\"]?|mistaking it for a pen or a smartwatch)",
+    re.I,
+)
+_REGULATORY_ACTION_CUES = re.compile(
+    r"(law|bill|decree|ordinance|\bban\b|prohibit|regulator|ministry|anvisa|fda)",
     re.I,
 )
 
@@ -409,7 +417,10 @@ class RegulatoryClassifierAgent:
 
     def is_article_in_scope(self, article: dict[str, Any]) -> bool:
         """Return False for crime/smuggling, pure tax/finance/monopoly, or outdoor smoke-free articles lacking additive/product-regulation cues."""
-        blob = f"{article.get('title_en') or ''} {article.get('title_original') or ''} {article.get('snippet_original') or ''}"
+        title_blob = f"{article.get('title_en') or ''} {article.get('title_original') or ''}"
+        blob = f"{title_blob} {article.get('snippet_original') or ''}"
+        if OUT_OF_SCOPE_HEALTH_PSA_CUES.search(blob) and not _REGULATORY_ACTION_CUES.search(title_blob):
+            return False
         has_core = bool(CORE_IN_SCOPE_CUES.search(blob))
         if has_core:
             return True

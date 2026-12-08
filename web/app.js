@@ -192,7 +192,7 @@ const I18N = {
     th_action: 'Ação',
     sub_title: 'Explorador Subnacional (EUA, Canadá e Austrália)',
     sub_sub: 'Regulações estaduais, provinciais e municipais',
-    subtab_usa: 'EUA (19 Estados/DC + 453 Registros)',
+    subtab_usa: 'EUA (20 Estados/Grupos + 453 Registros)',
     subtab_canada: 'Canadá (10 Províncias + 3 Territórios)',
     subtab_australia: 'Austrália (6 Estados + 2 Territórios)',
     usa_states_heading: 'Resumo Consolidado por Estado / Distrito (2026)',
@@ -408,7 +408,7 @@ const I18N = {
     th_action: 'Action',
     sub_title: 'Subnational Explorer (USA, Canada & Australia)',
     sub_sub: 'State, provincial and municipal regulations',
-    subtab_usa: 'USA (19 States/DC + 453 Entries)',
+    subtab_usa: 'USA (20 States/Groups + 453 Entries)',
     subtab_canada: 'Canada (10 Provinces + 3 Territories)',
     subtab_australia: 'Australia (6 States + 2 Territories)',
     usa_states_heading: 'Consolidated Summary by US State / District (2026)',
@@ -851,8 +851,8 @@ function getFilteredJurisdictions() {
 async function bootstrap() {
   const [policiesRes, usRes, refsRes, geoRes, newsRes] = await Promise.all([
     fetch('data/policies.json', { cache: 'no-cache' }),
-    fetch('data/us_local.json'),
-    fetch('data/references.json'),
+    fetch('data/us_local.json', { cache: 'no-cache' }),
+    fetch('data/references.json', { cache: 'no-cache' }),
     fetch('data/world.geojson'),
     fetch('data/news_updates.json', { cache: 'no-cache' }).catch(() => null),
   ]);
@@ -1783,7 +1783,8 @@ const ISO3_TO_ISO2 = {
   ISR: 'il', EGY: 'eg', KEN: 'ke', PER: 'pe', ECU: 'ec',
   CRI: 'cr', PAN: 'pa', SRB: 'rs', BIH: 'ba', MKD: 'mk',
   GEO: 'ge', ARM: 'am', AZE: 'az', KAZ: 'kz', BLR: 'by',
-  PRI: 'pr',
+  PRI: 'pr', BGD: 'bd', BOL: 'bo', GHA: 'gh', JOR: 'jo',
+  MAR: 'ma', PAK: 'pk', PRY: 'py', TZA: 'tz',
 };
 
 function getCountryFlagUrls(j) {
