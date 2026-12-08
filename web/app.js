@@ -687,6 +687,34 @@ function getWhoRegionByIso(iso3) {
   return feat?.properties?.who_region || '';
 }
 
+function getJurisdictionBaseName(j) {
+  return String(state.lang === 'pt' ? (j?.name_pt || j?.name_en || '') : (j?.name_en || j?.name_pt || '')).trim();
+}
+
+function getJurisdictionSortParts(j) {
+  const base = getJurisdictionBaseName(j);
+  // Always sort mainland China before China - Hong Kong / China (Hong Kong) or any Chinese province/SAR
+  if (j?.iso3 === 'CHN' || /^china$/i.test(base)) {
+    return { group: 'china', rank: 0, sub: '' };
+  }
+  const cnSub = base.match(/^china\s*(?:[-–—:]\s*|\()(.+?)\)?$/i);
+  if (cnSub || ['HKG', 'MAC', 'TWN'].includes(j?.iso3)) {
+    return { group: 'china', rank: 1, sub: (cnSub ? cnSub[1] : base).trim() };
+  }
+  return { group: base, rank: 0, sub: '' };
+}
+
+function compareJurisdictionsByName(a, b, asc = true) {
+  const pa = getJurisdictionSortParts(a);
+  const pb = getJurisdictionSortParts(b);
+  const locale = state.lang === 'pt' ? 'pt-BR' : 'en';
+  const gCmp = pa.group.localeCompare(pb.group, locale, { sensitivity: 'base' });
+  if (gCmp !== 0) return asc ? gCmp : -gCmp;
+  if (pa.rank !== pb.rank) return pa.rank - pb.rank;
+  const sCmp = pa.sub.localeCompare(pb.sub, locale, { sensitivity: 'base' });
+  return asc ? sCmp : -sCmp;
+}
+
 function getJurisdictionName(j) {
   const base = state.lang === 'pt' ? j.name_pt : j.name_en;
   return formatWithWhoRegion(base, j.who_region);
@@ -1249,9 +1277,7 @@ function renderSidebarAndMap() {
       ? `${filtered.length} de ${state.policies.jurisdictions.length} jurisdições`
       : `${filtered.length} of ${state.policies.jurisdictions.length} jurisdictions`;
 
-  const sortedFiltered = [...filtered].sort((a, b) =>
-    getJurisdictionName(a).localeCompare(getJurisdictionName(b))
-  );
+  const sortedFiltered = [...filtered].sort((a, b) => compareJurisdictionsByName(a, b, true));
   const listEl = document.getElementById('sidebar-country-list');
   listEl.innerHTML = sortedFiltered
     .map((j) => {
@@ -2019,14 +2045,18 @@ function getDirectoryFilteredRows() {
   });
   const { key, asc } = state.dirSort;
   rows.sort((a, b) => {
-    const va = key === 'name' ? getJurisdictionName(a) : a[key];
-    const vb = key === 'name' ? getJurisdictionName(b) : b[key];
+    if (key === 'name') {
+      return compareJurisdictionsByName(a, b, asc);
+    }
+    const va = a[key];
+    const vb = b[key];
     if (typeof va === 'string' && typeof vb === 'string') {
-      return asc ? va.localeCompare(vb) : vb.localeCompare(va);
+      const cmp = asc ? va.localeCompare(vb) : vb.localeCompare(va);
+      return cmp !== 0 ? cmp : compareJurisdictionsByName(a, b, true);
     }
     if (va < vb) return asc ? -1 : 1;
     if (va > vb) return asc ? 1 : -1;
-    return 0;
+    return compareJurisdictionsByName(a, b, true);
   });
   return rows;
 }
@@ -2131,7 +2161,9 @@ function getExportTargetJurisdictions() {
   if (state.dirSelectedIsos.size > 0) {
     const selectedFromFiltered = allOrdered.filter((j) => state.dirSelectedIsos.has(j.iso3));
     if (selectedFromFiltered.length) return selectedFromFiltered;
-    return state.policies.jurisdictions.filter((j) => state.dirSelectedIsos.has(j.iso3));
+    return state.policies.jurisdictions
+      .filter((j) => state.dirSelectedIsos.has(j.iso3))
+      .sort((a, b) => compareJurisdictionsByName(a, b, true));
   }
   return allOrdered;
 }
@@ -3596,7 +3628,12 @@ function getFilteredWatchlist() {
     (a, b) =>
       (b.latest_date || '').localeCompare(a.latest_date || '') ||
       (b.max_relevance_score || 0) - (a.max_relevance_score || 0) ||
-      (b.articles_count || 0) - (a.articles_count || 0)
+      (b.articles_count || 0) - (a.articles_count || 0) ||
+      compareJurisdictionsByName(
+        { iso3: a.iso3, name_en: a.country_name_en, name_pt: a.country_name_pt },
+        { iso3: b.iso3, name_en: b.country_name_en, name_pt: b.country_name_pt },
+        true
+      )
   );
 }
 
