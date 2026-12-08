@@ -227,11 +227,11 @@ CORE_IN_SCOPE_CUES = re.compile(
     re.I,
 )
 OUT_OF_SCOPE_CRIME_CUES = re.compile(
-    r"(assault|injur(?:ed|ing)\s+police|mater dei|denied a cigarette|cigarette theft|smuggl|contraband|balloons from belarus|seize[d]?\s+(?:more than|over|\$)?[\d,\.]*\s*(?:million\s+)?(?:contraband\s+)?cigarettes|siezed.*cigarettes|convictions in cigarette|customs seizes|seizes?\s+(?:over|more than)?\s*[\d,\.]*\s*(?:kg|ton|prohibited)|cpa seizes|illicit tobacco cost estimate)",
+    r"(assault|injur(?:ed|ing)\s+police|mater dei|denied a cigarette|cigarette theft|smuggl|contraband|balloons from belarus|seize[d]?\s+(?:more than|over|\$)?[\d,\.]*\s*(?:million\s+)?(?:contraband\s+)?cigarettes|siezed.*cigarettes|convictions in cigarette|customs seizes|seizes?\s+(?:over|more than)?\s*[\d,\.]*\s*(?:kg|ton|prohibited)|cpa seizes|illicit tobacco cost estimate|alleged marijuana use)",
     re.I,
 )
 OUT_OF_SCOPE_NONREG_CUES = re.compile(
-    r"(investment in icbc|agricultural bank|dismantle.*tobacco.*monopoly|motorways and tobacco|\$32\.5 billion settlement|tobacco victims|excise dispute|record tax revenue|tobacco and alcohol revenue|billion-rupee paradox|hikes cigarette prices|tobacco tax act|where couples go for their honeymoon|world no tobacco day|quit all forms of smoking|first cigarette starts as early|fdi ban on tobacco manufacturing|eu tobacco tax directive|vape excise law|shoring up banks|cigarette butt(?:s)?\s+(?:pollution|on playgrounds)|5 harms of e-cigarettes|age quickly,\s*die young)",
+    r"(investment in icbc|agricultural bank|dismantle.*tobacco.*monopoly|motorways and tobacco|\$32\.5 billion settlement|tobacco victims|excise dispute|record tax revenue|tobacco and alcohol revenue|billion-rupee paradox|hikes cigarette prices|tobacco tax act|where couples go for their honeymoon|world no tobacco day|quit all forms of smoking|first cigarette starts as early|fdi ban on tobacco manufacturing|eu tobacco tax directive|vape excise law|shoring up banks|cigarette butt(?:s)?\s+(?:pollution|on playgrounds)|5 harms of e-cigarettes|age quickly,\s*die young|inaccessible to generations born after|minimum age to buy these products will rise)",
     re.I,
 )
 OUT_OF_SCOPE_SMOKEFREE_CUES = re.compile(
@@ -239,11 +239,19 @@ OUT_OF_SCOPE_SMOKEFREE_CUES = re.compile(
     re.I,
 )
 OUT_OF_SCOPE_HEALTH_PSA_CUES = re.compile(
-    r"(risk of ['\"]?popcorn lung['\"]?|mistaking it for a pen or a smartwatch)",
+    r"(risk of ['\"]?popcorn lung['\"]?|mistaking it for a pen or a smartwatch|news about arrests related to e-cigarettes|จับกุมบุหรี่ไฟฟ้า|alleged marijuana use|libel case)",
     re.I,
 )
 _REGULATORY_ACTION_CUES = re.compile(
     r"(law|bill|decree|ordinance|\bban\b|prohibit|regulator|ministry|anvisa|fda)",
+    re.I,
+)
+_MONTENEGRO_SURNAME_RE = re.compile(
+    r"\b(?:actress|actor|mr\.?|ms\.?|mrs\.?|dr\.?|senator|pm|prime\s+minister|minister|nadia|lu[ií]s|fernanda|carlos|juan|jos[eé]|mar[ií]a)\s+montenegro\b",
+    re.I,
+)
+_MONTENEGRO_COUNTRY_RE = re.compile(
+    r"\b(?:in|from|of|to|republic\s+of|government\s+of|parliament\s+of|laws?\s+in)\s+montenegro\b",
     re.I,
 )
 
@@ -327,6 +335,8 @@ class RegulatoryClassifierAgent:
         low = f" {text.lower()} "
         matches: list[tuple[int, bool, str, str, str]] = []
         for iso3, name_en, name_pt, needles in COUNTRY_PATTERNS:
+            if iso3 == "MNE" and _MONTENEGRO_SURNAME_RE.search(low) and not _MONTENEGRO_COUNTRY_RE.search(low):
+                continue
             best_pos: int | None = None
             has_non_comparative = False
             for n in needles:

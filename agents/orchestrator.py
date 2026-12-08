@@ -298,6 +298,21 @@ def _merge_with_history(
     return capped, hist_kept
 
 
+def _sanitize_headline(text: str | None, max_len: int = 165) -> str:
+    """Normalize Unicode styling, collapse newlines/whitespace, and trim overly long social-media posts."""
+    s = unicodedata.normalize("NFKC", str(text or ""))
+    s = re.sub(r"\s+", " ", s).strip()
+    if len(s) <= max_len:
+        return s
+    sent_ends = [m.start() + 1 for m in re.finditer(r"[.!?](?:\s|$)", s[: max_len + 1]) if m.start() >= 55]
+    if sent_ends:
+        return s[: sent_ends[-1]].strip()
+    cut = s[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-–—")
+    if len(cut) < 40:
+        cut = s[: max_len - 1].rstrip()
+    return f"{cut}…"
+
+
 def backfill_missing_translations(articles: list[dict[str, Any]]) -> int:
     """Translate any non-English articles whose title_en is still missing or identical to title_original."""
     missing = [
@@ -665,6 +680,9 @@ def run_radar(
 
     backfill_missing_translations(classified)
     for art in classified:
+        for fld in ("title_en", "title_original", "title_pt"):
+            if art.get(fld):
+                art[fld] = _sanitize_headline(art[fld])
         classifier.reclassify_article_country(art)
     classified = [a for a in classified if classifier.is_article_in_scope(a)]
     classified = deduplicate_classified_articles(classified)
@@ -793,6 +811,9 @@ def reprocess_existing_radar(
     backfill_missing_translations(articles)
     classifier = RegulatoryClassifierAgent(known_isos=known_isos, use_llm=use_llm)
     for art in articles:
+        for fld in ("title_en", "title_original", "title_pt"):
+            if art.get(fld):
+                art[fld] = _sanitize_headline(art[fld])
         classifier.reclassify_article_country(art)
     articles = [a for a in articles if classifier.is_article_in_scope(a)]
     cleaned = deduplicate_classified_articles(articles)

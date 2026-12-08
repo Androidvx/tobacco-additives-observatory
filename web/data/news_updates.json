@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-08T14:09:41Z",
+    "generated_at_utc": "2026-12-08T14:17:07Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
@@ -9,16 +9,16 @@
     "languages_with_hits": 17,
     "country_scouts_run": 63,
     "mapped_jurisdictions_total": 63,
-    "mapped_jurisdictions_with_news": 45,
-    "countries_with_5_alerts": 17,
+    "mapped_jurisdictions_with_news": 44,
+    "countries_with_5_alerts": 16,
     "country_coverage": {
       "USA": 10,
       "CHN": 4,
       "ESP": 9,
       "FRA": 7,
       "URY": 4,
-      "ITA": 2,
       "CAN": 10,
+      "ITA": 2,
       "ARE": 1,
       "ALB": 3,
       "TUR": 3,
@@ -36,7 +36,7 @@
       "KWT": 2,
       "ETH": 1,
       "ROU": 1,
-      "GBR": 5,
+      "GBR": 4,
       "NLD": 5,
       "MDA": 2,
       "OMN": 2,
@@ -53,31 +53,30 @@
       "LUX": 4,
       "GRC": 3,
       "SAU": 4,
-      "MNE": 1,
       "HRV": 1,
       "EST": 1,
       "LVA": 1
     },
     "history_merged_items": 80,
-    "total_items": 243,
-    "monitoring_watchlist_count": 55,
+    "total_items": 240,
+    "monitoring_watchlist_count": 54,
     "potential_new_jurisdictions_count": 12,
-    "potential_legislative_changes_count": 43,
-    "potential_new_articles_count": 42,
-    "known_jurisdiction_updates_count": 195,
+    "potential_legislative_changes_count": 42,
+    "potential_new_articles_count": 41,
+    "known_jurisdiction_updates_count": 193,
     "category_counts": {
-      "design_sensorial": 223,
+      "design_sensorial": 220,
       "sales_ban": 16,
       "design_functional": 7,
-      "design_health_concerns": 2,
-      "packaging_labelling": 5
+      "packaging_labelling": 5,
+      "design_health_concerns": 1
     },
     "stage_counts": {
-      "enforcement_update": 52,
+      "enforcement_update": 51,
       "enacted_in_force": 141,
-      "proposed_bill": 37,
+      "proposed_bill": 36,
       "enacted_pending": 5,
-      "litigation_challenge": 6,
+      "litigation_challenge": 5,
       "reversed_repealed": 2
     }
   },
@@ -94,7 +93,7 @@
         "AFR",
         "SEAR"
       ],
-      "items_count": 142,
+      "items_count": 140,
       "status": "ok",
       "errors": []
     },
@@ -339,7 +338,7 @@
       "who_regions": [
         "SEAR"
       ],
-      "items_count": 4,
+      "items_count": 3,
       "status": "ok",
       "errors": []
     }
@@ -431,7 +430,7 @@
       "menthol_signals": [],
       "latest_date": "2026-12-05",
       "max_relevance_score": 80,
-      "top_headline_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic Cigarettes",
+      "top_headline_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic…",
       "top_headline_original": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik",
       "top_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXBmbkVGODFLSjhZdWVObnFUYkxkcnZaeTZOQnNoQ243TVFZdHYyTzd0NllWbDh6ZE9NLUw1UEs2ZjFtY2FnNVRDMG5vbVVxMW9MMF9uM0c0NFhFNFZ1NXR1b1AycUJOTjM1SFVHSmJ6U1hrNnVYM1Q3b1ByWjl2c2laWXZWcWoyN3Zna3dWb0JUdXJsUl9oT0otSFRqMkVsX0MzYm43eGZiR0pubFJBY21RdWZMNjVWQUxBTEhXZ2swZHRad1JTX25yNWN0T0hjLU1LSlpjeWNFTVFBNzRQUGFR?oc=5",
       "top_source": "AyoJakarta.com"
@@ -612,8 +611,8 @@
       "menthol_signals": [],
       "latest_date": "2026-11-25",
       "max_relevance_score": 80,
-      "top_headline_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls",
-      "top_headline_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls",
+      "top_headline_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "top_headline_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
       "top_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSURJTGpqQUdFUWRtN0haRlFvZXhRVFg5VzFwdWpreHVpeFU4Y0Q0bzNkS0dVYVlpOEE5dFZ5QmNvSV9zNnZkOEFMdkc5SHM5ZmVjWjEtT2pQSnNIUEJNN0RwbFVqX3IzVWRPc0UwN0g2dnU0YUJHOWtUSVVCU0xzekY1Zy1xcjhhblNoUzdKVEhFTTlPWm8tWHJSUy1WMWtaUDZGYXVuLUt0OWpqa2hlQURGR3l2ejB2ZTE1R041YWM4OXliZWpOUGtCdjE4RW5kQlRMei0yOUotaXB3dGI2MURzaWRjMy14am9mZEMwV3hPRWV6TnZ6RjFOS3BvcjhRTFdPMVpaYUFtTjdEY0lFQnBUdUd0YkhxRnAza1F6WHpVN1NMMFdFdjJJSlM?oc=5",
       "top_source": "2Firsts"
     },
@@ -854,13 +853,12 @@
       "country_name_en": "Thailand",
       "country_name_pt": "Tailândia",
       "watch_type": "new_jurisdiction",
-      "articles_count": 3,
+      "articles_count": 2,
       "languages": [
         "th"
       ],
       "policy_categories": [
-        "design_sensorial",
-        "design_health_concerns"
+        "design_sensorial"
       ],
       "products": [
         "cigarettes",
@@ -868,14 +866,13 @@
         "cigars"
       ],
       "stages": [
-        "enacted_in_force",
-        "enforcement_update"
+        "enacted_in_force"
       ],
       "menthol_signals": [],
       "latest_date": "2026-10-22",
-      "max_relevance_score": 90,
-      "top_headline_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes and novel tobacco products.’ They report that Thai children as young as 7 years old are starting to smoke, while the number of young people using e-cigarettes has surged to 420,000. They urge the retention of laws prohibiting the import and sale of these products to protect the health of young people. Today (October 22, 2026), at the Parliament.",
-      "top_headline_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา น",
+      "max_relevance_score": 80,
+      "top_headline_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes…",
+      "top_headline_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ…",
       "top_url": "https://news.google.com/rss/articles/CBMihwdBVV95cUxPdkgxckhQc295dC0wRHJYTW9lQ0tOM3B1eXVmVEVDVTdXdXhNdmV6Smhwc2VHQVJIVXdlV3dOSGNEeFV5ejF3dEYzX0hjaktaQ3kzeW1GTk1Td0FPTmZtOGlWcmgyc1ZSYmFLUHowM2tjZVVVUG9ONGlJSlZ0VXk2ZHBIUkZGTW00YTJjVVBodlRBZ0ZKOHhacDVvTnQ4UlRic19FQ2lwR3NZalBXbzc2aEVPVU5hZmE5NWp4OGRyU1JrYTk4U1RZaFhkX1RlaG9QemtvekRUMlVPamdnVG9SYXh3SVlmdElBdC05dFNQT2QwX05sZFZWcWl0YlhYckJ6MHJia2tQVzhEbXRsTE1GNUZoaDRUZlpDVElsU2oycVktUmlJY3p0M3VQSjg0VTZlY0xSTlpLaU5Ia0daQUtNU3dNc2l3RENRYWRPcjZyUGdLWHF2UUdKQ3o3eDJXZGItNGlZNDA3cndMak9zRks0V3U1dlFlUzRQQXBtaGVOeTBYTkdXVTgxNnFyQ1pkbmNPNFhHYWt0SEVxWE4wQlIwYVJRdG40cHdsdURLTmhWaDFJcUdrQXBNdWFmRGt0aU5oU0QxRFE4dGtneUt0b2RfU0wwejZ6bFRxbFBEd3p1VWhiekY5OU5Qd04xZkVqS1JHR2wzM2t2MnNBeVpaQVE0ejJ1Nm5vQlFuT1AzX0RQNDJQUXZJVjJ6SDFHaE12MUpDbWphc3Bmdm0yT3BfTF9FWVVOOGsxRjRfaWp0Y1dkakRvTS1LWF9vaWZEclhPTjlTM29pNkFxcG41UjZueWN0M2pmajJsOEwxUUtrZnc2UmpNZXlfUU1SaFh1VFVpUi0tbHQxM2thNmVtWnM2bUtyUl9Kcy1pc0hUSDhoQnEzNHIzSHhjNmlJbmt6ZmIwczAyRmxXSktIUUtEZllhTi10MXJUUk1JSmpJZ1d4VlJDUnM0eWJaVmJqdy0wbDFQVngyX0ptVjdFcm11OEk2WDdsTThibXUyZlRuR0R6SnAyQTBlaVRiaUhmdjJJUHRDbUd6d1BvSV9zaTRSRDZUZ2JJS1QtSDNSTVFrNzJKRkxaZkJmbXJlOFdObXpNenkwN0YyMGVLd2k0S0RGRnNsUjFIMzBSU1gwTThEczhVTG15R3V5UDcwdjJNYW5MekYxUVFkRmY2dDdQeGc2cWIyRk5iRDZhUzJrNzQ?oc=5",
       "top_source": "Facebook"
     },
@@ -1200,7 +1197,7 @@
       "country_name_en": "United Kingdom",
       "country_name_pt": "Reino Unido",
       "watch_type": "potential_legislative_change",
-      "articles_count": 4,
+      "articles_count": 3,
       "languages": [
         "en"
       ],
@@ -1209,9 +1206,7 @@
         "design_sensorial"
       ],
       "products": [
-        "e_cigarettes",
-        "cigarettes",
-        "cigars"
+        "e_cigarettes"
       ],
       "stages": [
         "litigation_challenge",
@@ -1251,8 +1246,8 @@
       "menthol_signals": [],
       "latest_date": "2026-07-04",
       "max_relevance_score": 95,
-      "top_headline_en": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
-      "top_headline_original": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
+      "top_headline_en": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4…",
+      "top_headline_original": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4…",
       "top_url": "https://technical-regulation-information-system.ec.europa.eu/en/notification/28127",
       "top_source": "European Commission (EU TRIS)"
     },
@@ -1397,8 +1392,8 @@
       "menthol_signals": [],
       "latest_date": "2026-05-29",
       "max_relevance_score": 80,
-      "top_headline_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. \n\nRead the full story in our comments.",
-      "top_headline_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. \n\nRead the full story in our comments.",
+      "top_headline_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+      "top_headline_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
       "top_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNzBEekVxSzF4VVF3VG93YVZ0WTNqSXZrek9DZzRSM1B3VnZGVS1vcjh4THVnZ2NjdHZxc3JNWUtDeDBQQlRSTXRIaWx2QUlOdllqWEhTeTlfZHlBbUVrX2tSQzlGTW1xRzdRUEo5bjMwZXZaT1k5OWlTVVQzV2swZVNYZ0JNcTVVTExIb2FURTNtMm83eE10dDMtMkdnUFQxaFVjMVdPWUphM3daNDVGMTNjYXlkaWRybkxycU1nS2U0bWlLWUtGZHpXU3JSWmRGbGpIU2E1N0FISW16?oc=5",
       "top_source": "Facebook"
     },
@@ -1648,7 +1643,7 @@
       "latest_date": "2026-04-13",
       "max_relevance_score": 80,
       "top_headline_en": "Can the flavors of \"heated tobacco products\" cause \"pneumonia\"? From a case report in Japan (Masahiko Ishida) - Expert",
-      "top_headline_original": "「加熱式タバコ」のフレーバーで「肺炎」に？ 日本の症例報告より（石田雅彦） - エキスパート",
+      "top_headline_original": "「加熱式タバコ」のフレーバーで「肺炎」に? 日本の症例報告より(石田雅彦) - エキスパート",
       "top_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbWppbDZLWHU5V2tJaGRrQlNNY0pMTTdTeHozVld5WE5kX3JFdVRnSFhwSTdacU1RMHJjbEo2SUtZSGlNM1oxdUg1a3BBUUdodFp6RVFQLWlrVnZYYXIwRlB1ZHdiUmhVWnZMZlZreUVUdHVvMDdROWF3WFJqeGUyT01HX0dTYzI5?oc=5",
       "top_source": "Yahoo!ニュース"
     },
@@ -1851,32 +1846,6 @@
       "top_source": "Tobacco Reporter"
     },
     {
-      "iso3": "MNE",
-      "country_name_en": "Montenegro",
-      "country_name_pt": "Montenegro",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 1,
-      "languages": [
-        "en"
-      ],
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "products": [
-        "e_cigarettes"
-      ],
-      "stages": [
-        "litigation_challenge"
-      ],
-      "menthol_signals": [],
-      "latest_date": "2025-10-01",
-      "max_relevance_score": 80,
-      "top_headline_en": "ABS-CBN News. . Actress Nadia Montenegro has filed separate complaints before the courts in Caloocan City and Pasay City following reports and incidents that linked her to alleged marijuana use inside the Senate premises.\n\nMontenegro, through her legal counsel Atty. Maggie Abraham Garduque, lodged a libel case before the Caloocan Regional Trial Court against two publications, Abante Tonight and DWAR Abante Radyo, for reporting that she was the Senate staff allegedly caught using marijuana inside the chamber’s comfort room.\n\nAccording to Garduque, the reports were “false and malicious,” stressing that the Senate’s Office of the Sergeant-at-Arms (OSAA) incident report showed that Montenegro was found only with a grape-flavored vape, not marijuana. \n\n“It is actually false and very malicious to state that my client was caught using marijuana in the Senate comfort room,” Garduque said.\n\nIn addition, Montenegro filed a separate complaint before Pasay City Hall against Senate staff member for",
-      "top_headline_original": "ABS-CBN News. . Actress Nadia Montenegro has filed separate complaints before the courts in Caloocan City and Pasay City following reports and incidents that linked her to alleged marijuana use inside the Senate premises.\n\nMontenegro, through her legal counsel Atty. Maggie Abraham Garduque, lodged a libel case before the Caloocan Regional Trial Court against two publications, Abante Tonight and DWAR Abante Radyo, for reporting that she was the Senate staff allegedly caught using marijuana inside the chamber’s comfort room.\n\nAccording to Garduque, the reports were “false and malicious,” stressing that the Senate’s Office of the Sergeant-at-Arms (OSAA) incident report showed that Montenegro was found only with a grape-flavored vape, not marijuana. \n\n“It is actually false and very malicious to state that my client was caught using marijuana in the Senate comfort room,” Garduque said.\n\nIn addition, Montenegro filed a separate complaint before Pasay City Hall against Senate staff member for",
-      "top_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWWtJbk1ydWZObG5aZkZXcGsxMlZnNzFRVnFmMGFjVzdMYjJYSEJ4TDR4MEJkQ0I4NHlGaktKeFUtcF8xeGpHVWdYb2RXbGxfbEdWYzY3U1VnOGZZbzhoRy0tSlpqbllXekozZ3RzUmFES2hqWGFmMmJNLW5RYXFJX3JsRzdvemY4NjFqWHRMUm1kMmVGZTRsZDMwaVl2ajJrSHNsMWpDMXc2Qm5QU1ZuREFCaHhFZEEzU3IwUF92NTRQN0tlXzdmOWlFZWhBYjM2a1hwQjlBRFE?oc=5",
-      "top_source": "Facebook"
-    },
-    {
       "iso3": "EST",
       "country_name_en": "Estonia",
       "country_name_pt": "Estônia",
@@ -1987,7 +1956,7 @@
       "menthol_signals": [],
       "latest_date": "2026-12-05",
       "max_relevance_score": 80,
-      "top_headline_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic Cigarettes",
+      "top_headline_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic…",
       "top_headline_original": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik",
       "top_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXBmbkVGODFLSjhZdWVObnFUYkxkcnZaeTZOQnNoQ243TVFZdHYyTzd0NllWbDh6ZE9NLUw1UEs2ZjFtY2FnNVRDMG5vbVVxMW9MMF9uM0c0NFhFNFZ1NXR1b1AycUJOTjM1SFVHSmJ6U1hrNnVYM1Q3b1ByWjl2c2laWXZWcWoyN3Zna3dWb0JUdXJsUl9oT0otSFRqMkVsX0MzYm43eGZiR0pubFJBY21RdWZMNjVWQUxBTEhXZ2swZHRad1JTX25yNWN0T0hjLU1LSlpjeWNFTVFBNzRQUGFR?oc=5",
       "top_source": "AyoJakarta.com"
@@ -2113,13 +2082,12 @@
       "country_name_en": "Thailand",
       "country_name_pt": "Tailândia",
       "watch_type": "new_jurisdiction",
-      "articles_count": 3,
+      "articles_count": 2,
       "languages": [
         "th"
       ],
       "policy_categories": [
-        "design_sensorial",
-        "design_health_concerns"
+        "design_sensorial"
       ],
       "products": [
         "cigarettes",
@@ -2127,14 +2095,13 @@
         "cigars"
       ],
       "stages": [
-        "enacted_in_force",
-        "enforcement_update"
+        "enacted_in_force"
       ],
       "menthol_signals": [],
       "latest_date": "2026-10-22",
-      "max_relevance_score": 90,
-      "top_headline_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes and novel tobacco products.’ They report that Thai children as young as 7 years old are starting to smoke, while the number of young people using e-cigarettes has surged to 420,000. They urge the retention of laws prohibiting the import and sale of these products to protect the health of young people. Today (October 22, 2026), at the Parliament.",
-      "top_headline_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา น",
+      "max_relevance_score": 80,
+      "top_headline_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes…",
+      "top_headline_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ…",
       "top_url": "https://news.google.com/rss/articles/CBMihwdBVV95cUxPdkgxckhQc295dC0wRHJYTW9lQ0tOM3B1eXVmVEVDVTdXdXhNdmV6Smhwc2VHQVJIVXdlV3dOSGNEeFV5ejF3dEYzX0hjaktaQ3kzeW1GTk1Td0FPTmZtOGlWcmgyc1ZSYmFLUHowM2tjZVVVUG9ONGlJSlZ0VXk2ZHBIUkZGTW00YTJjVVBodlRBZ0ZKOHhacDVvTnQ4UlRic19FQ2lwR3NZalBXbzc2aEVPVU5hZmE5NWp4OGRyU1JrYTk4U1RZaFhkX1RlaG9QemtvekRUMlVPamdnVG9SYXh3SVlmdElBdC05dFNQT2QwX05sZFZWcWl0YlhYckJ6MHJia2tQVzhEbXRsTE1GNUZoaDRUZlpDVElsU2oycVktUmlJY3p0M3VQSjg0VTZlY0xSTlpLaU5Ia0daQUtNU3dNc2l3RENRYWRPcjZyUGdLWHF2UUdKQ3o3eDJXZGItNGlZNDA3cndMak9zRks0V3U1dlFlUzRQQXBtaGVOeTBYTkdXVTgxNnFyQ1pkbmNPNFhHYWt0SEVxWE4wQlIwYVJRdG40cHdsdURLTmhWaDFJcUdrQXBNdWFmRGt0aU5oU0QxRFE4dGtneUt0b2RfU0wwejZ6bFRxbFBEd3p1VWhiekY5OU5Qd04xZkVqS1JHR2wzM2t2MnNBeVpaQVE0ejJ1Nm5vQlFuT1AzX0RQNDJQUXZJVjJ6SDFHaE12MUpDbWphc3Bmdm0yT3BfTF9FWVVOOGsxRjRfaWp0Y1dkakRvTS1LWF9vaWZEclhPTjlTM29pNkFxcG41UjZueWN0M2pmajJsOEwxUUtrZnc2UmpNZXlfUU1SaFh1VFVpUi0tbHQxM2thNmVtWnM2bUtyUl9Kcy1pc0hUSDhoQnEzNHIzSHhjNmlJbmt6ZmIwczAyRmxXSktIUUtEZllhTi10MXJUUk1JSmpJZ1d4VlJDUnM0eWJaVmJqdy0wbDFQVngyX0ptVjdFcm11OEk2WDdsTThibXUyZlRuR0R6SnAyQTBlaVRiaUhmdjJJUHRDbUd6d1BvSV9zaTRSRDZUZ2JJS1QtSDNSTVFrNzJKRkxaZkJmbXJlOFdObXpNenkwN0YyMGVLd2k0S0RGRnNsUjFIMzBSU1gwTThEczhVTG15R3V5UDcwdjJNYW5MekYxUVFkRmY2dDdQeGc2cWIyRk5iRDZhUzJrNzQ?oc=5",
       "top_source": "Facebook"
     },
@@ -2245,7 +2212,7 @@
       "latest_date": "2026-04-13",
       "max_relevance_score": 80,
       "top_headline_en": "Can the flavors of \"heated tobacco products\" cause \"pneumonia\"? From a case report in Japan (Masahiko Ishida) - Expert",
-      "top_headline_original": "「加熱式タバコ」のフレーバーで「肺炎」に？ 日本の症例報告より（石田雅彦） - エキスパート",
+      "top_headline_original": "「加熱式タバコ」のフレーバーで「肺炎」に? 日本の症例報告より(石田雅彦) - エキスパート",
       "top_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbWppbDZLWHU5V2tJaGRrQlNNY0pMTTdTeHozVld5WE5kX3JFdVRnSFhwSTdacU1RMHJjbEo2SUtZSGlNM1oxdUg1a3BBUUdodFp6RVFQLWlrVnZYYXIwRlB1ZHdiUmhVWnZMZlZreUVUdHVvMDdROWF3WFJqeGUyT01HX0dTYzI5?oc=5",
       "top_source": "Yahoo!ニュース"
     },
@@ -2589,7 +2556,7 @@
       },
       {
         "title_en": "The Canadian Vaping Association warns that a flavor ban could expand the illegal market.",
-        "title_original": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。",
+        "title_original": "加拿大电子烟集团警告称,口味禁令可能会扩大非法市场。",
         "language_code": "zh",
         "published_date": "2026-11-05",
         "source": "Vaping360",
@@ -2969,16 +2936,6 @@
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lV1hPQ1UtQUlVYzBnX0NaTFpUZDVyNEtEZk5OTFJ0cTdCV3BYdWhReEtXNk9TSjB4UHBaQ2J5a3RaYnlnTkgxaFpiUDM2dWhNNnU1SFl0OV96NkJWdExsbnF2R0JudTM5WVc5STlpVi1HLWhvRWRiTA?oc=5",
         "regulatory_stage": "proposed_bill",
         "relevance_score": 80
-      },
-      {
-        "title_en": "Washington Post. . The U.K. passed a bill this month that will make tobacco products inaccessible to generations born after Dec. 31, 2008. It's already illegal to sell cigarettes to minors, but this ban means that the minimum age to buy these products will rise eac",
-        "title_original": "Washington Post. . The U.K. passed a bill this month that will make tobacco products inaccessible to generations born after Dec. 31, 2008. It's already illegal to sell cigarettes to minors, but this ban means that the minimum age to buy these products will rise eac",
-        "language_code": "en",
-        "published_date": "2026-04-29",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb3ZzbzhOR3RldHU3TWlyZ19XOENXeGZkU0p3SkJkZ3VxRkNrQ2xtSU9jX215TWdvcVpMVDdIQVo4LWYxaXpGUVZZc1pHTXlPN2cyVFRwMS10U3VfOFFtN192M1pteDZ6OElNUlhYM1lKX01ZTHB3c0RVWjdJUlhWdDc2aUZHX0dyRVpQU0YxSzF5cTd3Zm5LQWVfZGRSNUtHTGU5eGdSQmE1R3lPNXJ5cm1MTDJGd3FXeWFzdWY1RkpmQXhKaU80TjhtcDFORjEzcjluRUE0dHF3WU0z?oc=5",
-        "regulatory_stage": "proposed_bill",
-        "relevance_score": 80
       }
     ],
     "GRC": [
@@ -3133,8 +3090,8 @@
     "IRN": [],
     "ITA": [
       {
-        "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls",
-        "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls",
+        "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+        "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
         "language_code": "en",
         "published_date": "2026-11-25",
         "source": "2Firsts",
@@ -3295,8 +3252,8 @@
         "relevance_score": 80
       },
       {
-        "title_en": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big…",
-        "title_original": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big…",
+        "title_en": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big...",
+        "title_original": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big...",
         "language_code": "en",
         "published_date": "2025-07-14",
         "source": "Campaign for Tobacco-Free Kids",
@@ -3317,18 +3274,7 @@
         "relevance_score": 80
       }
     ],
-    "MNE": [
-      {
-        "title_en": "ABS-CBN News. . Actress Nadia Montenegro has filed separate complaints before the courts in Caloocan City and Pasay City following reports and incidents that linked her to alleged marijuana use inside the Senate premises.\n\nMontenegro, through her legal counsel Atty. Maggie Abraham Garduque, lodged a libel case before the Caloocan Regional Trial Court against two publications, Abante Tonight and DWAR Abante Radyo, for reporting that she was the Senate staff allegedly caught using marijuana inside the chamber’s comfort room.\n\nAccording to Garduque, the reports were “false and malicious,” stressing that the Senate’s Office of the Sergeant-at-Arms (OSAA) incident report showed that Montenegro was found only with a grape-flavored vape, not marijuana. \n\n“It is actually false and very malicious to state that my client was caught using marijuana in the Senate comfort room,” Garduque said.\n\nIn addition, Montenegro filed a separate complaint before Pasay City Hall against Senate staff member for",
-        "title_original": "ABS-CBN News. . Actress Nadia Montenegro has filed separate complaints before the courts in Caloocan City and Pasay City following reports and incidents that linked her to alleged marijuana use inside the Senate premises.\n\nMontenegro, through her legal counsel Atty. Maggie Abraham Garduque, lodged a libel case before the Caloocan Regional Trial Court against two publications, Abante Tonight and DWAR Abante Radyo, for reporting that she was the Senate staff allegedly caught using marijuana inside the chamber’s comfort room.\n\nAccording to Garduque, the reports were “false and malicious,” stressing that the Senate’s Office of the Sergeant-at-Arms (OSAA) incident report showed that Montenegro was found only with a grape-flavored vape, not marijuana. \n\n“It is actually false and very malicious to state that my client was caught using marijuana in the Senate comfort room,” Garduque said.\n\nIn addition, Montenegro filed a separate complaint before Pasay City Hall against Senate staff member for",
-        "language_code": "en",
-        "published_date": "2025-10-01",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWWtJbk1ydWZObG5aZkZXcGsxMlZnNzFRVnFmMGFjVzdMYjJYSEJ4TDR4MEJkQ0I4NHlGaktKeFUtcF8xeGpHVWdYb2RXbGxfbEdWYzY3U1VnOGZZbzhoRy0tSlpqbllXekozZ3RzUmFES2hqWGFmMmJNLW5RYXFJX3JsRzdvemY4NjFqWHRMUm1kMmVGZTRsZDMwaVl2ajJrSHNsMWpDMXc2Qm5QU1ZuREFCaHhFZEEzU3IwUF92NTRQN0tlXzdmOWlFZWhBYjM2a1hwQjlBRFE?oc=5",
-        "regulatory_stage": "litigation_challenge",
-        "relevance_score": 80
-      }
-    ],
+    "MNE": [],
     "MRT": [],
     "MUS": [],
     "NER": [],
@@ -3386,8 +3332,8 @@
     ],
     "NLD": [
       {
-        "title_en": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
-        "title_original": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
+        "title_en": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4…",
+        "title_original": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4…",
         "language_code": "en",
         "published_date": "2026-07-04",
         "source": "European Commission (EU TRIS)",
@@ -3461,8 +3407,8 @@
     ],
     "PHL": [
       {
-        "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. \n\nRead the full story in our comments.",
-        "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. \n\nRead the full story in our comments.",
+        "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+        "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
         "language_code": "en",
         "published_date": "2026-05-29",
         "source": "Facebook",
@@ -4035,43 +3981,6 @@
       "summary_pt": "Siết quản lý các sản phẩm thuốc lá, cấm bán thuốc lá trên môi trường điện tử Báo Hànộimới"
     },
     {
-      "language_code": "id",
-      "language_name_en": "Indonesian",
-      "language_name_pt": "Indonésio",
-      "language_native": "Bahasa Indonesia",
-      "who_regions": [
-        "SEAR"
-      ],
-      "query_used": "larangan rasa vape rokok elektrik nikotin",
-      "title_original": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik",
-      "snippet_original": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik AyoJakarta.com",
-      "source": "AyoJakarta.com",
-      "published_date": "2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXBmbkVGODFLSjhZdWVObnFUYkxkcnZaeTZOQnNoQ243TVFZdHYyTzd0NllWbDh6ZE9NLUw1UEs2ZjFtY2FnNVRDMG5vbVVxMW9MMF9uM0c0NFhFNFZ1NXR1b1AycUJOTjM1SFVHSmJ6U1hrNnVYM1Q3b1ByWjl2c2laWXZWcWoyN3Zna3dWb0JUdXJsUl9oT0otSFRqMkVsX0MzYm43eGZiR0pubFJBY21RdWZMNjVWQUxBTEhXZ2swZHRad1JTX25yNWN0T0hjLU1LSlpjeWNFTVFBNzRQUGFR?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "IDN",
-      "country_name_en": "Indonesia",
-      "country_name_pt": "Indonésia",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "e_cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "proposed_bill",
-      "baseline_delta": "potential_new_jurisdiction",
-      "title_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic Cigarettes",
-      "is_translated_en": true,
-      "title_pt": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik",
-      "summary_en": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik AyoJakarta.com",
-      "summary_pt": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik AyoJakarta.com"
-    },
-    {
       "language_code": "bn",
       "language_name_en": "Bengali",
       "language_name_pt": "Bengali",
@@ -4176,6 +4085,43 @@
       "title_pt": "La prohibición de los vapeadores con sabores inquieta a los comercios de Córdoba: \"Para otras tiendas significaría cerrar\"",
       "summary_en": "La prohibición de los vapeadores con sabores inquieta a los comercios de Córdoba: \"Para otras tiendas significaría cerrar\" Cadena SER",
       "summary_pt": "La prohibición de los vapeadores con sabores inquieta a los comercios de Córdoba: \"Para otras tiendas significaría cerrar\" Cadena SER"
+    },
+    {
+      "language_code": "id",
+      "language_name_en": "Indonesian",
+      "language_name_pt": "Indonésio",
+      "language_native": "Bahasa Indonesia",
+      "who_regions": [
+        "SEAR"
+      ],
+      "query_used": "larangan rasa vape rokok elektrik nikotin",
+      "title_original": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik",
+      "snippet_original": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik AyoJakarta.com",
+      "source": "AyoJakarta.com",
+      "published_date": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXBmbkVGODFLSjhZdWVObnFUYkxkcnZaeTZOQnNoQ243TVFZdHYyTzd0NllWbDh6ZE9NLUw1UEs2ZjFtY2FnNVRDMG5vbVVxMW9MMF9uM0c0NFhFNFZ1NXR1b1AycUJOTjM1SFVHSmJ6U1hrNnVYM1Q3b1ByWjl2c2laWXZWcWoyN3Zna3dWb0JUdXJsUl9oT0otSFRqMkVsX0MzYm43eGZiR0pubFJBY21RdWZMNjVWQUxBTEhXZ2swZHRad1JTX25yNWN0T0hjLU1LSlpjeWNFTVFBNzRQUGFR?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "IDN",
+      "country_name_en": "Indonesia",
+      "country_name_pt": "Indonésia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes",
+        "e_cigarettes",
+        "cigars"
+      ],
+      "regulatory_stage": "proposed_bill",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic…",
+      "is_translated_en": true,
+      "title_pt": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik",
+      "summary_en": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik AyoJakarta.com",
+      "summary_pt": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik AyoJakarta.com"
     },
     {
       "scout_type": "country_targeted",
@@ -4637,48 +4583,6 @@
     },
     {
       "scout_type": "country_targeted",
-      "target_iso3": "ITA",
-      "target_name_en": "Italy",
-      "target_name_pt": "Itália",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Italy\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls",
-      "snippet_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts",
-      "source": "2Firsts",
-      "published_date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSURJTGpqQUdFUWRtN0haRlFvZXhRVFg5VzFwdWpreHVpeFU4Y0Q0bzNkS0dVYVlpOEE5dFZ5QmNvSV9zNnZkOEFMdkc5SHM5ZmVjWjEtT2pQSnNIUEJNN0RwbFVqX3IzVWRPc0UwN0g2dnU0YUJHOWtUSVVCU0xzekY1Zy1xcjhhblNoUzdKVEhFTTlPWm8tWHJSUy1WMWtaUDZGYXVuLUt0OWpqa2hlQURGR3l2ejB2ZTE1R041YWM4OXliZWpOUGtCdjE4RW5kQlRMei0yOUotaXB3dGI2MURzaWRjMy14am9mZEMwV3hPRWV6TnZ6RjFOS3BvcjhRTFdPMVpaYUFtTjdEY0lFQnBUdUd0YkhxRnAza1F6WHpVN1NMMFdFdjJJSlM?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "ITA",
-      "country_name_en": "Italy",
-      "country_name_pt": "Itália",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "e_cigarettes",
-        "nicotine_pouches",
-        "cigars"
-      ],
-      "regulatory_stage": "proposed_bill",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls",
-      "is_translated_en": false,
-      "title_pt": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls",
-      "summary_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts",
-      "summary_pt": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts"
-    },
-    {
-      "scout_type": "country_targeted",
       "target_iso3": "CAN",
       "target_name_en": "Canada",
       "target_name_pt": "Canadá",
@@ -4717,6 +4621,48 @@
       "title_pt": "Newfoundland and Labrador postpone flavored e-cigarette ban after objections and calls for broader consultations",
       "summary_en": "Newfoundland and Labrador postpone flavored e-cigarette ban after objections and calls for broader consultations arabcanadanews.ca",
       "summary_pt": "Newfoundland and Labrador postpone flavored e-cigarette ban after objections and calls for broader consultations arabcanadanews.ca"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "ITA",
+      "target_name_en": "Italy",
+      "target_name_pt": "Itália",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "EUR"
+      ],
+      "query_used": "(\"Italy\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
+      "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "snippet_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts",
+      "source": "2Firsts",
+      "published_date": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSURJTGpqQUdFUWRtN0haRlFvZXhRVFg5VzFwdWpreHVpeFU4Y0Q0bzNkS0dVYVlpOEE5dFZ5QmNvSV9zNnZkOEFMdkc5SHM5ZmVjWjEtT2pQSnNIUEJNN0RwbFVqX3IzVWRPc0UwN0g2dnU0YUJHOWtUSVVCU0xzekY1Zy1xcjhhblNoUzdKVEhFTTlPWm8tWHJSUy1WMWtaUDZGYXVuLUt0OWpqa2hlQURGR3l2ejB2ZTE1R041YWM4OXliZWpOUGtCdjE4RW5kQlRMei0yOUotaXB3dGI2MURzaWRjMy14am9mZEMwV3hPRWV6TnZ6RjFOS3BvcjhRTFdPMVpaYUFtTjdEY0lFQnBUdUd0YkhxRnAza1F6WHpVN1NMMFdFdjJJSlM?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "ITA",
+      "country_name_en": "Italy",
+      "country_name_pt": "Itália",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes",
+        "e_cigarettes",
+        "nicotine_pouches",
+        "cigars"
+      ],
+      "regulatory_stage": "proposed_bill",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "is_translated_en": false,
+      "title_pt": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "summary_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts",
+      "summary_pt": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts"
     },
     {
       "language_code": "vi",
@@ -5285,7 +5231,7 @@
       "baseline_delta": "known_jurisdiction_update",
       "title_en": "Poland — EU TRIS 2026/0223/PL: Bill proposing ban on non-tobacco flavours in nicotine pouches and restrictions on disposable vapes (standstill ended 6 Nov 2026)",
       "is_translated_en": false,
-      "title_pt": "Polônia — EU TRIS 2026/0223/PL: Projeto propõe vetar sabores diferentes de tabaco em bolsas de nicotina e restringir vapes descartáveis (standstill encerrado em 06/11/2026)",
+      "title_pt": "Polônia — EU TRIS 2026/0223/PL: Projeto propõe vetar sabores diferentes de tabaco em bolsas de nicotina e restringir vapes descartáveis (standstill encerrado em…",
       "summary_en": "Draft bill notified under EU TRIS 2026/0223/PL proposing a ban on non-tobacco flavours in nicotine pouches and restrictions on disposable e-cigarettes (with and without nicotine). Standstill ended 6 Nov 2026.",
       "summary_pt": "Projeto de lei notificado no EU TRIS 2026/0223/PL propondo proibição de sabores diferentes de tabaco em bolsas de nicotina e restrições a cigarros eletrônicos descartáveis (com e sem nicotina). Standstill encerrado em 06/11/2026."
     },
@@ -5337,7 +5283,7 @@
         "WPR"
       ],
       "query_used": "电子烟 口味 禁止 OR 加味卷烟 法规",
-      "title_original": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。",
+      "title_original": "加拿大电子烟集团警告称,口味禁令可能会扩大非法市场。",
       "snippet_original": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。 Vaping360",
       "source": "Vaping360",
       "published_date": "2026-11-05",
@@ -5359,7 +5305,7 @@
       "baseline_delta": "known_jurisdiction_update",
       "title_en": "The Canadian Vaping Association warns that a flavor ban could expand the illegal market.",
       "is_translated_en": true,
-      "title_pt": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。",
+      "title_pt": "加拿大电子烟集团警告称,口味禁令可能会扩大非法市场。",
       "summary_en": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。 Vaping360",
       "summary_pt": "加拿大电子烟集团警告称，口味禁令可能会扩大非法市场。 Vaping360"
     },
@@ -5757,7 +5703,7 @@
         "SEAR"
       ],
       "query_used": "บุหรี่ไฟฟ้า สารแต่งกลิ่น นิโคติน ควบคุม",
-      "title_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา น",
+      "title_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ…",
       "snippet_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา น Facebook",
       "source": "Facebook",
       "published_date": "2026-10-22",
@@ -5779,9 +5725,9 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "potential_new_jurisdiction",
-      "title_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes and novel tobacco products.’ They report that Thai children as young as 7 years old are starting to smoke, while the number of young people using e-cigarettes has surged to 420,000. They urge the retention of laws prohibiting the import and sale of these products to protect the health of young people. Today (October 22, 2026), at the Parliament.",
+      "title_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Parliamentary Committee on Public Health, opposing the legalization of ‘e-cigarettes…",
       "is_translated_en": true,
-      "title_pt": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา น",
+      "title_pt": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ…",
       "summary_en": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา น Facebook",
       "summary_pt": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา น Facebook"
     },
@@ -6863,44 +6809,6 @@
       "summary_pt": "Australia’s Backwards Nicotine Policy Leaves Cigarettes Legal and Safer Alternatives Restricted Vaping Post"
     },
     {
-      "language_code": "th",
-      "language_name_en": "Thai",
-      "language_name_pt": "Tailandês",
-      "language_native": "ไทย",
-      "who_regions": [
-        "SEAR"
-      ],
-      "query_used": "บุหรี่ไฟฟ้า สารแต่งกลิ่น นิโคติน ควบคุม",
-      "title_original": "พ.ต.อ.ปริญญา ปาละ ผกก.(สอบสวน) กลุ่มงานสอบสวน บก.ปคบ. กล่าวว่า ทุกวันนี้เราเห็นข่าวการจับกุมบุหรี่ไฟฟ้ากันแทบทุกวัน คำถามที่สังคมสงสัยคือ ทั้งๆ ที่รู้ว่าในบุหรี่ไฟฟ้ามีสารพิษเต็มไปหมด โดยเฉพาะนิโคติน และมีการเติมสารแต่งกลิ่นต่างๆ เข้าไปมากมาย แต่ทำไมคนถึงยังสูบกันอยู่สาเหตุหลักที่ทำให้บุหรี่ไฟฟ้าแพร่ระบาดอย่างหนักในกลุ่มวัยรุ่น มันเกิดจากความเข้าใจผิดอย่างร้ายแรง เยาวชนส่วนใหญ่มักไปมองว่า \"บุหรี่ไฟฟ้ามีพิษภัยน้อยกว่าบุหรี่มวน\" ซึ่งเป็นข้อมูลที่บิดเบือน นอกจากนี้ ยังมีเรื่องของค่านิยมในกลุ่มเพื่อนที่เป็นตัวเร่งปฏิกิริยา วัยรุ่นหลายคนมองว่าการสูบบุหรี่ไฟฟ้าเป็นแฟชันสูบแล้วเท่ และใช้เป็นเครื่องมือในการเข้าสังคม หรือเข้ากลุ่มเพื่อน หากไม่สูบอาจจะคุยกับเพื่อนไม่รู้เรื่อง ซึ่งถือเป็นค่านิยมที่ผิดอย่างยิ่ง\n.\n📍Facebook : Ch7HD News / Ch7HD \n📍Youtube : Ch7HD News\n📍TikTok : Ch7HD News\n.\n#Ch7HDNews #ข่าวออนไลน์7HD #Ch7HD #กายสวิตต์",
-      "snippet_original": "พ.ต.อ.ปริญญา ปาละ ผกก.(สอบสวน) กลุ่มงานสอบสวน บก.ปคบ. กล่าวว่า ทุกวันนี้เราเห็นข่าวการจับกุมบุหรี่ไฟฟ้ากันแทบทุกวัน คำถามที่สังคมสงสัยคือ ทั้งๆ ที่รู้ว่าในบุหรี่ไฟฟ้ามีสารพิษเต็มไปหมด โดยเฉพาะนิโคติน และมีการเติมสารแต่งกลิ่นต่างๆ เข้าไปมากมาย แต่ทำไมคนถึงยังสูบกันอยู่สาเหตุหลักที่ทำให้บุหรี่ไฟฟ้าแพร่ระบาดอย่างหนักในกลุ",
-      "source": "Facebook",
-      "published_date": "2026-08-27",
-      "url": "https://news.google.com/rss/articles/CBMi5gdBVV95cUxOT1phZkUzeHZpUGtES2VHWWU4aHhPMURSUi12TlRwdWwzdFNkVGlNQ1FHMnFGRTl5Z05RcHVsRjZpQkJSZHAtR013XzVwTFhnN0MyMGhpcnEzd2VhTEdrVXluTjdudE8tRUMzczVnSWdEdGRhZFRLV1I3WGJxUDY5Z1ZscUVyMDZiQU5HM3RVXzJCT0ZRNHlQNm1fbUJMTGZPYjBmRjM3NzBSc1dCWGR5dUdHbGJuc2RZVFctUFZqMFpSY25VOWJyOXZIbzhCNGNJYnk2a3E0eDJDU1hwM3dwZkZtODEwcUY0Rk9sMkQySmJkd21IZ3NYeUFwVi1SNFdDemp1ZW5XekhoLWh0R3paM1lGdnhEQkxNOVR5WGxFV2RrdjQzUzlua0VMR0ZNVFRPeUY4NTI5NEV1eUVpRGF2MTFPdWt2T3BUQXk0ajViR1FybVV5eVBWZy1jbkNVRTU0WklzcFpkNDk5dkh4R0xZWVlrTDhlUWhuVF9oWmlMeXNWaGVQbWtrUWIzQ3pOZXdkQWZXRk42WVI4aHBWWHlnWGhKZmtla3FEejRjNUpzR3plejJ4UlN6ZTh2aGdrOTFFNjBSLWo4YTVkaDhHWl9qYmx0UlZlei1aMDRRUlR5dEJKcFlSRHl5ekFUd2xpTG84Mmh6a3lTb2drWm5uRTR4bnVpUDhJTER4a0NtbEkxT1hvYU5WWEsyMk9WWHBKUm9xSUFNTFJSek1tTE5SNExPWU4zQkl6VmlZQ3VkQU9jSFJyY3IxV3RBelhfdUFMQ1V2NGZyUzVTNElRLUdWRTlvOVd2Xzk0SmRLbklrTFV4aGJSbGl0dGV3WEJydkhBWHUxVFZuZFVjVmlnU3dXWkVvT1FxOGhHdWY0dlZoejVmdFc5U0p3bGhmSFVKS1NnWTZCTmFVZGlya09tT2VTckVaY2NyM3RrV3RCWVliRzIxd0k3WUpjYVhpRnRqWW5VZmgyRTE1TlBSOGlwNUtoV1d3d1BDOERBalAzaFFHa1dlc3hLRDVRNUNPbGpkMmR5UHRTVjJnNm5kdmVmTVNrUUxZUG1ROW5FMzlaTmFWWHVnRVdhWFJCbkdQa3NVRVI1VUQybFJLb2E5UGNzZEc1X1NkVzYyU3J0NUVnek1vbWs3eEJuQUU2STNUbklyd3ZMMHEtRUo4WlpFZnNWVDhNRU9nTVRIc0hMS2tWVzNWMk5rR1dIZjNqbGNtOUpzajBvazR6TlZRLVdJNWRiOWZxaGZ2ZGJYUlkyYUk5Ym5ndC1Bb1NrNWNPTzEtNUlfTE9pX0Y3b2gyc2RHbi1XbS1RS091VGdNUUNYQQ?oc=5",
-      "is_relevant": true,
-      "relevance_score": 90,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "THA",
-      "country_name_en": "Thailand",
-      "country_name_pt": "Tailândia",
-      "policy_categories": [
-        "design_sensorial",
-        "design_health_concerns"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "e_cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enforcement_update",
-      "baseline_delta": "potential_new_jurisdiction",
-      "title_en": "Pol. Col. Parinya Pala, Superintendent(Investigation) Investigation Division, Consumer Protection and Crime Suppression Division He stated that nowadays, we see news about arrests related to e-cigarettes almost every day. The question that society wonders is, despite knowing that e-cigarettes are full of toxic substances, especially nicotine, and that numerous flavoring agents are added, why do people still use them? The main reason for the widespread popularity of e-cigarettes among teenagers stems from a serious misconception. Most young people tend to believe that \"e-cigarettes are less harmful than traditional cigarettes,\" which is misleading information.",
-      "is_translated_en": true,
-      "title_pt": "พ.ต.อ.ปริญญา ปาละ ผกก.(สอบสวน) กลุ่มงานสอบสวน บก.ปคบ. กล่าวว่า ทุกวันนี้เราเห็นข่าวการจับกุมบุหรี่ไฟฟ้ากันแทบทุกวัน คำถามที่สังคมสงสัยคือ ทั้งๆ ที่รู้ว่าในบุหรี่ไฟฟ้ามีสารพิษเต็มไปหมด โดยเฉพาะนิโคติน และมีการเติมสารแต่งกลิ่นต่างๆ เข้าไปมากมาย แต่ทำไมคนถึงยังสูบกันอยู่สาเหตุหลักที่ทำให้บุหรี่ไฟฟ้าแพร่ระบาดอย่างหนักในกลุ่มวัยรุ่น มันเกิดจากความเข้าใจผิดอย่างร้ายแรง เยาวชนส่วนใหญ่มักไปมองว่า \"บุหรี่ไฟฟ้ามีพิษภัยน้อยกว่าบุหรี่มวน\" ซึ่งเป็นข้อมูลที่บิดเบือน นอกจากนี้ ยังมีเรื่องของค่านิยมในกลุ่มเพื่อนที่เป็นตัวเร่งปฏิกิริยา วัยรุ่นหลายคนมองว่าการสูบบุหรี่ไฟฟ้าเป็นแฟชันสูบแล้วเท่ และใช้เป็นเครื่องมือในการเข้าสังคม หรือเข้ากลุ่มเพื่อน หากไม่สูบอาจจะคุยกับเพื่อนไม่รู้เรื่อง ซึ่งถือเป็นค่านิยมที่ผิดอย่างยิ่ง\n.\n📍Facebook : Ch7HD News / Ch7HD \n📍Youtube : Ch7HD News\n📍TikTok : Ch7HD News\n.\n#Ch7HDNews #ข่าวออนไลน์7HD #Ch7HD #กายสวิตต์",
-      "summary_en": "พ.ต.อ.ปริญญา ปาละ ผกก.(สอบสวน) กลุ่มงานสอบสวน บก.ปคบ. กล่าวว่า ทุกวันนี้เราเห็นข่าวการจับกุมบุหรี่ไฟฟ้ากันแทบทุกวัน คำถามที่สังคมสงสัยคือ ทั้งๆ ที่รู้ว่าในบุหรี่ไฟฟ้ามีสารพิษเต็มไปหมด โดยเฉพาะนิโคติน และมีการเติมสารแต่งกลิ่นต่างๆ เข้าไปมากมาย แต่ทำไมคนถึงยังสูบกันอยู่สาเหตุหลักที่ทำให้บุหรี่ไฟฟ้าแพร่ระบาดอย่างหนักในกลุ",
-      "summary_pt": "พ.ต.อ.ปริญญา ปาละ ผกก.(สอบสวน) กลุ่มงานสอบสวน บก.ปคบ. กล่าวว่า ทุกวันนี้เราเห็นข่าวการจับกุมบุหรี่ไฟฟ้ากันแทบทุกวัน คำถามที่สังคมสงสัยคือ ทั้งๆ ที่รู้ว่าในบุหรี่ไฟฟ้ามีสารพิษเต็มไปหมด โดยเฉพาะนิโคติน และมีการเติมสารแต่งกลิ่นต่างๆ เข้าไปมากมาย แต่ทำไมคนถึงยังสูบกันอยู่สาเหตุหลักที่ทำให้บุหรี่ไฟฟ้าแพร่ระบาดอย่างหนักในกลุ"
-    },
-    {
       "language_code": "vi",
       "language_name_en": "Vietnamese",
       "language_name_pt": "Vietnamita",
@@ -7254,7 +7162,7 @@
         "EUR"
       ],
       "query_used": "official_eu_tpd3_revision_2026",
-      "title_original": "European Union — TPD3 Revision: Public consultation closed 14 Aug 2026 ahead of European Commission legislative proposal on flavours, nicotine pouches, and 0 mg devices",
+      "title_original": "European Union — TPD3 Revision: Public consultation closed 14 Aug 2026 ahead of European Commission legislative proposal on flavours, nicotine pouches, and 0 mg…",
       "snippet_original": "Public consultation on the revision of the EU Tobacco Products Directive (TPD3) closed on 14 Aug 2026; a European Commission legislative proposal is awaited to harmonise rules on flavours, nicotine pouches, and nicotine-free devices.",
       "source": "European Commission",
       "published_date": "2026-08-14",
@@ -7278,9 +7186,9 @@
       ],
       "regulatory_stage": "proposed_bill",
       "baseline_delta": "regional_watch",
-      "title_en": "European Union — TPD3 Revision: Public consultation closed 14 Aug 2026 ahead of European Commission legislative proposal on flavours, nicotine pouches, and 0 mg devices",
+      "title_en": "European Union — TPD3 Revision: Public consultation closed 14 Aug 2026 ahead of European Commission legislative proposal on flavours, nicotine pouches, and 0 mg…",
       "is_translated_en": false,
-      "title_pt": "União Europeia — Revisão da TPD3: Consulta pública encerrada em 14/08/2026; proposta legislativa da Comissão Europeia aguardada sobre sabores, bolsas de nicotina e dispositivos sem nicotina",
+      "title_pt": "União Europeia — Revisão da TPD3: Consulta pública encerrada em 14/08/2026; proposta legislativa da Comissão Europeia aguardada sobre sabores, bolsas de nicotina e…",
       "summary_en": "Public consultation on the revision of the EU Tobacco Products Directive (TPD3) closed on 14 Aug 2026; European Commission legislative proposal awaited to harmonise rules on flavours, nicotine pouches, and nicotine-free devices.",
       "summary_pt": "Consulta pública da revisão da Diretiva de Produtos do Tabaco da UE (TPD3) encerrada em 14/08/2026; proposta legislativa da Comissão Europeia aguardada para harmonizar regras de sabores, bolsas de nicotina e dispositivos sem nicotina."
     },
@@ -7801,7 +7709,7 @@
         "EUR"
       ],
       "query_used": "official_eu_tris_2026_0327_NL",
-      "title_original": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
+      "title_original": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4…",
       "snippet_original": "EU TRIS notification 2026/0327/NL proposing nicotine caps for tobacco-free nicotine products and labelling alignment for 0 mg refill containers (standstill period until 4 Jan 2027).",
       "source": "European Commission (EU TRIS)",
       "published_date": "2026-07-04",
@@ -7823,7 +7731,7 @@
       ],
       "regulatory_stage": "proposed_bill",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4 Jan 2027)",
+      "title_en": "Netherlands — EU TRIS 2026/0327/NL: Proposed nicotine limits for tobacco-free nicotine products and labelling rules for 0 mg refill containers (standstill until 4…",
       "is_translated_en": false,
       "title_pt": "Países Baixos — EU TRIS 2026/0327/NL: Proposta de limites de nicotina em produtos sem tabaco e regras de rotulagem para refis 0 mg (standstill até 04/01/2027)",
       "summary_en": "EU TRIS notification 2026/0327/NL proposing nicotine caps for tobacco-free nicotine products and labelling alignment for 0 mg refill containers (standstill until 4 Jan 2027).",
@@ -8775,7 +8683,7 @@
         "WPR"
       ],
       "query_used": "(\"Philippines\") (vape OR tobacco OR flavor OR flavour OR menthol) (ban OR regulation OR law)",
-      "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. \n\nRead the full story in our comments.",
+      "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
       "snippet_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. Read the full story in our comments. Facebook",
       "source": "Facebook",
       "published_date": "2026-05-29",
@@ -8797,9 +8705,9 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. \n\nRead the full story in our comments.",
+      "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
       "is_translated_en": false,
-      "title_pt": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. \n\nRead the full story in our comments.",
+      "title_pt": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
       "summary_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. Read the full story in our comments. Facebook",
       "summary_pt": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. Read the full story in our comments. Facebook"
     },
@@ -9587,46 +9495,6 @@
     },
     {
       "scout_type": "country_targeted",
-      "target_iso3": "GBR",
-      "target_name_en": "United Kingdom",
-      "target_name_pt": "Reino Unido",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"UK\" OR \"United Kingdom\" OR \"Britain\" OR \"England\" OR \"Scotland\") (\"Tobacco and Vapes Bill\" OR menthol OR flavour OR flavor) (vape OR cigarette OR tobacco) (ban OR regulation)",
-      "title_original": "Washington Post. . The U.K. passed a bill this month that will make tobacco products inaccessible to generations born after Dec. 31, 2008. It's already illegal to sell cigarettes to minors, but this ban means that the minimum age to buy these products will rise eac",
-      "snippet_original": "Washington Post. . The U.K. passed a bill this month that will make tobacco products inaccessible to generations born after Dec. 31, 2008. It's already illegal to sell cigarettes to minors, but this ban means that the minimum age to buy these products will rise eac Facebook",
-      "source": "Facebook",
-      "published_date": "2026-04-29",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb3ZzbzhOR3RldHU3TWlyZ19XOENXeGZkU0p3SkJkZ3VxRkNrQ2xtSU9jX215TWdvcVpMVDdIQVo4LWYxaXpGUVZZc1pHTXlPN2cyVFRwMS10U3VfOFFtN192M1pteDZ6OElNUlhYM1lKX01ZTHB3c0RVWjdJUlhWdDc2aUZHX0dyRVpQU0YxSzF5cTd3Zm5LQWVfZGRSNUtHTGU5eGdSQmE1R3lPNXJ5cm1MTDJGd3FXeWFzdWY1RkpmQXhKaU80TjhtcDFORjEzcjluRUE0dHF3WU0z?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "GBR",
-      "country_name_en": "United Kingdom",
-      "country_name_pt": "Reino Unido",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "proposed_bill",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Washington Post. . The U.K. passed a bill this month that will make tobacco products inaccessible to generations born after Dec. 31, 2008. It's already illegal to sell cigarettes to minors, but this ban means that the minimum age to buy these products will rise eac",
-      "is_translated_en": false,
-      "title_pt": "Washington Post. . The U.K. passed a bill this month that will make tobacco products inaccessible to generations born after Dec. 31, 2008. It's already illegal to sell cigarettes to minors, but this ban means that the minimum age to buy these products will rise eac",
-      "summary_en": "Washington Post. . The U.K. passed a bill this month that will make tobacco products inaccessible to generations born after Dec. 31, 2008. It's already illegal to sell cigarettes to minors, but this ban means that the minimum age to buy these products will rise eac Facebook",
-      "summary_pt": "Washington Post. . The U.K. passed a bill this month that will make tobacco products inaccessible to generations born after Dec. 31, 2008. It's already illegal to sell cigarettes to minors, but this ban means that the minimum age to buy these products will rise eac Facebook"
-    },
-    {
-      "scout_type": "country_targeted",
       "target_iso3": "IRL",
       "target_name_en": "Ireland",
       "target_name_pt": "Irlanda",
@@ -9901,7 +9769,7 @@
         "WPR"
       ],
       "query_used": "たばこ フレーバー 禁止 メンソール 規制",
-      "title_original": "「加熱式タバコ」のフレーバーで「肺炎」に？ 日本の症例報告より（石田雅彦） - エキスパート",
+      "title_original": "「加熱式タバコ」のフレーバーで「肺炎」に? 日本の症例報告より(石田雅彦) - エキスパート",
       "snippet_original": "「加熱式タバコ」のフレーバーで「肺炎」に？ 日本の症例報告より（石田雅彦） - エキスパート Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_date": "2026-04-13",
@@ -9923,7 +9791,7 @@
       "baseline_delta": "potential_new_jurisdiction",
       "title_en": "Can the flavors of \"heated tobacco products\" cause \"pneumonia\"? From a case report in Japan (Masahiko Ishida) - Expert",
       "is_translated_en": true,
-      "title_pt": "「加熱式タバコ」のフレーバーで「肺炎」に？ 日本の症例報告より（石田雅彦） - エキスパート",
+      "title_pt": "「加熱式タバコ」のフレーバーで「肺炎」に? 日本の症例報告より(石田雅彦) - エキスパート",
       "summary_en": "「加熱式タバコ」のフレーバーで「肺炎」に？ 日本の症例報告より（石田雅彦） - エキスパート Yahoo!ニュース",
       "summary_pt": "「加熱式タバコ」のフレーバーで「肺炎」に？ 日本の症例報告より（石田雅彦） - エキスパート Yahoo!ニュース"
     },
@@ -11182,7 +11050,7 @@
         "WPR"
       ],
       "query_used": "(\"Philippines\") (vape OR tobacco OR flavor OR flavour OR menthol) (ban OR regulation OR law)",
-      "title_original": "𝗧𝗵𝗲 𝗞𝗶𝗱𝘀 𝗔𝗿𝗲 𝗡𝗼𝘁 𝗔𝗹𝗿𝗶𝗴𝗵𝘁\n\nThree years ago, the Philippines made a dangerous gamble. By passing Republic Act No. 11900—the “Vape Law”—legislators lowered the purchase age for e-cigarettes and heated tobacco products (HTPs) from 21 to 18 and allowed online sales, theoretically to bring a booming gray market under regulatory control. Today, new research from the Institute for Global Tobacco Control (IGTC) at Johns Hopkins University confirms that this gamble has failed. The result is not a regulated marketplace, but a digital “Wild West” where Filipino youth are the primary targets.\n\nThe data, released Dec. 4, 2025, is a damning report card on the “21 to 18” policy shift. While neighboring nations like Singapore and Australia tighten restrictions, the Philippines’ liberalization has opened the floodgates. It is time for the Department of Trade and Industry (DTI) and the Department of Health (DOH) to admit that current enforcement mechanisms are obsolete against the “Big Tobacco 2.0” tacti",
+      "title_original": "The Kids Are Not Alright Three years ago, the Philippines made a dangerous gamble. By passing Republic Act No.",
       "snippet_original": "𝗧𝗵𝗲 𝗞𝗶𝗱𝘀 𝗔𝗿𝗲 𝗡𝗼𝘁 𝗔𝗹𝗿𝗶𝗴𝗵𝘁 Three years ago, the Philippines made a dangerous gamble. By passing Republic Act No. 11900—the “Vape Law”—legislators lowered the purchase age for e-cigarettes and heated tobacco products (HTPs) from 21 to 18 and allowed online sales, theoretically to bring a booming gray market under regulato",
       "source": "Facebook",
       "published_date": "2025-12-11",
@@ -11205,9 +11073,9 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "𝗧𝗵𝗲 𝗞𝗶𝗱𝘀 𝗔𝗿𝗲 𝗡𝗼𝘁 𝗔𝗹𝗿𝗶𝗴𝗵𝘁\n\nThree years ago, the Philippines made a dangerous gamble. By passing Republic Act No. 11900—the “Vape Law”—legislators lowered the purchase age for e-cigarettes and heated tobacco products (HTPs) from 21 to 18 and allowed online sales, theoretically to bring a booming gray market under regulatory control. Today, new research from the Institute for Global Tobacco Control (IGTC) at Johns Hopkins University confirms that this gamble has failed. The result is not a regulated marketplace, but a digital “Wild West” where Filipino youth are the primary targets.\n\nThe data, released Dec. 4, 2025, is a damning report card on the “21 to 18” policy shift. While neighboring nations like Singapore and Australia tighten restrictions, the Philippines’ liberalization has opened the floodgates. It is time for the Department of Trade and Industry (DTI) and the Department of Health (DOH) to admit that current enforcement mechanisms are obsolete against the “Big Tobacco 2.0” tacti",
+      "title_en": "The Kids Are Not Alright Three years ago, the Philippines made a dangerous gamble. By passing Republic Act No.",
       "is_translated_en": false,
-      "title_pt": "𝗧𝗵𝗲 𝗞𝗶𝗱𝘀 𝗔𝗿𝗲 𝗡𝗼𝘁 𝗔𝗹𝗿𝗶𝗴𝗵𝘁\n\nThree years ago, the Philippines made a dangerous gamble. By passing Republic Act No. 11900—the “Vape Law”—legislators lowered the purchase age for e-cigarettes and heated tobacco products (HTPs) from 21 to 18 and allowed online sales, theoretically to bring a booming gray market under regulatory control. Today, new research from the Institute for Global Tobacco Control (IGTC) at Johns Hopkins University confirms that this gamble has failed. The result is not a regulated marketplace, but a digital “Wild West” where Filipino youth are the primary targets.\n\nThe data, released Dec. 4, 2025, is a damning report card on the “21 to 18” policy shift. While neighboring nations like Singapore and Australia tighten restrictions, the Philippines’ liberalization has opened the floodgates. It is time for the Department of Trade and Industry (DTI) and the Department of Health (DOH) to admit that current enforcement mechanisms are obsolete against the “Big Tobacco 2.0” tacti",
+      "title_pt": "The Kids Are Not Alright Three years ago, the Philippines made a dangerous gamble. By passing Republic Act No.",
       "summary_en": "𝗧𝗵𝗲 𝗞𝗶𝗱𝘀 𝗔𝗿𝗲 𝗡𝗼𝘁 𝗔𝗹𝗿𝗶𝗴𝗵𝘁 Three years ago, the Philippines made a dangerous gamble. By passing Republic Act No. 11900—the “Vape Law”—legislators lowered the purchase age for e-cigarettes and heated tobacco products (HTPs) from 21 to 18 and allowed online sales, theoretically to bring a booming gray market under regulato",
       "summary_pt": "𝗧𝗵𝗲 𝗞𝗶𝗱𝘀 𝗔𝗿𝗲 𝗡𝗼𝘁 𝗔𝗹𝗿𝗶𝗴𝗵𝘁 Three years ago, the Philippines made a dangerous gamble. By passing Republic Act No. 11900—the “Vape Law”—legislators lowered the purchase age for e-cigarettes and heated tobacco products (HTPs) from 21 to 18 and allowed online sales, theoretically to bring a booming gray market under regulato"
     },
@@ -11413,7 +11281,7 @@
         "WPR"
       ],
       "query_used": "전자담배 향료 첨가물 금지 니코틴",
-      "title_original": "대한금연학회 \"합성니코틴 규제 공백 심각… 국회, 담배사업법 개정안 처리해야\"",
+      "title_original": "대한금연학회 \"합성니코틴 규제 공백 심각... 국회, 담배사업법 개정안 처리해야\"",
       "snippet_original": "대한금연학회 \"합성니코틴 규제 공백 심각… 국회, 담배사업법 개정안 처리해야\" 헬스조선",
       "source": "헬스조선",
       "published_date": "2025-11-21",
@@ -11433,9 +11301,9 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "potential_new_jurisdiction",
-      "title_en": "Korean Society of Smoking Cessation and Science: \"The regulatory gap regarding synthetic nicotine is serious… The National Assembly must pass the amendment to the Tobacco Business Act.\"",
+      "title_en": "Korean Society of Smoking Cessation and Science: \"The regulatory gap regarding synthetic nicotine is serious...",
       "is_translated_en": true,
-      "title_pt": "대한금연학회 \"합성니코틴 규제 공백 심각… 국회, 담배사업법 개정안 처리해야\"",
+      "title_pt": "대한금연학회 \"합성니코틴 규제 공백 심각... 국회, 담배사업법 개정안 처리해야\"",
       "summary_en": "대한금연학회 \"합성니코틴 규제 공백 심각… 국회, 담배사업법 개정안 처리해야\" 헬스조선",
       "summary_pt": "대한금연학회 \"합성니코틴 규제 공백 심각… 국회, 담배사업법 개정안 처리해야\" 헬스조선"
     },
@@ -11862,45 +11730,6 @@
     },
     {
       "scout_type": "country_targeted",
-      "target_iso3": "MNE",
-      "target_name_en": "Montenegro",
-      "target_name_pt": "Montenegro",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "(\"Montenegro\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "ABS-CBN News. . Actress Nadia Montenegro has filed separate complaints before the courts in Caloocan City and Pasay City following reports and incidents that linked her to alleged marijuana use inside the Senate premises.\n\nMontenegro, through her legal counsel Atty. Maggie Abraham Garduque, lodged a libel case before the Caloocan Regional Trial Court against two publications, Abante Tonight and DWAR Abante Radyo, for reporting that she was the Senate staff allegedly caught using marijuana inside the chamber’s comfort room.\n\nAccording to Garduque, the reports were “false and malicious,” stressing that the Senate’s Office of the Sergeant-at-Arms (OSAA) incident report showed that Montenegro was found only with a grape-flavored vape, not marijuana. \n\n“It is actually false and very malicious to state that my client was caught using marijuana in the Senate comfort room,” Garduque said.\n\nIn addition, Montenegro filed a separate complaint before Pasay City Hall against Senate staff member for",
-      "snippet_original": "ABS-CBN News. . Actress Nadia Montenegro has filed separate complaints before the courts in Caloocan City and Pasay City following reports and incidents that linked her to alleged marijuana use inside the Senate premises. Montenegro, through her legal counsel Atty. Maggie Abraham Garduque, lodged a libel case before th",
-      "source": "Facebook",
-      "published_date": "2025-10-01",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWWtJbk1ydWZObG5aZkZXcGsxMlZnNzFRVnFmMGFjVzdMYjJYSEJ4TDR4MEJkQ0I4NHlGaktKeFUtcF8xeGpHVWdYb2RXbGxfbEdWYzY3U1VnOGZZbzhoRy0tSlpqbllXekozZ3RzUmFES2hqWGFmMmJNLW5RYXFJX3JsRzdvemY4NjFqWHRMUm1kMmVGZTRsZDMwaVl2ajJrSHNsMWpDMXc2Qm5QU1ZuREFCaHhFZEEzU3IwUF92NTRQN0tlXzdmOWlFZWhBYjM2a1hwQjlBRFE?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "MNE",
-      "country_name_en": "Montenegro",
-      "country_name_pt": "Montenegro",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "e_cigarettes"
-      ],
-      "regulatory_stage": "litigation_challenge",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "ABS-CBN News. . Actress Nadia Montenegro has filed separate complaints before the courts in Caloocan City and Pasay City following reports and incidents that linked her to alleged marijuana use inside the Senate premises.\n\nMontenegro, through her legal counsel Atty. Maggie Abraham Garduque, lodged a libel case before the Caloocan Regional Trial Court against two publications, Abante Tonight and DWAR Abante Radyo, for reporting that she was the Senate staff allegedly caught using marijuana inside the chamber’s comfort room.\n\nAccording to Garduque, the reports were “false and malicious,” stressing that the Senate’s Office of the Sergeant-at-Arms (OSAA) incident report showed that Montenegro was found only with a grape-flavored vape, not marijuana. \n\n“It is actually false and very malicious to state that my client was caught using marijuana in the Senate comfort room,” Garduque said.\n\nIn addition, Montenegro filed a separate complaint before Pasay City Hall against Senate staff member for",
-      "is_translated_en": false,
-      "title_pt": "ABS-CBN News. . Actress Nadia Montenegro has filed separate complaints before the courts in Caloocan City and Pasay City following reports and incidents that linked her to alleged marijuana use inside the Senate premises.\n\nMontenegro, through her legal counsel Atty. Maggie Abraham Garduque, lodged a libel case before the Caloocan Regional Trial Court against two publications, Abante Tonight and DWAR Abante Radyo, for reporting that she was the Senate staff allegedly caught using marijuana inside the chamber’s comfort room.\n\nAccording to Garduque, the reports were “false and malicious,” stressing that the Senate’s Office of the Sergeant-at-Arms (OSAA) incident report showed that Montenegro was found only with a grape-flavored vape, not marijuana. \n\n“It is actually false and very malicious to state that my client was caught using marijuana in the Senate comfort room,” Garduque said.\n\nIn addition, Montenegro filed a separate complaint before Pasay City Hall against Senate staff member for",
-      "summary_en": "ABS-CBN News. . Actress Nadia Montenegro has filed separate complaints before the courts in Caloocan City and Pasay City following reports and incidents that linked her to alleged marijuana use inside the Senate premises. Montenegro, through her legal counsel Atty. Maggie Abraham Garduque, lodged a libel case before th",
-      "summary_pt": "ABS-CBN News. . Actress Nadia Montenegro has filed separate complaints before the courts in Caloocan City and Pasay City following reports and incidents that linked her to alleged marijuana use inside the Senate premises. Montenegro, through her legal counsel Atty. Maggie Abraham Garduque, lodged a libel case before th"
-    },
-    {
-      "scout_type": "country_targeted",
       "target_iso3": "IRL",
       "target_name_en": "Ireland",
       "target_name_pt": "Irlanda",
@@ -12021,7 +11850,7 @@
         "WPR"
       ],
       "query_used": "たばこ フレーバー 禁止 メンソール 規制",
-      "title_original": "香港がフレーバータバコ禁止へ 罰金95万円＆禁錮",
+      "title_original": "香港がフレーバータバコ禁止へ 罰金95万円&禁錮",
       "snippet_original": "香港がフレーバータバコ禁止へ 罰金95万円＆禁錮 香港BS",
       "source": "香港BS",
       "published_date": "2025-09-15",
@@ -12044,7 +11873,7 @@
       "baseline_delta": "known_jurisdiction_update",
       "title_en": "Hong Kong to ban flavored cigarettes, with fines of $7,000 and imprisonment",
       "is_translated_en": true,
-      "title_pt": "香港がフレーバータバコ禁止へ 罰金95万円＆禁錮",
+      "title_pt": "香港がフレーバータバコ禁止へ 罰金95万円&禁錮",
       "summary_en": "香港がフレーバータバコ禁止へ 罰金95万円＆禁錮 香港BS",
       "summary_pt": "香港がフレーバータバコ禁止へ 罰金95万円＆禁錮 香港BS"
     },
@@ -12214,7 +12043,7 @@
         "EUR"
       ],
       "query_used": "(\"Moldova\") (tobacco OR vape OR menthol OR flavour OR cigarette) (ban OR law OR regulation)",
-      "title_original": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big…",
+      "title_original": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big...",
       "snippet_original": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big… Campaign for Tobacco-Free Kids",
       "source": "Campaign for Tobacco-Free Kids",
       "published_date": "2025-07-14",
@@ -12234,9 +12063,9 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big…",
+      "title_en": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big...",
       "is_translated_en": false,
-      "title_pt": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big…",
+      "title_pt": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big...",
       "summary_en": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big… Campaign for Tobacco-Free Kids",
       "summary_pt": "Moldova’s Expanded Tobacco Control Law Will Save Lives, Prevent Big… Campaign for Tobacco-Free Kids"
     },
