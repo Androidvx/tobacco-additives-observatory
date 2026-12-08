@@ -298,13 +298,30 @@ def _merge_with_history(
     return capped, hist_kept
 
 
+_ABBREV_BEFORE_DOT_RE = re.compile(
+    r"\b(?:no|dr|mr|mrs|ms|prof|st|art|sec|inc|ltd|vs|etc|fig|vol|al|u\.s|u\.k)$",
+    re.I,
+)
+
+
 def _sanitize_headline(text: str | None, max_len: int = 165) -> str:
-    """Normalize Unicode styling, collapse newlines/whitespace, and trim overly long social-media posts."""
-    s = unicodedata.normalize("NFKC", str(text or ""))
+    """Normalize Unicode styling, join paragraph headers, collapse whitespace, and trim long social posts."""
+    s = unicodedata.normalize("NFKC", str(text or "")).strip()
+    s = re.sub(
+        r"^([^\n]{3,80}?)(?<![.!?:;—–-])\s*\n\s*\n+\s*",
+        r"\1 — ",
+        s,
+    )
     s = re.sub(r"\s+", " ", s).strip()
     if len(s) <= max_len:
         return s
-    sent_ends = [m.start() + 1 for m in re.finditer(r"[.!?](?:\s|$)", s[: max_len + 1]) if m.start() >= 55]
+    sent_ends: list[int] = []
+    for m in re.finditer(r"[.!?](?:\s|$)", s[: max_len + 1]):
+        if m.start() < 55:
+            continue
+        if s[m.start()] == "." and _ABBREV_BEFORE_DOT_RE.search(s[: m.start()]):
+            continue
+        sent_ends.append(m.start() + 1)
     if sent_ends:
         return s[: sent_ends[-1]].strip()
     cut = s[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-–—")

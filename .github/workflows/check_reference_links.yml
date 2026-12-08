@@ -1,0 +1,92 @@
+name: Check Reference URLs (Manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-references:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Check all URLs in web/data/references.json
+        run: |
+          python - <<'EOF'
+          import json
+          import os
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          import requests
+
+          refs = json.load(open("web/data/references.json", encoding="utf-8"))
+          headers = {
+              "User-Agent": (
+                  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                  "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+              )
+          }
+
+          def check_ref(r):
+              rid = r["id"]
+              url = (r.get("url") or "").strip()
+              if not url:
+                  return (rid, url, "MISSING", "No URL")
+              try:
+                  resp = requests.head(url, headers=headers, timeout=15, allow_redirects=True)
+                  if resp.status_code in (405, 501) or resp.status_code >= 400:
+                      resp = requests.get(url, headers=headers, timeout=15, allow_redirects=True, stream=True)
+                      resp.close()
+                  code = resp.status_code
+                  if 200 <= code < 300:
+                      cat = "REDIRECT_OK" if resp.history else "OK"
+                  elif code in (401, 403, 429):
+                      cat = "BOT_BLOCKED"
+                  else:
+                      cat = "BROKEN"
+                  return (rid, url, cat, f"HTTP {code}")
+              except Exception as exc:
+                  return (rid, url, "BROKEN", f"{type(exc).__name__}: {str(exc)[:80]}")
+
+          results = []
+          with ThreadPoolExecutor(max_workers=10) as pool:
+              futs = [pool.submit(check_ref, r) for r in refs]
+              for f in as_completed(futs):
+                  results.append(f.result())
+          results.sort(key=lambda x: x[0])
+
+          counts = {}
+          for _, _, cat, _ in results:
+              counts[cat] = counts.get(cat, 0) + 1
+
+          lines = [
+              f"### Reference URL Check ({len(results)} references)",
+              "",
+              f"- OK: {counts.get('OK', 0)} | Redirect OK: {counts.get('REDIRECT_OK', 0)} | Bot-blocked (401/403/429): {counts.get('BOT_BLOCKED', 0)} | Broken: {counts.get('BROKEN', 0)} | Missing: {counts.get('MISSING', 0)}",
+              "",
+              "| ID | Status | Detail | URL |",
+              "|---:|---|---|---|",
+          ]
+          for rid, url, cat, detail in results:
+              if cat != "OK":
+                  lines.append(f"| {rid} | `{cat}` | {detail} | {url} |")
+          if all(cat == "OK" for _, _, cat, _ in results):
+              lines.append("| — | `OK` | All URLs returned HTTP 2xx directly | — |")
+
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          report = "\n".join(lines) + "\n"
+          print(report)
+          if summary_path:
+              with open(summary_path, "a", encoding="utf-8") as fh:
+                  fh.write(report)
+          EOF
