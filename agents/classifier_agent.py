@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import urllib.parse
 from typing import Any
 
 from agents.taxonomy_2024 import LLM_SYSTEM_PROMPT
@@ -18,10 +19,10 @@ from agents.translator import TitleTranslator
 
 # Multilingual country/jurisdiction matcher -> (ISO3, EN, PT)
 COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
-    ("USA", "United States of America", "Estados Unidos da América", ["united states", "u.s.", "fda", "truth initiative", "california", "massachusetts", "new york", "new jersey", "n.j.", "denver", "ohio", "oregon", "pennsylvania", "philly", "philadelphia", "colorado", "steamboat springs", "rutgers", "rhode island", "federal comment process", "trump administration", "米トランプ政権", "eua", "estados unidos", "ee.uu.", "états-unis", "сша", "アメリカ", "米国", "미국"]),
-    ("BRA", "Brazil", "Brasil", ["brazil", "brazilian", "brasil", "anvisa", "rdc 14", "stf", "inca", "бразилия", "ブラジル"]),
+    ("USA", "United States of America", "Estados Unidos da América", ["united states", "u.s.", "fda", "truth initiative", "california", "massachusetts", "new york", "new jersey", "n.j.", "denver", "ohio", "oregon", "pennsylvania", "philly", "philadelphia", "colorado", "steamboat springs", "rutgers", "rhode island", "alabama", "minnesota", "maine", "texas", "florida", "illinois", "michigan", "federal comment process", "trump administration", "u.s. senator", "米トランプ政権", "eua", "estados unidos", "ee.uu.", "états-unis", "сша", "アメリカ", "米国", "미국"]),
+    ("BRA", "Brazil", "Brasil", ["brazil", "brazilian", "brasil", "brasileiro", "brasileira", "anvisa", "rdc 14", "stf", "inca", "act promoção da saúde", "são paulo", "rio de janeiro", "brasília", "бразилия", "ブラジル"]),
     ("CAN", "Canada", "Canadá", ["canada", "canadá", "canadian", "health canada", "santé canada", "ontario", "quebec", "québec", "british columbia", "alberta", "nova scotia", "new brunswick", "newfoundland", "manitoba", "saskatchewan", "nunavut", "加拿大", "канада", "カナダ"]),
-    ("GBR", "United Kingdom", "Reino Unido", ["united kingdom", "u.k.", "uk", "britain", "british", "england", "scotland", "wales", "tobacco and vapes bill", "reino unido", "royaume-uni", "großbritannien", "великобритания", "イギリス", "영국"]),
+    ("GBR", "United Kingdom", "Reino Unido", ["united kingdom", "u.k.", "uk", "britain", "british", "england", "scotland", "wales", "westminster", "tobacco and vapes bill", "reino unido", "royaume-uni", "großbritannien", "великобритания", "イギリス", "영국"]),
     ("AUS", "Australia", "Austrália", ["australia", "australian", "tga", "queensland", "victoria", "tasmania", "new south wales", "австралия", "オーストラリア", "호주"]),
     ("HKG", "China - Hong Kong", "China - Hong Kong", ["hong kong", "香港"]),
     ("TWN", "China - Taiwan", "China - Taiwan", ["taiwan", "台湾"]),
@@ -43,13 +44,13 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("LTU", "Lithuania", "Lituânia", ["lithuania", "lithuanian", "lituânia", "lietuva"]),
     ("POL", "Poland", "Polônia", ["poland", "polish", "polska", "polônia", "polonia", "pologne", "polen", "польша"]),
     ("LUX", "Luxembourg", "Luxemburgo", ["luxembourg", "luxemburgo", "luxemburg"]),
-    ("MLT", "Malta", "Malta", ["malta"]),
+    ("MLT", "Malta", "Malta", ["malta", "maltese", "valletta"]),
     ("LVA", "Latvia", "Letônia", ["latvia", "latvian", "latvija", "letônia", "letonia", "lettland", "латвия"]),
     ("BEL", "Belgium", "Bélgica", ["belgium", "belgian", "bélgica", "belgique", "belgien", "belgië"]),
     ("ITA", "Italy", "Itália", ["italy", "italian", "italia", "itália", "italie", "italien", "италия"]),
     ("URY", "Uruguay", "Uruguai", ["uruguay", "uruguai", "el país uruguay"]),
-    ("ESP", "Spain", "Espanha", ["spain", "spanish", "españa", "español", "española", "espanha", "espagne", "espagnol", "espagnole", "spanien", "испания", "real decreto", "boletín oficial del estado", "madrid", "mesa del tabaco"]),
-    ("PRT", "Portugal", "Portugal", ["portugal", "portugu"]),
+    ("ESP", "Spain", "Espanha", ["spain", "spanish", "españa", "español", "española", "espanha", "espagne", "espagnol", "espagnole", "spanien", "испания", "real decreto", "boletín oficial del estado", "ministerio de sanidad", "andalucía", "andalucia", "madrid", "barcelona", "valencia", "sevilla", "ceuta", "mesa del tabaco", "estancos"]),
+    ("PRT", "Portugal", "Portugal", ["portugal", "portuguese", "português", "portuguesa", "portugueses", "lisboa", "lisbon"]),
     ("ROU", "Romania", "Romênia", ["romania", "romanian", "romênia", "românia"]),
     ("SVK", "Slovakia", "Eslováquia", ["slovakia", "slovak", "eslováquia", "slovensko"]),
     ("SVN", "Slovenia", "Eslovênia", ["slovenia", "slovenian", "eslovênia", "slovenija"]),
@@ -58,22 +59,22 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("MDA", "Moldova", "Moldávia", ["moldova", "moldávia"]),
     ("MNE", "Montenegro", "Montenegro", ["montenegro"]),
     ("TUR", "Türkiye", "Turquia", ["turkey", "turkish", "türkiye", "turquia", "turquía", "turquie", "türkei", "турция"]),
-    ("RUS", "Russia", "Rússia", ["russia", "russian", "rússia", "россия", "россии", "государственная дума", "госдум", "минздрав", "педиатры"]),
-    ("UKR", "Ukraine", "Ucrânia", ["ukraine", "ukrainian", "ucrânia", "ucrania", "украин"]),
+    ("RUS", "Russia", "Rússia", ["russia", "russian", "rússia", "россия", "россии", "россию", "российской", "рф", "государственная дума", "госдума", "госдумы", "госдуме", "госдуму", "минздрав", "роспотребнадзор", "хмао", "ханты-мансийск", "khanty-mansi", "khanty–mansi", "сургут", "сургутского", "surgut", "татарстан", "tatarstan", "казань", "казани", "kazan", "москва", "москвы", "moscow", "санкт-петербург"]),
+    ("UKR", "Ukraine", "Ucrânia", ["ukraine", "ukrainian", "ucrânia", "ucrania", "украина", "украины", "украине", "украину", "украинский", "україна", "україни", "україні"]),
     ("SAU", "Saudi Arabia", "Arábia Saudita", ["saudi", "sfda", "السعودية", "المملكة العربية السعودية"]),
     ("ARE", "United Arab Emirates", "Emirados Árabes Unidos", ["united arab emirates", "uae", "dubai", "abu dhabi", "الإمارات"]),
     ("BHR", "Bahrain", "Bahrein", ["bahrain", "bahrein", "البحرين"]),
     ("KWT", "Kuwait", "Kuwait", ["kuwait", "الكويت"]),
     ("OMN", "Oman", "Omã", ["oman", "oman's", "sultanate of oman", "سلطنة عمان"]),
     ("QAT", "Qatar", "Catar", ["qatar", "catar", "قطر"]),
-    ("IND", "India", "Índia", ["india", "indian", "índia", "भारत", "индия", "gutka", "bjp"]),
+    ("IND", "India", "Índia", ["india", "indian", "índia", "भारत", "индия", "gutka", "gutkha", "pan masala", "paan masala", "zarda", "khaini", "bjp", "fssai", "cotpa", "himachal pradesh", "himachal", "हिमाचल", "गुटखा", "जर्दा", "खैनी", "গুটখা", "পান মশলা", "haryana", "maharashtra", "karnataka", "tamil nadu", "west bengal", "uttar pradesh", "delhi", "mumbai", "kolkata", "bengaluru"]),
     ("LKA", "Sri Lanka", "Sri Lanka", ["sri lanka"]),
-    ("IDN", "Indonesia", "Indonésia", ["indonesia", "indonesian", "indonésia", "bpom", "kemenkes", "iyctc", "mui", "jakarta"]),
+    ("IDN", "Indonesia", "Indonésia", ["indonesia", "indonesian", "indonésia", "bpom", "kemenkes", "iyctc", "mui", "jakarta", "badan narkotika nasional", "bnn", "jatim", "jawa timur", "jawa barat", "jawa tengah", "surabaya", "bandung", "kementerian kesehatan"]),
     ("JPN", "Japan", "Japão", ["japan", "japanese", "japão", "日本", "厚労省"]),
     ("KOR", "South Korea", "Coreia do Sul", ["south korea", "korea", "korean", "coreia", "corea", "한국", "식약처", "보건복지부", "윤석열", "담배 유해성분"]),
-    ("VNM", "Vietnam", "Vietnã", ["vietnam", "vietnamese", "vietnã", "việt nam", "quốc hội", "hanoi", "hà nội", "lâm đồng", "thuốc lá điện tử", "thuốc lá mới"]),
-    ("THA", "Thailand", "Tailândia", ["thailand", "thai", "tailândia", "ไทย", "ประเทศไทย", "ปคบ"]),
-    ("PHL", "Philippines", "Filipinas", ["philippines", "philippine", "filipino", "filipinas"]),
+    ("VNM", "Vietnam", "Vietnã", ["vietnam", "vietnamese", "vietnã", "việt nam", "quốc hội", "hanoi", "hà nội", "hànộimới", "lâm đồng", "bộ y tế", "tp.hcm", "hồ chí minh", "ho chi minh", "đà nẵng", "hải phòng"]),
+    ("THA", "Thailand", "Tailândia", ["thailand", "thai", "tailândia", "ไทย", "ประเทศไทย", "ปคบ", "bangkok", "bangkok metropolitan", "กทม", "กรุงเทพ", "กระทรวงสาธารณสุข"]),
+    ("PHL", "Philippines", "Filipinas", ["philippines", "philippine", "filipino", "filipinas", "republic act no. 11900", "ra 11900", "manila"]),
     ("MYS", "Malaysia", "Malásia", ["malaysia", "malaysian", "malásia"]),
     ("SGP", "Singapore", "Singapura", ["singapore", "singapura", "hsa"]),
     ("KIR", "Kiribati", "Kiribati", ["kiribati"]),
@@ -119,23 +120,54 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("EUR", "European Union", "União Europeia", ["european union", "eu", "eutpd", "brussels", "european commission", "união europeia", "unión europea", "union européenne", "europäische union", "ес", "евросоюз", "eu법"]),
 ]
 
-# National media/institution hints used ONLY when headline/snippet itself mentions no country
+# National media/institution hints used when headline/snippet itself mentions no country (or to corroborate)
 SOURCE_COUNTRY_HINTS: list[tuple[str, str, str, list[str]]] = [
     ("URY", "Uruguay", "Uruguai", ["el país uruguay", "diario río uruguay"]),
-    ("USA", "United States of America", "Estados Unidos da América", ["nj.com"]),
-    ("ESP", "Spain", "Espanha", ["demócrata", "el país", "el economista", "el mundo", "noticias de navarra", "diario de sevilla", "forbes españa", "mundo deportivo", "lavozdelsur.es", "europa press", "rtve", "20minutos", "abc.es", "diario en positivo", "la razón"]),
-    ("BRA", "Brazil", "Brasil", ["o joio e o trigo", "agência brasil", "agência cidades", "consultor jurídico", "jota info"]),
-    ("IDN", "Indonesia", "Indonésia", ["suara merdeka", "pikiran-rakyat", "prohealth.id", "kabarprima", "ekbisbanten", "kompas", "detik", "tempo.co"]),
-    ("VNM", "Vietnam", "Vietnã", ["vnexpress", "laodong.vn", "hcdc.vn", "chinhphu.vn", "thuonghieucongluan.com.vn", "báo sức khỏe", "báo pháp luật", "báo tiền phong", "công an tỉnh lâm đồng"]),
+    ("USA", "United States of America", "Estados Unidos da América", ["nj.com", "al.com"]),
+    ("ESP", "Spain", "Espanha", ["demócrata", "el país", "el economista", "el mundo", "noticias de navarra", "diario de sevilla", "forbes españa", "mundo deportivo", "lavozdelsur.es", "europa press", "rtve", "20minutos", "abc.es", "diario en positivo", "la razón", "cadena ser", "cadenaser", "infocop.es", "infocop", "teleceuta", "cronica norte", "vandal"]),
+    ("BRA", "Brazil", "Brasil", ["o joio e o trigo", "agência brasil", "agência cidades", "consultor jurídico", "jota info", "migalhas", "campo grande news", "folha de s.paulo", "estadão", "cnn brasil", "poder360", "metrópoles"]),
+    ("IDN", "Indonesia", "Indonésia", ["suara merdeka", "pikiran-rakyat", "prohealth.id", "kabarprima", "ekbisbanten", "kompas", "detikcom", "detik.com", "detik", "tempo.co", "ayojakarta", "topik.id", "antaranews", "cnn indonesia", "liputan6", "tribunnews"]),
+    ("VNM", "Vietnam", "Vietnã", ["vietnam.vn", "vnexpress", "laodong.vn", "hcdc.vn", "chinhphu.vn", "thuonghieucongluan.com.vn", "báo sức khỏe", "báo pháp luật", "báo tiền phong", "báo hànộimới", "hànộimới", "hanoimoi", "công an tỉnh lâm đồng", "tạp chí điện tử luật sư việt nam", "tuổi trẻ", "thanh niên"]),
     ("KOR", "South Korea", "Coreia do Sul", ["법치뉴스", "헬스조선", "시민언론 뉴탐사", "ohmynews", "지디넷코리아"]),
-    ("THA", "Thailand", "Tailândia", ["เชียงใหม่นิวส์", "tnn thailand", "thansettakij", "แนวหน้า"]),
-    ("RUS", "Russia", "Rússia", ["medvestnik", "медвестник", "kazanfirst", "государственная дума", "гарант"]),
-    ("IND", "India", "Índia", ["india tv hindi", "dainik tribune"]),
+    ("THA", "Thailand", "Tailândia", ["เชียงใหม่นิวส์", "เชียงไหม่นิวส์", "tnn thailand", "thansettakij", "แนวหน้า", "bangkok post", "thairath", "matichon", "khaosod"]),
+    ("RUS", "Russia", "Rússia", ["medvestnik", "медвестник", "kazanfirst", "государственная дума", "гарант", "бизнес online", "business-gazeta", "новости казани", "вестник сургутского", "vestniksr", "эксперт", "вёрстка", "риа новости", "тасс", "коммерсант"]),
+    ("IND", "India", "Índia", ["india tv hindi", "dainik tribune", "hindustan times", "mbm news network", "mbmnewsnetwork", "jagran", "lokmat", "times of india", "the hindu", "indian express", "ndtv"]),
     ("DEU", "Germany", "Alemanha", ["pharmazeutische zeitung", "lebensmittel zeitung"]),
     ("LUX", "Luxembourg", "Luxemburgo", ["virgule.lu"]),
     ("FRA", "France", "França", ["ouest-france", "tf1 info", "franceinfo", "le monde du tabac"]),
     ("BGD", "Bangladesh", "Bangladesh", ["bangladesherkhabor", "publichealth24.com", "প্রথম আলো"]),
+    ("MLT", "Malta", "Malta", ["the malta independent", "times of malta", "maltatoday"]),
+    ("PHL", "Philippines", "Filipinas", ["manila bulletin", "manila standard", "philstar", "inquirer.net", "rappler"]),
 ]
+
+# Country-code TLD hints extracted from publisher domains (source, source_url, or non-Google-News url)
+CCTLD_TO_ISO3: dict[str, str] = {
+    "es": "ESP", "ru": "RUS", "id": "IDN", "in": "IND", "vn": "VNM", "br": "BRA",
+    "th": "THA", "pl": "POL", "fr": "FRA", "de": "DEU", "it": "ITA", "nl": "NLD",
+    "be": "BEL", "uk": "GBR", "au": "AUS", "ca": "CAN", "nz": "NZL", "mx": "MEX",
+    "ar": "ARG", "cl": "CHL", "uy": "URY", "pt": "PRT", "se": "SWE", "no": "NOR",
+    "fi": "FIN", "dk": "DNK", "ie": "IRL", "at": "AUT", "ch": "CHE", "cz": "CZE",
+    "gr": "GRC", "hu": "HUN", "ro": "ROU", "bg": "BGR", "hr": "HRV", "sk": "SVK",
+    "si": "SVN", "ee": "EST", "lv": "LVA", "lt": "LTU", "lu": "LUX", "cy": "CYP",
+    "mt": "MLT", "ua": "UKR", "tr": "TUR", "sa": "SAU", "ae": "ARE", "qa": "QAT",
+    "kw": "KWT", "bh": "BHR", "om": "OMN", "ir": "IRN", "pk": "PAK", "bd": "BGD",
+    "lk": "LKA", "ph": "PHL", "my": "MYS", "sg": "SGP", "ng": "NGA", "ke": "KEN",
+    "za": "ZAF", "eg": "EGY", "ma": "MAR", "il": "ISR", "kz": "KAZ", "by": "BLR",
+    "rs": "SRB", "hk": "HKG", "tw": "TWN", "cn": "CHN", "jp": "JPN", "kr": "KOR",
+    "pe": "PER", "ec": "ECU", "bo": "BOL", "py": "PRY", "cr": "CRI", "tz": "TZA",
+    "gh": "GHA",
+}
+
+# Headlines clearly discussing global / international / multi-country scope (should NOT fall back to local media ccTLD)
+GLOBAL_SCOPE_CUES = re.compile(
+    r"(world health organization|who urges|who calls|international\s+(?:vaping|tobacco|call)|global\s+(?:legal|landscape|tobacco|ban)|worldwide|around the world|les\s+\d+\s+pays|\b\d+\s+countries\s+where|ทั่วโลก|منظمة الصحة العالمية|دعوة أممية)",
+    re.I,
+)
+
+# Scripts without whitespace word boundaries (use substring match)
+_NON_SPACED_SCRIPT_RE = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af\u0e00-\u0e7f]")
+_DOMAIN_IN_TEXT_RE = re.compile(r"(?:https?://)?(?:www\.)?([a-z0-9-]+(?:\.[a-z0-9-]+)+)", re.I)
+_NEEDLE_REGEX_CACHE: dict[str, re.Pattern[str]] = {}
 
 COUNTRY_NAME_PT_MAP: dict[str, str] = {iso: pt for iso, _, pt, _ in COUNTRY_PATTERNS}
 COUNTRY_NAME_EN_MAP: dict[str, str] = {iso: en for iso, en, _, _ in COUNTRY_PATTERNS}
@@ -172,7 +204,10 @@ MENTHOL_EXEMPT_CUES = re.compile(
     re.I,
 )
 STAGE_LITIGATION = re.compile(r"(court|lawsuit|injunction|sued|litigation|appeal|liminar|stf|tribunal|gericht|суд|состояние суда|mahkeme)", re.I)
-STAGE_REVERSED = re.compile(r"(withdrew|withdraw|repeal|revers|overturn|scrap|abandon|revog|anul|отмен|撤回|لغو)", re.I)
+STAGE_REVERSED = re.compile(
+    r"(withdrew|withdraw(?:n|s|ing)?(?!\s+from\s+(?:retail|sale|shelves|the\s+market|stores|shops))|repeal|revers|overturn|scrap|abandon|revog|anul|отмен|撤回|لغو)",
+    re.I,
+)
 STAGE_PROPOSED = re.compile(r"(propos|bill|draft|plan|consider|consult|projeto de lei|proyecto de ley|projekt|entwurf|законопроект|草案|法案|법안|dự thảo|مقترح)", re.I)
 STAGE_ENACTED_PENDING = re.compile(r"(2027|2028|upcoming|scheduled|effective next|commence|entra em vigor|vigência futura|予定|예정)", re.I)
 STAGE_ENACTED = re.compile(r"(ban|enact|law|ordinance|directive|effective|in force|entra en vigor|entrou em vigor|proib|interdi|verbot|запрет|禁止|시행|cấm|حظر|ممنوع)", re.I)
@@ -216,26 +251,160 @@ class RegulatoryClassifierAgent:
         self.translator = TitleTranslator()
 
     @staticmethod
-    def _needle_matches(low: str, needle: str) -> bool:
+    def _needle_find_pos(low: str, needle: str) -> int | None:
+        """Return earliest match position of needle in low, using Unicode word boundaries for spaced scripts."""
+        n = needle.strip().lower()
+        if not n:
+            return None
+        if n not in low:
+            return None
+        if _NON_SPACED_SCRIPT_RE.search(n):
+            idx = low.find(n)
+            return idx if idx != -1 else None
+        rx = _NEEDLE_REGEX_CACHE.get(n)
+        if rx is None:
+            rx = re.compile(rf"(?<!\w){re.escape(n)}(?!\w)", re.UNICODE)
+            _NEEDLE_REGEX_CACHE[n] = rx
+        m = rx.search(low)
+        return m.start() if m else None
+
+    @classmethod
+    def _needle_matches(cls, low: str, needle: str) -> bool:
+        return cls._needle_find_pos(low, needle) is not None
+
+    @staticmethod
+    def _source_hint_matches(src_low: str, needle: str) -> bool:
         n = needle.strip().lower()
         if not n:
             return False
-        if all(ord(c) < 128 for c in n):
-            return bool(re.search(rf"(?<![a-z0-9]){re.escape(n)}(?![a-z0-9])", low))
-        return n in low
+        if _NON_SPACED_SCRIPT_RE.search(n) or len(n) >= 5 or "." in n:
+            return n in src_low
+        return bool(re.search(rf"(?<!\w){re.escape(n)}(?!\w)", src_low, re.UNICODE))
 
-    def _detect_country(self, text: str, source: str = "") -> tuple[str | None, str, str]:
-        low = f" {text.lower()} "
-        for iso3, name_en, name_pt, needles in COUNTRY_PATTERNS:
-            if any(self._needle_matches(low, n) for n in needles):
-                return iso3, name_en, name_pt
-            if iso3 == "USA" and re.search(r"\bU\.?S\.?A\.?\b", text):
-                return iso3, name_en, name_pt
-        if source:
-            src_low = f" {source.lower()} "
+    @staticmethod
+    def _extract_cctld_iso3(*candidates: str) -> str | None:
+        """Extract a country-code TLD from publisher source/URL strings (ignoring news.google.com)."""
+        for raw in candidates:
+            if not raw:
+                continue
+            for m in _DOMAIN_IN_TEXT_RE.finditer(raw):
+                host = m.group(1).lower().strip(".")
+                if not host or host.endswith("google.com") or host in ("instagram.com", "facebook.com", "youtube.com", "x.com", "twitter.com", "tiktok.com"):
+                    continue
+                parts = host.split(".")
+                if len(parts) < 2:
+                    continue
+                tld = parts[-1]
+                if tld in CCTLD_TO_ISO3:
+                    return CCTLD_TO_ISO3[tld]
+        return None
+
+    def _detect_source_country(
+        self, source: str = "", source_url: str = "", url: str = ""
+    ) -> tuple[str | None, str, str]:
+        src_blob = f" {source} {source_url} ".lower()
+        if src_blob.strip():
             for iso3, name_en, name_pt, needles in SOURCE_COUNTRY_HINTS:
-                if any(self._needle_matches(src_low, n) for n in needles):
+                if any(self._source_hint_matches(src_blob, n) for n in needles):
                     return iso3, name_en, name_pt
+        cctld_iso = self._extract_cctld_iso3(source, source_url, url)
+        if cctld_iso and cctld_iso in COUNTRY_NAME_EN_MAP:
+            return cctld_iso, COUNTRY_NAME_EN_MAP[cctld_iso], COUNTRY_NAME_PT_MAP.get(cctld_iso, COUNTRY_NAME_EN_MAP[cctld_iso])
+        return None, "Global / Regional", "Global / Regional"
+
+    def _find_country_matches(self, text: str) -> list[tuple[int, bool, str, str, str]]:
+        """Find all COUNTRY_PATTERNS matches in text as (earliest_pos, is_comparative_only, iso3, en, pt)."""
+        if not text:
+            return []
+        low = f" {text.lower()} "
+        matches: list[tuple[int, bool, str, str, str]] = []
+        for iso3, name_en, name_pt, needles in COUNTRY_PATTERNS:
+            best_pos: int | None = None
+            has_non_comparative = False
+            for n in needles:
+                pos = self._needle_find_pos(low, n)
+                if pos is None:
+                    continue
+                after = low[pos + len(n.strip()) : pos + len(n.strip()) + 8]
+                is_comp = bool(re.match(r"^[-\s]style\b", after))
+                if not is_comp:
+                    has_non_comparative = True
+                if best_pos is None or pos < best_pos:
+                    best_pos = pos
+            if iso3 == "USA":
+                m_usa = re.search(r"\bU\.?S\.?A\.?\b", text)
+                if m_usa:
+                    has_non_comparative = True
+                    if best_pos is None or m_usa.start() < best_pos:
+                        best_pos = m_usa.start()
+            if best_pos is not None:
+                matches.append((best_pos, not has_non_comparative, iso3, name_en, name_pt))
+        matches.sort(key=lambda x: x[0])
+        return matches
+
+    def _pick_best_match(
+        self,
+        matches: list[tuple[int, bool, str, str, str]],
+        source_iso: str | None = None,
+        target_iso3: str | None = None,
+    ) -> tuple[str | None, str, str] | None:
+        if not matches:
+            return None
+        # Prefer specific country over regional bloc EUR when both appear
+        specific = [m for m in matches if m[2] != "EUR"]
+        pool = specific if specific else matches
+
+        # Filter out comparative-only references (e.g., "UK-style") when a domestic signal exists
+        non_comp = [m for m in pool if not m[1]]
+        if non_comp:
+            pool = non_comp
+        elif source_iso and source_iso in COUNTRY_NAME_EN_MAP:
+            return source_iso, COUNTRY_NAME_EN_MAP[source_iso], COUNTRY_NAME_PT_MAP.get(source_iso, COUNTRY_NAME_EN_MAP[source_iso])
+        elif target_iso3 and target_iso3 in COUNTRY_NAME_EN_MAP:
+            return target_iso3, COUNTRY_NAME_EN_MAP[target_iso3], COUNTRY_NAME_PT_MAP.get(target_iso3, COUNTRY_NAME_EN_MAP[target_iso3])
+
+        # If publisher's national outlet corroborates one of the matched countries, prefer it
+        if source_iso:
+            for m in pool:
+                if m[2] == source_iso:
+                    return m[2], m[3], m[4]
+
+        # Otherwise return earliest-mentioned country in text
+        best = pool[0]
+        return best[2], best[3], best[4]
+
+    def _detect_country(
+        self,
+        text: str,
+        source: str = "",
+        title_text: str = "",
+        source_url: str = "",
+        url: str = "",
+        target_iso3: str | None = None,
+    ) -> tuple[str | None, str, str]:
+        src_iso, src_en, src_pt = self._detect_source_country(source=source, source_url=source_url, url=url)
+
+        # Stage 1: Title-first matching (prevents passing mentions deep in snippet from overriding the headline subject)
+        if title_text:
+            title_matches = self._find_country_matches(title_text)
+            picked = self._pick_best_match(title_matches, source_iso=src_iso, target_iso3=target_iso3)
+            if picked is not None:
+                return picked
+
+        # Stage 2: Full content (title + cleaned snippet) matching
+        content_matches = self._find_country_matches(text)
+        picked = self._pick_best_match(content_matches, source_iso=src_iso, target_iso3=target_iso3)
+        if picked is not None:
+            return picked
+
+        # Stage 3: Global/international/multi-country guard (avoid forcing genuinely global stories to a local outlet's country)
+        if GLOBAL_SCOPE_CUES.search(title_text or text):
+            return None, "Global / Regional", "Global / Regional"
+
+        # Stage 4: National media outlet & ccTLD fallback
+        if src_iso is not None:
+            return src_iso, src_en, src_pt
+
         return None, "Global / Regional", "Global / Regional"
 
     def is_article_in_scope(self, article: dict[str, Any]) -> bool:
@@ -261,16 +430,31 @@ class RegulatoryClassifierAgent:
 
     def reclassify_article_country(self, article: dict[str, Any]) -> bool:
         """Re-evaluate country_iso3, country_name_en/pt, and baseline_delta in-place."""
-        title_orig = article.get("title_original") or ""
-        title_en = article.get("title_en") or ""
-        source = article.get("source") or ""
-        clean_snip = self._strip_source_from_snippet(article.get("snippet_original") or "", source)
-        content_blob = f"{title_orig} {title_en} {clean_snip}"
-        iso3, country_en, country_pt = self._detect_country(content_blob, source=source)
-        if iso3 is None and article.get("target_iso3"):
-            iso3 = article["target_iso3"]
-            country_en = article.get("target_name_en") or COUNTRY_NAME_EN_MAP.get(iso3, iso3)
-            country_pt = article.get("target_name_pt") or ISO_TO_PT.get(iso3, country_en)
+        if article.get("country_verified") and article.get("country_iso3"):
+            iso3 = article["country_iso3"]
+            country_en = COUNTRY_NAME_EN_MAP.get(iso3, article.get("country_name_en") or iso3)
+            country_pt = COUNTRY_NAME_PT_MAP.get(iso3, article.get("country_name_pt") or country_en)
+        else:
+            title_orig = article.get("title_original") or ""
+            title_en = article.get("title_en") or ""
+            source = article.get("source") or ""
+            source_url = article.get("source_url") or ""
+            url = article.get("url") or ""
+            clean_snip = self._strip_source_from_snippet(article.get("snippet_original") or "", source)
+            title_blob = f"{title_orig} {title_en}".strip()
+            content_blob = f"{title_blob} {clean_snip}".strip()
+            iso3, country_en, country_pt = self._detect_country(
+                content_blob,
+                source=source,
+                title_text=title_blob,
+                source_url=source_url,
+                url=url,
+                target_iso3=article.get("target_iso3"),
+            )
+            if iso3 is None and article.get("target_iso3"):
+                iso3 = article["target_iso3"]
+                country_en = article.get("target_name_en") or COUNTRY_NAME_EN_MAP.get(iso3, iso3)
+                country_pt = article.get("target_name_pt") or ISO_TO_PT.get(iso3, country_en)
 
         if iso3 is None or iso3 == "EUR":
             delta = "regional_watch"
@@ -279,8 +463,9 @@ class RegulatoryClassifierAgent:
         else:
             delta = "potential_new_jurisdiction"
 
+        old_iso = article.get("country_iso3")
         changed = (
-            article.get("country_iso3") != iso3
+            old_iso != iso3
             or article.get("country_name_en") != country_en
             or article.get("baseline_delta") != delta
         )
@@ -288,6 +473,8 @@ class RegulatoryClassifierAgent:
         article["country_name_en"] = country_en
         article["country_name_pt"] = country_pt
         article["baseline_delta"] = delta
+        if old_iso is None and iso3 is not None and isinstance(article.get("relevance_score"), int):
+            article["relevance_score"] = min(100, article["relevance_score"] + 10)
         return changed
 
     def _classify_rule_based(
@@ -295,9 +482,19 @@ class RegulatoryClassifierAgent:
     ) -> dict[str, Any]:
         resolved_en = (title_en or item["title_original"]).strip()
         source = item.get("source", "")
+        source_url = item.get("source_url", "")
+        url = item.get("url", "")
         clean_snip = self._strip_source_from_snippet(item.get("snippet_original", ""), source)
-        blob = f"{item['title_original']} {resolved_en} {clean_snip}"
-        iso3, country_en, country_pt = self._detect_country(blob, source=source)
+        title_blob = f"{item['title_original']} {resolved_en}".strip()
+        blob = f"{title_blob} {clean_snip}".strip()
+        iso3, country_en, country_pt = self._detect_country(
+            blob,
+            source=source,
+            title_text=title_blob,
+            source_url=source_url,
+            url=url,
+            target_iso3=item.get("target_iso3"),
+        )
         if iso3 is None and item.get("target_iso3"):
             iso3 = item["target_iso3"]
             country_en = item.get("target_name_en") or COUNTRY_NAME_EN_MAP.get(iso3, iso3)
@@ -393,6 +590,7 @@ class RegulatoryClassifierAgent:
                 "title": it["title_original"],
                 "snippet": it["snippet_original"],
                 "source": it["source"],
+                "source_url": it.get("source_url", ""),
                 "date": it["published_date"],
             }
             for idx, it in enumerate(items)
@@ -423,7 +621,20 @@ class RegulatoryClassifierAgent:
                 continue
             if not llm.get("is_relevant", True):
                 continue
+            title_en = llm.get("title_en") or item["title_original"]
             iso3 = llm.get("country_iso3") or item.get("target_iso3")
+            det_en, det_pt = None, None
+            if not iso3:
+                clean_snip = self._strip_source_from_snippet(item.get("snippet_original", ""), item.get("source", ""))
+                title_blob = f"{item['title_original']} {title_en}".strip()
+                iso3, det_en, det_pt = self._detect_country(
+                    f"{title_blob} {clean_snip}".strip(),
+                    source=item.get("source", ""),
+                    title_text=title_blob,
+                    source_url=item.get("source_url", ""),
+                    url=item.get("url", ""),
+                    target_iso3=item.get("target_iso3"),
+                )
             if iso3 is None or iso3 == "EUR":
                 delta = "regional_watch"
             elif iso3 in self.known_isos:
@@ -431,14 +642,14 @@ class RegulatoryClassifierAgent:
             else:
                 delta = "potential_new_jurisdiction"
 
-            title_en = llm.get("title_en") or item["title_original"]
             country_en = (
                 llm.get("country_name_en")
                 if llm.get("country_iso3")
-                else (item.get("target_name_en") or llm.get("country_name_en") or "Global / Regional")
+                else (det_en or item.get("target_name_en") or COUNTRY_NAME_EN_MAP.get(iso3 or "", "") or llm.get("country_name_en") or "Global / Regional")
             )
             country_pt = (
                 (llm.get("country_name_pt") if llm.get("country_iso3") else None)
+                or det_pt
                 or item.get("target_name_pt")
                 or ISO_TO_PT.get(iso3 or "", "")
                 or country_en

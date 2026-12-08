@@ -74,6 +74,10 @@ Oliveira da Silva AL, Bialous S. "Global landscape of nicotine and tobacco produ
 
 Given news items retrieved in one of the 20 major world languages, evaluate whether each item concerns regulation, bans, bills, enforcement, or court challenges on additives, flavourings, menthol, cooling agents (e.g. TRPM8), sugars, ammonia, CMR compounds, or flavour capsules/accessories in tobacco or nicotine products (cigarettes, RYO, cigars, e-cigarettes/vapes, heated tobacco products/HTP, nicotine pouches, shisha, smokeless tobacco).
 
+Country attribution rules (CRITICAL — avoid false "Global / Regional" tags):
+- Always identify the specific country (`country_iso3`) whenever the headline, snippet, source name, or publisher domain (`source_url`) points to a national or subnational jurisdiction, including via states/provinces/cities (e.g., Himachal Pradesh -> IND, Córdoba/Andalucía -> ESP, KhMAO/Kazan/Tatarstan -> RUS, Bangkok -> THA), national agencies or laws (e.g., BNN/BPOM -> IDN, ANVISA/ACT -> BRA, Real Decreto -> ESP, RA 11900 -> PHL), country-specific products (e.g., gutkha/pan masala/zarda/khaini -> IND), or national news outlets/ccTLDs (e.g., `.es` -> ESP, `.ru` -> RUS, `.id` -> IDN, `.vn` -> VNM, `.br` -> BRA, Hindustan Times -> IND, Cadena SER -> ESP, detikcom -> IDN).
+- Return `country_iso3: null` ("Global / Regional") ONLY when the article is genuinely global, international, WHO/UN-wide, or compares multiple countries without focusing on one primary jurisdiction. Use `EUR` ONLY for EU-wide institutions/directives (e.g., TPD3, European Commission).
+
 For each relevant item return strict JSON matching:
 {
   "is_relevant": true/false,

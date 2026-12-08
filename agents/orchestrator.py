@@ -13,6 +13,7 @@ import argparse
 import json
 import re
 import unicodedata
+import urllib.parse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
@@ -201,6 +202,53 @@ def aggregate_monitoring_watchlist(
     return watchlist
 
 
+_TRACKING_QUERY_PARAMS = {
+    "outputtype", "amp", "oc", "utm_source", "utm_medium", "utm_campaign",
+    "utm_term", "utm_content", "fbclid", "gclid", "mc_cid", "mc_eid",
+}
+
+
+def _normalize_url(url: str | None) -> str:
+    """Normalize article URLs by removing tracking/AMP query parameters and trailing slashes."""
+    raw = (url or "").strip()
+    if not raw:
+        return ""
+    try:
+        p = urllib.parse.urlsplit(raw)
+        host = p.netloc.lower()
+        if host.startswith("www."):
+            host = host[4:]
+        path = p.path.rstrip("/")
+        if host == "news.google.com":
+            return f"{p.scheme.lower()}://{host}{path}"
+        kept_q = [
+            (k, v)
+            for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=False)
+            if k.lower() not in _TRACKING_QUERY_PARAMS
+        ]
+        return urllib.parse.urlunsplit(
+            (p.scheme.lower(), host, path, urllib.parse.urlencode(kept_q), "")
+        )
+    except Exception:
+        return raw.split("?")[0].strip().rstrip("/")
+
+
+def _normalize_source(source: str | None) -> str:
+    """Normalize publisher source names to catch multilingual editions of the same outlet."""
+    s = (source or "").strip().lower()
+    s = re.sub(r"^https?://", "", s)
+    s = re.sub(r"^www\.", "", s).strip("/")
+    if "2firsts" in s:
+        return "2firsts"
+    if "hindustan times" in s or "hindustantimes" in s:
+        return "hindustan times"
+    if "detik" in s:
+        return "detik"
+    if "cadenaser" in s or "cadena ser" in s:
+        return "cadena ser"
+    return s
+
+
 def _merge_with_history(
     new_classified: list[dict[str, Any]],
     existing_articles: list[dict[str, Any]],
@@ -219,7 +267,7 @@ def _merge_with_history(
             pub_date = it.get("published_date") or ""
             if min_date and pub_date < min_date:
                 continue
-            u = (it.get("url") or "").split("?")[0].strip()
+            u = _normalize_url(it.get("url"))
             t = re.sub(r"\W+", "", (it.get("title_original") or "").lower())[:65]
             if (u and u in seen_urls) or (t and t in seen_titles):
                 continue
@@ -290,6 +338,9 @@ _DEDUP_SYNONYMS: dict[str, str] = {
     "sales": "sale", "selling": "sale", "sell": "sale", "trade": "sale", "retail": "sale",
     "limits": "limit", "limiting": "limit", "limit": "limit", "restrict": "limit",
     "restricts": "limit", "restriction": "limit", "restrictions": "limit", "tighten": "limit", "tightens": "limit",
+    "tightening": "limit", "control": "control", "management": "control",
+    "online": "electronic", "digital": "electronic", "means": "environment",
+    "gutka": "gutkha", "heated": "htp", "sticks": "htp",
     "minors": "youth", "minor": "youth", "young": "youth", "teen": "youth", "teens": "youth",
     "teenagers": "youth", "children": "youth", "kids": "youth", "under21": "21",
     "singleuse": "disposable", "disposables": "disposable",
@@ -391,6 +442,7 @@ def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict
         articles,
         key=lambda a: (
             1 if a.get("country_iso3") and a.get("country_iso3") not in ("EUR", "GLOBAL") else 0,
+            0 if (a.get("source") or "").strip().lower() == "vietnam.vn" else 1,
             int(a.get("relevance_score", 0)),
             _source_authority_rank(a.get("source")),
             2 if a.get("language_code") == "en" else (1 if a.get("language_code") == "pt" else 0),
@@ -404,10 +456,10 @@ def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict
     kept_meta: list[tuple[str, str, str, str, datetime | None, str, set[str], set[str], set[str]]] = []
 
     for art in ranked:
-        u = (art.get("url") or "").split("?")[0].strip()
+        u = _normalize_url(art.get("url"))
         t_orig = re.sub(r"\W+", "", (art.get("title_original") or "").lower())[:65]
         t_en = re.sub(r"[^a-z0-9]+", "", (art.get("title_en") or "").lower())[:65]
-        src = (art.get("source") or "").strip().lower()
+        src = _normalize_source(art.get("source"))
         dt = _parse_iso_date(art.get("published_date"))
         iso = art.get("country_iso3") or "GLOBAL"
         toks = _event_tokens(art.get("title_en") or art.get("title_original") or "", art.get("country_name_en") or "")
@@ -432,14 +484,14 @@ def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict
                 if day_diff <= 3 and jacc_all >= 0.30:
                     is_dup = True
                     break
-                if day_diff <= 1 and iso != "GLOBAL" and iso == kiso and inter_all >= 2:
+                if day_diff <= 3 and iso != "GLOBAL" and iso == kiso and inter_all >= 2:
                     is_dup = True
                     break
                 if iso != "GLOBAL" and iso == kiso and jacc_all >= 0.55:
                     is_dup = True
                     break
 
-            if day_diff > 5:
+            if day_diff > 7:
                 continue
             if sub and ksub and not (sub & ksub):
                 continue
@@ -449,13 +501,16 @@ def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict
             same_country = (iso == kiso) and (iso not in ("GLOBAL", "EUR"))
 
             if same_country:
-                if (
+                if day_diff <= 5 and (
                     (jacc_all >= 0.40 and inter_all >= 3)
                     or (overlap_all >= 0.55 and inter_all >= 3)
                     or (inter_spec >= 2 and overlap_spec >= 0.45 and inter_all >= 3)
                     or (inter_spec >= 2 and inter_all >= 4)
                     or (day_diff <= 2 and jacc_all >= 0.80 and inter_all >= 2)
                 ):
+                    is_dup = True
+                    break
+                if day_diff <= 7 and inter_spec >= 2 and overlap_spec >= 0.60 and inter_all >= 3:
                     is_dup = True
                     break
             elif "GLOBAL" in (iso, kiso) or "EUR" in (iso, kiso):
@@ -572,7 +627,7 @@ def run_radar(
     for it in raw_items:
         if min_date and (it.get("published_date") or "") < min_date:
             continue
-        u = it["url"].split("?")[0].strip()
+        u = _normalize_url(it.get("url"))
         t = re.sub(r"\W+", "", it["title_original"].lower())[:65]
         if (u and u in seen_urls) or (t and t in seen_titles):
             continue

@@ -94,6 +94,7 @@ class LanguageScoutAgent:
                     continue
                 source_el = item.find("source")
                 source_name = source_el.text.strip() if source_el is not None and source_el.text else ""
+                source_url = source_el.attrib.get("url", "").strip() if source_el is not None else ""
                 snippet = self._clean_html(item.findtext("description") or "")
 
                 # Google News appends " - Publisher" to title
@@ -119,6 +120,7 @@ class LanguageScoutAgent:
                         "title_original": clean_title,
                         "snippet_original": snippet[:320],
                         "source": source_name or "Google News RSS",
+                        "source_url": source_url,
                         "published_date": pub_date,
                         "url": link,
                     }
