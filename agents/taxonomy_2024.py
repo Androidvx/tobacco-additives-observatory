@@ -91,7 +91,7 @@ For each relevant item return strict JSON matching:
   "country_name_pt": "Country/jurisdiction name in Portuguese or 'Global / Regional'",
   "policy_categories": ["packaging_labelling" | "sales_ban" | "design_sensorial" | "design_functional" | "design_health_concerns"],
   "menthol_signal": "banned" | "exempted" | "mentioned" | "none",
-  "products": ["cigarettes" | "e_cigarettes" | "htp" | "nicotine_pouches" | "flavour_accessories" | "cigars" | "shisha" | "smokeless"],
+  "products": ["cigarettes" | "ryo" | "cigars" | "pipe_tobacco" | "shisha" | "htp" | "heated_herbal" | "e_cigarettes_nicotine" | "e_cigarettes_nicotine_free" | "smokeless_tobacco" | "nicotine_pouches" | "other_oral_nicotine" | "herbal_smoking" | "flavour_capsules" | "flavour_accessories_external"],
   "regulatory_stage": "enacted_in_force" | "enacted_pending" | "proposed_bill" | "litigation_challenge" | "reversed_repealed" | "enforcement_update"
 }
 """

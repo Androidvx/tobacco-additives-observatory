@@ -222,8 +222,7 @@
       "menthol_note_en": "Menthol banned (Law No. 56/2019 prohibits characterizing flavours including menthol).",
       "menthol_note_pt": "Mentol proibido (Lei nº 56/2019 proíbe sabores característicos, incluindo mentol).",
       "products_covered": [
-        "all_tobacco",
-        "cigarettes"
+        "all_tobacco"
       ],
       "governance_levels": [
         "national"
@@ -238,7 +237,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         1
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "ATG",
@@ -272,7 +279,7 @@
       "menthol_note_pt": "Mentol proibido em qualquer componente ou recurso técnico.",
       "products_covered": [
         "all_tobacco",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "national"
@@ -287,7 +294,17 @@
       "legal_notes_pt": "",
       "reference_ids": [
         2
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "AUS",
@@ -320,10 +337,10 @@
       "menthol_note_en": "Menthol banned in combustibles (and flavour accessories/filters) alongside WS-23/WS-3 coolants under 2025 enforcement; e-cigarettes restricted to tobacco, mint, or menthol under therapeutic framework.",
       "menthol_note_pt": "Mentol proibido em produtos combustíveis (e em cápsulas/cartões/filtros) junto a agentes refrescantes sintéticos WS-23/WS-3 desde 2025; cigarros eletrônicos restritos a tabaco, menta ou mentol sob regime terapêutico (TGA).",
       "products_covered": [
-        "cigarettes",
         "all_tobacco",
-        "flavour_accessories",
-        "e_cigarettes"
+        "e_cigarettes_nicotine",
+        "flavour_capsules",
+        "flavour_accessories_external"
       ],
       "governance_levels": [
         "national",
@@ -371,7 +388,19 @@
         119,
         120
       ],
-      "has_local_litigation": false
+      "has_local_litigation": false,
+      "coverage_scope": "all_combustible",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "flavour_capsules",
+          "flavour_accessories_external",
+          "e_cigarettes_nicotine"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "AUT",
@@ -407,7 +436,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -423,7 +452,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "BHR",
@@ -456,7 +502,6 @@
       "menthol_note_en": "Menthol is not prohibited under GCC GSO 2390-2014.",
       "menthol_note_pt": "Mentol não é proibido pela norma GSO 2390-2014 do GCC.",
       "products_covered": [
-        "cigarettes",
         "all_tobacco"
       ],
       "governance_levels": [
@@ -471,7 +516,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         29
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "BEL",
@@ -506,8 +559,8 @@
       "products_covered": [
         "cigarettes",
         "ryo",
-        "flavour_accessories",
-        "htp"
+        "htp",
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -524,7 +577,24 @@
         33,
         34,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "BMU",
@@ -572,7 +642,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         10
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "BRA",
@@ -605,8 +683,10 @@
       "menthol_note_en": "Menthol banned under ANVISA RDC 14/2012, suspended in part by court injunctions pending STF Tema 1252 (ARE 1348238) judgment in the in-person Plenary.",
       "menthol_note_pt": "Mentol proibido pela RDC Anvisa nº 14/2012, com aplicação parcialmente suspensa por liminares enquanto aguarda julgamento presencial do Tema 1252 (ARE 1348238) no STF.",
       "products_covered": [
-        "cigarettes",
-        "all_tobacco"
+        "all_tobacco",
+        "htp",
+        "e_cigarettes_nicotine",
+        "e_cigarettes_nicotine_free"
       ],
       "governance_levels": [
         "national"
@@ -624,7 +704,21 @@
         12,
         128,
         129
-      ]
+      ],
+      "products_note_en": "RDC 14/2012 covers all tobacco products (under STF review); ANVISA RDC 855/2024 prohibits the manufacture, import, and sale of electronic smoking devices (e-cigarettes and HTPs) outright.",
+      "products_note_pt": "A RDC 14/2012 abrange todos os produtos fumígenos derivados do tabaco (em julgamento no STF); a RDC Anvisa nº 855/2024 proíbe integralmente a fabricação, importação e comercialização de dispositivos eletrônicos para fumar (cigarros eletrônicos e tabaco aquecido).",
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [
+          "e_cigarettes_nicotine",
+          "e_cigarettes_nicotine_free",
+          "htp"
+        ],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "BGR",
@@ -660,7 +754,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -676,7 +770,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "CPV",
@@ -709,7 +820,8 @@
       "menthol_note_en": "Menthol and all flavour/aroma-altering additives banned (Law No. 8/X/2022).",
       "menthol_note_pt": "Mentol e todos os aditivos que alteram sabor e aroma proibidos (Lei nº 8/X/2022).",
       "products_covered": [
-        "all_tobacco"
+        "all_tobacco",
+        "herbal_smoking"
       ],
       "governance_levels": [
         "national"
@@ -724,7 +836,17 @@
       "legal_notes_pt": "",
       "reference_ids": [
         13
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "herbal_smoking"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "CAN",
@@ -759,7 +881,8 @@
       "products_covered": [
         "cigarettes",
         "cigars",
-        "e_cigarettes"
+        "e_cigarettes_nicotine",
+        "flavour_accessories_external"
       ],
       "governance_levels": [
         "national",
@@ -819,7 +942,21 @@
         99,
         100
       ],
-      "has_local_litigation": false
+      "has_local_litigation": false,
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "cigars"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [
+          "e_cigarettes_nicotine",
+          "flavour_accessories_external"
+        ],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "CHN",
@@ -852,7 +989,8 @@
       "menthol_note_en": "Menthol and all non-tobacco characterizing flavours banned in e-cigarettes (2022 GB standard); conventional menthol cigarettes remain permitted on the mainland.",
       "menthol_note_pt": "Mentol e todos os sabores diferentes de tabaco proibidos em cigarros eletrônicos (norma GB de 2022); cigarros convencionais mentolados continuam permitidos na China continental.",
       "products_covered": [
-        "e_cigarettes"
+        "e_cigarettes_nicotine",
+        "e_cigarettes_nicotine_free"
       ],
       "governance_levels": [
         "national"
@@ -868,7 +1006,19 @@
       "reference_ids": [
         25,
         26
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "e_cigarettes_nicotine"
+        ],
+        "product_banned_outright": [
+          "e_cigarettes_nicotine_free"
+        ],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "HKG",
@@ -905,14 +1055,16 @@
         "ryo",
         "cigars",
         "shisha",
-        "e_cigarettes",
-        "htp"
+        "htp",
+        "e_cigarettes_nicotine",
+        "e_cigarettes_nicotine_free",
+        "herbal_smoking"
       ],
       "governance_levels": [
         "national"
       ],
       "national_summary_en": "2022: Prohibited import, manufacture, sale, and distribution of Alternative Smoking Products (ASPs — e-cigarettes, heated tobacco products, and herbal cigarettes; in force since 30 Apr 2022).\n2025: Ordinance No. 39 of 2025 enacted a two-stage ban on characterizing flavour additives (fruit/confectionery in Phase 1; menthol in Phase 2) across conventional smoking products (cigarettes, RYO, cigars, and flavoured waterpipe/shisha tobacco).\n2026: Since 30 Apr 2026, public possession of ASP substances is prohibited.\n2027: Phase 1 ban on non-menthol flavoured conventional smoking products is scheduled for the second quarter of 2027, followed by menthol in a subsequent phase.",
-      "national_summary_pt": "2022: Proibiu importação, fabricação, venda e distribuição de Produtos Alternativos para Fumar (ASP — cigarros eletrônicos, tabaco aquecido e cigarros de ervas; vigente desde 30/04/2022).\n2025: A Ordinance nº 39 de 2025 (lei de Hong Kong) promulgou proibição em duas etapas de aditivos aromatizantes característicos (frutas e doces na Fase 1; mentol na Fase 2) em produtos convencionais de fumar (cigarros, RYO, charutos e tabaco para narguilé/shisha).\n2026: Desde 30/04/2026, entrou em vigor a proibição do porte público de substâncias de ASP.\n2027: A Fase 1 (produtos convencionais com sabores não mentolados) está prevista para o segundo trimestre de 2027, seguida pelo mentol em etapa posterior.",
+      "national_summary_pt": "2022: Proibiu importação, fabricação, venda e distribuição de Produtos Alternativos para Fumar (ASP — cigarros eletrônicos, tabaco aquecido e cigarros herbais; vigente desde 30/04/2022).\n2025: A Ordinance nº 39 de 2025 (lei de Hong Kong) promulgou proibição em duas etapas de aditivos aromatizantes característicos (frutas e doces na Fase 1; mentol na Fase 2) em produtos convencionais de fumar (cigarros, RYO, charutos e tabaco para narguilé/shisha).\n2026: Desde 30/04/2026, entrou em vigor a proibição do porte público de substâncias de ASP.\n2027: A Fase 1 (produtos convencionais com sabores não mentolados) está prevista para o segundo trimestre de 2027, seguida pelo mentol em etapa posterior.",
       "regional_baseline_en": "",
       "regional_baseline_pt": "",
       "subnational_entries": [],
@@ -927,7 +1079,25 @@
         127
       ],
       "products_note_en": "E-cigarettes and heated tobacco products (alternative smoking products) have been banned outright since 2022; the flavour ban applies to conventional smoking products.",
-      "products_note_pt": "Cigarros eletrônicos e produtos de tabaco aquecido (produtos alternativos para fumar) estão proibidos integralmente desde 2022; a proibição de sabores aplica-se aos produtos convencionais."
+      "products_note_pt": "Cigarros eletrônicos e produtos de tabaco aquecido (produtos alternativos para fumar) estão proibidos integralmente desde 2022; a proibição de sabores aplica-se aos produtos convencionais.",
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [
+          "e_cigarettes_nicotine",
+          "e_cigarettes_nicotine_free",
+          "htp",
+          "herbal_smoking"
+        ],
+        "enacted_pending": [
+          "cigarettes",
+          "ryo",
+          "cigars",
+          "shisha"
+        ],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "COG",
@@ -961,8 +1131,8 @@
       "menthol_note_pt": "Mentol, sabores característicos, cigarros com cápsula de sabor e narguilé proibidos (2022).",
       "products_covered": [
         "cigarettes",
-        "flavour_accessories",
-        "shisha"
+        "shisha",
+        "flavour_capsules"
       ],
       "governance_levels": [
         "national"
@@ -977,7 +1147,19 @@
       "legal_notes_pt": "",
       "reference_ids": [
         28
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "flavour_capsules",
+          "shisha"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "HRV",
@@ -1013,7 +1195,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1029,7 +1211,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "CYP",
@@ -1065,7 +1264,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1081,7 +1280,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "CZE",
@@ -1117,7 +1333,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1133,7 +1349,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "DNK",
@@ -1168,10 +1401,10 @@
       "products_covered": [
         "cigarettes",
         "ryo",
-        "e_cigarettes",
         "htp",
+        "e_cigarettes_nicotine",
         "nicotine_pouches",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1191,7 +1424,26 @@
         92,
         121,
         122
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules",
+          "e_cigarettes_nicotine",
+          "nicotine_pouches"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "EST",
@@ -1227,7 +1479,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1243,7 +1495,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "ETH",
@@ -1276,8 +1545,7 @@
       "menthol_note_en": "Menthol and all characterizing flavours banned (2015).",
       "menthol_note_pt": "Mentol e todos os sabores característicos proibidos (2015).",
       "products_covered": [
-        "all_tobacco",
-        "cigarettes"
+        "all_tobacco"
       ],
       "governance_levels": [
         "national"
@@ -1292,7 +1560,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         32
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "FIN",
@@ -1327,10 +1603,10 @@
       "products_covered": [
         "cigarettes",
         "ryo",
-        "e_cigarettes",
         "htp",
+        "e_cigarettes_nicotine",
         "nicotine_pouches",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1350,7 +1626,26 @@
         70,
         92,
         123
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules",
+          "e_cigarettes_nicotine",
+          "nicotine_pouches"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "FRA",
@@ -1387,7 +1682,8 @@
         "ryo",
         "htp",
         "nicotine_pouches",
-        "flavour_accessories"
+        "other_oral_nicotine",
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1406,7 +1702,27 @@
         92,
         124,
         125
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [
+          "nicotine_pouches",
+          "other_oral_nicotine"
+        ],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "DEU",
@@ -1441,8 +1757,8 @@
       "products_covered": [
         "cigarettes",
         "ryo",
-        "flavour_accessories",
-        "htp"
+        "htp",
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1461,7 +1777,24 @@
         38,
         39,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "GRC",
@@ -1497,7 +1830,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1513,7 +1846,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "HUN",
@@ -1549,7 +1899,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1565,7 +1915,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "IRN",
@@ -1613,7 +1980,15 @@
       "legal_notes_pt": "2022: Política revogada em março de 2022 (55ª Sessão do Conselho de Desregulamentação e Melhoria do Ambiente de Negócios) [43].",
       "reference_ids": [
         43
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "IRL",
@@ -1648,10 +2023,10 @@
       "products_covered": [
         "cigarettes",
         "ryo",
-        "e_cigarettes",
         "htp",
+        "e_cigarettes_nicotine",
         "nicotine_pouches",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1670,7 +2045,27 @@
         110,
         111,
         112
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [
+          "e_cigarettes_nicotine",
+          "nicotine_pouches"
+        ],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "ITA",
@@ -1706,7 +2101,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1722,7 +2117,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "KIR",
@@ -1770,7 +2182,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         44
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "KWT",
@@ -1803,7 +2223,6 @@
       "menthol_note_en": "Menthol is not prohibited under GCC GSO 2390-2014.",
       "menthol_note_pt": "Mentol não é proibido pela norma GSO 2390-2014 do GCC.",
       "products_covered": [
-        "cigarettes",
         "all_tobacco"
       ],
       "governance_levels": [
@@ -1818,7 +2237,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         29
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "LVA",
@@ -1853,10 +2280,10 @@
       "products_covered": [
         "cigarettes",
         "ryo",
-        "e_cigarettes",
         "htp",
+        "e_cigarettes_nicotine",
         "nicotine_pouches",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1876,7 +2303,26 @@
         94,
         117,
         118
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules",
+          "e_cigarettes_nicotine",
+          "nicotine_pouches"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "LTU",
@@ -1911,8 +2357,8 @@
       "products_covered": [
         "cigarettes",
         "ryo",
-        "flavour_accessories",
-        "htp"
+        "htp",
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1929,7 +2375,24 @@
         33,
         42,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "LUX",
@@ -1966,7 +2429,7 @@
         "ryo",
         "htp",
         "nicotine_pouches",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -1983,7 +2446,25 @@
         33,
         75,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules",
+          "nicotine_pouches"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "MLT",
@@ -2019,7 +2500,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -2035,7 +2516,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "MRT",
@@ -2083,7 +2581,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         45
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "MUS",
@@ -2116,8 +2622,7 @@
       "menthol_note_en": "Menthol and characterizing flavours banned (2022).",
       "menthol_note_pt": "Mentol e sabores característicos proibidos (2022).",
       "products_covered": [
-        "all_tobacco",
-        "cigarettes"
+        "all_tobacco"
       ],
       "governance_levels": [
         "national"
@@ -2132,7 +2637,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         46
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "MDA",
@@ -2165,8 +2678,7 @@
       "menthol_note_en": "Menthol banned alongside characterizing flavours, colouring ingredients and CMR additives.",
       "menthol_note_pt": "Mentol proibido juntamente com sabores característicos, corantes e aditivos CMR.",
       "products_covered": [
-        "all_tobacco",
-        "cigarettes"
+        "all_tobacco"
       ],
       "governance_levels": [
         "national"
@@ -2181,7 +2693,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         47
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "MNE",
@@ -2215,7 +2735,7 @@
       "menthol_note_pt": "Mentol proibido juntamente com aroma/sabor característico, mecanismos técnicos de alteração e aditivos CMR.",
       "products_covered": [
         "all_tobacco",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "national"
@@ -2230,7 +2750,17 @@
       "legal_notes_pt": "",
       "reference_ids": [
         48
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "NLD",
@@ -2265,10 +2795,11 @@
       "products_covered": [
         "cigarettes",
         "ryo",
-        "e_cigarettes",
         "htp",
-        "flavour_accessories",
-        "nicotine_pouches"
+        "e_cigarettes_nicotine",
+        "e_cigarettes_nicotine_free",
+        "nicotine_pouches",
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -2288,7 +2819,28 @@
         74,
         92,
         130
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules",
+          "e_cigarettes_nicotine"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [
+          "nicotine_pouches",
+          "e_cigarettes_nicotine_free"
+        ],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "NER",
@@ -2336,7 +2888,17 @@
       "legal_notes_pt": "",
       "reference_ids": [
         49
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "NGA",
@@ -2384,7 +2946,17 @@
       "legal_notes_pt": "",
       "reference_ids": [
         50
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "NOR",
@@ -2433,7 +3005,18 @@
       "legal_notes_pt": "2017: Adotada em 2017, mas ainda não vigente (data de entrada em vigor a ser definida por decreto real) [51].",
       "reference_ids": [
         51
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [
+          "cigarettes",
+          "ryo"
+        ],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "OMN",
@@ -2466,7 +3049,6 @@
       "menthol_note_en": "Menthol is not prohibited under GCC GSO 2390-2014.",
       "menthol_note_pt": "Mentol não é proibido pela norma GSO 2390-2014 do GCC.",
       "products_covered": [
-        "cigarettes",
         "all_tobacco"
       ],
       "governance_levels": [
@@ -2481,7 +3063,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         29
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "PHL",
@@ -2514,8 +3104,9 @@
       "menthol_note_en": "Menthol and tobacco flavours are exempted in e-liquids; flavour descriptors and images are also banned on packaging.",
       "menthol_note_pt": "Sabores de mentol e tabaco são isentos em e-líquidos; descritores e imagens de sabor são proibidos nas embalagens.",
       "products_covered": [
-        "e_cigarettes",
-        "htp"
+        "htp",
+        "e_cigarettes_nicotine",
+        "e_cigarettes_nicotine_free"
       ],
       "governance_levels": [
         "national"
@@ -2530,7 +3121,19 @@
       "legal_notes_pt": "",
       "reference_ids": [
         52
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "e_cigarettes_nicotine",
+          "e_cigarettes_nicotine_free",
+          "htp"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "POL",
@@ -2566,7 +3169,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -2583,7 +3186,24 @@
         33,
         73,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "PRT",
@@ -2619,7 +3239,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -2635,7 +3255,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "QAT",
@@ -2668,7 +3305,6 @@
       "menthol_note_en": "Menthol is not prohibited under GCC GSO 2390-2014.",
       "menthol_note_pt": "Mentol não é proibido pela norma GSO 2390-2014 do GCC.",
       "products_covered": [
-        "cigarettes",
         "all_tobacco"
       ],
       "governance_levels": [
@@ -2683,7 +3319,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         29
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "ROU",
@@ -2719,7 +3363,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -2735,7 +3379,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "SAU",
@@ -2768,9 +3429,8 @@
       "menthol_note_en": "Menthol is allowed (Saudi Arabia 2022 e-cig rule bans cocoa, vanilla, coffee, tea, spices, candy, gum, cola & alcohol, while allowing fruit and menthol).",
       "menthol_note_pt": "Mentol permitido (regra saudita de 2022 para cigarros eletrônicos proíbe cacau, baunilha, café, chá, especiarias, doces, chiclete, cola e álcool, mas permite frutas e mentol).",
       "products_covered": [
-        "cigarettes",
         "all_tobacco",
-        "e_cigarettes"
+        "e_cigarettes_nicotine"
       ],
       "governance_levels": [
         "regional",
@@ -2787,7 +3447,17 @@
         29,
         30,
         31
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "e_cigarettes_nicotine"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "SEN",
@@ -2835,7 +3505,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         53
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "SLE",
@@ -2869,7 +3547,7 @@
       "menthol_note_pt": "Mentol e sabores característicos proibidos em produtos de tabaco e nicotina.",
       "products_covered": [
         "all_tobacco",
-        "e_cigarettes"
+        "e_cigarettes_nicotine"
       ],
       "governance_levels": [
         "national"
@@ -2884,7 +3562,17 @@
       "legal_notes_pt": "",
       "reference_ids": [
         54
-      ]
+      ],
+      "coverage_scope": "all_tobacco_and_nicotine",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "e_cigarettes_nicotine"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "SVK",
@@ -2920,7 +3608,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -2936,7 +3624,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "SVN",
@@ -2972,7 +3677,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -2988,7 +3693,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "ESP",
@@ -3006,7 +3728,7 @@
       "last_update_year": 2026,
       "has_2025_2026_update": true,
       "update_2025_2026_summary_en": "2026: Published 30 Nov 2026 (Real Decreto 1044/2026, BOE-A-2026-25082, amending RD 579/2017; in force 1 Dec 2026): restricts flavourings exclusively to tobacco aroma/flavour (banning fruit, sweet, and menthol flavours) in e-cigarettes and refill containers (with and without nicotine), nicotine pouches (capped at 4 mg/pouch), and heated herbal products (capped at 5 mg/unit); bans caffeine, taurine, CBD, and nicotine-uptake additives and extends CMR additive bans to heated products (plain packaging and disposable-vape ban excluded).\n2027–2028: Transition periods run up to 10 months (1 Oct 2027) for manufacture/import and 18 months (1 Jun 2028) for retail sell-through.",
-      "update_2025_2026_summary_pt": "2026: Publicado em 30/11/2026 (Real Decreto 1044/2026, BOE-A-2026-25082, alterando o RD 579/2017; vigente em 01/12/2026): restringe aromatizantes exclusivamente ao aroma/sabor de tabaco (proibindo frutas, doces e mentol) em cigarros eletrônicos e refis (com e sem nicotina), sachês de nicotina (teto de 4 mg/sachê) e produtos de ervas aquecidas (teto de 5 mg/unidade); proíbe cafeína, taurina, CBD e facilitadores de absorção de nicotina e estende vedações CMR a produtos aquecidos (embalagem genérica e veto a descartáveis ficaram de fora).\n2027–2028: Prazos de transição de até 10 meses (01/10/2027) para fabricação/importação e 18 meses (01/06/2028) para escoamento no varejo.",
+      "update_2025_2026_summary_pt": "2026: Publicado em 30/11/2026 (Real Decreto 1044/2026, BOE-A-2026-25082, alterando o RD 579/2017; vigente em 01/12/2026): restringe aromatizantes exclusivamente ao aroma/sabor de tabaco (proibindo frutas, doces e mentol) em cigarros eletrônicos e refis (com e sem nicotina), sachês de nicotina (teto de 4 mg/sachê) e produtos herbais aquecidos (teto de 5 mg/unidade); proíbe cafeína, taurina, CBD e facilitadores de absorção de nicotina e estende vedações CMR a produtos aquecidos (embalagem genérica e veto a descartáveis ficaram de fora).\n2027–2028: Prazos de transição de até 10 meses (01/10/2027) para fabricação/importação e 18 meses (01/06/2028) para escoamento no varejo.",
       "taxonomy_2024": {
         "packaging_labelling": false,
         "sales_ban": false,
@@ -3014,27 +3736,28 @@
         "design_functional": false,
         "design_health_concerns": true,
         "health_concerns_detail": "CMR (incl. heated products), nicotine uptake, caffeine, taurine, CBD; nicotine caps (4 mg/pouch; 5 mg/heated herbal unit; 20 mg/ml e-liquids)",
-        "health_concerns_detail_pt": "CMR (incl. produtos aquecidos), absorção de nicotina, cafeína, taurina, CBD; tetos de nicotina (4 mg/sachê; 5 mg/unidade de ervas aquecidas; 20 mg/ml em e-líquidos)",
+        "health_concerns_detail_pt": "CMR (incl. produtos aquecidos), absorção de nicotina, cafeína, taurina, CBD; tetos de nicotina (4 mg/sachê; 5 mg/unidade de produtos herbais aquecidos; 20 mg/ml em e-líquidos)",
         "primary_category": "design_sensorial_and_health"
       },
       "menthol_status": "banned",
       "menthol_note_en": "Menthol banned in cigarettes and RYO since May 2020 (RD 579/2017 / EU TPD), in HTPs since 17 Apr 2024 (RD 47/2024 / Directive 2022/2100), and banned in e-cigarettes (with/without nicotine), nicotine pouches, and heated herbal products under RD 1044/2026 (in force 1 Dec 2026; retail sell-through until 1 Jun 2028).",
-      "menthol_note_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (RD 579/2017 / EUTPD), em HTP desde 17/04/2024 (RD 47/2024 / Diretiva 2022/2100) e proibido em cigarros eletrônicos (com/sem nicotina), sachês de nicotina e ervas aquecidas pelo RD 1044/2026 (vigência 01/12/2026; escoamento no varejo até 01/06/2028).",
+      "menthol_note_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (RD 579/2017 / EUTPD), em HTP desde 17/04/2024 (RD 47/2024 / Diretiva 2022/2100) e proibido em cigarros eletrônicos (com/sem nicotina), sachês de nicotina e produtos herbais aquecidos pelo RD 1044/2026 (vigência 01/12/2026; escoamento no varejo até 01/06/2028).",
       "products_covered": [
         "cigarettes",
         "ryo",
-        "e_cigarettes",
         "htp",
-        "nicotine_pouches",
         "heated_herbal",
-        "flavour_accessories"
+        "e_cigarettes_nicotine",
+        "e_cigarettes_nicotine_free",
+        "nicotine_pouches",
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
         "national"
       ],
       "national_summary_en": "2014–2017: EU TPD (2014/40/EU) transposed via Real Decreto 579/2017 (cigarettes, RYO, capsules; menthol banned May 2020).\n2024: Real Decreto 47/2024 (in force 17 Apr 2024) extended the flavour ban to Heated Tobacco Products (cigars, cigarillos, pipe, and waterpipe remain exempted under art. 5.3).\n2026: Real Decreto 1044/2026 (BOE-A-2026-25082, published 30 Nov 2026; in force 1 Dec 2026) restricts flavours exclusively to tobacco in e-cigarettes/refills (with or without nicotine; max 20 mg/ml, 10 ml refill, 2 ml tank), nicotine pouches (max 4 mg/pouch), and heated herbal products (max 5 mg/unit), while banning caffeine/taurine/CBD and nicotine-uptake additives and requiring EU-CEG reporting and health warnings for 0 mg vapes.\n2027–2028: Transition deadlines expire 1 Oct 2027 (10 months for manufacture/import) and 1 Jun 2028 (18 months for retail sell-through).",
-      "national_summary_pt": "2014–2017: Diretiva Europeia (2014/40/UE) transposta pelo Real Decreto 579/2017 (cigarros, RYO, cápsulas; mentol banido em maio/2020).\n2024: Real Decreto 47/2024 (em vigor desde 17/04/2024) estendeu a proibição de aromas aos HTP (charutos, cigarrilhas, cachimbo e narguilé seguem isentos pelo art. 5.3).\n2026: O Real Decreto 1044/2026 (BOE-A-2026-25082, publicado em 30/11/2026; vigente desde 01/12/2026) restringe sabores exclusivamente ao tabaco em cigarros eletrônicos/refis (com e sem nicotina; máx. 20 mg/ml, 10 ml refil, 2 ml cartucho), sachês de nicotina (máx. 4 mg/sachê) e ervas aquecidas (máx. 5 mg/unidade), proíbe cafeína/taurina/CBD e aditivos facilitadores da absorção de nicotina, e exige notificação EU-CEG e advertências para vapes 0 mg.\n2027–2028: Prazos de transição encerram em 01/10/2027 (10 meses para fabricação/importação) e 01/06/2028 (18 meses para escoamento no varejo).",
+      "national_summary_pt": "2014–2017: Diretiva Europeia (2014/40/UE) transposta pelo Real Decreto 579/2017 (cigarros, RYO, cápsulas; mentol banido em maio/2020).\n2024: Real Decreto 47/2024 (em vigor desde 17/04/2024) estendeu a proibição de aromas aos HTP (charutos, cigarrilhas, cachimbo e narguilé seguem isentos pelo art. 5.3).\n2026: O Real Decreto 1044/2026 (BOE-A-2026-25082, publicado em 30/11/2026; vigente desde 01/12/2026) restringe sabores exclusivamente ao tabaco em cigarros eletrônicos/refis (com e sem nicotina; máx. 20 mg/ml, 10 ml refil, 2 ml cartucho), sachês de nicotina (máx. 4 mg/sachê) e produtos herbais aquecidos (máx. 5 mg/unidade), proíbe cafeína/taurina/CBD e aditivos facilitadores da absorção de nicotina, e exige notificação EU-CEG e advertências para vapes 0 mg.\n2027–2028: Prazos de transição encerram em 01/10/2027 (10 meses para fabricação/importação) e 01/06/2028 (18 meses para escoamento no varejo).",
       "regional_baseline_en": "European Union Tobacco Products Directive (EUTPD 2014/40/EU): prohibits flavour additives in cigarettes, roll-your-own tobacco, and capsules since 2014; menthol banned since May 2020; Commission Delegated Directive (EU) 2022/2100 extended the characterizing flavour ban to heated tobacco products (HTPs). Adopted by all EU Member States [33, 92].",
       "regional_baseline_pt": "Diretiva Europeia de Produtos de Tabaco (EUTPD 2014/40/UE): proibição de aditivos aromatizantes em cigarros, tabaco de enrolar e cápsulas desde 2014; mentol proibido desde maio/2020; proibição de sabores característicos em produtos de tabaco aquecido (Diretiva Delegada 2022/2100). Adotada por todos os Estados-Membros da UE [33, 92].",
       "subnational_entries": [],
@@ -3049,7 +3772,29 @@
         107,
         108,
         109
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules",
+          "e_cigarettes_nicotine",
+          "e_cigarettes_nicotine_free",
+          "nicotine_pouches",
+          "heated_herbal"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      },
+      "health_concerns_detail_pt": ""
     },
     {
       "iso3": "LKA",
@@ -3083,8 +3828,8 @@
       "menthol_note_pt": "Mentol proibido em cigarros saborizados/coloridos/adocicados, tabaco sem fumaça e cigarros eletrônicos com tabaco.",
       "products_covered": [
         "cigarettes",
-        "smokeless",
-        "e_cigarettes"
+        "e_cigarettes_nicotine",
+        "smokeless_tobacco"
       ],
       "governance_levels": [
         "national"
@@ -3099,7 +3844,20 @@
       "legal_notes_pt": "",
       "reference_ids": [
         55
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes"
+        ],
+        "product_banned_outright": [
+          "smokeless_tobacco",
+          "e_cigarettes_nicotine"
+        ],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "SWE",
@@ -3135,7 +3893,7 @@
         "cigarettes",
         "ryo",
         "htp",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "regional",
@@ -3151,7 +3909,24 @@
       "reference_ids": [
         33,
         92
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "htp",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": [
+          "cigars",
+          "pipe_tobacco",
+          "shisha"
+        ]
+      }
     },
     {
       "iso3": "TUR",
@@ -3200,7 +3975,18 @@
       "legal_notes_pt": "",
       "reference_ids": [
         56
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "UGA",
@@ -3234,7 +4020,7 @@
       "menthol_note_pt": "Mentol e sabores característicos proibidos, incluindo dispositivos técnicos de liberação de sabor e corantes de emissão.",
       "products_covered": [
         "all_tobacco",
-        "flavour_accessories"
+        "flavour_capsules"
       ],
       "governance_levels": [
         "national"
@@ -3249,7 +4035,17 @@
       "legal_notes_pt": "",
       "reference_ids": [
         58
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "UKR",
@@ -3282,8 +4078,7 @@
       "menthol_note_en": "Menthol banned alongside characterizing smell/taste, emission colourants, CMR and nicotine-uptake additives.",
       "menthol_note_pt": "Mentol proibido junto a odor/sabor característico, corantes de emissão, aditivos CMR e facilitadores de absorção de nicotina.",
       "products_covered": [
-        "all_tobacco",
-        "cigarettes"
+        "all_tobacco"
       ],
       "governance_levels": [
         "national"
@@ -3298,7 +4093,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         57
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "ARE",
@@ -3331,7 +4134,6 @@
       "menthol_note_en": "Menthol is not prohibited under GCC GSO 2390-2014.",
       "menthol_note_pt": "Mentol não é proibido pela norma GSO 2390-2014 do GCC.",
       "products_covered": [
-        "cigarettes",
         "all_tobacco"
       ],
       "governance_levels": [
@@ -3346,7 +4148,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         29
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "GBR",
@@ -3381,9 +4191,10 @@
       "products_covered": [
         "cigarettes",
         "ryo",
-        "e_cigarettes",
+        "e_cigarettes_nicotine",
         "nicotine_pouches",
-        "flavour_accessories"
+        "flavour_capsules",
+        "flavour_accessories_external"
       ],
       "governance_levels": [
         "national"
@@ -3403,7 +4214,23 @@
         114,
         115,
         116
-      ]
+      ],
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes",
+          "ryo",
+          "flavour_capsules"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [
+          "e_cigarettes_nicotine",
+          "nicotine_pouches",
+          "flavour_accessories_external"
+        ],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "USA",
@@ -3437,8 +4264,9 @@
       "menthol_note_pt": "Cigarros mentolados seguem permitidos em nível federal (proposta da FDA retirada em jan/2025), mas são proibidos na Califórnia, Massachusetts, Washington, DC e vários municípios.",
       "products_covered": [
         "cigarettes",
-        "e_cigarettes",
         "cigars",
+        "e_cigarettes_nicotine",
+        "smokeless_tobacco",
         "nicotine_pouches"
       ],
       "governance_levels": [
@@ -3521,7 +4349,22 @@
       ],
       "has_local_litigation": true,
       "local_litigation_note_en": "Active local Home Rule preemption litigation in Ohio (City of Columbus et al. v. State of Ohio, Supreme Court of Ohio Case No. 2025-1057; oral argument 9 June 2026, final ruling pending Dec 2026; lower-court permanent injunctions against R.C. 9.681 keep municipal bans in force). Separately, in California (Rocky Patel v. Bonta), UTL preliminary injunctions were denied (Dec 2025 / Jan 2026); in Oregon, Washington County was upheld (7 May 2026) and Multnomah County cleared remaining challenges (Oct 2026, rollout 2027).",
-      "local_litigation_note_pt": "Litígio municipal ativo em Ohio sob Home Rule constitucional (City of Columbus et al. v. State of Ohio, Suprema Corte de Ohio nº 2025-1057; sustentação oral em 09/06/2026, julgamento de mérito pendente em dez/2026; liminares permanentes mantêm as proibições municipais vigentes contra a preempção R.C. 9.681). Na Califórnia (Rocky Patel v. Bonta), liminares contra a UTL foram negadas (dez/2025 e jan/2026); no Oregon, o Condado de Washington foi confirmado (07/05/2026) e o de Multnomah teve ações encerradas (out/2026, vigência em 2027)."
+      "local_litigation_note_pt": "Litígio municipal ativo em Ohio sob Home Rule constitucional (City of Columbus et al. v. State of Ohio, Suprema Corte de Ohio nº 2025-1057; sustentação oral em 09/06/2026, julgamento de mérito pendente em dez/2026; liminares permanentes mantêm as proibições municipais vigentes contra a preempção R.C. 9.681). Na Califórnia (Rocky Patel v. Bonta), liminares contra a UTL foram negadas (dez/2025 e jan/2026); no Oregon, o Condado de Washington foi confirmado (07/05/2026) e o de Multnomah teve ações encerradas (out/2026, vigência em 2027).",
+      "coverage_scope": "specific_products",
+      "product_matrix": {
+        "additive_ban_in_force": [
+          "cigarettes"
+        ],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [
+          "cigars",
+          "e_cigarettes_nicotine",
+          "nicotine_pouches",
+          "smokeless_tobacco"
+        ],
+        "explicitly_exempted": []
+      }
     },
     {
       "iso3": "URY",
@@ -3569,7 +4412,15 @@
       "legal_notes_pt": "",
       "reference_ids": [
         65
-      ]
+      ],
+      "coverage_scope": "all_tobacco",
+      "product_matrix": {
+        "additive_ban_in_force": [],
+        "product_banned_outright": [],
+        "enacted_pending": [],
+        "subnational_only": [],
+        "explicitly_exempted": []
+      }
     }
   ]
 }

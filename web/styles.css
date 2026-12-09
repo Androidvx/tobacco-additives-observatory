@@ -2159,3 +2159,61 @@ code {
 #directory-tbody tr.row-selected {
   background: #f0f9ff;
 }
+
+.dir-product-chk {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  color: var(--text);
+  white-space: nowrap;
+  padding: 2px 4px;
+}
+
+.drawer-products-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.drawer-prod-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.drawer-prod-group-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.drawer-prod-pills {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.badge-red {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.badge-purple {
+  background: #f3e8ff;
+  color: #6b21a8;
+  border: 1px solid #e9d5ff;
+}
+
+@media (max-width: 768px) {
+  .panel-actions {
+    width: 100%;
+  }
+  .panel-actions .input-control,
+  .panel-actions .dir-product-chk {
+    max-width: 100%;
+  }
+}

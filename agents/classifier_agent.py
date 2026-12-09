@@ -214,12 +214,20 @@ STAGE_ENACTED = re.compile(r"(ban|enact|law|ordinance|directive|effective|in for
 
 PRODUCT_PATTERNS = {
     "cigarettes": re.compile(r"(cigarette|cigarrillo|cigarro|zigarette|сигарет|卷烟|香烟|たばこ|담배|sigara|thuốc lá|السجائر|सिगरेट|rokok|บุหรี่)", re.I),
-    "e_cigarettes": re.compile(r"(e-cig|vape|vaping|e-liquid|eliquid|vapote|vapeo|zigarett|вейп|电子烟|電子タバコ|전자담배|cigarro eletrônico|السجائر الإلكترونية|الفيب|ई-सिगरेट|rokok elektrik|บุหรี่ไฟฟ้า)", re.I),
-    "htp": re.compile(r"(heated tobacco|htp|iqos|tabaco aquecido|tabac chauffé|tabakerhitzer|нагреваем|加热烟草|加熱式|궐련형|nung nóng)", re.I),
-    "nicotine_pouches": re.compile(r"(pouch|zyn|snus|sachê|sachet de nicotine|nikotinbeutel|снюс|никпэк)", re.I),
-    "flavour_accessories": re.compile(r"(capsule|bead|click|cápsula|kapsel|капсул|爆珠|캡슐|แคปซูล)", re.I),
-    "cigars": re.compile(r"(cigar|little cigar|charuto|cigarillo|puro)", re.I),
+    "ryo": re.compile(r"(roll-your-own|\bryo\b|rolling tobacco|fine-cut|hand-rolling|tabaco de enrolar|tabaco de liar|tabac à rouler|feinschnitt)", re.I),
+    "cigars": re.compile(r"(cigar|little cigar|charuto|cigarillo|puro|blunt wrap)", re.I),
+    "pipe_tobacco": re.compile(r"(pipe tobacco|tabaco (?:para|de) cachimbo|tabac à pipe|tabaco de pipa|pfeifentabak)", re.I),
     "shisha": re.compile(r"(shisha|hookah|waterpipe|narguil|cachimba|chicha|кальян|الشيشة|المعسل|شیشہ|قلیان)", re.I),
+    "htp": re.compile(r"(heated tobacco|\bhtp\b|iqos|tabaco aquecido|tabac chauffé|tabakerhitzer|нагреваем|加热烟草|加熱式|궐련형|nung nóng)", re.I),
+    "heated_herbal": re.compile(r"(heated herbal|herbal heated|ervas aquecidas|herbais aquecidos|hierbas calentadas|tobacco-free heated)", re.I),
+    "e_cigarettes_nicotine": re.compile(r"(e-cig|vape|vaping|e-liquid|eliquid|vapote|vapeo|zigarett|вейп|电子烟|電子タバコ|전자담배|cigarro eletrônico|السجائر الإلكترونية|الفيب|ई-सिगरेट|rokok elektrik|บุหรี่ไฟฟ้า)", re.I),
+    "e_cigarettes_nicotine_free": re.compile(r"(0\s*mg|nicotine-free|without nicotine|sem nicotina|sin nicotina|sans nicotine|\bennds\b|zero-nicotine)", re.I),
+    "smokeless_tobacco": re.compile(r"(smokeless tobacco|chewing tobacco|snuff|gutka|gutkha|pan masala|zarda|khaini|tabaco sem fumaça|tabaco de mascar|tabaco sin humo)", re.I),
+    "nicotine_pouches": re.compile(r"(pouch|zyn|snus|sachê|sachet de nicotine|nikotinbeutel|снюс|никпэк|bolsas de nicotina)", re.I),
+    "other_oral_nicotine": re.compile(r"(oral nicotine|nicotine lozenge|nicotine gum|nicotine bead|pérolas de nicotina|pastilhas de nicotina)", re.I),
+    "herbal_smoking": re.compile(r"(herbal cigarette|cigarros herbais|cigarros de ervas|cigarrillos herbales|herbal smoking)", re.I),
+    "flavour_capsules": re.compile(r"(capsule|crush\s*ball|bead|click|cápsula|kapsel|капсул|爆珠|캡슐|แคปซูล)", re.I),
+    "flavour_accessories_external": re.compile(r"(flavour card|flavor card|flavoured filter|flavored filter|flavoured paper|flavored paper|rolling paper|flavour accessory|flavor accessory|acessório de sabor)", re.I),
 }
 
 CORE_IN_SCOPE_CUES = re.compile(

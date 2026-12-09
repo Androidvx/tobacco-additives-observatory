@@ -17,12 +17,17 @@ const state = {
     menthol: 'all',
     who: 'all',
     product: 'all',
+    productMode: 'all_regulated',
+    includeBroadScope: true,
     status: 'all',
     only2025: false,
   },
   dirSort: { key: 'name', asc: true },
   dirSearch: '',
   dirStatusFilter: 'all',
+  dirProductFilter: 'all',
+  dirProductMode: 'all_regulated',
+  dirIncludeBroadScope: true,
   dirSelectedIsos: new Set(),
   dirVisibleIsos: [],
   radarLang: 'all',
@@ -148,16 +153,41 @@ const I18N = {
     opt_who_WPR: 'WPR — Pacífico Ocidental',
     opt_who_SEAR: 'SEAR — Sudeste Asiático',
     filter_product: 'Produto abrangido',
+    filter_product_mode_aria: 'Tipo de medida no produto',
     opt_prod_all: 'Todos os produtos',
+    opt_grp_combustible: 'Tabaco Combustível',
+    opt_grp_all_combustible: 'Todos os combustíveis',
     opt_prod_cigarettes: 'Cigarros convencionais',
-    opt_prod_e_cigarettes: 'Cigarros eletrônicos / Vapes',
-    opt_prod_htp: 'Tabaco aquecido (HTP)',
-    opt_prod_nicotine_pouches: 'Sachês de nicotina',
-    opt_prod_flavour_accessories: 'Cápsulas / Acessórios de sabor',
     opt_prod_ryo: 'Tabaco para enrolar (RYO)',
-    opt_prod_cigars: 'Charutos / Cigarrilhas',
+    opt_prod_cigars: 'Charutos e cigarrilhas',
+    opt_prod_pipe_tobacco: 'Tabaco para cachimbo',
     opt_prod_shisha: 'Narguilé / Shisha',
-    opt_prod_smokeless: 'Tabaco sem fumaça',
+    opt_grp_heated: 'Produtos Aquecidos',
+    opt_grp_all_heated: 'Todos os produtos aquecidos',
+    opt_prod_htp: 'Tabaco aquecido (HTP)',
+    opt_prod_heated_herbal: 'Produtos herbais aquecidos',
+    opt_grp_electronic: 'Cigarros Eletrônicos / Vapes',
+    opt_grp_all_electronic: 'Todos os eletrônicos / vapes',
+    opt_prod_e_cigarettes_nicotine: 'Vapes com nicotina (ENDS)',
+    opt_prod_e_cigarettes_nicotine_free: 'Vapes sem nicotina / 0 mg (ENNDS)',
+    opt_grp_oral_smokeless: 'Sem Fumaça e Nicotina Oral',
+    opt_grp_all_oral_smokeless: 'Todos sem fumaça e orais',
+    opt_prod_smokeless_tobacco: 'Tabaco sem fumaça',
+    opt_prod_nicotine_pouches: 'Sachês de nicotina',
+    opt_prod_other_oral_nicotine: 'Outros orais de nicotina',
+    opt_grp_herbal_accessories: 'Herbais e Acessórios de Sabor',
+    opt_grp_all_herbal_accessories: 'Todos herbais e acessórios',
+    opt_prod_herbal_smoking: 'Cigarros herbais',
+    opt_prod_flavour_capsules: 'Cápsulas de sabor (no filtro)',
+    opt_prod_flavour_accessories_external: 'Acessórios externos (cartões/filtros/papéis)',
+    opt_pmode_all: 'Medida: Qualquer regulação',
+    opt_pmode_in_force: 'Medida: Restrição de aditivos (em vigor)',
+    opt_pmode_banned: 'Medida: Proibição total do produto',
+    opt_pmode_pending: 'Medida: Promulgada / pendente / habilitadora',
+    opt_pmode_subnational: 'Medida: Apenas subnacional',
+    opt_pmode_exempted: 'Medida: Explicitamente isento',
+    include_broad_scope: 'Incluir leis gerais ("todos os produtos de tabaco")',
+    include_broad_scope_short: 'Incluir leis gerais',
     filter_status: 'Situação legal',
     opt_status_all: 'Todas',
     opt_dir_status_all: 'Todas as situações legais',
@@ -364,16 +394,41 @@ const I18N = {
     opt_who_WPR: 'WPR — Western Pacific',
     opt_who_SEAR: 'SEAR — South-East Asia',
     filter_product: 'Product Scope',
+    filter_product_mode_aria: 'Product measure type',
     opt_prod_all: 'All products',
+    opt_grp_combustible: 'Combustible Tobacco',
+    opt_grp_all_combustible: 'All combustible tobacco',
     opt_prod_cigarettes: 'Conventional cigarettes',
-    opt_prod_e_cigarettes: 'E-cigarettes / Vapes',
-    opt_prod_htp: 'Heated tobacco products (HTP)',
-    opt_prod_nicotine_pouches: 'Nicotine pouches',
-    opt_prod_flavour_accessories: 'Flavour capsules / accessories',
     opt_prod_ryo: 'Roll-your-own tobacco (RYO)',
     opt_prod_cigars: 'Cigars / Little cigars',
+    opt_prod_pipe_tobacco: 'Pipe tobacco',
     opt_prod_shisha: 'Shisha / Waterpipe',
-    opt_prod_smokeless: 'Smokeless tobacco',
+    opt_grp_heated: 'Heated Products',
+    opt_grp_all_heated: 'All heated products',
+    opt_prod_htp: 'Heated tobacco products (HTP)',
+    opt_prod_heated_herbal: 'Heated herbal products',
+    opt_grp_electronic: 'Electronic Cigarettes / Vapes',
+    opt_grp_all_electronic: 'All e-cigarettes / vapes',
+    opt_prod_e_cigarettes_nicotine: 'E-cigarettes / Vapes (with nicotine)',
+    opt_prod_e_cigarettes_nicotine_free: 'E-cigarettes / Vapes (nicotine-free / 0 mg)',
+    opt_grp_oral_smokeless: 'Smokeless & Oral Nicotine',
+    opt_grp_all_oral_smokeless: 'All smokeless & oral nicotine',
+    opt_prod_smokeless_tobacco: 'Smokeless tobacco',
+    opt_prod_nicotine_pouches: 'Nicotine pouches',
+    opt_prod_other_oral_nicotine: 'Other oral nicotine products',
+    opt_grp_herbal_accessories: 'Herbal Smoking & Flavour Accessories',
+    opt_grp_all_herbal_accessories: 'All herbal smoking & accessories',
+    opt_prod_herbal_smoking: 'Herbal cigarettes',
+    opt_prod_flavour_capsules: 'Flavour capsules (in-filter)',
+    opt_prod_flavour_accessories_external: 'External flavour accessories (cards/filters/papers)',
+    opt_pmode_all: 'Measure: Any regulated',
+    opt_pmode_in_force: 'Measure: Additive/flavour restriction (in force)',
+    opt_pmode_banned: 'Measure: Product banned outright',
+    opt_pmode_pending: 'Measure: Enacted / pending / enabling',
+    opt_pmode_subnational: 'Measure: Subnational only',
+    opt_pmode_exempted: 'Measure: Explicitly exempted',
+    include_broad_scope: 'Include broad laws ("all tobacco products")',
+    include_broad_scope_short: 'Include broad laws',
     filter_status: 'Legal Status',
     opt_status_all: 'All',
     opt_dir_status_all: 'All legal statuses',
@@ -477,19 +532,147 @@ const I18N = {
   },
 };
 
+const PRODUCT_GROUPS = {
+  combustible: ['cigarettes', 'ryo', 'cigars', 'pipe_tobacco', 'shisha'],
+  heated: ['htp', 'heated_herbal'],
+  electronic: ['e_cigarettes_nicotine', 'e_cigarettes_nicotine_free'],
+  oral_smokeless: ['smokeless_tobacco', 'nicotine_pouches', 'other_oral_nicotine'],
+  herbal_accessories: ['herbal_smoking', 'flavour_capsules', 'flavour_accessories_external'],
+};
+
+const ALL_PRODUCT_KEYS = Object.values(PRODUCT_GROUPS).flat();
+const ALL_COMBUSTIBLE_EXPANSION = ['cigarettes', 'ryo', 'cigars', 'pipe_tobacco', 'shisha'];
+const ALL_TOBACCO_EXPANSION = ['cigarettes', 'ryo', 'cigars', 'pipe_tobacco', 'shisha', 'smokeless_tobacco'];
+
 const PRODUCT_LABELS = {
   cigarettes: { pt: 'Cigarros', en: 'Cigarettes' },
-  ryo: { pt: 'Tabaco para enrolar', en: 'Roll-your-own' },
-  cigars: { pt: 'Charutos/Cigarrilhas', en: 'Cigars/Little cigars' },
-  e_cigarettes: { pt: 'Cigarros eletrônicos', en: 'E-cigarettes / Vapes' },
-  htp: { pt: 'Tabaco aquecido (HTP)', en: 'Heated tobacco (HTP)' },
-  nicotine_pouches: { pt: 'Sachês de nicotina', en: 'Nicotine pouches' },
-  heated_herbal: { pt: 'Ervas aquecidas', en: 'Heated herbal products' },
-  flavour_accessories: { pt: 'Cápsulas/Acessórios', en: 'Flavour capsules/accessories' },
+  ryo: { pt: 'Tabaco para enrolar', en: 'Roll-your-own (RYO)' },
+  cigars: { pt: 'Charutos e cigarrilhas', en: 'Cigars / Little cigars' },
+  pipe_tobacco: { pt: 'Tabaco para cachimbo', en: 'Pipe tobacco' },
   shisha: { pt: 'Narguilé / Shisha', en: 'Shisha / Waterpipe' },
+  htp: { pt: 'Tabaco aquecido (HTP)', en: 'Heated tobacco (HTP)' },
+  heated_herbal: { pt: 'Produtos herbais aquecidos', en: 'Heated herbal products' },
+  e_cigarettes_nicotine: { pt: 'Vapes com nicotina', en: 'E-cigarettes (with nicotine)' },
+  e_cigarettes_nicotine_free: { pt: 'Vapes sem nicotina (0 mg)', en: 'E-cigarettes (0 mg / nicotine-free)' },
+  smokeless_tobacco: { pt: 'Tabaco sem fumaça', en: 'Smokeless tobacco' },
+  nicotine_pouches: { pt: 'Sachês de nicotina', en: 'Nicotine pouches' },
+  other_oral_nicotine: { pt: 'Outros orais de nicotina', en: 'Other oral nicotine' },
+  herbal_smoking: { pt: 'Cigarros herbais', en: 'Herbal cigarettes' },
+  flavour_capsules: { pt: 'Cápsulas de sabor', en: 'Flavour capsules' },
+  flavour_accessories_external: { pt: 'Acessórios externos de sabor', en: 'External flavour accessories' },
+  // Legacy aliases for Radar items
+  e_cigarettes: { pt: 'Cigarros eletrônicos', en: 'E-cigarettes / Vapes' },
+  flavour_accessories: { pt: 'Cápsulas/Acessórios', en: 'Flavour capsules/accessories' },
   smokeless: { pt: 'Tabaco sem fumaça', en: 'Smokeless tobacco' },
   all_tobacco: { pt: 'Todos os produtos de tabaco', en: 'All tobacco products' },
 };
+
+const PRODUCT_SCOPE_LABELS = {
+  all_tobacco: {
+    pt: 'Lei geral: todos os produtos de tabaco',
+    en: 'Broad law: all tobacco products',
+  },
+  all_tobacco_and_nicotine: {
+    pt: 'Lei geral: tabaco e produtos de nicotina',
+    en: 'Broad law: all tobacco & nicotine products',
+  },
+  all_combustible: {
+    pt: 'Lei geral: todo tabaco combustível',
+    en: 'Broad law: all combustible tobacco',
+  },
+};
+
+const PRODUCT_MEASURE_LABELS = {
+  additive_ban_in_force: {
+    pt: 'Restrição de aditivos/sabores (em vigor)',
+    en: 'Additive/flavour restriction (in force)',
+    cls: 'badge-slate',
+  },
+  product_banned_outright: {
+    pt: 'Proibição total do produto',
+    en: 'Product banned outright',
+    cls: 'badge-red',
+  },
+  enacted_pending: {
+    pt: 'Promulgada / pendente / habilitadora',
+    en: 'Enacted / pending / enabling',
+    cls: 'badge-purple',
+  },
+  subnational_only: {
+    pt: 'Apenas subnacional',
+    en: 'Subnational only',
+    cls: 'badge-blue',
+  },
+  explicitly_exempted: {
+    pt: 'Explicitamente isento',
+    en: 'Explicitly exempted',
+    cls: 'badge-amber',
+  },
+};
+
+function getJurisdictionProductBuckets(j, includeBroadScope = true) {
+  const mat = j.product_matrix || {};
+  const buckets = {
+    additive_ban_in_force: new Set(mat.additive_ban_in_force || []),
+    product_banned_outright: new Set(mat.product_banned_outright || []),
+    enacted_pending: new Set(mat.enacted_pending || []),
+    subnational_only: new Set(mat.subnational_only || []),
+    explicitly_exempted: new Set(mat.explicitly_exempted || []),
+  };
+  if (includeBroadScope && j.coverage_scope && j.coverage_scope !== 'specific_products') {
+    const exp = j.coverage_scope === 'all_combustible' ? ALL_COMBUSTIBLE_EXPANSION : ALL_TOBACCO_EXPANSION;
+    const targetBucket = j.status === 'enacted_not_operative' ? 'enacted_pending' : 'additive_ban_in_force';
+    for (const p of exp) {
+      if (!buckets.explicitly_exempted.has(p)) {
+        buckets[targetBucket].add(p);
+      }
+    }
+  }
+  return buckets;
+}
+
+function resolveProductFilterKeys(productVal) {
+  if (!productVal || productVal === 'all') return ALL_PRODUCT_KEYS;
+  if (productVal.startsWith('group:')) {
+    return PRODUCT_GROUPS[productVal.slice(6)] || ALL_PRODUCT_KEYS;
+  }
+  return [productVal];
+}
+
+function matchesProductFilter(j, productVal = 'all', measureMode = 'all_regulated', includeBroadScope = true) {
+  const prod = productVal || 'all';
+  const mode = measureMode || 'all_regulated';
+  if (prod === 'all' && mode === 'all_regulated') return true;
+  const targets = resolveProductFilterKeys(prod);
+  const buckets = getJurisdictionProductBuckets(j, includeBroadScope);
+  if (mode === 'all_regulated') {
+    const active = [
+      buckets.additive_ban_in_force,
+      buckets.product_banned_outright,
+      buckets.enacted_pending,
+      buckets.subnational_only,
+    ];
+    return targets.some((tKey) => active.some((set) => set.has(tKey)));
+  }
+  const bucket = buckets[mode];
+  if (!bucket) return true;
+  return targets.some((tKey) => bucket.has(tKey));
+}
+
+function getJurisdictionProductSearchText(j) {
+  const parts = [];
+  if (j.coverage_scope && PRODUCT_SCOPE_LABELS[j.coverage_scope]) {
+    parts.push(PRODUCT_SCOPE_LABELS[j.coverage_scope].en, PRODUCT_SCOPE_LABELS[j.coverage_scope].pt);
+  }
+  const mat = j.product_matrix || {};
+  for (const lst of Object.values(mat)) {
+    for (const p of lst || []) {
+      const lbl = PRODUCT_LABELS[p];
+      if (lbl) parts.push(p, lbl.en, lbl.pt);
+    }
+  }
+  return parts.join(' ');
+}
 
 const STATUS_LABELS = {
   in_force: { pt: 'Em vigor', en: 'In force', cls: 'badge-green' },
@@ -811,6 +994,9 @@ function matchesFilters(j) {
       j.has_local_litigation ? 'local litigation injunctions litígios liminares locais' : '',
       (j.subnational_entries || []).join(' '),
       (j.products_covered || []).join(' '),
+      getJurisdictionProductSearchText(j),
+      j.products_note_en || '',
+      j.products_note_pt || '',
     ]
       .join(' ')
       .toLowerCase();
@@ -823,7 +1009,7 @@ function matchesFilters(j) {
   }
   if (f.menthol !== 'all' && j.menthol_status !== f.menthol) return false;
   if (f.who !== 'all' && j.who_region !== f.who) return false;
-  if (f.product !== 'all' && !(j.products_covered || []).includes(f.product)) return false;
+  if (!matchesProductFilter(j, f.product, f.productMode, f.includeBroadScope)) return false;
   if (f.status === 'local_litigation') {
     if (!j.has_local_litigation) return false;
   } else if (f.status !== 'all' && j.status !== f.status) {
@@ -1847,13 +2033,43 @@ function openCountryDrawer(iso) {
     ['packaging_labelling', state.lang === 'pt' ? 'Embalagem/Rotulagem' : 'Packaging/Labelling'],
   ];
 
-  const productKeys = (j.products_covered || []).includes('all_tobacco')
-    ? (j.products_covered || []).filter((p) => p !== 'cigarettes')
-    : (j.products_covered || []);
   const productsNote = state.lang === 'pt' ? j.products_note_pt : j.products_note_en;
-  const productsHtml = productKeys
-    .map((p) => `<span class="badge badge-slate">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
-    .join(' ') + (productsNote ? `<p class="muted-note mt-8">${escapeHtml(productsNote)}</p>` : '');
+  const scopeInfo = j.coverage_scope && PRODUCT_SCOPE_LABELS[j.coverage_scope];
+  const scopeBadgeHtml = scopeInfo
+    ? `<div class="drawer-prod-pills"><span class="badge badge-navy">${escapeHtml(scopeInfo[state.lang])}</span></div>`
+    : '';
+  const mat = j.product_matrix || {};
+  const measureOrder = [
+    'additive_ban_in_force',
+    'product_banned_outright',
+    'enacted_pending',
+    'subnational_only',
+    'explicitly_exempted',
+  ];
+  const matrixGroupsHtml = measureOrder
+    .map((mKey) => {
+      const items = mat[mKey] || [];
+      if (!items.length) return '';
+      const mInfo = PRODUCT_MEASURE_LABELS[mKey];
+      const pills = items
+        .map((p) => `<span class="badge ${mInfo.cls}">${escapeHtml(PRODUCT_LABELS[p]?.[state.lang] || p)}</span>`)
+        .join('');
+      return `
+        <div class="drawer-prod-group">
+          <span class="drawer-prod-group-label">${escapeHtml(mInfo[state.lang])}</span>
+          <div class="drawer-prod-pills">${pills}</div>
+        </div>
+      `;
+    })
+    .filter(Boolean)
+    .join('');
+  const productsHtml = `
+    <div class="drawer-products-wrap">
+      ${scopeBadgeHtml}
+      ${matrixGroupsHtml}
+      ${productsNote ? `<p class="muted-note mt-4">${escapeHtml(productsNote)}</p>` : ''}
+    </div>
+  `;
 
   const matchingNews = getCountryRecentAlerts(j);
   const radarUpdatedDate = (state.newsData?.metadata?.generated_at_utc || '').slice(0, 10);
@@ -1961,7 +2177,7 @@ function openCountryDrawer(iso) {
 
         <div class="drawer-meta-card">
           <h3>${state.lang === 'pt' ? 'Produtos Abrangidos' : 'Products Covered'}</h3>
-          <div style="display:flex;gap:5px;flex-wrap:wrap;">${productsHtml}</div>
+          ${productsHtml}
         </div>
       </div>
     </div>
@@ -2037,10 +2253,14 @@ function getDirectoryFilteredRows() {
     } else if (stFilter !== 'all' && j.status !== stFilter) {
       return false;
     }
+    if (!matchesProductFilter(j, state.dirProductFilter, state.dirProductMode, state.dirIncludeBroadScope)) {
+      return false;
+    }
     if (!q) return true;
     const stInfo = STATUS_LABELS[j.status] || { pt: j.status, en: j.status };
     const localLitWords = j.has_local_litigation ? 'local litigation injunctions litígios liminares locais' : '';
-    return `${j.iso3} ${j.name_en} ${j.name_pt} ${j.who_region} ${j.regional_bloc || ''} ${stInfo.en} ${stInfo.pt} ${localLitWords} ${j.legal_notes_en || ''} ${j.legal_notes_pt || ''} ${j.local_litigation_note_en || ''} ${j.local_litigation_note_pt || ''} ${j.national_summary_pt} ${j.national_summary_en}`
+    const prodWords = getJurisdictionProductSearchText(j);
+    return `${j.iso3} ${j.name_en} ${j.name_pt} ${j.who_region} ${j.regional_bloc || ''} ${stInfo.en} ${stInfo.pt} ${localLitWords} ${prodWords} ${j.legal_notes_en || ''} ${j.legal_notes_pt || ''} ${j.local_litigation_note_en || ''} ${j.local_litigation_note_pt || ''} ${j.national_summary_pt} ${j.national_summary_en}`
       .toLowerCase()
       .includes(q);
   });
@@ -2188,7 +2408,21 @@ function buildExportPayload(rows) {
     const nationalSummary = (isPt ? j.national_summary_pt : j.national_summary_en) || '';
     const regionalBaseline = (isPt ? (j.regional_baseline_pt || j.regional_baseline_en) : j.regional_baseline_en) || '';
     const mentholNote = (isPt ? j.menthol_note_pt : j.menthol_note_en) || '';
-    const products = (j.products_covered || []).map((p) => PRODUCT_LABELS[p]?.[lang] || p);
+    const products = [];
+    if (j.coverage_scope && PRODUCT_SCOPE_LABELS[j.coverage_scope]) {
+      products.push(PRODUCT_SCOPE_LABELS[j.coverage_scope][lang]);
+    }
+    const mat = j.product_matrix || {};
+    for (const mKey of ['additive_ban_in_force', 'product_banned_outright', 'enacted_pending', 'subnational_only', 'explicitly_exempted']) {
+      const lst = mat[mKey] || [];
+      if (lst.length) {
+        const names = lst.map((p) => PRODUCT_LABELS[p]?.[lang] || p).join(', ');
+        products.push(`${PRODUCT_MEASURE_LABELS[mKey][lang]}: ${names}`);
+      }
+    }
+    const productMatrixFormatted = Object.fromEntries(
+      Object.entries(mat).map(([k, lst]) => [k, (lst || []).map((p) => PRODUCT_LABELS[p]?.[lang] || p)])
+    );
     const subnational = ((isPt && j.subnational_entries_pt && j.subnational_entries_pt.length)
       ? j.subnational_entries_pt
       : (j.subnational_entries || [])).map((s) => String(s || '').trim()).filter(Boolean);
@@ -2242,7 +2476,9 @@ function buildExportPayload(rows) {
       menthol_note: mentholNote,
       national_summary: nationalSummary,
       regional_baseline: regionalBaseline,
+      coverage_scope: j.coverage_scope || 'specific_products',
       products_covered: products,
+      product_matrix: productMatrixFormatted,
       subnational_entries: subnational,
       recent_radar_alerts: recentAlerts,
       reference_ids: resolvedRefs.map((r) => r.id),
@@ -4060,6 +4296,10 @@ function applyLanguage() {
     el.setAttribute('aria-label', t(el.dataset.i18nAria));
   });
 
+  document.querySelectorAll('[data-i18n-label]').forEach((el) => {
+    el.setAttribute('label', t(el.dataset.i18nLabel));
+  });
+
   document.getElementById('btn-lang-pt').classList.toggle('active', state.lang === 'pt');
   document.getElementById('btn-lang-en').classList.toggle('active', state.lang === 'en');
 
@@ -4462,6 +4702,14 @@ function bindEvents() {
     state.filters.product = e.target.value;
     renderSidebarAndMap();
   });
+  document.getElementById('filter-product-mode').addEventListener('change', (e) => {
+    state.filters.productMode = e.target.value;
+    renderSidebarAndMap();
+  });
+  document.getElementById('filter-include-broad-scope').addEventListener('change', (e) => {
+    state.filters.includeBroadScope = e.target.checked;
+    renderSidebarAndMap();
+  });
   document.getElementById('filter-status').addEventListener('change', (e) => {
     state.filters.status = e.target.value;
     renderSidebarAndMap();
@@ -4472,13 +4720,25 @@ function bindEvents() {
   });
 
   document.getElementById('btn-reset-filters').addEventListener('click', () => {
-    state.filters = { search: '', taxonomy: new Set(), menthol: 'all', who: 'all', product: 'all', status: 'all', only2025: false };
+    state.filters = {
+      search: '',
+      taxonomy: new Set(),
+      menthol: 'all',
+      who: 'all',
+      product: 'all',
+      productMode: 'all_regulated',
+      includeBroadScope: true,
+      status: 'all',
+      only2025: false,
+    };
     state.legendFocus = null;
     document.getElementById('map-search-input').value = '';
     document.querySelectorAll('#filter-taxonomy-group input').forEach((c) => (c.checked = false));
     document.getElementById('filter-menthol').value = 'all';
     document.getElementById('filter-who').value = 'all';
     document.getElementById('filter-product').value = 'all';
+    document.getElementById('filter-product-mode').value = 'all_regulated';
+    document.getElementById('filter-include-broad-scope').checked = true;
     document.getElementById('filter-status').value = 'all';
     document.getElementById('filter-only-2025').checked = false;
     renderSidebarAndMap();
@@ -4496,6 +4756,18 @@ function bindEvents() {
 
   document.getElementById('dir-search').addEventListener('input', (e) => {
     state.dirSearch = e.target.value;
+    renderDirectory();
+  });
+  document.getElementById('dir-product-filter').addEventListener('change', (e) => {
+    state.dirProductFilter = e.target.value;
+    renderDirectory();
+  });
+  document.getElementById('dir-product-mode').addEventListener('change', (e) => {
+    state.dirProductMode = e.target.value;
+    renderDirectory();
+  });
+  document.getElementById('dir-include-broad-scope').addEventListener('change', (e) => {
+    state.dirIncludeBroadScope = e.target.checked;
     renderDirectory();
   });
   document.getElementById('dir-status-filter').addEventListener('change', (e) => {

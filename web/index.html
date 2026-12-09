@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261203f" />
+  <link rel="stylesheet" href="styles.css?v=20261209a" />
 </head>
 <body>
   <header class="topbar">
@@ -140,16 +140,49 @@
             <label for="filter-product" class="filter-label" data-i18n="filter_product">Product Scope</label>
             <select id="filter-product" class="input-control">
               <option value="all" data-i18n="opt_prod_all">All products</option>
-              <option value="cigarettes" data-i18n="opt_prod_cigarettes">Conventional cigarettes</option>
-              <option value="e_cigarettes" data-i18n="opt_prod_e_cigarettes">E-cigarettes / Vapes</option>
-              <option value="htp" data-i18n="opt_prod_htp">Heated tobacco products (HTP)</option>
-              <option value="nicotine_pouches" data-i18n="opt_prod_nicotine_pouches">Nicotine pouches</option>
-              <option value="flavour_accessories" data-i18n="opt_prod_flavour_accessories">Flavour capsules / accessories</option>
-              <option value="ryo" data-i18n="opt_prod_ryo">Roll-your-own tobacco (RYO)</option>
-              <option value="cigars" data-i18n="opt_prod_cigars">Cigars / Little cigars</option>
-              <option value="shisha" data-i18n="opt_prod_shisha">Shisha / Waterpipe</option>
-              <option value="smokeless" data-i18n="opt_prod_smokeless">Smokeless tobacco</option>
+              <optgroup label="Combustible Tobacco" data-i18n-label="opt_grp_combustible">
+                <option value="group:combustible" data-i18n="opt_grp_all_combustible">All combustible tobacco</option>
+                <option value="cigarettes" data-i18n="opt_prod_cigarettes">Conventional cigarettes</option>
+                <option value="ryo" data-i18n="opt_prod_ryo">Roll-your-own tobacco (RYO)</option>
+                <option value="cigars" data-i18n="opt_prod_cigars">Cigars / Little cigars</option>
+                <option value="pipe_tobacco" data-i18n="opt_prod_pipe_tobacco">Pipe tobacco</option>
+                <option value="shisha" data-i18n="opt_prod_shisha">Shisha / Waterpipe</option>
+              </optgroup>
+              <optgroup label="Heated Products" data-i18n-label="opt_grp_heated">
+                <option value="group:heated" data-i18n="opt_grp_all_heated">All heated products</option>
+                <option value="htp" data-i18n="opt_prod_htp">Heated tobacco products (HTP)</option>
+                <option value="heated_herbal" data-i18n="opt_prod_heated_herbal">Heated herbal products</option>
+              </optgroup>
+              <optgroup label="Electronic Cigarettes / Vapes" data-i18n-label="opt_grp_electronic">
+                <option value="group:electronic" data-i18n="opt_grp_all_electronic">All e-cigarettes / vapes</option>
+                <option value="e_cigarettes_nicotine" data-i18n="opt_prod_e_cigarettes_nicotine">E-cigarettes / Vapes (with nicotine)</option>
+                <option value="e_cigarettes_nicotine_free" data-i18n="opt_prod_e_cigarettes_nicotine_free">E-cigarettes / Vapes (nicotine-free / 0 mg)</option>
+              </optgroup>
+              <optgroup label="Smokeless &amp; Oral Nicotine" data-i18n-label="opt_grp_oral_smokeless">
+                <option value="group:oral_smokeless" data-i18n="opt_grp_all_oral_smokeless">All smokeless &amp; oral nicotine</option>
+                <option value="smokeless_tobacco" data-i18n="opt_prod_smokeless_tobacco">Smokeless tobacco</option>
+                <option value="nicotine_pouches" data-i18n="opt_prod_nicotine_pouches">Nicotine pouches</option>
+                <option value="other_oral_nicotine" data-i18n="opt_prod_other_oral_nicotine">Other oral nicotine products</option>
+              </optgroup>
+              <optgroup label="Herbal Smoking &amp; Flavour Accessories" data-i18n-label="opt_grp_herbal_accessories">
+                <option value="group:herbal_accessories" data-i18n="opt_grp_all_herbal_accessories">All herbal smoking &amp; accessories</option>
+                <option value="herbal_smoking" data-i18n="opt_prod_herbal_smoking">Herbal cigarettes</option>
+                <option value="flavour_capsules" data-i18n="opt_prod_flavour_capsules">Flavour capsules (in-filter)</option>
+                <option value="flavour_accessories_external" data-i18n="opt_prod_flavour_accessories_external">External flavour accessories (cards/filters/papers)</option>
+              </optgroup>
             </select>
+            <select id="filter-product-mode" class="input-control mt-6" data-i18n-aria="filter_product_mode_aria" aria-label="Product measure type">
+              <option value="all_regulated" data-i18n="opt_pmode_all">Measure: Any regulated</option>
+              <option value="additive_ban_in_force" data-i18n="opt_pmode_in_force">Measure: Additive/flavour restriction (in force)</option>
+              <option value="product_banned_outright" data-i18n="opt_pmode_banned">Measure: Product banned outright</option>
+              <option value="enacted_pending" data-i18n="opt_pmode_pending">Measure: Enacted / pending / enabling</option>
+              <option value="subnational_only" data-i18n="opt_pmode_subnational">Measure: Subnational only</option>
+              <option value="explicitly_exempted" data-i18n="opt_pmode_exempted">Measure: Explicitly exempted</option>
+            </select>
+            <label class="chk-item mt-6">
+              <input type="checkbox" id="filter-include-broad-scope" checked />
+              <span data-i18n="include_broad_scope">Include broad laws ("all tobacco products")</span>
+            </label>
           </div>
 
           <div class="filter-block">
@@ -213,6 +246,51 @@
             <button id="btn-help-taxonomy-dir" class="help-pill-btn" type="button" data-i18n-title="btn_cat_guide_title" title="Open quick guide to regulatory categories"><svg class="help-pill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg><span data-i18n="btn_cat_guide">Understand categories</span></button>
           </div>
           <div class="panel-actions">
+            <select id="dir-product-filter" class="input-control input-sm" data-i18n-aria="filter_product" aria-label="Product Scope">
+              <option value="all" data-i18n="opt_prod_all">All products</option>
+              <optgroup label="Combustible Tobacco" data-i18n-label="opt_grp_combustible">
+                <option value="group:combustible" data-i18n="opt_grp_all_combustible">All combustible tobacco</option>
+                <option value="cigarettes" data-i18n="opt_prod_cigarettes">Conventional cigarettes</option>
+                <option value="ryo" data-i18n="opt_prod_ryo">Roll-your-own tobacco (RYO)</option>
+                <option value="cigars" data-i18n="opt_prod_cigars">Cigars / Little cigars</option>
+                <option value="pipe_tobacco" data-i18n="opt_prod_pipe_tobacco">Pipe tobacco</option>
+                <option value="shisha" data-i18n="opt_prod_shisha">Shisha / Waterpipe</option>
+              </optgroup>
+              <optgroup label="Heated Products" data-i18n-label="opt_grp_heated">
+                <option value="group:heated" data-i18n="opt_grp_all_heated">All heated products</option>
+                <option value="htp" data-i18n="opt_prod_htp">Heated tobacco products (HTP)</option>
+                <option value="heated_herbal" data-i18n="opt_prod_heated_herbal">Heated herbal products</option>
+              </optgroup>
+              <optgroup label="Electronic Cigarettes / Vapes" data-i18n-label="opt_grp_electronic">
+                <option value="group:electronic" data-i18n="opt_grp_all_electronic">All e-cigarettes / vapes</option>
+                <option value="e_cigarettes_nicotine" data-i18n="opt_prod_e_cigarettes_nicotine">E-cigarettes / Vapes (with nicotine)</option>
+                <option value="e_cigarettes_nicotine_free" data-i18n="opt_prod_e_cigarettes_nicotine_free">E-cigarettes / Vapes (nicotine-free / 0 mg)</option>
+              </optgroup>
+              <optgroup label="Smokeless &amp; Oral Nicotine" data-i18n-label="opt_grp_oral_smokeless">
+                <option value="group:oral_smokeless" data-i18n="opt_grp_all_oral_smokeless">All smokeless &amp; oral nicotine</option>
+                <option value="smokeless_tobacco" data-i18n="opt_prod_smokeless_tobacco">Smokeless tobacco</option>
+                <option value="nicotine_pouches" data-i18n="opt_prod_nicotine_pouches">Nicotine pouches</option>
+                <option value="other_oral_nicotine" data-i18n="opt_prod_other_oral_nicotine">Other oral nicotine products</option>
+              </optgroup>
+              <optgroup label="Herbal Smoking &amp; Flavour Accessories" data-i18n-label="opt_grp_herbal_accessories">
+                <option value="group:herbal_accessories" data-i18n="opt_grp_all_herbal_accessories">All herbal smoking &amp; accessories</option>
+                <option value="herbal_smoking" data-i18n="opt_prod_herbal_smoking">Herbal cigarettes</option>
+                <option value="flavour_capsules" data-i18n="opt_prod_flavour_capsules">Flavour capsules (in-filter)</option>
+                <option value="flavour_accessories_external" data-i18n="opt_prod_flavour_accessories_external">External flavour accessories (cards/filters/papers)</option>
+              </optgroup>
+            </select>
+            <select id="dir-product-mode" class="input-control input-sm" data-i18n-aria="filter_product_mode_aria" aria-label="Product measure type">
+              <option value="all_regulated" data-i18n="opt_pmode_all">Measure: Any regulated</option>
+              <option value="additive_ban_in_force" data-i18n="opt_pmode_in_force">Measure: Additive/flavour restriction (in force)</option>
+              <option value="product_banned_outright" data-i18n="opt_pmode_banned">Measure: Product banned outright</option>
+              <option value="enacted_pending" data-i18n="opt_pmode_pending">Measure: Enacted / pending / enabling</option>
+              <option value="subnational_only" data-i18n="opt_pmode_subnational">Measure: Subnational only</option>
+              <option value="explicitly_exempted" data-i18n="opt_pmode_exempted">Measure: Explicitly exempted</option>
+            </select>
+            <label class="chk-item dir-product-chk">
+              <input type="checkbox" id="dir-include-broad-scope" checked />
+              <span data-i18n="include_broad_scope_short">Include broad laws</span>
+            </label>
             <select id="dir-status-filter" class="input-control input-sm" data-i18n-aria="filter_status" aria-label="Legal Status">
               <option value="all" data-i18n="opt_dir_status_all">All legal statuses</option>
               <option value="in_force" data-i18n="opt_status_in_force">In force</option>
@@ -662,6 +740,6 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261208b"></script>
+  <script src="app.js?v=20261209a"></script>
 </body>
 </html>
