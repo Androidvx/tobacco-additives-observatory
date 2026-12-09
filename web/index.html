@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261209d" />
+  <link rel="stylesheet" href="styles.css?v=20261209e" />
 </head>
 <body>
   <header class="topbar">
@@ -203,6 +203,7 @@
             <button id="btn-export-map-png" class="map-tool-btn" type="button" data-i18n-title="export_png_title" title="Export high-resolution PNG">PNG ↓</button>
             <button id="btn-export-map-svg" class="map-tool-btn" type="button" data-i18n-title="export_svg_title" title="Export vector SVG">SVG ↓</button>
             <button id="btn-reset-zoom-map" class="map-tool-btn map-tool-btn-reset" type="button" data-i18n="reset_zoom_map" data-i18n-title="reset_zoom_map" title="Reset Zoom">Reset Zoom</button>
+            <div id="map-match-count" class="map-match-pill" aria-live="polite">63 of 63 jurisdictions</div>
           </div>
           <div id="map" class="d3-map-canvas" data-i18n-aria="map_aria" aria-label="Interactive world map of additive regulations">
             <svg id="d3-map-svg"></svg>
@@ -727,6 +728,6 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261209f"></script>
+  <script src="app.js?v=20261209g"></script>
 </body>
 </html>

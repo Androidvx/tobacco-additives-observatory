@@ -549,6 +549,26 @@ code {
   justify-self: start;
 }
 
+.map-match-pill {
+  grid-column: 1 / -1;
+  justify-self: end;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--navy);
+  box-shadow: var(--shadow-sm);
+  white-space: nowrap;
+}
+
+.map-match-pill.is-filtered {
+  background: #e0f2fe;
+  border-color: #7dd3fc;
+  color: #0369a1;
+}
+
 .map-attribution {
   position: absolute;
   bottom: 10px;
@@ -1850,6 +1870,10 @@ code {
   .map-tool-btn {
     padding: 5px 7px;
     font-size: 0.72rem;
+  }
+  .map-match-pill {
+    font-size: 0.71rem;
+    padding: 3px 9px;
   }
   .map-legend {
     position: static;

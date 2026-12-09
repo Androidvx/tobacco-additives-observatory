@@ -1706,10 +1706,17 @@ function renderSidebarAndMap() {
       .attr('stroke-width', (1.6 * invSqrt).toFixed(2));
   }
 
-  document.getElementById('sidebar-match-count').textContent =
+  const totalCount = state.policies.jurisdictions.length;
+  const matchText =
     state.lang === 'pt'
-      ? `${filtered.length} de ${state.policies.jurisdictions.length} jurisdições`
-      : `${filtered.length} of ${state.policies.jurisdictions.length} jurisdictions`;
+      ? `${filtered.length} de ${totalCount} jurisdições`
+      : `${filtered.length} of ${totalCount} jurisdictions`;
+  document.getElementById('sidebar-match-count').textContent = matchText;
+  const mapCountEl = document.getElementById('map-match-count');
+  if (mapCountEl) {
+    mapCountEl.textContent = matchText;
+    mapCountEl.classList.toggle('is-filtered', filtered.length < totalCount);
+  }
 
   const sortedFiltered = [...filtered].sort((a, b) => compareJurisdictionsByName(a, b, true));
   const listEl = document.getElementById('sidebar-country-list');
