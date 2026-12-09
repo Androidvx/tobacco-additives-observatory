@@ -552,21 +552,24 @@ code {
 .map-match-pill {
   grid-column: 1 / -1;
   justify-self: end;
-  background: rgba(255, 255, 255, 0.96);
-  border: 1px solid var(--border);
+  margin-top: 10px;
+  background: var(--navy);
+  border: 1.5px solid #38bdf8;
   border-radius: 999px;
-  padding: 4px 11px;
-  font-size: 0.76rem;
+  padding: 6px 14px;
+  font-size: 0.86rem;
   font-weight: 700;
-  color: var(--navy);
-  box-shadow: var(--shadow-sm);
+  letter-spacing: 0.01em;
+  color: #ffffff;
+  box-shadow: var(--shadow-md);
   white-space: nowrap;
 }
 
 .map-match-pill.is-filtered {
-  background: #e0f2fe;
-  border-color: #7dd3fc;
-  color: #0369a1;
+  background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+  border-color: #bae6fd;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35);
 }
 
 .map-attribution {
@@ -1872,8 +1875,9 @@ code {
     font-size: 0.72rem;
   }
   .map-match-pill {
-    font-size: 0.71rem;
-    padding: 3px 9px;
+    font-size: 0.78rem;
+    padding: 4px 11px;
+    margin-top: 4px;
   }
   .map-legend {
     position: static;
