@@ -2648,11 +2648,24 @@ function getExportTargetJurisdictions() {
   return allOrdered;
 }
 
+function formatVancouverDownloadDate(isoDate, lang) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(isoDate || '');
+  if (!m) return isoDate || '';
+  const year = Number(m[1]);
+  const monthIdx = Number(m[2]) - 1;
+  const day = Number(m[3]);
+  const ptAbbr = ['jan.', 'fev.', 'mar.', 'abr.', 'mai.', 'jun.', 'jul.', 'ago.', 'set.', 'out.', 'nov.', 'dez.'];
+  const enAbbr = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  if (lang === 'pt') return `${day} ${ptAbbr[monthIdx] || ''} ${year}`;
+  return `${year} ${enAbbr[monthIdx] || ''} ${day}`;
+}
+
 function buildExportPayload(rows) {
   const lang = state.lang;
   const isPt = lang === 'pt';
   const todayIso = getLocalIsoDate();
   const lastUpdatedIso = getLastUpdatedDateIso();
+  const radarUpdatedDate = (state.newsData?.metadata?.generated_at_utc || '').slice(0, 10);
   const bibMap = new Map();
 
   const jurisdictions = rows.map((j) => {
@@ -2660,6 +2673,7 @@ function buildExportPayload(rows) {
     const stInfo = STATUS_LABELS[j.status] || { pt: j.status, en: j.status };
     const menInfo = getMentholBadgeInfo(j);
     const legalNote = (isPt ? (j.legal_notes_pt || j.legal_notes_en) : j.legal_notes_en) || '';
+    const localLitNote = (isPt ? (j.local_litigation_note_pt || j.local_litigation_note_en) : j.local_litigation_note_en) || '';
     const updateSummary = j.has_2025_2026_update
       ? ((isPt ? j.update_2025_2026_summary_pt : j.update_2025_2026_summary_en) || '')
       : '';
@@ -2668,16 +2682,25 @@ function buildExportPayload(rows) {
     const regionalBaseline = (isPt ? (j.regional_baseline_pt || j.regional_baseline_en) : j.regional_baseline_en) || '';
     const mentholNote = (isPt ? j.menthol_note_pt : j.menthol_note_en) || '';
     const productsNote = (isPt ? (j.products_note_pt || j.products_note_en) : (j.products_note_en || j.products_note_pt)) || '';
+    const coverageScopeLabel = j.coverage_scope && PRODUCT_SCOPE_LABELS[j.coverage_scope]
+      ? PRODUCT_SCOPE_LABELS[j.coverage_scope][lang]
+      : '';
     const products = [];
-    if (j.coverage_scope && PRODUCT_SCOPE_LABELS[j.coverage_scope]) {
-      products.push(PRODUCT_SCOPE_LABELS[j.coverage_scope][lang]);
+    if (coverageScopeLabel) {
+      products.push(coverageScopeLabel);
     }
     const mat = j.product_matrix || {};
+    const productMatrixEntries = [];
     for (const mKey of ['additive_ban_in_force', 'product_banned_outright', 'enacted_pending', 'subnational_only', 'explicitly_exempted']) {
       const lst = mat[mKey] || [];
       if (lst.length) {
-        const names = lst.map((p) => PRODUCT_LABELS[p]?.[lang] || p).join(', ');
-        products.push(`${PRODUCT_MEASURE_LABELS[mKey][lang]}: ${names}`);
+        const namesList = lst.map((p) => PRODUCT_LABELS[p]?.[lang] || p);
+        products.push(`${PRODUCT_MEASURE_LABELS[mKey][lang]}: ${namesList.join(', ')}`);
+        productMatrixEntries.push({
+          measure_key: mKey,
+          measure_label: PRODUCT_MEASURE_LABELS[mKey][lang],
+          products: namesList,
+        });
       }
     }
     const productMatrixFormatted = Object.fromEntries(
@@ -2713,6 +2736,7 @@ function buildExportPayload(rows) {
       name_pt: j.name_pt,
       who_region: j.who_region,
       regional_bloc: j.regional_bloc || '',
+      governance_levels: Array.isArray(j.governance_levels) ? j.governance_levels : [],
       status: j.status,
       has_local_litigation: Boolean(j.has_local_litigation),
       status_label: j.has_local_litigation
@@ -2722,6 +2746,7 @@ function buildExportPayload(rows) {
       last_update_year: j.last_update_year,
       has_2025_2026_update: Boolean(j.has_2025_2026_update),
       legal_note: legalNote,
+      local_litigation_note: localLitNote,
       update_2025_2026_summary: updateSummary,
       taxonomy_2024: {
         packaging_labelling: Boolean(tx.packaging_labelling),
@@ -2737,9 +2762,11 @@ function buildExportPayload(rows) {
       national_summary: nationalSummary,
       regional_baseline: regionalBaseline,
       coverage_scope: j.coverage_scope || 'specific_products',
+      coverage_scope_label: coverageScopeLabel,
       products_covered: products,
       products_note: productsNote,
       product_matrix: productMatrixFormatted,
+      product_matrix_entries: productMatrixEntries,
       subnational_entries: subnational,
       recent_radar_alerts: recentAlerts,
       reference_ids: resolvedRefs.map((r) => r.id),
@@ -2749,8 +2776,10 @@ function buildExportPayload(rows) {
 
   const bibliography = [...bibMap.values()].sort((a, b) => a.id - b.id);
   const formats = getCitationFormats(lang);
-  const apaCite = formats.find((f) => f.style.startsWith('APA'))?.plain || '';
-  const abntCite = formats.find((f) => f.style.startsWith('ABNT'))?.plain || '';
+  const vancouverRaw = formats.find((f) => f.style.startsWith('Vancouver'))?.plain || '';
+  const vancouverCite = isPt
+    ? vancouverRaw.replace('[citado em data]', `[citado em ${formatVancouverDownloadDate(todayIso, 'pt')}]`)
+    : vancouverRaw.replace('[cited date]', `[cited ${formatVancouverDownloadDate(todayIso, 'en')}]`);
 
   return {
     export_metadata: {
@@ -2764,6 +2793,7 @@ function buildExportPayload(rows) {
       original_publication_formatted: formatDateLong(ORIGINAL_PUBLICATION_DATE, lang),
       last_updated_date: lastUpdatedIso,
       last_updated_formatted: formatDateLong(lastUpdatedIso, lang),
+      radar_updated_date: radarUpdatedDate,
       license: lang === 'pt'
         ? 'Dados e Conteúdo: CC BY 4.0 (Atribuição obrigatória) | Código-fonte: MIT'
         : 'Data & Content: CC BY 4.0 (Attribution required) | Source Code: MIT',
@@ -2780,8 +2810,7 @@ function buildExportPayload(rows) {
       } : {}),
       core_methodological_reference:
         'Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies. Tob Control. 2024 Oct 14:tc-2024-058622. doi:10.1136/tc-2024-058622. PMID: 39401890; PMCID: PMC12116206.',
-      suggested_citation_apa: apaCite,
-      suggested_citation_abnt: abntCite,
+      suggested_citation_vancouver: vancouverCite,
     },
     jurisdictions,
     bibliography,
@@ -2852,16 +2881,21 @@ function buildPdfDocDefinition(payload) {
         bibHeading: 'Referências Bibliográficas',
         coreRef: 'Referência Metodológica Central:',
         legalNote: 'Nota Jurídica / Vigência',
+        localLit: 'Litígios / Liminares Locais',
         update2526: 'Atualização 2025–2026',
+        govLevels: 'Níveis de Governança',
         taxonomy: 'Taxonomia (Oliveira da Silva & Bialous, 2024)',
         healthFocus: 'Foco de Risco à Saúde',
         menthol: 'Status do Mentol',
         nationalReg: 'Regulação Nacional',
+        territoryReg: 'Regulação Territorial',
         regionalBase: 'Base Regional',
         products: 'Produtos Abrangidos',
+        productsNote: 'Observação sobre Produtos',
         subnational: 'Nível Subnacional',
         radarAlerts: 'Alertas Recentes do Radar Regulatório',
-        noAlerts: 'Nenhum alerta recente registrado desde 2025.',
+        noAlerts: 'Nenhum alerta regulatório recente identificado no monitoramento desde 2025.',
+        activeFilter: 'Filtro de produtos ativo',
         refsTag: 'Referências citadas',
         pageWord: 'Página',
       }
@@ -2879,16 +2913,21 @@ function buildPdfDocDefinition(payload) {
         bibHeading: 'Bibliographic References',
         coreRef: 'Core Methodological Reference:',
         legalNote: 'Legal / Enforcement Note',
+        localLit: 'Local Litigation / Injunctions',
         update2526: '2025–2026 Update',
+        govLevels: 'Governance Levels',
         taxonomy: 'Taxonomy (Oliveira da Silva & Bialous, 2024)',
         healthFocus: 'Health Concern Focus',
         menthol: 'Menthol Status',
         nationalReg: 'National Regulation',
+        territoryReg: 'Territory-wide Regulation',
         regionalBase: 'Regional Baseline',
         products: 'Products Covered',
+        productsNote: 'Products Note',
         subnational: 'Subnational Level',
         radarAlerts: 'Recent Regulatory Radar Alerts',
-        noAlerts: 'No recent alerts recorded since 2025.',
+        noAlerts: 'No recent regulatory alerts identified since 2025.',
+        activeFilter: 'Active product filter',
         refsTag: 'Cited references',
         pageWord: 'Page',
       };
@@ -2920,6 +2959,35 @@ function buildPdfDocDefinition(payload) {
     ]),
   ];
 
+  const govLabels = {
+    national: isPt ? 'Nacional' : 'National',
+    regional: 'Regional',
+    subnational: isPt ? 'Subnacional' : 'Subnational',
+    territory: isPt ? 'Territorial' : 'Territory-wide',
+  };
+  const measureColors = {
+    additive_ban_in_force: '#0f2942',
+    product_banned_outright: '#991b1b',
+    enacted_pending: '#6b21a8',
+    subnational_only: '#0369a1',
+    explicitly_exempted: '#92400e',
+  };
+  const buildChronoTextNodes = (raw, extraStyle = {}) =>
+    String(raw || '')
+      .split(/\n+/)
+      .map((line) => line.trim())
+      .filter(Boolean)
+      .map((line) => {
+        const yrMatch = /^(\d{4}(?:[–/-]\d{4})?:)\s*(.*)$/.exec(line);
+        if (yrMatch) {
+          return {
+            text: [{ text: `${yrMatch[1]} `, bold: true }, yrMatch[2]],
+            ...extraStyle,
+          };
+        }
+        return { text: line, ...extraStyle };
+      });
+
   const profileBlocks = [];
   payload.jurisdictions.forEach((j, idx) => {
     const yearsSpan = j.year_first_implemented === j.last_update_year
@@ -2932,22 +3000,31 @@ function buildPdfDocDefinition(payload) {
       j.taxonomy_2024.sales_ban ? (isPt ? 'Proibição de Venda' : 'Sales Ban') : null,
       j.taxonomy_2024.packaging_labelling ? (isPt ? 'Embalagem/Rotulagem' : 'Packaging/Labelling') : null,
     ].filter(Boolean);
+    const updateTag = j.has_2025_2026_update ? ` · ${isPt ? 'Atualização 2025–2026' : '2025–2026 Update'}` : '';
 
     const cardItems = [
       {
-        text: `${idx + 1}. ${j.name} · ${j.iso3}${j.regional_bloc ? ' · ' + (j.regional_bloc === 'EU' && isPt ? 'UE' : j.regional_bloc) : ''} — ${j.status_label} (${yearsSpan})`,
+        text: `${idx + 1}. ${j.name} · ${j.iso3} · ${j.who_region}${j.regional_bloc ? ' · ' + (j.regional_bloc === 'EU' && isPt ? 'UE' : j.regional_bloc) : ''} — ${j.status_label}${updateTag} (${yearsSpan})`,
         style: 'countryHeading',
         margin: [0, idx === 0 ? 4 : 12, 0, 4],
       },
     ];
 
+    if (j.governance_levels && j.governance_levels.length) {
+      const govStr = j.governance_levels.map((g) => govLabels[g] || g).join(' · ');
+      cardItems.push({
+        text: [{ text: `${lbl.govLevels}: `, bold: true }, govStr],
+        style: 'mutedText',
+      });
+    }
+
     if (j.legal_note) {
+      const legalParas = buildChronoTextNodes(j.legal_note, { fontSize: 8.5, color: '#78350f', margin: [0, 1, 0, 1] });
       cardItems.push({
         table: {
           widths: ['*'],
           body: [[{
-            text: [{ text: `${lbl.legalNote}: `, bold: true, color: '#92400e' }, { text: j.legal_note, color: '#78350f' }],
-            fontSize: 8.5,
+            stack: [{ text: `${lbl.legalNote}:`, bold: true, fontSize: 8.5, color: '#92400e', margin: [0, 0, 0, 2] }, ...legalParas],
             fillColor: '#fffbeb',
             margin: [6, 4, 6, 4],
           }]],
@@ -2957,13 +3034,29 @@ function buildPdfDocDefinition(payload) {
       });
     }
 
-    if (j.has_2025_2026_update && j.update_2025_2026_summary) {
+    if (j.local_litigation_note && j.local_litigation_note !== j.legal_note) {
+      const litParas = buildChronoTextNodes(j.local_litigation_note, { fontSize: 8.5, color: '#7c2d12', margin: [0, 1, 0, 1] });
       cardItems.push({
         table: {
           widths: ['*'],
           body: [[{
-            text: [{ text: `${lbl.update2526}: `, bold: true, color: '#0369a1' }, { text: j.update_2025_2026_summary, color: '#0c4a6e' }],
-            fontSize: 8.5,
+            stack: [{ text: `${lbl.localLit}:`, bold: true, fontSize: 8.5, color: '#9a3412', margin: [0, 0, 0, 2] }, ...litParas],
+            fillColor: '#fff7ed',
+            margin: [6, 4, 6, 4],
+          }]],
+        },
+        layout: { hLineColor: '#fdba74', vLineColor: '#fdba74', hLineWidth: () => 0.6, vLineWidth: () => 0.6 },
+        margin: [0, 2, 0, 4],
+      });
+    }
+
+    if (j.has_2025_2026_update && j.update_2025_2026_summary) {
+      const updParas = buildChronoTextNodes(j.update_2025_2026_summary, { fontSize: 8.5, color: '#0c4a6e', margin: [0, 1, 0, 1] });
+      cardItems.push({
+        table: {
+          widths: ['*'],
+          body: [[{
+            stack: [{ text: `${lbl.update2526}:`, bold: true, fontSize: 8.5, color: '#0369a1', margin: [0, 0, 0, 2] }, ...updParas],
             fillColor: '#f0f9ff',
             margin: [6, 4, 6, 4],
           }]],
@@ -2996,25 +3089,47 @@ function buildPdfDocDefinition(payload) {
       style: 'bodyText',
     });
 
-    cardItems.push({
-      text: [{ text: `${lbl.nationalReg} (${yearsSpan}): `, bold: true }, j.national_summary],
-      style: 'bodyText',
-    });
+    cardItems.push({ text: `${lbl.products}:`, style: 'subHead' });
+    if (j.coverage_scope_label) {
+      cardItems.push({
+        text: j.coverage_scope_label,
+        fontSize: 8.5,
+        bold: true,
+        color: '#0f2942',
+        margin: [4, 0, 0, 2],
+      });
+    }
+    if (j.product_matrix_entries && j.product_matrix_entries.length) {
+      cardItems.push({
+        ul: j.product_matrix_entries.map((entry) => ({
+          text: [
+            { text: `${entry.measure_label}: `, bold: true, color: measureColors[entry.measure_key] || '#0f2942' },
+            entry.products.join(', '),
+          ],
+          fontSize: 8.2,
+          margin: [0, 1, 0, 1],
+        })),
+        margin: [8, 1, 0, 3],
+      });
+    } else if (!j.coverage_scope_label) {
+      cardItems.push({ text: '—', style: 'bodyText' });
+    }
+    if (j.products_note) {
+      cardItems.push({
+        text: [{ text: `${lbl.productsNote}: `, bold: true }, j.products_note],
+        style: 'mutedText',
+      });
+    }
+
+    const regTitle = (j.iso3 === 'HKG' || j.iso3 === 'BMU') ? lbl.territoryReg : lbl.nationalReg;
+    cardItems.push({ text: `${regTitle} (${yearsSpan}):`, style: 'subHead' });
+    cardItems.push(...buildChronoTextNodes(j.national_summary, { style: 'bodyText', margin: [4, 1, 0, 1.5] }));
 
     if (j.regional_baseline) {
       cardItems.push({
         text: [{ text: `${lbl.regionalBase}: `, bold: true }, j.regional_baseline],
         style: 'mutedText',
       });
-    }
-
-    cardItems.push({
-      text: [{ text: `${lbl.products}: `, bold: true }, j.products_covered.join(', ') || '—'],
-      style: 'bodyText',
-    });
-
-    if (j.products_note) {
-      cardItems.push({ text: j.products_note, style: 'mutedText' });
     }
 
     if (j.subnational_entries.length) {
@@ -3025,7 +3140,10 @@ function buildPdfDocDefinition(payload) {
       });
     }
 
-    cardItems.push({ text: `${lbl.radarAlerts}:`, style: 'subHead' });
+    const radarHeading = m.radar_updated_date
+      ? `${lbl.radarAlerts} (${isPt ? 'atualizado em' : 'updated'} ${m.radar_updated_date}):`
+      : `${lbl.radarAlerts}:`;
+    cardItems.push({ text: radarHeading, style: 'subHead' });
     if (j.recent_radar_alerts.length) {
       cardItems.push({
         ul: j.recent_radar_alerts.map((n) => ({
@@ -3114,6 +3232,19 @@ function buildPdfDocDefinition(payload) {
               { text: [{ text: `${lbl.origDate}: `, bold: true }, m.original_publication_formatted], fontSize: 8.5, fillColor: '#f8fafc', margin: [6, 4, 6, 4] },
               { text: [{ text: `${lbl.updDate}: `, bold: true }, m.last_updated_formatted], fontSize: 8.5, fillColor: '#f8fafc', margin: [6, 4, 6, 4] },
             ],
+            ...(m.product_filter ? [[
+              {
+                colSpan: 2,
+                text: [
+                  { text: `${lbl.activeFilter}: `, bold: true },
+                  `${m.product_filter.products.join(', ')} (${isPt ? (m.product_filter.match_logic === 'any' ? 'Qualquer um / OU' : 'Todos marcados / E') : (m.product_filter.match_logic === 'any' ? 'Any / OR' : 'All / AND')} · ${PRODUCT_MEASURE_LABELS[m.product_filter.measure_mode]?.[m.language] || m.product_filter.measure_mode})`,
+                ],
+                fontSize: 8.5,
+                fillColor: '#f0f9ff',
+                margin: [6, 4, 6, 4],
+              },
+              {},
+            ]] : []),
           ],
         },
         layout: { hLineColor: '#cbd5e1', vLineColor: '#cbd5e1', hLineWidth: () => 0.6, vLineWidth: () => 0.6 },
@@ -3135,8 +3266,7 @@ function buildPdfDocDefinition(payload) {
         margin: [0, 0, 0, 8],
       },
       { text: lbl.citeHeading, style: 'sectionHeading' },
-      { text: [{ text: 'APA: ', bold: true }, m.suggested_citation_apa], fontSize: 8, color: '#334155', margin: [0, 0, 0, 2] },
-      { text: [{ text: 'ABNT: ', bold: true }, m.suggested_citation_abnt], fontSize: 8, color: '#334155', margin: [0, 0, 0, 10] },
+      { text: [{ text: 'Vancouver: ', bold: true }, m.suggested_citation_vancouver], fontSize: 8, color: '#334155', margin: [0, 0, 0, 10] },
       { text: lbl.matrixHeading, style: 'sectionHeading' },
       {
         table: { headerRows: 1, widths: ['*', 26, 56, 22, 22, 22, 22, 24, 66, 24], body: matrixBody },
@@ -3165,18 +3295,25 @@ function openPrintablePdfFallback(payload) {
   const m = payload.export_metadata;
   const win = window.open('', '_blank', 'width=960,height=720');
   if (!win) return;
+  const isPt = m.language === 'pt';
   const rowsHtml = payload.jurisdictions.map((j) => `
     <section style="margin:14px 0;padding:10px;border:1px solid #cbd5e1;border-radius:6px;page-break-inside:avoid;">
-      <h3 style="margin:0 0 6px;">${escapeHtml(j.name)} (${escapeHtml(j.iso3)}) — ${escapeHtml(j.status_label)}</h3>
-      ${j.legal_note ? `<p><strong>Legal Note:</strong> ${escapeHtml(j.legal_note)}</p>` : ''}
-      ${j.update_2025_2026_summary ? `<p><strong>2025–2026 Update:</strong> ${escapeHtml(j.update_2025_2026_summary)}</p>` : ''}
-      <p><strong>Menthol:</strong> ${escapeHtml(j.menthol_badge)} — ${escapeHtml(j.menthol_note)}</p>
-      <p><strong>Summary:</strong> ${escapeHtml(j.national_summary)}</p>
-      <p><strong>References:</strong> ${j.reference_ids.map((id) => `[${id}]`).join(', ')}</p>
+      <h3 style="margin:0 0 6px;">${escapeHtml(j.name)} (${escapeHtml(j.iso3)} · ${escapeHtml(j.who_region)}) — ${escapeHtml(j.status_label)}</h3>
+      ${j.legal_note ? `<p><strong>${isPt ? 'Nota Jurídica:' : 'Legal Note:'}</strong> ${escapeHtml(j.legal_note)}</p>` : ''}
+      ${j.local_litigation_note && j.local_litigation_note !== j.legal_note ? `<p><strong>${isPt ? 'Litígios / Liminares Locais:' : 'Local Litigation / Injunctions:'}</strong> ${escapeHtml(j.local_litigation_note)}</p>` : ''}
+      ${j.update_2025_2026_summary ? `<p><strong>${isPt ? 'Atualização 2025–2026:' : '2025–2026 Update:'}</strong> ${escapeHtml(j.update_2025_2026_summary)}</p>` : ''}
+      ${j.taxonomy_2024.health_concerns_detail ? `<p><strong>${isPt ? 'Foco de Risco à Saúde:' : 'Health Concern Focus:'}</strong> ${escapeHtml(j.taxonomy_2024.health_concerns_detail)}</p>` : ''}
+      <p><strong>${isPt ? 'Mentol:' : 'Menthol:'}</strong> ${escapeHtml(j.menthol_badge)} — ${escapeHtml(j.menthol_note)}</p>
+      <p><strong>${isPt ? 'Produtos Abrangidos:' : 'Products Covered:'}</strong> ${escapeHtml(j.products_covered.join(' | ') || '—')}${j.products_note ? ` (${escapeHtml(j.products_note)})` : ''}</p>
+      <p><strong>${isPt ? 'Regulação:' : 'Regulation:'}</strong> ${escapeHtml(j.national_summary)}</p>
+      ${j.regional_baseline ? `<p><strong>${isPt ? 'Base Regional:' : 'Regional Baseline:'}</strong> ${escapeHtml(j.regional_baseline)}</p>` : ''}
+      ${j.subnational_entries.length ? `<p><strong>${isPt ? 'Nível Subnacional:' : 'Subnational Level:'}</strong> ${escapeHtml(j.subnational_entries.join(' | '))}</p>` : ''}
+      ${j.recent_radar_alerts.length ? `<p><strong>${isPt ? 'Radar:' : 'Radar:'}</strong> ${escapeHtml(j.recent_radar_alerts.map((n) => `[${n.language_code}] ${n.title} (${n.published_date})`).join(' | '))}</p>` : ''}
+      <p><strong>${isPt ? 'Referências:' : 'References:'}</strong> ${j.reference_ids.map((id) => `[${id}]`).join(', ')}</p>
     </section>
   `).join('');
   const refsHtml = payload.bibliography.map((r) => `<li><strong>[${r.id}]</strong> ${escapeHtml(r.citation)}</li>`).join('');
-  win.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>${escapeHtml(m.title)}</title></head><body style="font-family:sans-serif;padding:24px;"><h1>${escapeHtml(m.title)}</h1><p><strong>Download:</strong> ${escapeHtml(m.downloaded_at_formatted)} | <strong>Last updated:</strong> ${escapeHtml(m.last_updated_formatted)}</p><p style="background:#fffbeb;padding:8px;border:1px solid #f59e0b;">${escapeHtml(m.update_recommendation)}</p>${rowsHtml}<h2>References</h2><ol>${refsHtml}</ol></body></html>`);
+  win.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>${escapeHtml(m.title)}</title></head><body style="font-family:sans-serif;padding:24px;"><h1>${escapeHtml(m.title)}</h1><p><strong>Download:</strong> ${escapeHtml(m.downloaded_at_formatted)} | <strong>Last updated:</strong> ${escapeHtml(m.last_updated_formatted)}</p><p><strong>Vancouver:</strong> ${escapeHtml(m.suggested_citation_vancouver)}</p><p style="background:#fffbeb;padding:8px;border:1px solid #f59e0b;">${escapeHtml(m.update_recommendation)}</p>${rowsHtml}<h2>${isPt ? 'Referências' : 'References'}</h2><ol>${refsHtml}</ol></body></html>`);
   win.document.close();
   win.focus();
   win.print();
@@ -3221,6 +3358,7 @@ async function exportDirectory(format) {
       `# Download date: ${m.downloaded_at_iso} (${m.downloaded_at_formatted})`,
       `# Original publication: ${m.original_publication_date} | Last updated: ${m.last_updated_date}`,
       `# ${m.license}`,
+      `# Citation (Vancouver): ${m.suggested_citation_vancouver}`,
       `# ${m.update_recommendation}`,
       `# Jurisdictions exported: ${m.jurisdictions_count} | References cited: ${m.references_count}`,
     ];
@@ -3229,7 +3367,7 @@ async function exportDirectory(format) {
       'year_first_implemented', 'last_update_year', 'has_2025_2026_update',
       'packaging_labelling', 'sales_ban', 'design_sensorial', 'design_functional', 'design_health_concerns',
       'health_concerns_detail', 'menthol_status', 'menthol_badge', 'menthol_note',
-      'legal_note', 'update_2025_2026_summary', 'national_summary', 'regional_baseline',
+      'legal_note', 'local_litigation_note', 'update_2025_2026_summary', 'national_summary', 'regional_baseline',
       'products_covered', 'products_note', 'subnational_entries', 'recent_radar_alerts', 'references',
       'downloaded_at', 'update_recommendation',
     ];
@@ -3247,7 +3385,7 @@ async function exportDirectory(format) {
         j.taxonomy_2024.packaging_labelling, j.taxonomy_2024.sales_ban, j.taxonomy_2024.design_sensorial,
         j.taxonomy_2024.design_functional, j.taxonomy_2024.design_health_concerns,
         j.taxonomy_2024.health_concerns_detail, j.menthol_status, j.menthol_badge, j.menthol_note,
-        j.legal_note, j.update_2025_2026_summary, j.national_summary, j.regional_baseline,
+        j.legal_note, j.local_litigation_note, j.update_2025_2026_summary, j.national_summary, j.regional_baseline,
         j.products_covered.join('; '), j.products_note || '', j.subnational_entries.join(' | '), alertsStr, refsStr,
         m.downloaded_at_iso, m.update_recommendation,
       ].map(csvCell).join(','));
