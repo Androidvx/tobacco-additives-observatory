@@ -72,6 +72,8 @@ const I18N = {
     legend_litigation_hatch: 'Litígios / Liminares',
     toggle_sidebar_title: 'Mostrar/ocultar painel de filtros',
     drawer_close_aria: 'Fechar painel',
+    drawer_back_directory: '← Diretório e Busca',
+    drawer_back_directory_title: 'Voltar para Diretório e Busca',
     btn_authorship: 'Sobre',
     btn_report: 'Reportar Erro / Atualização',
     btn_references: 'Referências',
@@ -325,6 +327,8 @@ const I18N = {
     legend_litigation_hatch: 'Litigation / Injunctions',
     toggle_sidebar_title: 'Show/hide filters panel',
     drawer_close_aria: 'Close panel',
+    drawer_back_directory: '← Directory & Search',
+    drawer_back_directory_title: 'Back to Directory & Search',
     btn_authorship: 'About',
     btn_report: 'Report Error / Update',
     btn_references: 'References',
@@ -5085,6 +5089,10 @@ function bindEvents() {
   });
 
   document.getElementById('drawer-close').addEventListener('click', closeCountryDrawer);
+  document.getElementById('drawer-back-directory')?.addEventListener('click', () => {
+    closeCountryDrawer();
+    switchView('directory');
+  });
 
   document.getElementById('dir-search').addEventListener('input', (e) => {
     state.dirSearch = e.target.value;
