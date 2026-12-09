@@ -2456,7 +2456,7 @@ function openCountryDrawer(iso) {
       ` : `
         <p class="muted-note">${state.lang === 'pt'
           ? 'Nenhum alerta regulatório recente identificado no monitoramento desde 2025.'
-          : 'No recent regulatory alerts identified in automated monitoring since 2025.'}</p>
+          : 'No recent regulatory alerts identified since 2025.'}</p>
       `}
     </div>
 
