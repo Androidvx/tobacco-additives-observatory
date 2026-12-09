@@ -88,6 +88,9 @@ const I18N = {
     about_methodology_heading: 'Base Metodológica',
     about_methodology_intro: 'Este mapa baseia-se nos dados, na nomenclatura e na classificação apresentados em:',
     btn_all_references: 'Referências',
+    btn_acknowledgements: 'Agradecimentos',
+    ack_modal_title: 'Agradecimentos',
+    ack_modal_intro: 'Agradecemos sinceramente as valiosas contribuições, sugestões e colaborações dos seguintes colegas (em ordem alfabética):',
     report_title: 'Reportar Erro ou Atualização Regulatória',
     report_intro: 'Encontrou uma imprecisão, link quebrado ou nova norma sobre aditivos/sabores? Preencha os campos abaixo e clique em Enviar, e sua mensagem será enviada diretamente para nossa equipe.',
     report_type_label: 'Tipo de envio',
@@ -338,6 +341,9 @@ const I18N = {
     about_methodology_heading: 'Methodological Basis',
     about_methodology_intro: 'This map is based on the data, nomenclature, and classification presented in:',
     btn_all_references: 'References',
+    btn_acknowledgements: 'Acknowledgements',
+    ack_modal_title: 'Acknowledgements',
+    ack_modal_intro: 'We gratefully acknowledge the valuable contributions, insights, and feedback from the following colleagues (in alphabetical order):',
     report_title: 'Report Error or Regulatory Update',
     report_intro: 'Found an inaccuracy, broken link, or new additive/flavour regulation? Fill in the fields below and click Send, and your message will be delivered directly to the observatory team.',
     report_type_label: 'Submission type',
@@ -5146,6 +5152,7 @@ function bindEvents() {
   document.getElementById('btn-export-watchlist').addEventListener('click', exportWatchlistCsv);
 
   const authorshipModal = document.getElementById('authorship-modal');
+  const ackModal = document.getElementById('acknowledgements-modal');
   const referencesModal = document.getElementById('references-modal');
   const reportModal = document.getElementById('report-modal');
   const citeModal = document.getElementById('cite-modal');
@@ -5157,6 +5164,16 @@ function bindEvents() {
   const closeAuthorship = () => {
     authorshipModal.classList.remove('open');
     authorshipModal.setAttribute('aria-hidden', 'true');
+  };
+  const openAckModal = () => {
+    if (!ackModal) return;
+    ackModal.classList.add('open');
+    ackModal.setAttribute('aria-hidden', 'false');
+  };
+  const closeAckModal = () => {
+    if (!ackModal) return;
+    ackModal.classList.remove('open');
+    ackModal.setAttribute('aria-hidden', 'true');
   };
   const openReferences = () => {
     renderAllReferencesModal();
@@ -5277,6 +5294,11 @@ function bindEvents() {
     closeAuthorship();
     openCiteModal();
   });
+  document.getElementById('btn-open-ack-about')?.addEventListener('click', () => {
+    closeAuthorship();
+    openAckModal();
+  });
+  document.getElementById('ack-close')?.addEventListener('click', closeAckModal);
   document.getElementById('references-close').addEventListener('click', closeReferences);
   document.getElementById('references-search').addEventListener('input', renderAllReferencesModal);
   document.getElementById('btn-report').addEventListener('click', () => window.openReportModal());
@@ -5293,6 +5315,9 @@ function bindEvents() {
   authorshipModal.addEventListener('click', (e) => {
     if (e.target === authorshipModal) closeAuthorship();
   });
+  ackModal?.addEventListener('click', (e) => {
+    if (e.target === ackModal) closeAckModal();
+  });
   referencesModal.addEventListener('click', (e) => {
     if (e.target === referencesModal) closeReferences();
   });
@@ -5306,6 +5331,7 @@ function bindEvents() {
     if (e.key === 'Escape') {
       if (referencesModal.classList.contains('open')) closeReferences();
       if (authorshipModal.classList.contains('open')) closeAuthorship();
+      if (ackModal?.classList.contains('open')) closeAckModal();
       if (reportModal.classList.contains('open')) closeReportModal();
       if (citeModal.classList.contains('open')) closeCiteModal();
       if (taxonomyGuideModal?.classList.contains('open')) window.closeTaxonomyGuideModal();
