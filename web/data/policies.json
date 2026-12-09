@@ -10,7 +10,7 @@
     "enacted_not_operative_count": 2,
     "reversed_count": 1,
     "menthol_banned_count": 47,
-    "updated_2025_2026_count": 14,
+    "updated_2025_2026_count": 15,
     "framework": {
       "sources": [
         {
@@ -666,9 +666,9 @@
       "status": "in_force_litigation",
       "year_first_implemented": 2012,
       "last_update_year": 2026,
-      "has_2025_2026_update": false,
-      "update_2025_2026_summary_en": "",
-      "update_2025_2026_summary_pt": "",
+      "has_2025_2026_update": true,
+      "update_2025_2026_summary_en": "2026: Remains under Supreme Federal Court review (STF Tema 1252 / ARE 1348238); on 12 May 2026, Justice Gilmar Mendes requested a 'destaque' (a procedural request that removes the case from the virtual session), transferring the merits judgment to the in-person Plenary (latest procedural update: 29 Oct 2026), while court injunctions continue to keep some flavoured products on the market.",
+      "update_2025_2026_summary_pt": "2026: Segue em julgamento no STF (Tema 1252 / ARE 1348238); em 12/05/2026, o Min. Gilmar Mendes pediu destaque (retirando o caso do Plenário Virtual), remetendo o mérito ao Plenário Presencial (última movimentação em 29/10/2026), enquanto liminares judiciais ainda mantêm alguns produtos saborizados no mercado.",
       "taxonomy_2024": {
         "packaging_labelling": false,
         "sales_ban": false,
@@ -2773,7 +2773,7 @@
       "needs_marker": false,
       "status": "in_force",
       "year_first_implemented": 2014,
-      "last_update_year": 2025,
+      "last_update_year": 2026,
       "has_2025_2026_update": true,
       "update_2025_2026_summary_en": "2025: Implemented 1 Apr 2025 (Staatscourant 2024 No. 7582): explicitly bans menthol as a functional inhalation-facilitating additive alongside TRPM8 agonists/synthetic coolants, sugars, and colourants in combustibles, in addition to the tobacco-only e-cigarette flavour rule.\n2026–2027: EU TRIS notification 2026/0327/NL (standstill until 4 Jan 2027) proposes nicotine limits for tobacco-free nicotine products and 0 mg refill labelling alignment [130].",
       "update_2025_2026_summary_pt": "2025: Implementado em 01/04/2025 (Staatscourant 2024 nº 7582): proíbe explicitamente o mentol como aditivo funcional facilitador da inalação, além de agonistas TRPM8/agentes refrescantes sintéticos, açúcares e corantes em combustíveis, somado à regra de sabor apenas tabaco em vapes.\n2026–2027: Notificação EU TRIS 2026/0327/NL (standstill até 04/01/2027) propõe limites de nicotina em produtos sem tabaco e adequação de rotulagem para refis 0 mg [130].",

@@ -1564,7 +1564,7 @@ code {
 
 .ref-list a {
   color: var(--accent);
-  word-break: break-all;
+  overflow-wrap: anywhere;
 }
 
 .muted-note {
@@ -1740,7 +1740,7 @@ code {
 .author-list a {
   color: var(--accent);
   text-decoration: none;
-  word-break: break-all;
+  overflow-wrap: anywhere;
 }
 
 .author-list a:hover {
@@ -2218,4 +2218,78 @@ code {
   .panel-actions .dir-product-chk {
     max-width: 100%;
   }
+}
+
+/* ---- Review fixes (Dec 2026) ---- */
+/* Top bar stays on a single row on common desktop widths */
+@media (min-width: 1280px) {
+  .topbar {
+    padding: 8px 14px;
+    gap: 10px;
+    flex-wrap: nowrap;
+  }
+  .topbar-brand {
+    min-width: 0;
+    flex: 0 1 auto;
+  }
+  .topbar h1 {
+    font-size: 0.95rem;
+    line-height: 1.2;
+  }
+  .main-nav {
+    gap: 5px;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+  }
+  .nav-btn {
+    padding: 7px 10px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .topbar-actions {
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .topbar-info-btn {
+    padding: 6px 9px;
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+}
+
+/* Legend never grows beyond the map stage; it scrolls instead */
+.map-legend {
+  max-height: calc(100% - 90px);
+  overflow-y: auto;
+}
+
+/* Sticky top bar is too tall on phones: let it scroll away */
+@media (max-width: 768px) {
+  .topbar {
+    position: static;
+  }
+  .map-legend {
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+
+/* Radar: search box wide enough for its placeholder; compact watchlist table */
+.radar-filters-bar #radar-search {
+  flex: 1 1 300px;
+  min-width: 260px;
+}
+
+#radar-watchlist-table {
+  font-size: 0.79rem;
+}
+
+#radar-watchlist-table th {
+  white-space: normal;
+  padding: 8px;
+  vertical-align: bottom;
+}
+
+#radar-watchlist-table td {
+  padding: 8px;
 }

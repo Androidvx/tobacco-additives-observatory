@@ -229,7 +229,7 @@ const I18N = {
     usa_states_heading: 'Resumo Consolidado por Estado / Distrito (2026)',
     usa_local_heading: 'Apêndice Estadual, Local e Tribal dos EUA (453 Registros)',
     opt_usa_cat_all: 'Todas as categorias',
-    opt_usa_cat_comp: 'Abrangente / Sem isenções',
+    opt_usa_cat_comp: 'Abrangente / Sem exceções',
     opt_usa_cat_partial: 'Parcial / Com exceções',
     opt_usa_cat_pending: 'Promulgada, ainda não vigente',
     opt_usa_cat_lit: 'Em litígio / Contestada',
@@ -1350,8 +1350,14 @@ function initMap() {
     });
 
   if (typeof ResizeObserver !== 'undefined') {
+    let resizeRaf = null;
     new ResizeObserver(() => {
-      if (state.view === 'map') resizeMap();
+      // Defer to the next frame to avoid "ResizeObserver loop completed with undelivered notifications".
+      if (resizeRaf) cancelAnimationFrame(resizeRaf);
+      resizeRaf = requestAnimationFrame(() => {
+        resizeRaf = null;
+        if (state.view === 'map') resizeMap();
+      });
     }).observe(mapEl);
   }
 }
@@ -3752,18 +3758,18 @@ function renderTaxonomyGuideModal() {
       <div class="guide-quick-grid">
         <div class="guide-quick-card">
           <span class="badge badge-slate">1 · Comunicação</span>
-          <h4>Embalagem e Rotulagem (<em>Packaging &amp; Labelling</em>)</h4>
+          <h4>Embalagem e Rotulagem</h4>
           <p>Proíbe palavras, imagens ou descritores de sabores/alimentos na embalagem e no rótulo, sem necessariamente proibir o ingrediente dentro do produto.</p>
         </div>
         <div class="guide-quick-card">
           <span class="badge badge-green">2 · Comércio / Varejo</span>
-          <h4>Proibição de Venda (<em>Sales Ban</em>)</h4>
+          <h4>Proibição de Venda</h4>
           <p>Veda que lojas e pontos de venda comercializem produtos aromatizados ao consumidor (modelo muito comum em leis estaduais e municipais, como nos EUA e Canadá).</p>
           <p class="guide-quick-q">Foco: disponibilidade comercial no varejo.</p>
         </div>
         <div class="guide-quick-card">
           <span class="badge badge-navy">3A · Design do Produto</span>
-          <h4>Funcional (<em>Functional</em>)</h4>
+          <h4>Funcional</h4>
           <p>Proíbe o aditivo pela sua <strong>função</strong> (dar sabor, suavizar ou melhorar a palatabilidade), <strong>mesmo em doses baixas/imperceptíveis</strong> (subliminares).</p>
           <p class="guide-quick-q">Pergunta-chave: o que a substância faz no produto?</p>
         </div>
@@ -3775,7 +3781,7 @@ function renderTaxonomyGuideModal() {
         </div>
         <div class="guide-quick-card" style="grid-column: 1 / -1;">
           <span class="badge badge-amber">3C · Design do Produto</span>
-          <h4>Riscos à Saúde (<em>Health Concerns</em>)</h4>
+          <h4>Riscos à Saúde</h4>
           <p>Restringe compostos <strong>carcinogênicos/mutagênicos/tóxicos à reprodução (CMR)</strong>, corantes de emissão, estimulantes ou aditivos que <strong>aumentam a absorção de nicotina</strong>.</p>
           <p class="guide-quick-q">Pergunta-chave: quais riscos tóxicos ou de dependência apresenta?</p>
         </div>
@@ -4340,14 +4346,40 @@ function applyLanguage() {
   }
 }
 
+function normalizeSearchText(s) {
+  return String(s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+}
+
+// Accent-insensitive search that also matches the other-language country name
+// (e.g. "Brazil" finds "Brasil" and vice-versa), built from the jurisdiction names.
+function expandSearchVariants(query) {
+  const q = normalizeSearchText(query).trim();
+  const variants = new Set([q]);
+  if (q.length >= 3 && state.policies) {
+    for (const j of state.policies.jurisdictions) {
+      const ne = normalizeSearchText(j.name_en);
+      const np = normalizeSearchText(j.name_pt);
+      if (ne === np) continue;
+      if (ne.includes(q)) variants.add(np);
+      if (np.includes(q)) variants.add(ne);
+    }
+  }
+  return [...variants];
+}
+
 function renderAllReferencesModal() {
   const listEl = document.getElementById('references-modal-list');
   const countEl = document.getElementById('references-count');
   if (!listEl) return;
-  const q = (document.getElementById('references-search')?.value || '').trim().toLowerCase();
+  const q = (document.getElementById('references-search')?.value || '').trim();
+  const variants = q ? expandSearchVariants(q) : [];
   const filtered = state.referencesList.filter((r) => {
     if (!q) return true;
-    return `${r.id} ${r.citation || ''} ${r.url || ''}`.toLowerCase().includes(q);
+    const hay = normalizeSearchText(`${r.id} ${r.citation || ''} ${r.url || ''}`);
+    return variants.some((v) => hay.includes(v));
   });
 
   if (countEl) {
@@ -4378,10 +4410,17 @@ const PT_MONTHS_TO_EN = {
   julho: 'Jul', agosto: 'Aug', setembro: 'Sep', outubro: 'Oct', novembro: 'Nov', dezembro: 'Dec',
 };
 
+const PT_MONTHS_ABBR_TO_EN = {
+  jan: 'Jan', fev: 'Feb', mar: 'Mar', abr: 'Apr', mai: 'May', jun: 'Jun',
+  jul: 'Jul', ago: 'Aug', set: 'Sep', out: 'Oct', nov: 'Nov', dez: 'Dec',
+};
+
 function citeText(r) {
   const raw = (r && r.citation) || '';
   if (state.lang !== 'en') return raw;
   return raw
+    .replace(/\[Internet\]\.\s*(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez),?\s*(\d{4})/gi,
+      (m, mo, y) => `[Internet]. ${PT_MONTHS_ABBR_TO_EN[mo.toLowerCase()]} ${y}`)
     .replace(/\[citado (\d{1,2}) de ([a-zç]+) de (\d{4})\]/gi, (m, d, mo, y) => {
       const en = PT_MONTHS_TO_EN[mo.toLowerCase()];
       return en ? `[cited ${y} ${en} ${d}]` : m;
