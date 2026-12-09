@@ -16,7 +16,8 @@ const state = {
     taxonomy: new Set(),
     menthol: 'all',
     who: 'all',
-    product: 'all',
+    products: new Set(),
+    productMatch: 'all',
     productMode: 'all_regulated',
     includeBroadScope: true,
     status: 'all',
@@ -25,7 +26,8 @@ const state = {
   dirSort: { key: 'name', asc: true },
   dirSearch: '',
   dirStatusFilter: 'all',
-  dirProductFilter: 'all',
+  dirProducts: new Set(),
+  dirProductMatch: 'all',
   dirProductMode: 'all_regulated',
   dirIncludeBroadScope: true,
   dirSelectedIsos: new Set(),
@@ -180,6 +182,14 @@ const I18N = {
     opt_prod_herbal_smoking: 'Cigarros herbais',
     opt_prod_flavour_capsules: 'Cápsulas de sabor (no filtro)',
     opt_prod_flavour_accessories_external: 'Acessórios externos (cartões/filtros/papéis)',
+    product_match_aria: 'Lógica de combinação de produtos',
+    pmatch_all: 'Todos marcados (E)',
+    pmatch_any: 'Qualquer um (OU)',
+    pmatch_all_short: 'Todos (E)',
+    pmatch_any_short: 'Qualquer um (OU)',
+    product_ms_hint: 'Marque 1 ou mais produtos',
+    product_ms_clear: 'Limpar',
+    product_ms_remove_aria: 'Remover produto',
     opt_pmode_all: 'Medida: Qualquer regulação',
     opt_pmode_in_force: 'Medida: Restrição de aditivos (em vigor)',
     opt_pmode_banned: 'Medida: Proibição total do produto',
@@ -422,6 +432,14 @@ const I18N = {
     opt_prod_herbal_smoking: 'Herbal cigarettes',
     opt_prod_flavour_capsules: 'Flavour capsules (in-filter)',
     opt_prod_flavour_accessories_external: 'External flavour accessories (cards/filters/papers)',
+    product_match_aria: 'Product match logic',
+    pmatch_all: 'All selected (AND)',
+    pmatch_any: 'Any selected (OR)',
+    pmatch_all_short: 'All (AND)',
+    pmatch_any_short: 'Any (OR)',
+    product_ms_hint: 'Select 1 or more products',
+    product_ms_clear: 'Clear',
+    product_ms_remove_aria: 'Remove product',
     opt_pmode_all: 'Measure: Any regulated',
     opt_pmode_in_force: 'Measure: Additive/flavour restriction (in force)',
     opt_pmode_banned: 'Measure: Product banned outright',
@@ -645,32 +663,236 @@ function getJurisdictionProductBuckets(j, includeBroadScope = true) {
   return buckets;
 }
 
+const PRODUCT_GROUP_ORDER = [
+  ['combustible', 'opt_grp_combustible'],
+  ['heated', 'opt_grp_heated'],
+  ['electronic', 'opt_grp_electronic'],
+  ['oral_smokeless', 'opt_grp_oral_smokeless'],
+  ['herbal_accessories', 'opt_grp_herbal_accessories'],
+];
+
 function resolveProductFilterKeys(productVal) {
-  if (!productVal || productVal === 'all') return ALL_PRODUCT_KEYS;
-  if (productVal.startsWith('group:')) {
-    return PRODUCT_GROUPS[productVal.slice(6)] || ALL_PRODUCT_KEYS;
+  if (!productVal || productVal === 'all') return [];
+  if (productVal instanceof Set) return [...productVal];
+  if (Array.isArray(productVal)) return productVal.filter((k) => k && k !== 'all');
+  if (typeof productVal === 'string' && productVal.startsWith('group:')) {
+    return PRODUCT_GROUPS[productVal.slice(6)] || [];
   }
   return [productVal];
 }
 
-function matchesProductFilter(j, productVal = 'all', measureMode = 'all_regulated', includeBroadScope = true) {
-  const prod = productVal || 'all';
+function matchesProductFilter(j, selectedProducts, measureMode = 'all_regulated', includeBroadScope = true, matchLogic = 'all') {
   const mode = measureMode || 'all_regulated';
-  if (prod === 'all' && mode === 'all_regulated') return true;
-  const targets = resolveProductFilterKeys(prod);
+  const targets = resolveProductFilterKeys(selectedProducts);
   const buckets = getJurisdictionProductBuckets(j, includeBroadScope);
-  if (mode === 'all_regulated') {
-    const active = [
-      buckets.additive_ban_in_force,
-      buckets.product_banned_outright,
-      buckets.enacted_pending,
-      buckets.subnational_only,
-    ];
-    return targets.some((tKey) => active.some((set) => set.has(tKey)));
+
+  if (targets.length === 0) {
+    if (mode === 'all_regulated') return true;
+    return (buckets[mode]?.size || 0) > 0;
   }
-  const bucket = buckets[mode];
-  if (!bucket) return true;
-  return targets.some((tKey) => bucket.has(tKey));
+
+  const hasProduct = (tKey) => {
+    if (mode === 'all_regulated') {
+      return (
+        buckets.additive_ban_in_force.has(tKey) ||
+        buckets.product_banned_outright.has(tKey) ||
+        buckets.enacted_pending.has(tKey) ||
+        buckets.subnational_only.has(tKey)
+      );
+    }
+    return Boolean(buckets[mode]?.has(tKey));
+  };
+
+  return matchLogic === 'any' ? targets.some(hasProduct) : targets.every(hasProduct);
+}
+
+const PRODUCT_PICKERS = [
+  {
+    id: 'map',
+    rootId: 'map-product-picker',
+    btnId: 'filter-product-btn',
+    labelId: 'filter-product-label',
+    panelId: 'filter-product-panel',
+    chipsId: 'filter-product-chips',
+    toggleId: 'filter-product-match-toggle',
+    getSet: () => state.filters.products,
+    getMatch: () => state.filters.productMatch,
+    setMatch: (v) => { state.filters.productMatch = v; },
+    onChange: () => renderSidebarAndMap(),
+  },
+  {
+    id: 'dir',
+    rootId: 'dir-product-picker',
+    btnId: 'dir-product-btn',
+    labelId: 'dir-product-label',
+    panelId: 'dir-product-panel',
+    chipsId: 'dir-product-chips',
+    toggleId: 'dir-product-match-toggle',
+    getSet: () => state.dirProducts,
+    getMatch: () => state.dirProductMatch,
+    setMatch: (v) => { state.dirProductMatch = v; },
+    onChange: () => renderDirectory(),
+  },
+];
+
+function setProductPickerOpen(cfg, isOpen) {
+  const root = document.getElementById(cfg.rootId);
+  const btn = document.getElementById(cfg.btnId);
+  const panel = document.getElementById(cfg.panelId);
+  if (!root || !btn || !panel) return;
+  root.classList.toggle('open', isOpen);
+  btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  panel.hidden = !isOpen;
+}
+
+function closeAllProductPickers(onlyPopovers = false) {
+  for (const cfg of PRODUCT_PICKERS) {
+    const root = document.getElementById(cfg.rootId);
+    if (!root) continue;
+    if (onlyPopovers && !root.classList.contains('product-ms-popover')) continue;
+    setProductPickerOpen(cfg, false);
+  }
+}
+
+function syncMatchToggleUi(cfg) {
+  const toggleEl = document.getElementById(cfg.toggleId);
+  if (!toggleEl) return;
+  const logic = cfg.getMatch();
+  toggleEl.querySelectorAll('.pmatch-btn').forEach((b) => {
+    const active = b.dataset.match === logic;
+    b.classList.toggle('active', active);
+    b.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
+}
+
+function syncProductPickerUi(cfg) {
+  const selectedSet = cfg.getSet();
+  const logic = cfg.getMatch();
+  const panel = document.getElementById(cfg.panelId);
+  const labelEl = document.getElementById(cfg.labelId);
+  const chipsEl = document.getElementById(cfg.chipsId);
+
+  if (panel) {
+    panel.querySelectorAll('.pm-item-chk').forEach((chk) => {
+      chk.checked = selectedSet.has(chk.dataset.prod);
+    });
+    panel.querySelectorAll('.pm-grp-chk').forEach((gChk) => {
+      const members = PRODUCT_GROUPS[gChk.dataset.grp] || [];
+      const count = members.filter((k) => selectedSet.has(k)).length;
+      gChk.checked = members.length > 0 && count === members.length;
+      gChk.indeterminate = count > 0 && count < members.length;
+    });
+  }
+
+  if (labelEl) {
+    const n = selectedSet.size;
+    if (n === 0) {
+      labelEl.textContent = t('opt_prod_all');
+    } else if (n === 1) {
+      const [onlyKey] = selectedSet;
+      labelEl.textContent = PRODUCT_LABELS[onlyKey]?.[state.lang] || onlyKey;
+    } else {
+      const modeTxt = state.lang === 'pt'
+        ? (logic === 'any' ? 'OU' : 'E')
+        : (logic === 'any' ? 'OR' : 'AND');
+      labelEl.textContent = state.lang === 'pt'
+        ? `${n} produtos (${modeTxt})`
+        : `${n} products (${modeTxt})`;
+    }
+  }
+
+  if (chipsEl) {
+    const items = [...selectedSet];
+    if (!items.length) {
+      chipsEl.hidden = true;
+      chipsEl.innerHTML = '';
+    } else {
+      chipsEl.hidden = false;
+      const remLabel = t('product_ms_remove_aria');
+      chipsEl.innerHTML = items
+        .map((pKey) => {
+          const pName = PRODUCT_LABELS[pKey]?.[state.lang] || pKey;
+          return `<span class="product-ms-chip">${escapeHtml(pName)}<button type="button" data-remove-prod="${escapeHtml(pKey)}" aria-label="${escapeHtml(`${remLabel}: ${pName}`)}">×</button></span>`;
+        })
+        .join('');
+      chipsEl.querySelectorAll('button[data-remove-prod]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          cfg.getSet().delete(btn.dataset.removeProd);
+          syncProductPickerUi(cfg);
+          cfg.onChange();
+        });
+      });
+    }
+  }
+
+  syncMatchToggleUi(cfg);
+}
+
+function renderProductPicker(cfg) {
+  const panel = document.getElementById(cfg.panelId);
+  if (!panel) return;
+  const groupsHtml = PRODUCT_GROUP_ORDER.map(([grpKey, i18nKey]) => {
+    const items = (PRODUCT_GROUPS[grpKey] || [])
+      .map((pKey) => `
+        <label class="product-ms-item">
+          <input type="checkbox" class="pm-item-chk" data-prod="${escapeHtml(pKey)}" />
+          <span>${escapeHtml(t(`opt_prod_${pKey}`))}</span>
+        </label>
+      `)
+      .join('');
+    return `
+      <div class="product-ms-group">
+        <label class="product-ms-group-hdr">
+          <input type="checkbox" class="pm-grp-chk" data-grp="${escapeHtml(grpKey)}" />
+          <span>${escapeHtml(t(i18nKey))}</span>
+        </label>
+        <div class="product-ms-items">${items}</div>
+      </div>
+    `;
+  }).join('');
+
+  panel.innerHTML = `
+    <div class="product-ms-panel-hdr">
+      <span>${escapeHtml(t('product_ms_hint'))}</span>
+      <button type="button" class="product-ms-clear-btn">${escapeHtml(t('product_ms_clear'))}</button>
+    </div>
+    ${groupsHtml}
+  `;
+
+  panel.querySelectorAll('.pm-grp-chk').forEach((gChk) => {
+    gChk.addEventListener('change', () => {
+      const selectedSet = cfg.getSet();
+      const members = PRODUCT_GROUPS[gChk.dataset.grp] || [];
+      if (gChk.checked) members.forEach((k) => selectedSet.add(k));
+      else members.forEach((k) => selectedSet.delete(k));
+      syncProductPickerUi(cfg);
+      cfg.onChange();
+    });
+  });
+
+  panel.querySelectorAll('.pm-item-chk').forEach((chk) => {
+    chk.addEventListener('change', () => {
+      const selectedSet = cfg.getSet();
+      if (chk.checked) selectedSet.add(chk.dataset.prod);
+      else selectedSet.delete(chk.dataset.prod);
+      syncProductPickerUi(cfg);
+      cfg.onChange();
+    });
+  });
+
+  panel.querySelector('.product-ms-clear-btn')?.addEventListener('click', () => {
+    cfg.getSet().clear();
+    syncProductPickerUi(cfg);
+    cfg.onChange();
+  });
+
+  syncProductPickerUi(cfg);
+}
+
+function renderAllProductPickers() {
+  for (const cfg of PRODUCT_PICKERS) {
+    renderProductPicker(cfg);
+  }
 }
 
 function getJurisdictionProductSearchText(j) {
@@ -1023,7 +1245,7 @@ function matchesFilters(j) {
   }
   if (f.menthol !== 'all' && j.menthol_status !== f.menthol) return false;
   if (f.who !== 'all' && j.who_region !== f.who) return false;
-  if (!matchesProductFilter(j, f.product, f.productMode, f.includeBroadScope)) return false;
+  if (!matchesProductFilter(j, f.products, f.productMode, f.includeBroadScope, f.productMatch)) return false;
   if (f.status === 'local_litigation') {
     if (!j.has_local_litigation) return false;
   } else if (f.status !== 'all' && j.status !== f.status) {
@@ -2273,7 +2495,7 @@ function getDirectoryFilteredRows() {
     } else if (stFilter !== 'all' && j.status !== stFilter) {
       return false;
     }
-    if (!matchesProductFilter(j, state.dirProductFilter, state.dirProductMode, state.dirIncludeBroadScope)) {
+    if (!matchesProductFilter(j, state.dirProducts, state.dirProductMode, state.dirIncludeBroadScope, state.dirProductMatch)) {
       return false;
     }
     if (!q) return true;
@@ -2531,6 +2753,14 @@ function buildExportPayload(rows) {
       update_recommendation: t('export_refresh_note'),
       jurisdictions_count: jurisdictions.length,
       references_count: bibliography.length,
+      ...(state.dirProducts.size > 0 ? {
+        product_filter: {
+          match_logic: state.dirProductMatch,
+          measure_mode: state.dirProductMode,
+          include_broad_scope: state.dirIncludeBroadScope,
+          products: [...state.dirProducts].map((p) => PRODUCT_LABELS[p]?.[lang] || p),
+        },
+      } : {}),
       core_methodological_reference:
         'Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies. Tob Control. 2024 Oct 14:tc-2024-058622. doi:10.1136/tc-2024-058622. PMID: 39401890; PMCID: PMC12116206.',
       suggested_citation_apa: apaCite,
@@ -4330,6 +4560,7 @@ function applyLanguage() {
   document.getElementById('btn-lang-en').classList.toggle('active', state.lang === 'en');
 
   updateKpis();
+  renderAllProductPickers();
   renderSidebarAndMap();
   renderDirectory();
   renderSubnational();
@@ -4757,9 +4988,35 @@ function bindEvents() {
     state.filters.who = e.target.value;
     renderSidebarAndMap();
   });
-  document.getElementById('filter-product').addEventListener('change', (e) => {
-    state.filters.product = e.target.value;
-    renderSidebarAndMap();
+  for (const cfg of PRODUCT_PICKERS) {
+    document.getElementById(cfg.btnId)?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const panel = document.getElementById(cfg.panelId);
+      const willOpen = panel ? panel.hidden : false;
+      if (document.getElementById(cfg.rootId)?.classList.contains('product-ms-popover') && willOpen) {
+        closeAllProductPickers(true);
+      }
+      setProductPickerOpen(cfg, willOpen);
+    });
+    document.getElementById(cfg.toggleId)?.querySelectorAll('.pmatch-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.match || 'all';
+        if (cfg.getMatch() === val) return;
+        cfg.setMatch(val);
+        syncProductPickerUi(cfg);
+        cfg.onChange();
+      });
+    });
+  }
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.product-ms-popover')) {
+      closeAllProductPickers(true);
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeAllProductPickers(false);
+    }
   });
   document.getElementById('filter-product-mode').addEventListener('change', (e) => {
     state.filters.productMode = e.target.value;
@@ -4779,27 +5036,30 @@ function bindEvents() {
   });
 
   document.getElementById('btn-reset-filters').addEventListener('click', () => {
-    state.filters = {
-      search: '',
-      taxonomy: new Set(),
-      menthol: 'all',
-      who: 'all',
-      product: 'all',
-      productMode: 'all_regulated',
-      includeBroadScope: true,
-      status: 'all',
-      only2025: false,
-    };
+    state.filters.search = '';
+    state.filters.taxonomy.clear();
+    state.filters.menthol = 'all';
+    state.filters.who = 'all';
+    state.filters.products.clear();
+    state.filters.productMatch = 'all';
+    state.filters.productMode = 'all_regulated';
+    state.filters.includeBroadScope = true;
+    state.filters.status = 'all';
+    state.filters.only2025 = false;
     state.legendFocus = null;
     document.getElementById('map-search-input').value = '';
     document.querySelectorAll('#filter-taxonomy-group input').forEach((c) => (c.checked = false));
     document.getElementById('filter-menthol').value = 'all';
     document.getElementById('filter-who').value = 'all';
-    document.getElementById('filter-product').value = 'all';
     document.getElementById('filter-product-mode').value = 'all_regulated';
     document.getElementById('filter-include-broad-scope').checked = true;
     document.getElementById('filter-status').value = 'all';
     document.getElementById('filter-only-2025').checked = false;
+    const mapPicker = PRODUCT_PICKERS.find((c) => c.id === 'map');
+    if (mapPicker) {
+      setProductPickerOpen(mapPicker, false);
+      syncProductPickerUi(mapPicker);
+    }
     renderSidebarAndMap();
   });
 
@@ -4817,10 +5077,6 @@ function bindEvents() {
     state.dirSearch = e.target.value;
     renderDirectory();
   });
-  document.getElementById('dir-product-filter').addEventListener('change', (e) => {
-    state.dirProductFilter = e.target.value;
-    renderDirectory();
-  });
   document.getElementById('dir-product-mode').addEventListener('change', (e) => {
     state.dirProductMode = e.target.value;
     renderDirectory();
@@ -4835,15 +5091,20 @@ function bindEvents() {
   });
   document.getElementById('btn-reset-dir-filters')?.addEventListener('click', () => {
     state.dirSearch = '';
-    state.dirProductFilter = 'all';
+    state.dirProducts.clear();
+    state.dirProductMatch = 'all';
     state.dirProductMode = 'all_regulated';
     state.dirIncludeBroadScope = true;
     state.dirStatusFilter = 'all';
     document.getElementById('dir-search').value = '';
-    document.getElementById('dir-product-filter').value = 'all';
     document.getElementById('dir-product-mode').value = 'all_regulated';
     document.getElementById('dir-include-broad-scope').checked = true;
     document.getElementById('dir-status-filter').value = 'all';
+    const dirPicker = PRODUCT_PICKERS.find((c) => c.id === 'dir');
+    if (dirPicker) {
+      setProductPickerOpen(dirPicker, false);
+      syncProductPickerUi(dirPicker);
+    }
     renderDirectory();
   });
   document.querySelectorAll('#directory-table th[data-sort]').forEach((th) => {
