@@ -204,6 +204,7 @@ const I18N = {
     dir_select_all: 'Todos',
     dir_select_all_aria: 'Selecionar todas as jurisdições',
     dir_search_placeholder: 'Filtrar tabela...',
+    btn_dir_reset: 'Limpar filtros',
     btn_export_pdf: 'Exportar PDF',
     btn_export_pdf_busy: 'Gerando PDF...',
     btn_export_csv: 'Exportar CSV',
@@ -445,6 +446,7 @@ const I18N = {
     dir_select_all: 'All',
     dir_select_all_aria: 'Select all jurisdictions',
     dir_search_placeholder: 'Filter table...',
+    btn_dir_reset: 'Reset filters',
     btn_export_pdf: 'Export PDF',
     btn_export_pdf_busy: 'Generating PDF...',
     btn_export_csv: 'Export CSV',
@@ -543,6 +545,14 @@ const PRODUCT_GROUPS = {
 const ALL_PRODUCT_KEYS = Object.values(PRODUCT_GROUPS).flat();
 const ALL_COMBUSTIBLE_EXPANSION = ['cigarettes', 'ryo', 'cigars', 'pipe_tobacco', 'shisha'];
 const ALL_TOBACCO_EXPANSION = ['cigarettes', 'ryo', 'cigars', 'pipe_tobacco', 'shisha', 'smokeless_tobacco'];
+const ALL_TOBACCO_AND_NICOTINE_EXPANSION = [
+  ...ALL_TOBACCO_EXPANSION,
+  'htp',
+  'e_cigarettes_nicotine',
+  'e_cigarettes_nicotine_free',
+  'nicotine_pouches',
+  'other_oral_nicotine',
+];
 
 const PRODUCT_LABELS = {
   cigarettes: { pt: 'Cigarros', en: 'Cigarettes' },
@@ -565,6 +575,8 @@ const PRODUCT_LABELS = {
   flavour_accessories: { pt: 'Cápsulas/Acessórios', en: 'Flavour capsules/accessories' },
   smokeless: { pt: 'Tabaco sem fumaça', en: 'Smokeless tobacco' },
   all_tobacco: { pt: 'Todos os produtos de tabaco', en: 'All tobacco products' },
+  all_combustible: { pt: 'Todo tabaco combustível', en: 'All combustible tobacco' },
+  all_tobacco_and_nicotine: { pt: 'Todos os produtos de tabaco e nicotina', en: 'All tobacco and nicotine products' },
 };
 
 const PRODUCT_SCOPE_LABELS = {
@@ -619,8 +631,10 @@ function getJurisdictionProductBuckets(j, includeBroadScope = true) {
     subnational_only: new Set(mat.subnational_only || []),
     explicitly_exempted: new Set(mat.explicitly_exempted || []),
   };
-  if (includeBroadScope && j.coverage_scope && j.coverage_scope !== 'specific_products') {
-    const exp = j.coverage_scope === 'all_combustible' ? ALL_COMBUSTIBLE_EXPANSION : ALL_TOBACCO_EXPANSION;
+  if (includeBroadScope && j.status !== 'reversed' && j.coverage_scope && j.coverage_scope !== 'specific_products') {
+    let exp = ALL_TOBACCO_EXPANSION;
+    if (j.coverage_scope === 'all_combustible') exp = ALL_COMBUSTIBLE_EXPANSION;
+    else if (j.coverage_scope === 'all_tobacco_and_nicotine') exp = ALL_TOBACCO_AND_NICOTINE_EXPANSION;
     const targetBucket = j.status === 'enacted_not_operative' ? 'enacted_pending' : 'additive_ban_in_force';
     for (const p of exp) {
       if (!buckets.explicitly_exempted.has(p)) {
@@ -661,12 +675,12 @@ function matchesProductFilter(j, productVal = 'all', measureMode = 'all_regulate
 
 function getJurisdictionProductSearchText(j) {
   const parts = [];
-  if (j.coverage_scope && PRODUCT_SCOPE_LABELS[j.coverage_scope]) {
+  if (j.status !== 'reversed' && j.coverage_scope && PRODUCT_SCOPE_LABELS[j.coverage_scope]) {
     parts.push(PRODUCT_SCOPE_LABELS[j.coverage_scope].en, PRODUCT_SCOPE_LABELS[j.coverage_scope].pt);
   }
   const mat = j.product_matrix || {};
-  for (const lst of Object.values(mat)) {
-    for (const p of lst || []) {
+  for (const mKey of ['additive_ban_in_force', 'product_banned_outright', 'enacted_pending', 'subnational_only']) {
+    for (const p of mat[mKey] || []) {
       const lbl = PRODUCT_LABELS[p];
       if (lbl) parts.push(p, lbl.en, lbl.pt);
     }
@@ -2183,7 +2197,7 @@ function openCountryDrawer(iso) {
     </div>
 
     <div class="drawer-section">
-      <h3>${j.iso3 === 'HKG' ? (state.lang === 'pt' ? 'Regulação Territorial' : 'Territory-wide Regulation') : (state.lang === 'pt' ? 'Regulação Nacional' : 'National Regulation')} (${j.year_first_implemented === j.last_update_year ? j.year_first_implemented : `${j.year_first_implemented}–${j.last_update_year}`})</h3>
+      <h3>${(j.iso3 === 'HKG' || j.iso3 === 'BMU') ? (state.lang === 'pt' ? 'Regulação Territorial' : 'Territory-wide Regulation') : (state.lang === 'pt' ? 'Regulação Nacional' : 'National Regulation')} (${j.year_first_implemented === j.last_update_year ? j.year_first_implemented : `${j.year_first_implemented}–${j.last_update_year}`})</h3>
       ${formatChronoParagraphsHtml(nationalSummaryText)}
       ${regionalBase ? `<p class="muted-note mt-8"><strong>${state.lang === 'pt' ? 'Base Regional:' : 'Regional Baseline:'}</strong> ${escapeHtml(regionalBase)}</p>` : ''}
     </div>
@@ -2408,6 +2422,7 @@ function buildExportPayload(rows) {
     const nationalSummary = (isPt ? j.national_summary_pt : j.national_summary_en) || '';
     const regionalBaseline = (isPt ? (j.regional_baseline_pt || j.regional_baseline_en) : j.regional_baseline_en) || '';
     const mentholNote = (isPt ? j.menthol_note_pt : j.menthol_note_en) || '';
+    const productsNote = (isPt ? (j.products_note_pt || j.products_note_en) : (j.products_note_en || j.products_note_pt)) || '';
     const products = [];
     if (j.coverage_scope && PRODUCT_SCOPE_LABELS[j.coverage_scope]) {
       products.push(PRODUCT_SCOPE_LABELS[j.coverage_scope][lang]);
@@ -2478,6 +2493,7 @@ function buildExportPayload(rows) {
       regional_baseline: regionalBaseline,
       coverage_scope: j.coverage_scope || 'specific_products',
       products_covered: products,
+      products_note: productsNote,
       product_matrix: productMatrixFormatted,
       subnational_entries: subnational,
       recent_radar_alerts: recentAlerts,
@@ -2744,6 +2760,10 @@ function buildPdfDocDefinition(payload) {
       style: 'bodyText',
     });
 
+    if (j.products_note) {
+      cardItems.push({ text: j.products_note, style: 'mutedText' });
+    }
+
     if (j.subnational_entries.length) {
       cardItems.push({ text: `${lbl.subnational} (${j.subnational_entries.length}):`, style: 'subHead' });
       cardItems.push({
@@ -2957,7 +2977,7 @@ async function exportDirectory(format) {
       'packaging_labelling', 'sales_ban', 'design_sensorial', 'design_functional', 'design_health_concerns',
       'health_concerns_detail', 'menthol_status', 'menthol_badge', 'menthol_note',
       'legal_note', 'update_2025_2026_summary', 'national_summary', 'regional_baseline',
-      'products_covered', 'subnational_entries', 'recent_radar_alerts', 'references',
+      'products_covered', 'products_note', 'subnational_entries', 'recent_radar_alerts', 'references',
       'downloaded_at', 'update_recommendation',
     ];
     const lines = [...metaLines, header.map(csvCell).join(',')];
@@ -2975,7 +2995,7 @@ async function exportDirectory(format) {
         j.taxonomy_2024.design_functional, j.taxonomy_2024.design_health_concerns,
         j.taxonomy_2024.health_concerns_detail, j.menthol_status, j.menthol_badge, j.menthol_note,
         j.legal_note, j.update_2025_2026_summary, j.national_summary, j.regional_baseline,
-        j.products_covered.join('; '), j.subnational_entries.join(' | '), alertsStr, refsStr,
+        j.products_covered.join('; '), j.products_note || '', j.subnational_entries.join(' | '), alertsStr, refsStr,
         m.downloaded_at_iso, m.update_recommendation,
       ].map(csvCell).join(','));
     }
@@ -4772,6 +4792,19 @@ function bindEvents() {
   });
   document.getElementById('dir-status-filter').addEventListener('change', (e) => {
     state.dirStatusFilter = e.target.value;
+    renderDirectory();
+  });
+  document.getElementById('btn-reset-dir-filters')?.addEventListener('click', () => {
+    state.dirSearch = '';
+    state.dirProductFilter = 'all';
+    state.dirProductMode = 'all_regulated';
+    state.dirIncludeBroadScope = true;
+    state.dirStatusFilter = 'all';
+    document.getElementById('dir-search').value = '';
+    document.getElementById('dir-product-filter').value = 'all';
+    document.getElementById('dir-product-mode').value = 'all_regulated';
+    document.getElementById('dir-include-broad-scope').checked = true;
+    document.getElementById('dir-status-filter').value = 'all';
     renderDirectory();
   });
   document.querySelectorAll('#directory-table th[data-sort]').forEach((th) => {

@@ -427,6 +427,7 @@ code {
   flex: 1;
   position: relative;
   background: #dbeafe;
+  overflow: hidden;
 }
 
 .d3-map-canvas {
@@ -446,6 +447,7 @@ code {
   width: 100%;
   height: 100%;
   display: block;
+  overflow: hidden;
 }
 
 .map-zoom-controls {

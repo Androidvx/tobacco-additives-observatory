@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261209a" />
+  <link rel="stylesheet" href="styles.css?v=20261209b" />
 </head>
 <body>
   <header class="topbar">
@@ -300,6 +300,7 @@
               <option value="reversed" data-i18n="opt_status_reversed">Reversed</option>
             </select>
             <input id="dir-search" type="search" class="input-control input-sm" data-i18n-placeholder="dir_search_placeholder" placeholder="Filter table..." />
+            <button id="btn-reset-dir-filters" class="btn-secondary" type="button" data-i18n="btn_dir_reset">Reset filters</button>
             <span id="dir-selected-count" class="dir-selected-pill" aria-live="polite"></span>
             <button id="btn-export-pdf" class="btn-primary" type="button" data-i18n="btn_export_pdf">Export PDF</button>
             <button id="btn-export-csv" class="btn-secondary" type="button" data-i18n="btn_export_csv">Export CSV</button>
@@ -740,6 +741,6 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261209a"></script>
+  <script src="app.js?v=20261209b"></script>
 </body>
 </html>

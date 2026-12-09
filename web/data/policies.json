@@ -5,7 +5,7 @@
     "baseline_date": "2026-12-02",
     "original_article_baseline": "2024-10-04",
     "total_mapped_jurisdictions": 63,
-    "sovereign_countries_count": 62,
+    "sovereign_countries_count": 61,
     "in_force_count": 60,
     "enacted_not_operative_count": 2,
     "reversed_count": 1,
@@ -16,7 +16,7 @@
         {
           "id": "docx_2026",
           "title": "Consolidated Global Nicotine and Tobacco Product Additive/Flavour Regulation (as of 2 Dec 2026)",
-          "role": "Primary authoritative policy inventory (62 countries + China - Hong Kong pending + 453 exhaustive US subnational rows, Refs 1–133)"
+          "role": "Primary authoritative policy inventory (61 WHO Member States + 2 territories [Bermuda, China - Hong Kong] + 453 exhaustive US subnational rows, Refs 1–133)"
         },
         {
           "id": "paper_2024",
@@ -337,7 +337,7 @@
       "menthol_note_en": "Menthol banned in combustibles (and flavour accessories/filters) alongside WS-23/WS-3 coolants under 2025 enforcement; e-cigarettes restricted to tobacco, mint, or menthol under therapeutic framework.",
       "menthol_note_pt": "Mentol proibido em produtos combustíveis (e em cápsulas/cartões/filtros) junto a agentes refrescantes sintéticos WS-23/WS-3 desde 2025; cigarros eletrônicos restritos a tabaco, menta ou mentol sob regime terapêutico (TGA).",
       "products_covered": [
-        "all_tobacco",
+        "all_combustible",
         "e_cigarettes_nicotine",
         "flavour_capsules",
         "flavour_accessories_external"
@@ -1964,9 +1964,7 @@
       "menthol_status": "exempted",
       "menthol_note_en": "2015 flavour/taste restriction (under which menthol was exempted) was reversed in March 2022 (rule made not applicable to tobacco products).",
       "menthol_note_pt": "Restrição de sabores de 2015 (sob a qual o mentol era isento) foi revogada em março de 2022 (regra deixou de se aplicar a produtos de tabaco).",
-      "products_covered": [
-        "all_tobacco"
-      ],
+      "products_covered": [],
       "governance_levels": [
         "national"
       ],
@@ -3546,7 +3544,7 @@
       "menthol_note_en": "Menthol and characterizing flavours banned in tobacco and nicotine products.",
       "menthol_note_pt": "Mentol e sabores característicos proibidos em produtos de tabaco e nicotina.",
       "products_covered": [
-        "all_tobacco",
+        "all_tobacco_and_nicotine",
         "e_cigarettes_nicotine"
       ],
       "governance_levels": [
