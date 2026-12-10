@@ -4544,7 +4544,7 @@ function renderRadar() {
       <span class="badge badge-slate">${sinceBadgeEn}</span>
     `;
 
-  const allTitle = state.lang === 'pt' ? 'Todos (20)' : 'All (20)';
+  const allTitle = state.lang === 'pt' ? 'Todos' : 'All';
   const allSub = state.lang === 'pt' ? 'Visão global' : 'Global view';
   const matrix = document.getElementById('radar-lang-matrix');
   matrix.innerHTML =
