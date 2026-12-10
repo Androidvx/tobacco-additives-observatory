@@ -4570,7 +4570,10 @@ function renderRadarCards() {
       if (state.radarCountryIso && a.country_iso3 !== state.radarCountryIso) return false;
       if (cat !== 'all' && !(a.policy_categories || []).includes(cat)) return false;
       if (stage !== 'all' && a.regulatory_stage !== stage) return false;
-      if (delta !== 'all' && a.baseline_delta !== delta) return false;
+      if (delta !== 'all') {
+        if (delta === 'potential_new_jurisdiction' && a.regulatory_stage === 'product_launch') return false;
+        if (a.baseline_delta !== delta) return false;
+      }
       if (q) {
         const blob = `${a.title_original} ${a.title_en} ${a.title_pt} ${a.source} ${a.country_name_en} ${a.country_name_pt}`.toLowerCase();
         if (!blob.includes(q)) return false;
@@ -4691,12 +4694,15 @@ function renderRadarCards() {
           ? `<p class="muted-note"><strong>Original (${a.language_code.toUpperCase()}):</strong> ${escapeHtml(a.title_original)}</p>`
           : '';
 
+        const hidePotentialNewForLaunch =
+          a.regulatory_stage === 'product_launch' && a.baseline_delta === 'potential_new_jurisdiction';
+
         return `
           <article class="radar-card">
             <div class="radar-card-top">
               <div>
                 <span class="badge badge-navy">${a.language_code.toUpperCase()} · ${escapeHtml(a.language_native)}</span>
-                <span class="badge ${dInfo.cls}">${escapeHtml(dInfo[state.lang])}</span>
+                ${!hidePotentialNewForLaunch ? `<span class="badge ${dInfo.cls}">${escapeHtml(dInfo[state.lang])}</span>` : ''}
                 ${a.regulatory_stage === 'product_launch' ? `<span class="badge badge-purple">${escapeHtml(state.lang === 'pt' ? 'Lançamento (aditivo/sabor)' : 'Product launch')}</span>` : ''}
               </div>
               <span class="badge badge-slate">${scorePrefix} ${a.relevance_score}</span>
