@@ -291,6 +291,8 @@ const I18N = {
     th_stage: 'Estágio',
     th_latest_news: 'Última Atualização',
     radar_search_placeholder: 'Buscar título, fonte ou país...',
+    radar_lang_filter_aria: 'Filtrar por idioma',
+    opt_radar_lang_all: 'Todos os idiomas',
     opt_radar_cat_all: 'Todas as categorias regulatórias',
     opt_stage_all: 'Todos os estágios',
     opt_stage_enacted_in_force: 'Lei/Regra promulgada',
@@ -546,6 +548,8 @@ const I18N = {
     th_stage: 'Stage',
     th_latest_news: 'Latest Update',
     radar_search_placeholder: 'Search title, source or country...',
+    radar_lang_filter_aria: 'Filter by language',
+    opt_radar_lang_all: 'All languages',
     opt_radar_cat_all: 'All regulatory categories',
     opt_stage_all: 'All stages',
     opt_stage_enacted_in_force: 'Enacted rule / in force',
@@ -2196,6 +2200,8 @@ function exportMapPng() {
 }
 
 /* COUNTRY DETAIL DRAWER */
+const EAST_AFRICA_ISOS = new Set(['UGA', 'ETH', 'KEN', 'TZA', 'RWA', 'BDI', 'COD']);
+
 function getCountryRecentAlerts(j) {
   const precomputedAlerts = state.newsData?.country_recent_alerts?.[j.iso3];
   if (Array.isArray(precomputedAlerts) && precomputedAlerts.length) {
@@ -2205,6 +2211,46 @@ function getCountryRecentAlerts(j) {
     .filter((a) => a.country_iso3 === j.iso3 || (j.regional_bloc === 'EU' && a.country_iso3 === 'EUR'))
     .sort((a, b) => (b.published_date || '').localeCompare(a.published_date || '') || (b.relevance_score || 0) - (a.relevance_score || 0))
     .slice(0, 5);
+}
+
+function getCountryRegionalAlerts(j, nationalAlerts = []) {
+  const articles = state.newsData?.articles || [];
+  const usedUrls = new Set(nationalAlerts.map((a) => a.url).filter(Boolean));
+  const deduped = (list) =>
+    list
+      .filter((a) => !a.url || !usedUrls.has(a.url))
+      .sort((a, b) => (b.published_date || '').localeCompare(a.published_date || '') || (b.relevance_score || 0) - (a.relevance_score || 0))
+      .slice(0, 4);
+
+  if (EAST_AFRICA_ISOS.has(j.iso3)) {
+    return {
+      labelPt: 'Reforço Regional — África Oriental (Suaíli / Inglês)',
+      labelEn: 'Regional Reinforcement — East Africa (Swahili / English)',
+      items: deduped(articles.filter((a) => a.country_iso3 && EAST_AFRICA_ISOS.has(a.country_iso3) && a.country_iso3 !== j.iso3)),
+    };
+  }
+  if (j.regional_bloc === 'EU') {
+    return {
+      labelPt: 'Contexto Regional — União Europeia',
+      labelEn: 'Regional Context — European Union',
+      items: deduped(articles.filter((a) => a.country_iso3 === 'EUR')),
+    };
+  }
+  return { labelPt: '', labelEn: '', items: [] };
+}
+
+function formatDrawerAlertLi(n, includeCountryTag = false) {
+  const sourceWord = state.lang === 'pt' ? 'Fonte' : 'Source';
+  const langCode = (n.language_code || 'en').toUpperCase();
+  const showOriginalPrimary = n.language_code === 'en' || (state.lang === 'pt' && n.language_code === 'pt');
+  const title = showOriginalPrimary
+    ? (n.title_original || n.title_en || '')
+    : (n.title_en || n.title_original || '');
+  const srcLabel = n.source ? ` · ${escapeHtml(n.source)}` : '';
+  const tagText = includeCountryTag && n.country_iso3
+    ? `${n.country_iso3} · ${langCode}`
+    : langCode;
+  return `<li><strong>[${escapeHtml(tagText)}]</strong> ${escapeHtml(title)} (${escapeHtml(n.published_date || '')}${srcLabel}) — <a href="${escapeHtml(n.url)}" target="_blank" rel="noopener">${sourceWord}</a></li>`;
 }
 
 const ISO3_TO_ISO2 = {
@@ -2230,6 +2276,7 @@ const ISO3_TO_ISO2 = {
   GEO: 'ge', ARM: 'am', AZE: 'az', KAZ: 'kz', BLR: 'by',
   PRI: 'pr', BGD: 'bd', BOL: 'bo', GHA: 'gh', JOR: 'jo',
   MAR: 'ma', PAK: 'pk', PRY: 'py', TZA: 'tz',
+  RWA: 'rw', BDI: 'bi', COD: 'cd',
 };
 
 function getCountryFlagUrls(j) {
@@ -2331,9 +2378,9 @@ function openCountryDrawer(iso) {
   `;
 
   const matchingNews = getCountryRecentAlerts(j);
+  const regionalAlerts = getCountryRegionalAlerts(j, matchingNews);
   const radarUpdatedDate = (state.newsData?.metadata?.generated_at_utc || '').slice(0, 10);
 
-  const sourceWord = state.lang === 'pt' ? 'Fonte' : 'Source';
   const refsHtml = (j.reference_ids || [])
     .map((rid) => {
       const r = state.referencesById[rid];
@@ -2455,20 +2502,21 @@ function openCountryDrawer(iso) {
         : `Recent Regulatory Radar Alerts${radarUpdatedDate ? ` (updated ${radarUpdatedDate})` : ''}`}</h3>
       ${matchingNews.length ? `
         <ul class="ref-list">
-          ${matchingNews.slice(0, 5).map((n) => {
-            const showOriginalPrimary = n.language_code === 'en' || (state.lang === 'pt' && n.language_code === 'pt');
-            const title = showOriginalPrimary
-              ? n.title_original
-              : (n.title_en || n.title_original);
-            const srcLabel = n.source ? ` · ${escapeHtml(n.source)}` : '';
-            return `<li><strong>[${n.language_code.toUpperCase()}]</strong> ${escapeHtml(title)} (${escapeHtml(n.published_date)}${srcLabel}) — <a href="${escapeHtml(n.url)}" target="_blank" rel="noopener">${sourceWord}</a></li>`;
-          }).join('')}
+          ${matchingNews.slice(0, 5).map((n) => formatDrawerAlertLi(n, false)).join('')}
         </ul>
       ` : `
         <p class="muted-note">${state.lang === 'pt'
           ? 'Nenhum alerta regulatório recente identificado no monitoramento desde 2025.'
           : 'No recent regulatory alerts identified since 2025.'}</p>
       `}
+      ${regionalAlerts.items.length ? `
+        <div class="drawer-regional-alerts mt-12">
+          <h4 class="drawer-regional-heading">${escapeHtml(state.lang === 'pt' ? regionalAlerts.labelPt : regionalAlerts.labelEn)}</h4>
+          <ul class="ref-list">
+            ${regionalAlerts.items.map((n) => formatDrawerAlertLi(n, true)).join('')}
+          </ul>
+        </div>
+      ` : ''}
     </div>
 
     <div class="drawer-section" style="border-bottom:none;">
@@ -4382,6 +4430,16 @@ function exportWatchlistCsv() {
   URL.revokeObjectURL(url);
 }
 
+function formatRadarLanguageLabel(ls) {
+  const native = (ls.native_name || ls.code || '').trim();
+  const localizedRaw = state.lang === 'pt'
+    ? (ls.name_pt || ls.name_en || ls.code)
+    : (ls.name_en || ls.name_pt || ls.code);
+  const localized = localizedRaw.replace(/\s*\(([^)]+)\)/g, ' - $1').trim();
+  const countSuffix = typeof ls.items_count === 'number' ? ` · ${ls.items_count}` : '';
+  return `${native} (${localized})${countSuffix}`;
+}
+
 function renderRadar() {
   if (!state.newsData) {
     document.getElementById('radar-cards-grid').innerHTML =
@@ -4465,6 +4523,21 @@ function renderRadar() {
       renderRadar();
     });
   });
+
+  const langSelect = document.getElementById('radar-lang-filter');
+  if (langSelect) {
+    const langCount = (state.newsData.language_stats || []).length;
+    const allLangsTxt = `${t('opt_radar_lang_all')} (${langCount}) · ${meta.total_items}`;
+    langSelect.innerHTML =
+      `<option value="all">${escapeHtml(allLangsTxt)}</option>` +
+      state.newsData.language_stats
+        .map(
+          (ls) =>
+            `<option value="${escapeHtml(ls.code)}">${escapeHtml(formatRadarLanguageLabel(ls))}</option>`
+        )
+        .join('');
+    langSelect.value = state.radarLang || 'all';
+  }
 
   renderWatchlistTable(watchlist);
   renderRadarCards();
@@ -5298,6 +5371,10 @@ function bindEvents() {
   document.getElementById('usa-local-search').addEventListener('input', renderUsaLocalTable);
 
   document.getElementById('radar-search').addEventListener('input', renderRadarCards);
+  document.getElementById('radar-lang-filter')?.addEventListener('change', (e) => {
+    state.radarLang = e.target.value || 'all';
+    renderRadar();
+  });
   document.getElementById('radar-cat-filter').addEventListener('change', renderRadarCards);
   document.getElementById('radar-stage-filter').addEventListener('change', renderRadarCards);
   document.getElementById('radar-delta-filter').addEventListener('change', renderRadarCards);

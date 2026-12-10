@@ -448,13 +448,34 @@ COUNTRY_SEARCH_PROFILES: dict[str, dict[str, Any]] = {
     },
     "UGA": {
         "queries": [
-            '("Uganda") (tobacco OR cigarette OR vape OR menthol OR shisha OR flavour) (ban OR law OR control OR regulation)',
+            '("Uganda" OR "Kampala") (shisha OR vape OR "e-cigarette" OR menthol OR flavour OR flavor OR "tobacco control") (ban OR law OR committee OR regulation OR bill)',
+            '("Uganda") (tobacco OR cigarette OR nicotine) (ban OR regulation OR act OR ministry)',
         ],
-        "lang_sequence": ["en"],
-        "hl": "en-UG",
+        "lang_sequence": ["en", "en"],
+        "hl": "en-US",
         "gl": "UG",
         "ceid": "UG:en",
-        "match_needles": ["uganda", "ugandan"],
+        "match_needles": ["uganda", "ugandan", "kampala"],
+    },
+    "KEN": {
+        "queries": [
+            '("Kenya" OR "Nairobi") (shisha OR vape OR "e-cigarette" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR rules OR bill OR fine OR ministry)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "KE",
+        "ceid": "KE:en",
+        "match_needles": ["kenya", "kenyan", "nairobi", "mombasa", "nacada"],
+    },
+    "TZA": {
+        "queries": [
+            '("Tanzania" OR "Dodoma" OR "Zanzibar") (shisha OR vape OR "e-cigarette" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR policy OR ministry)',
+        ],
+        "lang_sequence": ["en"],
+        "hl": "en-US",
+        "gl": "TZ",
+        "ceid": "TZ:en",
+        "match_needles": ["tanzania", "tanzanian", "dodoma", "dar es salaam", "zanzibar", "tmda"],
     },
     "ETH": {
         "queries": [
@@ -477,6 +498,12 @@ COUNTRY_SEARCH_PROFILES: dict[str, dict[str, Any]] = {
         "match_needles": ["mauritius", "mauritian"],
     },
 }
+
+# Unmapped East African jurisdictions monitored in English alongside Swahili for regional reinforcement
+EAST_AFRICA_WATCH_JURISDICTIONS: list[dict[str, Any]] = [
+    {"iso3": "KEN", "name_en": "Kenya", "name_pt": "Quênia", "who_region": "AFR"},
+    {"iso3": "TZA", "name_en": "Tanzania", "name_pt": "Tanzânia", "who_region": "AFR"},
+]
 
 # Clean search aliases for mapped countries whose official ISO name is verbose or multi-word
 CLEAN_QUERY_NAME: dict[str, str] = {

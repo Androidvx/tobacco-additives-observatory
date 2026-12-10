@@ -94,8 +94,8 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("NER", "Niger", "Níger", ["niger", "niger's"]),
     ("SEN", "Senegal", "Senegal", ["senegal", "sénégal"]),
     ("SLE", "Sierra Leone", "Serra Leoa", ["sierra leone", "serra leoa"]),
-    ("UGA", "Uganda", "Uganda", ["uganda"]),
-    ("KEN", "Kenya", "Quênia", ["kenya", "quênia"]),
+    ("UGA", "Uganda", "Uganda", ["uganda", "ugandan", "kampala"]),
+    ("KEN", "Kenya", "Quênia", ["kenya", "kenyan", "nairobi", "mombasa", "mkenya", "wakenya", "nacada", "kebs", "quênia"]),
     ("ZAF", "South Africa", "África do Sul", ["south africa", "áfrica do sul"]),
     ("IRN", "Iran (Islamic Republic of)", "Irã (República Islâmica do)", ["iran", "iran's", "iranian", "irã", "ایران", "تهران"]),
     ("PAK", "Pakistan", "Paquistão", ["pakistan", "پاکستان"]),
@@ -115,8 +115,11 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("AZE", "Azerbaijan", "Azerbaijão", ["azerbaijan", "azerbaijani", "azerbaijão", "azerbaycan", "азербайджан"]),
     ("BLR", "Belarus", "Belarus", ["belarus", "беларусь"]),
     ("SRB", "Serbia", "Sérvia", ["serbia", "sérvia", "сербия"]),
-    ("TZA", "Tanzania", "Tanzânia", ["tanzania", "tanzânia"]),
+    ("TZA", "Tanzania", "Tanzânia", ["tanzania", "tanzanian", "tanzânia", "dodoma", "dar es salaam", "zanzibar", "tmda", "mtanzania", "watanzania"]),
     ("GHA", "Ghana", "Gana", ["ghana", "gana"]),
+    ("RWA", "Rwanda", "Ruanda", ["rwanda", "rwandan", "ruanda", "kigali"]),
+    ("BDI", "Burundi", "Burundi", ["burundi", "burundian", "bujumbura", "gitega"]),
+    ("COD", "Democratic Republic of the Congo", "República Democrática do Congo", ["democratic republic of the congo", "dr congo", "drc", "kinshasa", "jamhuri ya kidemokrasia ya kongo"]),
     ("EUR", "European Union", "União Europeia", ["european union", "eu", "eutpd", "brussels", "european commission", "união europeia", "unión europea", "union européenne", "europäische union", "ес", "евросоюз", "eu법"]),
 ]
 
@@ -138,6 +141,9 @@ SOURCE_COUNTRY_HINTS: list[tuple[str, str, str, list[str]]] = [
     ("BGD", "Bangladesh", "Bangladesh", ["bangladesherkhabor", "publichealth24.com", "প্রথম আলো"]),
     ("MLT", "Malta", "Malta", ["the malta independent", "times of malta", "maltatoday"]),
     ("PHL", "Philippines", "Filipinas", ["manila bulletin", "manila standard", "philstar", "inquirer.net", "rappler"]),
+    ("KEN", "Kenya", "Quênia", ["taifa leo", "taifaleo.nation.co.ke", "the star, kenya", "the-star.co.ke", "citizen digital", "nation.africa", "standardmedia.co.ke", "kbc.co.ke", "tuko.co.ke"]),
+    ("TZA", "Tanzania", "Tanzânia", ["mwananchi", "mwananchi.co.tz", "the citizen", "thecitizen.co.tz", "habarileo", "dailynews.co.tz", "ippmedia"]),
+    ("UGA", "Uganda", "Uganda", ["daily monitor", "monitor.co.ug", "new vision", "newvision.co.ug", "nile post", "chimpreports"]),
 ]
 
 # Country-code TLD hints extracted from publisher domains (source, source_url, or non-Google-News url)
@@ -155,7 +161,7 @@ CCTLD_TO_ISO3: dict[str, str] = {
     "za": "ZAF", "eg": "EGY", "ma": "MAR", "il": "ISR", "kz": "KAZ", "by": "BLR",
     "rs": "SRB", "hk": "HKG", "tw": "TWN", "cn": "CHN", "jp": "JPN", "kr": "KOR",
     "pe": "PER", "ec": "ECU", "bo": "BOL", "py": "PRY", "cr": "CRI", "tz": "TZA",
-    "gh": "GHA",
+    "gh": "GHA", "ug": "UGA", "rw": "RWA", "bi": "BDI", "cd": "COD",
 }
 
 # Headlines clearly discussing global / international / multi-country scope (should NOT fall back to local media ccTLD)
@@ -184,11 +190,11 @@ PACKAGING_CUES = re.compile(
     re.I,
 )
 FUNCTIONAL_CUES = re.compile(
-    r"(additive|ingredient|trpm8|coolant|cooling agent|sugar|sweetener|ammonia|aditivo|ingrediente|aditivos|zusatzstoff|добавк|添加剂|添加物|첨가물|additivi|katkı|phụ gia|مضافات|افزودنی)",
+    r"(additive|ingredient|trpm8|coolant|cooling agent|sugar|sweetener|ammonia|aditivo|ingrediente|aditivos|zusatzstoff|добавк|添加剂|添加物|첨가물|additivi|katkı|phụ gia|مضافات|افزودنی|viungo|vionjo)",
     re.I,
 )
 SENSORIAL_CUES = re.compile(
-    r"(flavor|flavour|menthol|mint|fruit|candy|vanilla|sabor|aroma|mentol|arôme|saveur|aromen|geschmack|вкус|ароматизатор|ментол|口味|风味|薄荷|フレーバー|멘솔|가향|향료|नكهة|نكهات|ذائقہ|فلیور|rasa|perisa|ladha|hương|กลิ่น|طعم|اسانس)",
+    r"(flavor|flavour|menthol|mint|fruit|candy|vanilla|sabor|aroma|mentol|arôme|saveur|aromen|geschmack|вкус|ароматизатор|ментол|口味|风味|薄荷|フレーバー|멘솔|가향|향료|नكهة|نكهات|ذائقہ|فلیور|rasa|perisa|ladha|harufu|vionjo|hương|กลิ่น|طعم|اسانس)",
     re.I,
 )
 HEALTH_CUES = re.compile(
@@ -208,9 +214,9 @@ STAGE_REVERSED = re.compile(
     r"(withdrew|withdraw(?:n|s|ing)?(?!\s+from\s+(?:retail|sale|shelves|the\s+market|stores|shops))|repeal|revers|overturn|scrap|abandon|revog|anul|отмен|撤回|لغو)",
     re.I,
 )
-STAGE_PROPOSED = re.compile(r"(propos|bill|draft|plan|consider|consult|projeto de lei|proyecto de ley|projekt|entwurf|законопроект|草案|法案|법안|dự thảo|مقترح)", re.I)
+STAGE_PROPOSED = re.compile(r"(propos|bill|draft|plan|consider|consult|projeto de lei|proyecto de ley|projekt|entwurf|законопроект|草案|法案|법안|dự thảo|مقترح|muswada|pendekezo)", re.I)
 STAGE_ENACTED_PENDING = re.compile(r"(2027|2028|upcoming|scheduled|effective next|commence|entra em vigor|vigência futura|予定|예정)", re.I)
-STAGE_ENACTED = re.compile(r"(ban|enact|law|ordinance|directive|effective|in force|entra en vigor|entrou em vigor|proib|interdi|verbot|запрет|禁止|시행|cấm|حظر|ممنوع)", re.I)
+STAGE_ENACTED = re.compile(r"(ban|enact|law|ordinance|directive|effective|in force|entra en vigor|entrou em vigor|proib|interdi|verbot|запрет|禁止|시행|cấm|حظر|ممنوع|marufuku|piga marufuku|kanuni|sheria)", re.I)
 
 PRODUCT_PATTERNS = {
     "cigarettes": re.compile(r"(cigarette|cigarrillo|cigarro|zigarette|сигарет|卷烟|香烟|たばこ|담배|sigara|thuốc lá|السجائر|सिगरेट|rokok|บุหรี่)", re.I),
@@ -220,10 +226,10 @@ PRODUCT_PATTERNS = {
     "shisha": re.compile(r"(shisha|hookah|waterpipe|narguil|cachimba|chicha|кальян|الشيشة|المعسل|شیشہ|قلیان)", re.I),
     "htp": re.compile(r"(heated tobacco|\bhtp\b|iqos|tabaco aquecido|tabac chauffé|tabakerhitzer|нагреваем|加热烟草|加熱式|궐련형|nung nóng)", re.I),
     "heated_herbal": re.compile(r"(heated herbal|herbal heated|ervas aquecidas|herbais aquecidos|hierbas calentadas|tobacco-free heated)", re.I),
-    "e_cigarettes_nicotine": re.compile(r"(e-cig|vape|vaping|e-liquid|eliquid|vapote|vapeo|zigarett|вейп|电子烟|電子タバコ|전자담배|cigarro eletrônico|السجائر الإلكترونية|الفيب|ई-सिगरेट|rokok elektrik|บุหรี่ไฟฟ้า)", re.I),
+    "e_cigarettes_nicotine": re.compile(r"(e-cig|vape|vaping|e-liquid|eliquid|vapote|vapeo|zigarett|вейп|电子烟|電子タバコ|전자담배|cigarro eletrônico|السجائر الإلكترونية|الفيب|ई-सिगरेट|rokok elektrik|บุหรี่ไฟฟ้า|sigara za kielektroniki|sigara ya kielektroniki|e-sigara)", re.I),
     "e_cigarettes_nicotine_free": re.compile(r"(0\s*mg|nicotine-free|without nicotine|sem nicotina|sin nicotina|sans nicotine|\bennds\b|zero-nicotine)", re.I),
     "smokeless_tobacco": re.compile(r"(smokeless tobacco|chewing tobacco|snuff|gutka|gutkha|pan masala|zarda|khaini|tabaco sem fumaça|tabaco de mascar|tabaco sin humo)", re.I),
-    "nicotine_pouches": re.compile(r"(pouch|zyn|snus|sachê|sachet de nicotine|nikotinbeutel|снюс|никпэк|bolsas de nicotina)", re.I),
+    "nicotine_pouches": re.compile(r"(pouch|zyn|snus|sachê|sachet de nicotine|nikotinbeutel|снюс|никпэк|bolsas de nicotina|mifuko ya nikotini)", re.I),
     "other_oral_nicotine": re.compile(r"(oral nicotine|nicotine lozenge|nicotine gum|nicotine bead|pérolas de nicotina|pastilhas de nicotina)", re.I),
     "herbal_smoking": re.compile(r"(herbal cigarette|cigarros herbais|cigarros de ervas|cigarrillos herbales|herbal smoking)", re.I),
     "flavour_capsules": re.compile(r"(capsule|crush\s*ball|bead|click|cápsula|kapsel|капсул|爆珠|캡슐|แคปซูล)", re.I),
@@ -231,15 +237,15 @@ PRODUCT_PATTERNS = {
 }
 
 CORE_IN_SCOPE_CUES = re.compile(
-    r"(flavou?r|menthol|additive|ingredient|sweetener|coolant|trpm8|sabor|aroma|aditivo|mentol|arôme|saveur|aromen|ароматизатор|口味|フレーバー|가향|nicotine pouch|ban on vapes|smokeless products)",
+    r"(flavou?r|menthol|additive|ingredient|sweetener|coolant|trpm8|sabor|aroma|aditivo|mentol|arôme|saveur|aromen|ароматизатор|口味|フレーバー|가향|nicotine pouch|ban on vapes|smokeless products|ladha|viungo|vionjo|shisha ban|ban on shisha|shisha regulation|shisha violation|ban on e-cigarettes|e-cigarette ban|marufuku.*(?:shisha|sigara|tumbaku|vape)|(?:shisha|sigara|tumbaku|vape).*marufuku)",
     re.I,
 )
 OUT_OF_SCOPE_CRIME_CUES = re.compile(
-    r"(assault|injur(?:ed|ing)\s+police|mater dei|denied a cigarette|cigarette theft|smuggl|contraband|balloons from belarus|seize[d]?\s+(?:more than|over|\$)?[\d,\.]*\s*(?:million\s+)?(?:contraband\s+)?cigarettes|siezed.*cigarettes|convictions in cigarette|customs seizes|seizes?\s+(?:over|more than)?\s*[\d,\.]*\s*(?:kg|ton|prohibited)|cpa seizes|illicit tobacco cost estimate|alleged marijuana use)",
+    r"(assault|injur(?:ed|ing)\s+police|mater dei|denied a cigarette|cigarette theft|smuggl|contraband|balloons from belarus|seize[d]?\s+(?:more than|over|\$)?[\d,\.]*\s*(?:million\s+)?(?:contraband\s+)?cigarettes|siezed.*cigarettes|convictions in cigarette|customs seizes|seizes?\s+(?:over|more than)?\s*[\d,\.]*\s*(?:kg|ton|prohibited)|cpa seizes|illicit tobacco cost estimate|alleged marijuana use|zilinaswa|seized in an operation|seizes \d+ vapes|smuggled vapes|uingizaji wa bidhaa haramu)",
     re.I,
 )
 OUT_OF_SCOPE_NONREG_CUES = re.compile(
-    r"(investment in icbc|agricultural bank|dismantle.*tobacco.*monopoly|motorways and tobacco|\$32\.5 billion settlement|tobacco victims|excise dispute|record tax revenue|tobacco and alcohol revenue|billion-rupee paradox|hikes cigarette prices|tobacco tax act|where couples go for their honeymoon|world no tobacco day|quit all forms of smoking|first cigarette starts as early|fdi ban on tobacco manufacturing|eu tobacco tax directive|vape excise law|shoring up banks|cigarette butt(?:s)?\s+(?:pollution|on playgrounds)|5 harms of e-cigarettes|age quickly,\s*die young|inaccessible to generations born after|minimum age to buy these products will rise)",
+    r"(investment in icbc|agricultural bank|dismantle.*tobacco.*monopoly|motorways and tobacco|\$32\.5 billion settlement|tobacco victims|excise dispute|record tax revenue|tobacco and alcohol revenue|billion-rupee paradox|hikes cigarette prices|tobacco tax act|where couples go for their honeymoon|world no tobacco day|quit all forms of smoking|first cigarette starts as early|fdi ban on tobacco manufacturing|eu tobacco tax directive|vape excise law|shoring up banks|cigarette butt(?:s)?\s+(?:pollution|on playgrounds)|5 harms of e-cigarettes|age quickly,\s*die young|inaccessible to generations born after|minimum age to buy these products will rise|tobacco-free farms|tobacco farmers trained|forest that pays its way|hidden cost of cheap cigarettes|raising tobacco taxes is a win-win)",
     re.I,
 )
 OUT_OF_SCOPE_SMOKEFREE_CUES = re.compile(
@@ -247,11 +253,11 @@ OUT_OF_SCOPE_SMOKEFREE_CUES = re.compile(
     re.I,
 )
 OUT_OF_SCOPE_HEALTH_PSA_CUES = re.compile(
-    r"(risk of ['\"]?popcorn lung['\"]?|mistaking it for a pen or a smartwatch|news about arrests related to e-cigarettes|จับกุมบุหรี่ไฟฟ้า|alleged marijuana use|libel case)",
+    r"(risk of ['\"]?popcorn lung['\"]?|mistaking it for a pen or a smartwatch|news about arrests related to e-cigarettes|จับกุมบุหรี่ไฟฟ้า|alleged marijuana use|libel case|madhara ya kuvuta sigara|harms of (?:smoking )?e-cigarettes|harmful effects of e-cigarettes)",
     re.I,
 )
 _REGULATORY_ACTION_CUES = re.compile(
-    r"(law|bill|decree|ordinance|\bban\b|prohibit|regulator|ministry|anvisa|fda)",
+    r"(law|bill|decree|ordinance|\bban\b|prohibit|regulator|ministry|anvisa|fda|marufuku|sheria|kanuni|muswada)",
     re.I,
 )
 _MONTENEGRO_SURNAME_RE = re.compile(

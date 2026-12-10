@@ -2565,3 +2565,23 @@ code {
     width: 100%;
   }
 }
+
+.drawer-regional-alerts {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border-light);
+}
+
+.drawer-regional-heading {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--navy);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.radar-filters-bar #radar-lang-filter {
+  min-width: 210px;
+}

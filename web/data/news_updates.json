@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-08T14:21:50Z",
+    "generated_at_utc": "2026-12-10T08:03:53Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
     "languages_configured": 20,
     "languages_succeeded": 20,
-    "languages_with_hits": 17,
-    "country_scouts_run": 63,
+    "languages_with_hits": 18,
+    "country_scouts_run": 3,
     "mapped_jurisdictions_total": 63,
-    "mapped_jurisdictions_with_news": 44,
+    "mapped_jurisdictions_with_news": 45,
     "countries_with_5_alerts": 16,
     "country_coverage": {
       "USA": 10,
@@ -40,6 +40,7 @@
       "NLD": 5,
       "MDA": 2,
       "OMN": 2,
+      "UGA": 2,
       "BEL": 7,
       "PRT": 3,
       "HKG": 7,
@@ -57,26 +58,26 @@
       "EST": 1,
       "LVA": 1
     },
-    "history_merged_items": 80,
-    "total_items": 240,
-    "monitoring_watchlist_count": 54,
-    "potential_new_jurisdictions_count": 12,
-    "potential_legislative_changes_count": 42,
-    "potential_new_articles_count": 41,
-    "known_jurisdiction_updates_count": 193,
+    "history_merged_items": 240,
+    "total_items": 253,
+    "monitoring_watchlist_count": 57,
+    "potential_new_jurisdictions_count": 14,
+    "potential_legislative_changes_count": 43,
+    "potential_new_articles_count": 52,
+    "known_jurisdiction_updates_count": 195,
     "category_counts": {
-      "design_sensorial": 220,
+      "design_sensorial": 233,
       "sales_ban": 16,
       "design_functional": 7,
       "packaging_labelling": 5,
       "design_health_concerns": 1
     },
     "stage_counts": {
-      "enforcement_update": 51,
-      "enacted_in_force": 141,
-      "proposed_bill": 36,
+      "proposed_bill": 39,
+      "enforcement_update": 54,
+      "enacted_in_force": 147,
       "enacted_pending": 5,
-      "litigation_challenge": 5,
+      "litigation_challenge": 6,
       "reversed_repealed": 2
     }
   },
@@ -93,7 +94,7 @@
         "AFR",
         "SEAR"
       ],
-      "items_count": 140,
+      "items_count": 151,
       "status": "ok",
       "errors": []
     },
@@ -262,11 +263,9 @@
       "who_regions": [
         "AFR"
       ],
-      "items_count": 0,
-      "status": "partial_error",
-      "errors": [
-        "tumbaku ladha marufuku sigara me: HTTPError"
-      ]
+      "items_count": 2,
+      "status": "ok",
+      "errors": []
     },
     {
       "code": "tr",
@@ -344,6 +343,37 @@
     }
   ],
   "monitoring_watchlist": [
+    {
+      "iso3": "KEN",
+      "country_name_en": "Kenya",
+      "country_name_pt": "Quênia",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 7,
+      "languages": [
+        "en",
+        "sw"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "shisha",
+        "e_cigarettes_nicotine"
+      ],
+      "stages": [
+        "proposed_bill",
+        "enforcement_update",
+        "enacted_in_force"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-12-09",
+      "max_relevance_score": 80,
+      "top_headline_en": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws",
+      "top_headline_original": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws",
+      "top_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzdYN050NGhWQnVIWWxOREUwWVZBRGpiTFluZ2tfUTVyNjVLRS12NTVOMzlUX3pXNE9FTWg1QTBTOUd4MmF1cVNTRk95YnpKTHRqTElOVEtoYzJQNU10dHhDbDZocy1VWXd5NnJZVFp6Q2hza2Q3YjNiaG1iR203dXhneFMtclZvc2hLWnBMdG44Z0pkZURZS0ZIMmtiMDMwTVlCY3BER0pVSC05S21SanBhTnFDVGFrakU5dEdjOW1ROWp0SUNpd1c0akE?oc=5",
+      "top_source": "Health Business"
+    },
     {
       "iso3": "VNM",
       "country_name_en": "Vietnam",
@@ -1306,6 +1336,64 @@
       "top_source": "Oman Observer"
     },
     {
+      "iso3": "TZA",
+      "country_name_en": "Tanzania",
+      "country_name_pt": "Tanzânia",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 4,
+      "languages": [
+        "en"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "cigars",
+        "shisha",
+        "e_cigarettes_nicotine"
+      ],
+      "stages": [
+        "enacted_in_force",
+        "litigation_challenge"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-06-06",
+      "max_relevance_score": 80,
+      "top_headline_en": "Zanzibar to ban Shisha and E-cigarette smoking",
+      "top_headline_original": "Zanzibar to ban Shisha and E-cigarette smoking",
+      "top_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTlXaFA3aWFNRDRVRjE1enkwbVEyZmk4R3dMZFhfR2VaNEcyWnJKZmo0dDFOX3c4dGlhUUMzM2ZHeFg4N2FyYjUzN042WDZ4T19VU0U4SGVCRkM4QnVEQWRsUVNERzNEQ2FsWE5HSUp2OWZNNVJkeGFrZmlsZllSZkphdHpsaWg1Z2N5Rl92MHM0V2VHMHN1b3MyVEVpb3RPUW9jYQ?oc=5",
+      "top_source": "The Citizen"
+    },
+    {
+      "iso3": "UGA",
+      "country_name_en": "Uganda",
+      "country_name_pt": "Uganda",
+      "watch_type": "potential_legislative_change",
+      "articles_count": 1,
+      "languages": [
+        "en"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "cigars",
+        "e_cigarettes_nicotine"
+      ],
+      "stages": [
+        "enacted_in_force"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-06-06",
+      "max_relevance_score": 80,
+      "top_headline_en": "BAT Uganda wants ban on e-cigarettes lifted",
+      "top_headline_original": "BAT Uganda wants ban on e-cigarettes lifted",
+      "top_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeDJTYUhIZXJmMUtJZjhNUnpoZS01VVpZNE9oTEJBQ21QUDBhdjZ0dG93WGZYZGItQzItcTUxSmhMMzZVSDh6WkFIT0kyTnBRbzdYQUtzWjlycjlubFNXdGpMVFZnZmZNQUJiNjJDeVczV1BSbTF6OVl0LU9vZDY3a2FicHZyNlI5aXotWXQ3U2pmLWN1RXhzS0pxM3RHY2ZhaFpCaTNn?oc=5",
+      "top_source": "The EastAfrican"
+    },
+    {
       "iso3": "BEL",
       "country_name_en": "Belgium",
       "country_name_pt": "Bélgica",
@@ -1901,6 +1989,37 @@
   ],
   "potential_new_jurisdictions": [
     {
+      "iso3": "KEN",
+      "country_name_en": "Kenya",
+      "country_name_pt": "Quênia",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 7,
+      "languages": [
+        "en",
+        "sw"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "shisha",
+        "e_cigarettes_nicotine"
+      ],
+      "stages": [
+        "proposed_bill",
+        "enforcement_update",
+        "enacted_in_force"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-12-09",
+      "max_relevance_score": 80,
+      "top_headline_en": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws",
+      "top_headline_original": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws",
+      "top_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzdYN050NGhWQnVIWWxOREUwWVZBRGpiTFluZ2tfUTVyNjVLRS12NTVOMzlUX3pXNE9FTWg1QTBTOUd4MmF1cVNTRk95YnpKTHRqTElOVEtoYzJQNU10dHhDbDZocy1VWXd5NnJZVFp6Q2hza2Q3YjNiaG1iR203dXhneFMtclZvc2hLWnBMdG44Z0pkZURZS0ZIMmtiMDMwTVlCY3BER0pVSC05S21SanBhTnFDVGFrakU5dEdjOW1ROWp0SUNpd1c0akE?oc=5",
+      "top_source": "Health Business"
+    },
+    {
       "iso3": "VNM",
       "country_name_en": "Vietnam",
       "country_name_pt": "Vietnã",
@@ -2161,6 +2280,36 @@
       "top_headline_original": "哥斯达黎加推迟全面的电子烟口味规则至2027年",
       "top_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMVFEcUpPYTdIYzhOV2hVbnNvNHRVX0lwYUFFUnF6Z3IzYkZ6Q21rWmNjNWt4UVNQcWgzUFpPUVZPMGFnazJKN0l6ZEZPSzZfanZYTUI4cU5Vb0U2UWNSbXVzcVZ6XzF5RHMySmVYSjlJNEdhWVNXZlhMWnJ0NXZfMF9R?oc=5",
       "top_source": "Vaping360"
+    },
+    {
+      "iso3": "TZA",
+      "country_name_en": "Tanzania",
+      "country_name_pt": "Tanzânia",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 4,
+      "languages": [
+        "en"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "cigars",
+        "shisha",
+        "e_cigarettes_nicotine"
+      ],
+      "stages": [
+        "enacted_in_force",
+        "litigation_challenge"
+      ],
+      "menthol_signals": [],
+      "latest_date": "2026-06-06",
+      "max_relevance_score": 80,
+      "top_headline_en": "Zanzibar to ban Shisha and E-cigarette smoking",
+      "top_headline_original": "Zanzibar to ban Shisha and E-cigarette smoking",
+      "top_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTlXaFA3aWFNRDRVRjE1enkwbVEyZmk4R3dMZFhfR2VaNEcyWnJKZmo0dDFOX3c4dGlhUUMzM2ZHeFg4N2FyYjUzN042WDZ4T19VU0U4SGVCRkM4QnVEQWRsUVNERzNEQ2FsWE5HSUp2OWZNNVJkeGFrZmlsZllSZkphdHpsaWg1Z2N5Rl92MHM0V2VHMHN1b3MyVEVpb3RPUW9jYQ?oc=5",
+      "top_source": "The Citizen"
     },
     {
       "iso3": "ARG",
@@ -3726,7 +3875,28 @@
         "relevance_score": 65
       }
     ],
-    "UGA": [],
+    "UGA": [
+      {
+        "title_en": "BAT Uganda wants ban on e-cigarettes lifted",
+        "title_original": "BAT Uganda wants ban on e-cigarettes lifted",
+        "language_code": "en",
+        "published_date": "2026-06-06",
+        "source": "The EastAfrican",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeDJTYUhIZXJmMUtJZjhNUnpoZS01VVpZNE9oTEJBQ21QUDBhdjZ0dG93WGZYZGItQzItcTUxSmhMMzZVSDh6WkFIT0kyTnBRbzdYQUtzWjlycjlubFNXdGpMVFZnZmZNQUJiNjJDeVczV1BSbTF6OVl0LU9vZDY3a2FicHZyNlI5aXotWXQ3U2pmLWN1RXhzS0pxM3RHY2ZhaFpCaTNn?oc=5",
+        "regulatory_stage": "enacted_in_force",
+        "relevance_score": 80
+      },
+      {
+        "title_en": "Uganda ranked 3rd best in Tobacco regulation",
+        "title_original": "Uganda ranked 3rd best in Tobacco regulation",
+        "language_code": "en",
+        "published_date": "2026-06-04",
+        "source": "Daily Monitor",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2JMb0xMZUpfQlNuMlhPaG5IeXUzUkNWaUtRTlJFeGFHLWdzeFN6Z2o4UXFFY3hhaXdKcVBzcXU4T0FLTVpLV2F5cXRkd2c3c01xRkZQN25JRlk2ZU5qdDZ3dU96eHRQdkFNd2RxRUtRY3pEVV8yamJPX3pFWXdBeE9GRU16M0hzM2ZGb2JaWHhoaVliX01HZFBjRGJZR3Ba?oc=5",
+        "regulatory_stage": "enforcement_update",
+        "relevance_score": 80
+      }
+    ],
     "UKR": [
       {
         "title_en": "Ukraine Prepares to Ban the Sale of Nicotine Pouches Amid EU Veto on Disposable Vapes and E-Cigarettes",
@@ -3865,6 +4035,46 @@
     ]
   },
   "articles": [
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "KEN",
+      "target_name_en": "Kenya",
+      "target_name_pt": "Quênia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Kenya\" OR \"Nairobi\") (shisha OR vape OR \"e-cigarette\" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR rules OR bill OR fine OR ministry)",
+      "title_original": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws",
+      "snippet_original": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws Health Business",
+      "source": "Health Business",
+      "source_url": "https://healthbusiness.co.ke",
+      "published_date": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzdYN050NGhWQnVIWWxOREUwWVZBRGpiTFluZ2tfUTVyNjVLRS12NTVOMzlUX3pXNE9FTWg1QTBTOUd4MmF1cVNTRk95YnpKTHRqTElOVEtoYzJQNU10dHhDbDZocy1VWXd5NnJZVFp6Q2hza2Q3YjNiaG1iR203dXhneFMtclZvc2hLWnBMdG44Z0pkZURZS0ZIMmtiMDMwTVlCY3BER0pVSC05S21SanBhTnFDVGFrakU5dEdjOW1ROWp0SUNpd1c0akE?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "KEN",
+      "country_name_en": "Kenya",
+      "country_name_pt": "Quênia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "proposed_bill",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws",
+      "is_translated_en": false,
+      "title_pt": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws",
+      "summary_en": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws Health Business",
+      "summary_pt": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws Health Business"
+    },
     {
       "scout_type": "country_targeted",
       "target_iso3": "USA",
@@ -6232,6 +6442,126 @@
     },
     {
       "scout_type": "country_targeted",
+      "target_iso3": "KEN",
+      "target_name_en": "Kenya",
+      "target_name_pt": "Quênia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Kenya\" OR \"Nairobi\") (shisha OR vape OR \"e-cigarette\" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR rules OR bill OR fine OR ministry)",
+      "title_original": "Tobacco bill draws pushback over licensing, 100-metre rule and flavours",
+      "snippet_original": "Tobacco bill draws pushback over licensing, 100-metre rule and flavours The Star, Kenya",
+      "source": "The Star, Kenya",
+      "source_url": "https://www.the-star.co.ke",
+      "published_date": "2026-09-28",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjB3azZ6Q1U4QXBBYzJXeEZsTWFITDJRWUFrNzlUNXBMazN1Njk2OXIwa25WMmZDSWNBMFRhamNfcGd5UzFNeVpXRlVRb3daUER1LTRSYVp6RVk4TmVUb2RpZmhWRUIyY0R3OUJKNGo0VjM1MTlTTlk3b19MdnVmUEt1ZnNCTXZZLUdhS2thdmx5UTlGRzYwUjd1QnI3X1VodFprNHVEYTdWb0ZHai01VkRCTmdUQy1D?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "KEN",
+      "country_name_en": "Kenya",
+      "country_name_pt": "Quênia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "proposed_bill",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "Tobacco bill draws pushback over licensing, 100-metre rule and flavours",
+      "is_translated_en": false,
+      "title_pt": "Tobacco bill draws pushback over licensing, 100-metre rule and flavours",
+      "summary_en": "Tobacco bill draws pushback over licensing, 100-metre rule and flavours The Star, Kenya",
+      "summary_pt": "Tobacco bill draws pushback over licensing, 100-metre rule and flavours The Star, Kenya"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "KEN",
+      "target_name_en": "Kenya",
+      "target_name_pt": "Quênia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Kenya\" OR \"Nairobi\") (shisha OR vape OR \"e-cigarette\" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR rules OR bill OR fine OR ministry)",
+      "title_original": "The public health stakes and battle over tobacco regulation in Kenya",
+      "snippet_original": "The public health stakes and battle over tobacco regulation in Kenya Citizen Digital",
+      "source": "Citizen Digital",
+      "source_url": "https://citizen.digital",
+      "published_date": "2026-09-28",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk5pQnk5WmVjYXR3bGh4VkFPelIwbE14c1YzVk1pMFlfWl9Hc01pblo4anUxZzVSc3JrSDNsTHlzWHdMUlF0TDZ5VW0yWEdnVnFFYi1hVmFDZGtkWUhSaFJKMGg5OFZPbHB2RWpoY2JYMlZRWWtqdG9XTmdnRkNRaVlWLXNOZU1sb09pUUpSQjRJYUl1dzUtWDZURW8tUzdHb1VVLTh4RG5OMnhF?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "KEN",
+      "country_name_en": "Kenya",
+      "country_name_pt": "Quênia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "enforcement_update",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "The public health stakes and battle over tobacco regulation in Kenya",
+      "is_translated_en": false,
+      "title_pt": "The public health stakes and battle over tobacco regulation in Kenya",
+      "summary_en": "The public health stakes and battle over tobacco regulation in Kenya Citizen Digital",
+      "summary_pt": "The public health stakes and battle over tobacco regulation in Kenya Citizen Digital"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "KEN",
+      "target_name_en": "Kenya",
+      "target_name_pt": "Quênia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Kenya\" OR \"Nairobi\") (shisha OR vape OR \"e-cigarette\" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR rules OR bill OR fine OR ministry)",
+      "title_original": "Kenya Tobacco Bill faces fresh clash over licences, nicotine ban",
+      "snippet_original": "Kenya Tobacco Bill faces fresh clash over licences, nicotine ban People Daily",
+      "source": "People Daily",
+      "source_url": "https://peopledaily.digital",
+      "published_date": "2026-09-25",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVWtBTE03TVlFckR2ODFQZHpZMHBtNVZRZjllZEJTZHM2UFNsOUJxaUZyWHp0SjdsTDdxN21WTkFUbktCclZjNHotOEFiRE9yWjFibURYYlNxczMtNVd0aFpaa1NfQWMwT3l5TGRhdGRSb2RxLU9hbmZ0VGY4OG8yT3JoaGFHWklpNW5ubWlpTXQ5TENZa09NdUhmZUw?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "KEN",
+      "country_name_en": "Kenya",
+      "country_name_pt": "Quênia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "proposed_bill",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "Kenya Tobacco Bill faces fresh clash over licences, nicotine ban",
+      "is_translated_en": false,
+      "title_pt": "Kenya Tobacco Bill faces fresh clash over licences, nicotine ban",
+      "summary_en": "Kenya Tobacco Bill faces fresh clash over licences, nicotine ban People Daily",
+      "summary_pt": "Kenya Tobacco Bill faces fresh clash over licences, nicotine ban People Daily"
+    },
+    {
+      "scout_type": "country_targeted",
       "target_iso3": "LKA",
       "target_name_en": "Sri Lanka",
       "target_name_pt": "Sri Lanka",
@@ -7464,6 +7794,44 @@
       "summary_pt": "EU: Italy, Greece Oppose Irish Bill on Nicotine Products Tobacco Reporter"
     },
     {
+      "language_code": "sw",
+      "language_name_en": "Swahili",
+      "language_name_pt": "Suaíli",
+      "language_native": "Kiswahili",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "bing:sw-TZ:sigara za kielektroniki",
+      "title_original": "Katibu wa Afya ya Umma, Mary Muthoni, alisema kuwa serikali ina wasiwasi kwamba inachangia magonjwa ya pumu.",
+      "snippet_original": "Serikali imerejelea msako dhidi ya sigara za kielektroniki na shisha, kutokana na wasiwasi kuhusu mchango wake katika ongezeko la magonjwa ya mfumo wa kupumua nchini. Katibu wa Afya ya Umma, Mary ...",
+      "source": "swahili.kbc",
+      "source_url": "https://swahili.kbc.co.ke",
+      "published_date": "2026-07-21",
+      "url": "https://swahili.kbc.co.ke/serikali-yarejelea-msako-dhidi-ya-shisha/",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "KEN",
+      "country_name_en": "Kenya",
+      "country_name_pt": "Quênia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes",
+        "shisha",
+        "e_cigarettes_nicotine"
+      ],
+      "regulatory_stage": "enforcement_update",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "The Secretary of Public Health, Mary Muthoni, said that the government is concerned that it is contributing to asthma.",
+      "is_translated_en": true,
+      "title_pt": "Katibu wa Afya ya Umma, Mary Muthoni, alisema kuwa serikali ina wasiwasi kwamba inachangia magonjwa ya pumu.",
+      "summary_en": "Serikali imerejelea msako dhidi ya sigara za kielektroniki na shisha, kutokana na wasiwasi kuhusu mchango wake katika ongezeko la magonjwa ya mfumo wa kupumua nchini. Katibu wa Afya ya Umma, Mary ...",
+      "summary_pt": "Serikali imerejelea msako dhidi ya sigara za kielektroniki na shisha, kutokana na wasiwasi kuhusu mchango wake katika ongezeko la magonjwa ya mfumo wa kupumua nchini. Katibu wa Afya ya Umma, Mary ..."
+    },
+    {
       "scout_type": "country_targeted",
       "target_iso3": "AUS",
       "target_name_en": "Australia",
@@ -8324,6 +8692,251 @@
     },
     {
       "scout_type": "country_targeted",
+      "target_iso3": "TZA",
+      "target_name_en": "Tanzania",
+      "target_name_pt": "Tanzânia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Tanzania\" OR \"Dodoma\" OR \"Zanzibar\") (shisha OR vape OR \"e-cigarette\" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR policy OR ministry)",
+      "title_original": "Zanzibar to ban Shisha and E-cigarette smoking",
+      "snippet_original": "Zanzibar to ban Shisha and E-cigarette smoking The Citizen",
+      "source": "The Citizen",
+      "source_url": "https://www.thecitizen.co.tz",
+      "published_date": "2026-06-06",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcTlXaFA3aWFNRDRVRjE1enkwbVEyZmk4R3dMZFhfR2VaNEcyWnJKZmo0dDFOX3c4dGlhUUMzM2ZHeFg4N2FyYjUzN042WDZ4T19VU0U4SGVCRkM4QnVEQWRsUVNERzNEQ2FsWE5HSUp2OWZNNVJkeGFrZmlsZllSZkphdHpsaWg1Z2N5Rl92MHM0V2VHMHN1b3MyVEVpb3RPUW9jYQ?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "TZA",
+      "country_name_en": "Tanzania",
+      "country_name_pt": "Tanzânia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes",
+        "cigars",
+        "shisha",
+        "e_cigarettes_nicotine"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "Zanzibar to ban Shisha and E-cigarette smoking",
+      "is_translated_en": false,
+      "title_pt": "Zanzibar to ban Shisha and E-cigarette smoking",
+      "summary_en": "Zanzibar to ban Shisha and E-cigarette smoking The Citizen",
+      "summary_pt": "Zanzibar to ban Shisha and E-cigarette smoking The Citizen"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "TZA",
+      "target_name_en": "Tanzania",
+      "target_name_pt": "Tanzânia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Tanzania\" OR \"Dodoma\" OR \"Zanzibar\") (shisha OR vape OR \"e-cigarette\" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR policy OR ministry)",
+      "title_original": "Kenya joins Rwanda, Tanzania in shisha ban",
+      "snippet_original": "Kenya joins Rwanda, Tanzania in shisha ban The EastAfrican",
+      "source": "The EastAfrican",
+      "source_url": "https://www.theeastafrican.co.ke",
+      "published_date": "2026-06-06",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSWZJRW5PWVIxQUJNVFR1WGJKMmJyakVWLVZmVzJIMzR3M1lEeWRhemp6MDhycGNCZDNxaEhRbjFLdE9SX3pRM0NVV1Ffcl9FSmpQLS1FMTBNZ2RUTHJUVmVGVXZVaGlZYUhWTzEwRWdheE9SM08zNFhUaEdUVWhZQXU5ZWtqQ0pSb0lUaHVQX3ZiYWEweDVPM3d2b3pwOFE1bUN1bQ?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "KEN",
+      "country_name_en": "Kenya",
+      "country_name_pt": "Quênia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "shisha"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "Kenya joins Rwanda, Tanzania in shisha ban",
+      "is_translated_en": false,
+      "title_pt": "Kenya joins Rwanda, Tanzania in shisha ban",
+      "summary_en": "Kenya joins Rwanda, Tanzania in shisha ban The EastAfrican",
+      "summary_pt": "Kenya joins Rwanda, Tanzania in shisha ban The EastAfrican"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "TZA",
+      "target_name_en": "Tanzania",
+      "target_name_pt": "Tanzânia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Tanzania\" OR \"Dodoma\" OR \"Zanzibar\") (shisha OR vape OR \"e-cigarette\" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR policy OR ministry)",
+      "title_original": "I’m not ready to issue ban on tobacco, says Tanzanian minister",
+      "snippet_original": "I’m not ready to issue ban on tobacco, says Tanzanian minister www.thecitizen.co.tz",
+      "source": "www.thecitizen.co.tz",
+      "source_url": "https://www.thecitizen.co.tz",
+      "published_date": "2026-06-06",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdy1Ibkw3WHpRNm5CNUxyYmVOMEQybThiMHlXUU9kc29sVWI2cDlReGNVNmZOYTJSbmlOaUhoNVg0OUc5QlJuZEtWOTZud2pWMFExek9KcF8xd0ZRSDJoakhIdy1vR0tldFhEVkxUZFU5Wk5ENjl0aTN2VkdPeGZxUGhhbTJwUXJsLWpDMWpmNlpMOW5hUDFMZDVMYXZDY29PUThHRzRuci01ako3Z3JUVDhldDlieWdfdUJKZUU4YVk?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "TZA",
+      "country_name_en": "Tanzania",
+      "country_name_pt": "Tanzânia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "I’m not ready to issue ban on tobacco, says Tanzanian minister",
+      "is_translated_en": false,
+      "title_pt": "I’m not ready to issue ban on tobacco, says Tanzanian minister",
+      "summary_en": "I’m not ready to issue ban on tobacco, says Tanzanian minister www.thecitizen.co.tz",
+      "summary_pt": "I’m not ready to issue ban on tobacco, says Tanzanian minister www.thecitizen.co.tz"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "TZA",
+      "target_name_en": "Tanzania",
+      "target_name_pt": "Tanzânia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Tanzania\" OR \"Dodoma\" OR \"Zanzibar\") (shisha OR vape OR \"e-cigarette\" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR policy OR ministry)",
+      "title_original": "Harmful use of tobacco thrives on weak laws in Tanzania",
+      "snippet_original": "Harmful use of tobacco thrives on weak laws in Tanzania www.thecitizen.co.tz",
+      "source": "www.thecitizen.co.tz",
+      "source_url": "https://www.thecitizen.co.tz",
+      "published_date": "2026-06-06",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV19yZnZIX0ZQY2pqMnQ0RGJuTUl2Y21xMS1rRXRLV0pfT0ZfRHJhVUpfdTB5cjlYdDZUWXlYNnJFd3pyVFRRMGNKQUE2LVV3ajJ3Q0E1dlhRV0l1U2Rsb3lDWXNEQUktVVF1VU1aaGRZV3NUN1d2R2FBeFR6UXp3TnFfNjBxNUF2NFVxOEgtY2F1X2xEQlhiVjR3ZVZTQWpVNktvRHhYdU4ySjhOcGxKdnZZdkNESUIx?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "TZA",
+      "country_name_en": "Tanzania",
+      "country_name_pt": "Tanzânia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "Harmful use of tobacco thrives on weak laws in Tanzania",
+      "is_translated_en": false,
+      "title_pt": "Harmful use of tobacco thrives on weak laws in Tanzania",
+      "summary_en": "Harmful use of tobacco thrives on weak laws in Tanzania www.thecitizen.co.tz",
+      "summary_pt": "Harmful use of tobacco thrives on weak laws in Tanzania www.thecitizen.co.tz"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "UGA",
+      "target_name_en": "Uganda",
+      "target_name_pt": "Uganda",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Uganda\") (tobacco OR cigarette OR nicotine) (ban OR regulation OR act OR ministry)",
+      "title_original": "BAT Uganda wants ban on e-cigarettes lifted",
+      "snippet_original": "BAT Uganda wants ban on e-cigarettes lifted The EastAfrican",
+      "source": "The EastAfrican",
+      "source_url": "https://www.theeastafrican.co.ke",
+      "published_date": "2026-06-06",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeDJTYUhIZXJmMUtJZjhNUnpoZS01VVpZNE9oTEJBQ21QUDBhdjZ0dG93WGZYZGItQzItcTUxSmhMMzZVSDh6WkFIT0kyTnBRbzdYQUtzWjlycjlubFNXdGpMVFZnZmZNQUJiNjJDeVczV1BSbTF6OVl0LU9vZDY3a2FicHZyNlI5aXotWXQ3U2pmLWN1RXhzS0pxM3RHY2ZhaFpCaTNn?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "UGA",
+      "country_name_en": "Uganda",
+      "country_name_pt": "Uganda",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes",
+        "cigars",
+        "e_cigarettes_nicotine"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "BAT Uganda wants ban on e-cigarettes lifted",
+      "is_translated_en": false,
+      "title_pt": "BAT Uganda wants ban on e-cigarettes lifted",
+      "summary_en": "BAT Uganda wants ban on e-cigarettes lifted The EastAfrican",
+      "summary_pt": "BAT Uganda wants ban on e-cigarettes lifted The EastAfrican"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "TZA",
+      "target_name_en": "Tanzania",
+      "target_name_pt": "Tanzânia",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Tanzania\" OR \"Dodoma\" OR \"Zanzibar\") (shisha OR vape OR \"e-cigarette\" OR menthol OR flavour OR flavor OR tobacco) (ban OR law OR regulation OR policy OR ministry)",
+      "title_original": "Tanzanian team to appeal against proposed Canada tobacco bill",
+      "snippet_original": "Tanzanian team to appeal against proposed Canada tobacco bill Daily Nation",
+      "source": "Daily Nation",
+      "source_url": "https://nation.africa",
+      "published_date": "2026-06-05",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTFuRnd2Vl9LYlRJbUduOEFTLWZhQXJDcmxYVHRNVFNpU3R3ZXR0alp0UmRyNzA4NFJEM2U4aUJfX1gwNmlLSklKQUlhVTYwbWVBcG1zVERKMG0xaUVNdmJ5bzdsa2JQa2dYTTkxWVRkVEV1TUVBN2hFSjVYQlRDRDFGQ3pyZXZ6X1pXMy03NkNaSy1UZkJSbUgwZjFFSXFRZWVyUEV3WDR4djQ?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "TZA",
+      "country_name_en": "Tanzania",
+      "country_name_pt": "Tanzânia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "litigation_challenge",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "Tanzanian team to appeal against proposed Canada tobacco bill",
+      "is_translated_en": false,
+      "title_pt": "Tanzanian team to appeal against proposed Canada tobacco bill",
+      "summary_en": "Tanzanian team to appeal against proposed Canada tobacco bill Daily Nation",
+      "summary_pt": "Tanzanian team to appeal against proposed Canada tobacco bill Daily Nation"
+    },
+    {
+      "scout_type": "country_targeted",
       "target_iso3": "AUS",
       "target_name_en": "Australia",
       "target_name_pt": "Austrália",
@@ -8360,6 +8973,46 @@
       "title_pt": "Victoria 'failing the whole nation' in enforcement of anti-vaping measures",
       "summary_en": "Victoria 'failing the whole nation' in enforcement of anti-vaping measures ABC News & Headlines – Australian Broadcasting Corporation",
       "summary_pt": "Victoria 'failing the whole nation' in enforcement of anti-vaping measures ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "UGA",
+      "target_name_en": "Uganda",
+      "target_name_pt": "Uganda",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "(\"Uganda\" OR \"Kampala\") (shisha OR vape OR \"e-cigarette\" OR menthol OR flavour OR flavor OR \"tobacco control\") (ban OR law OR committee OR regulation OR bill)",
+      "title_original": "Uganda ranked 3rd best in Tobacco regulation",
+      "snippet_original": "Uganda ranked 3rd best in Tobacco regulation Daily Monitor",
+      "source": "Daily Monitor",
+      "source_url": "https://www.monitor.co.ug",
+      "published_date": "2026-06-04",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2JMb0xMZUpfQlNuMlhPaG5IeXUzUkNWaUtRTlJFeGFHLWdzeFN6Z2o4UXFFY3hhaXdKcVBzcXU4T0FLTVpLV2F5cXRkd2c3c01xRkZQN25JRlk2ZU5qdDZ3dU96eHRQdkFNd2RxRUtRY3pEVV8yamJPX3pFWXdBeE9GRU16M0hzM2ZGb2JaWHhoaVliX01HZFBjRGJZR3Ba?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "UGA",
+      "country_name_en": "Uganda",
+      "country_name_pt": "Uganda",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "enforcement_update",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Uganda ranked 3rd best in Tobacco regulation",
+      "is_translated_en": false,
+      "title_pt": "Uganda ranked 3rd best in Tobacco regulation",
+      "summary_en": "Uganda ranked 3rd best in Tobacco regulation Daily Monitor",
+      "summary_pt": "Uganda ranked 3rd best in Tobacco regulation Daily Monitor"
     },
     {
       "scout_type": "country_targeted",
@@ -12961,6 +13614,42 @@
       "title_pt": "Nikotinbeutel: Was die in Deutschland verbotenen Pouches so gefährlich macht | Ratgeber",
       "summary_en": "Nikotinbeutel: Was die in Deutschland verbotenen Pouches so gefährlich macht | Ratgeber ZDFheute",
       "summary_pt": "Nikotinbeutel: Was die in Deutschland verbotenen Pouches so gefährlich macht | Ratgeber ZDFheute"
+    },
+    {
+      "language_code": "sw",
+      "language_name_en": "Swahili",
+      "language_name_pt": "Suaíli",
+      "language_native": "Kiswahili",
+      "who_regions": [
+        "AFR"
+      ],
+      "query_used": "bing:sw-KE:shisha marufuku",
+      "title_original": "Marufuku hiyo iliwekwa mwaka 2017 chini ya sheria za Afya ya Umma na hakuna anayeruhusiwa kutengeneza, kuagiza, kuuza na kutumia Shisha humu nchini.",
+      "snippet_original": "Wizara ya Afya nchini imekumbusha wakenya wote kwamba marufuku ya Shisha bado ipo na inatekelezwa kikamilifu. Katika taarifa, Katibu wa Afya ya Umma Mary Muthoni alisema kulingana na marufuku hiyo ya ...",
+      "source": "swahili.kbc",
+      "source_url": "https://swahili.kbc.co.ke",
+      "published_date": "2025-02-03",
+      "url": "https://swahili.kbc.co.ke/wizara-ya-afya-yathibitisha-marufuku-ya-shisha-bado-ipo/",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "KEN",
+      "country_name_en": "Kenya",
+      "country_name_pt": "Quênia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "shisha"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "The ban was imposed in 2017 under Public Health laws and no one is allowed to manufacture, import, sell, or use Shisha in the country.",
+      "is_translated_en": true,
+      "title_pt": "Marufuku hiyo iliwekwa mwaka 2017 chini ya sheria za Afya ya Umma na hakuna anayeruhusiwa kutengeneza, kuagiza, kuuza na kutumia Shisha humu nchini.",
+      "summary_en": "Wizara ya Afya nchini imekumbusha wakenya wote kwamba marufuku ya Shisha bado ipo na inatekelezwa kikamilifu. Katika taarifa, Katibu wa Afya ya Umma Mary Muthoni alisema kulingana na marufuku hiyo ya ...",
+      "summary_pt": "Wizara ya Afya nchini imekumbusha wakenya wote kwamba marufuku ya Shisha bado ipo na inatekelezwa kikamilifu. Katika taarifa, Katibu wa Afya ya Umma Mary Muthoni alisema kulingana na marufuku hiyo ya ..."
     },
     {
       "scout_type": "country_targeted",

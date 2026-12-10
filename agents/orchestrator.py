@@ -21,7 +21,11 @@ from pathlib import Path
 from typing import Any
 
 from agents.classifier_agent import RegulatoryClassifierAgent
-from agents.country_scouts import CountryScoutAgent, select_country_batch
+from agents.country_scouts import (
+    CountryScoutAgent,
+    EAST_AFRICA_WATCH_JURISDICTIONS,
+    select_country_batch,
+)
 from agents.language_agents import LanguageScoutAgent
 from agents.languages_config import LANGUAGES_20
 from agents.translator import TitleTranslator
@@ -638,6 +642,16 @@ def run_radar(
         batch_size=country_batch_size,
         isos=country_isos,
     )
+    selected_lang_codes = {cfg["code"] for cfg in selected_langs}
+    want_east_africa_watch = (country_mode != "none" and not country_isos) or (
+        "sw" in selected_lang_codes
+    )
+    if want_east_africa_watch:
+        seen_scouts = {j["iso3"] for j in selected_countries}
+        for ea_j in EAST_AFRICA_WATCH_JURISDICTIONS:
+            if ea_j["iso3"] not in seen_scouts:
+                selected_countries.append(ea_j)
+                seen_scouts.add(ea_j["iso3"])
     country_scouts_run = len(selected_countries)
     if selected_countries:
         with ThreadPoolExecutor(max_workers=6) as cpool:
@@ -673,12 +687,17 @@ def run_radar(
     newly_classified = classifier.classify_all(deduped)
 
     existing_articles: list[dict[str, Any]] = []
+    prev_lang_stats: dict[str, dict[str, Any]] = {}
     if merge_existing and output_json.exists():
         try:
             prev = json.loads(output_json.read_text(encoding="utf-8"))
             existing_articles = prev.get("articles", [])
+            prev_lang_stats = {
+                s["code"]: s for s in prev.get("language_stats", []) if s.get("code")
+            }
         except Exception:
             existing_articles = []
+            prev_lang_stats = {}
 
     if merge_existing and existing_articles:
         classified, history_merged_items = _merge_with_history(
@@ -704,11 +723,14 @@ def run_radar(
     classified = [a for a in classified if classifier.is_article_in_scope(a)]
     classified = deduplicate_classified_articles(classified)
 
+    merged_lang_results = {**prev_lang_stats, **lang_results} if prev_lang_stats else lang_results
+    output_langs = LANGUAGES_20 if prev_lang_stats else selected_langs
+
     return _finalize_and_save_payload(
         classified=classified,
         known_isos=known_isos,
-        selected_langs=selected_langs,
-        lang_results=lang_results,
+        selected_langs=output_langs,
+        lang_results=merged_lang_results,
         classifier_mode=classifier.mode,
         min_date=min_date,
         country_scouts_run=country_scouts_run,
