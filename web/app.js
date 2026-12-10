@@ -4566,6 +4566,7 @@ function renderRadar() {
   matrix.querySelectorAll('.lang-chip').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.radarLang = btn.dataset.code;
+      state.radarYear = state.radarLang === 'all' ? null : 'all';
       renderRadar();
     });
   });
@@ -5465,6 +5466,7 @@ function bindEvents() {
   document.getElementById('radar-search').addEventListener('input', renderRadarCards);
   document.getElementById('radar-lang-filter')?.addEventListener('change', (e) => {
     state.radarLang = e.target.value || 'all';
+    state.radarYear = state.radarLang === 'all' ? null : 'all';
     renderRadar();
   });
   document.getElementById('radar-product-filter')?.addEventListener('change', (e) => {
