@@ -4809,19 +4809,32 @@ function renderRadarCards() {
       .join('');
   }
 
+  const topNavEl = document.getElementById('radar-year-nav-top');
   const footerEl = document.getElementById('radar-year-nav-footer');
+  const buildYearNavButtons = (scrollOnClick) => {
+    if (activeYear === 'all' || availableYears.length <= 1) return { newerBtn: '', olderBtn: '', idx: -1 };
+    const idx = availableYears.indexOf(activeYear);
+    const newerYear = idx > 0 ? availableYears[idx - 1] : null;
+    const olderYear = idx >= 0 && idx < availableYears.length - 1 ? availableYears[idx + 1] : null;
+    const newerBtn = newerYear
+      ? `<button class="radar-year-nav-link" type="button" onclick="setRadarYear('${escapeHtml(newerYear)}', ${scrollOnClick})">← ${state.lang === 'pt' ? `Ver reportagens de ${escapeHtml(newerYear)} (${yearCounts[newerYear]})` : `View ${escapeHtml(newerYear)} articles (${yearCounts[newerYear]})`}</button>`
+      : '';
+    const olderBtn = olderYear
+      ? `<button class="radar-year-nav-link" type="button" onclick="setRadarYear('${escapeHtml(olderYear)}', ${scrollOnClick})">${state.lang === 'pt' ? `Ver reportagens de ${escapeHtml(olderYear)} (${yearCounts[olderYear]})` : `View ${escapeHtml(olderYear)} articles (${yearCounts[olderYear]})`} →</button>`
+      : '';
+    return { newerBtn, olderBtn, idx };
+  };
+
+  if (topNavEl) {
+    const { newerBtn, olderBtn } = buildYearNavButtons(false);
+    topNavEl.innerHTML = `${newerBtn}${olderBtn}`;
+    topNavEl.style.display = (newerBtn || olderBtn) ? 'flex' : 'none';
+  }
+
   if (footerEl) {
     if (activeYear !== 'all' && availableYears.length > 1) {
-      const idx = availableYears.indexOf(activeYear);
-      const newerYear = idx > 0 ? availableYears[idx - 1] : null;
-      const olderYear = idx >= 0 && idx < availableYears.length - 1 ? availableYears[idx + 1] : null;
+      const { newerBtn, olderBtn } = buildYearNavButtons(true);
       const endMsg = state.lang === 'pt' ? `Fim das reportagens de ${activeYear}` : `End of ${activeYear} articles`;
-      const newerBtn = newerYear
-        ? `<button class="radar-year-nav-link" type="button" onclick="setRadarYear('${escapeHtml(newerYear)}', true)">← ${state.lang === 'pt' ? `Ver reportagens de ${escapeHtml(newerYear)} (${yearCounts[newerYear]})` : `View ${escapeHtml(newerYear)} articles (${yearCounts[newerYear]})`}</button>`
-        : '';
-      const olderBtn = olderYear
-        ? `<button class="radar-year-nav-link" type="button" onclick="setRadarYear('${escapeHtml(olderYear)}', true)">${state.lang === 'pt' ? `Ver reportagens de ${escapeHtml(olderYear)} (${yearCounts[olderYear]})` : `View ${escapeHtml(olderYear)} articles (${yearCounts[olderYear]})`} →</button>`
-        : '';
       footerEl.innerHTML = `<span class="muted-note">${escapeHtml(endMsg)}</span><div class="radar-year-nav-actions">${newerBtn}${olderBtn}</div>`;
       footerEl.style.display = 'flex';
     } else {

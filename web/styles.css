@@ -1522,6 +1522,14 @@ code {
   color: var(--muted);
 }
 
+.radar-year-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .radar-year-tabs {
   display: flex;
   flex-wrap: wrap;
