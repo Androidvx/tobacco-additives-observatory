@@ -109,6 +109,23 @@ class LanguageScoutAgent:
         # Require tobacco/nicotine context + either an additive/flavour signal or strong policy signal
         return has_tobacco and (has_additive or has_policy)
 
+    def _is_press_release_candidate_relevant(self, title: str, snippet: str) -> bool:
+        blob = f"{title} {snippet}".lower()
+        if re.search(r"(caffeine pouch|sachês de cafeína|milk tea|ミルクティー|リプトン|\blipton\b|energy pouch)", blob):
+            return False
+        tobacco_universal = set(self.cfg["tobacco_terms"]) | {
+            "vape", "vaping", "e-cig", "pod", "puff", "iqos", "ploom", "glo",
+            "nicotine", "nikotin", "nikotini", "pouch", "heated tobacco",
+        }
+        additive_universal = set(self.cfg["additive_terms"]) | {
+            "flavor", "flavour", "menthol", "mentol", "capsule", "cápsula",
+            "sabor", "aroma", "saveur", "arôme", "geschmack", "フレーバー",
+            "口味", "风味", "вкус", "ladha",
+        }
+        has_tobacco = any(t.lower() in blob for t in tobacco_universal)
+        has_additive = any(t.lower() in blob for t in additive_universal)
+        return has_tobacco and has_additive
+
     def _append_candidate(
         self,
         *,
@@ -121,33 +138,41 @@ class LanguageScoutAgent:
         pub_date: str | None,
         link: str,
         query: str,
+        press_release: bool = False,
     ) -> bool:
         if not pub_date or (self.min_date and pub_date < self.min_date):
             return False
+        clean_title = clean_title.strip(" -–—|:")
         norm_key = re.sub(r"\W+", "", clean_title.lower())[:60]
         if not norm_key or norm_key in seen_titles:
             return False
         if not self._matches_native_language(clean_title, snippet):
             return False
-        if not self._is_candidate_relevant(clean_title, snippet):
+        rel_ok = (
+            self._is_press_release_candidate_relevant(clean_title, snippet)
+            if press_release
+            else self._is_candidate_relevant(clean_title, snippet)
+        )
+        if not rel_ok:
             return False
         seen_titles.add(norm_key)
-        collected.append(
-            {
-                "language_code": self.code,
-                "language_name_en": self.cfg["name_en"],
-                "language_name_pt": self.cfg["name_pt"],
-                "language_native": self.cfg["native_name"],
-                "who_regions": self.cfg["who_regions"],
-                "query_used": query,
-                "title_original": clean_title,
-                "snippet_original": snippet[:320],
-                "source": source_name or "Google News RSS",
-                "source_url": source_url,
-                "published_date": pub_date,
-                "url": link,
-            }
-        )
+        item_dict: dict[str, Any] = {
+            "language_code": self.code,
+            "language_name_en": self.cfg["name_en"],
+            "language_name_pt": self.cfg["name_pt"],
+            "language_native": self.cfg["native_name"],
+            "who_regions": self.cfg["who_regions"],
+            "query_used": query,
+            "title_original": clean_title,
+            "snippet_original": snippet[:320],
+            "source": (source_name or "Google News RSS").strip(" -–—|:") or "Google News RSS",
+            "source_url": source_url,
+            "published_date": pub_date,
+            "url": link,
+        }
+        if press_release:
+            item_dict["is_press_release_query"] = True
+        collected.append(item_dict)
         return True
 
     def _fetch_bing_news(
@@ -264,6 +289,65 @@ class LanguageScoutAgent:
                     break
         return succeeded
 
+    def _fetch_press_releases(
+        self,
+        seen_titles: set[str],
+        collected: list[dict[str, Any]],
+        errors: list[str],
+        max_pr_items: int = 2,
+    ) -> int:
+        succeeded = 0
+        added = 0
+        for query in self.cfg.get("press_release_queries") or []:
+            if added >= max_pr_items:
+                break
+            scoped_query = f"{query} after:{self.min_date}" if self.min_date else query
+            params = {
+                "q": scoped_query,
+                "hl": self.cfg["hl"],
+                "gl": self.cfg["gl"],
+                "ceid": self.cfg["ceid"],
+            }
+            url = f"{self.RSS_BASE}?{urllib.parse.urlencode(params)}"
+            try:
+                resp = self.session.get(url, timeout=self.timeout)
+                resp.raise_for_status()
+                root = ET.fromstring(resp.content)
+                succeeded += 1
+            except Exception as exc:
+                errors.append(f"pr:{query[:24]}: {type(exc).__name__}")
+                continue
+
+            for item in root.findall("./channel/item"):
+                raw_title = item.findtext("title") or ""
+                link = (item.findtext("link") or "").strip()
+                pub_date = self._parse_pubdate(item.findtext("pubDate") or "")
+                source_el = item.find("source")
+                source_name = source_el.text.strip() if source_el is not None and source_el.text else ""
+                source_url = source_el.attrib.get("url", "").strip() if source_el is not None else ""
+                snippet = self._clean_html(item.findtext("description") or "")
+
+                clean_title = raw_title.strip()
+                if source_name and clean_title.endswith(f" - {source_name}"):
+                    clean_title = clean_title[: -len(f" - {source_name}")].strip()
+
+                if self._append_candidate(
+                    collected=collected,
+                    seen_titles=seen_titles,
+                    clean_title=clean_title,
+                    snippet=snippet,
+                    source_name=source_name or "Google News RSS",
+                    source_url=source_url,
+                    pub_date=pub_date,
+                    link=link,
+                    query=query,
+                    press_release=True,
+                ):
+                    added += 1
+                    if added >= max_pr_items:
+                        break
+        return succeeded
+
     def fetch(self, max_items: int = 6) -> dict[str, Any]:
         collected: list[dict[str, Any]] = []
         seen_titles: set[str] = set()
@@ -323,6 +407,9 @@ class LanguageScoutAgent:
 
         if (self.cfg.get("direct_rss_feeds") or []) and len(collected) < max_items:
             succeeded_sources += self._fetch_direct_rss(seen_titles, collected, errors, max_items)
+
+        if self.cfg.get("press_release_queries") or []:
+            succeeded_sources += self._fetch_press_releases(seen_titles, collected, errors, max_pr_items=2)
 
         return {
             "language_code": self.code,

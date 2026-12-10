@@ -301,6 +301,7 @@ const I18N = {
     opt_stage_litigation_challenge: 'Litígio / Judicialização',
     opt_stage_reversed_repealed: 'Revogação / Retirada',
     opt_stage_enforcement_update: 'Fiscalização / Atualização',
+    opt_stage_product_launch: 'Lançamento de produto (aditivo/sabor)',
     opt_delta_all: 'Todos',
     opt_delta_new: 'Potencial nova jurisdição (não listada no mapa)',
     opt_delta_known: 'Jurisdição já mapeada',
@@ -558,6 +559,7 @@ const I18N = {
     opt_stage_litigation_challenge: 'Litigation / Court challenge',
     opt_stage_reversed_repealed: 'Reversed / Withdrawn',
     opt_stage_enforcement_update: 'Enforcement / Update',
+    opt_stage_product_launch: 'Product launch (additive/flavour)',
     opt_delta_all: 'All',
     opt_delta_new: 'Potential new jurisdiction (not yet mapped)',
     opt_delta_known: 'Already mapped jurisdiction',
@@ -1029,6 +1031,7 @@ const STAGE_LABELS = {
   litigation_challenge: { pt: 'Litígio / judicialização', en: 'Litigation challenge' },
   reversed_repealed: { pt: 'Revogação / retirada', en: 'Reversed / withdrawn' },
   enforcement_update: { pt: 'Fiscalização / atualização', en: 'Enforcement / update' },
+  product_launch: { pt: 'Lançamento de produto (aditivo/sabor)', en: 'Product launch (additive/flavour)' },
 };
 
 const MENTHOL_SIGNAL_LABELS = {
@@ -2250,7 +2253,10 @@ function formatDrawerAlertLi(n, includeCountryTag = false) {
   const tagText = includeCountryTag && n.country_iso3
     ? `${n.country_iso3} · ${langCode}`
     : langCode;
-  return `<li><strong>[${escapeHtml(tagText)}]</strong> ${escapeHtml(title)} (${escapeHtml(n.published_date || '')}${srcLabel}) — <a href="${escapeHtml(n.url)}" target="_blank" rel="noopener">${sourceWord}</a></li>`;
+  const launchBadge = n.regulatory_stage === 'product_launch'
+    ? ` <span class="badge badge-purple">${escapeHtml(state.lang === 'pt' ? 'Lançamento (aditivo/sabor)' : 'Product launch')}</span>`
+    : '';
+  return `<li><strong>[${escapeHtml(tagText)}]</strong>${launchBadge} ${escapeHtml(title)} (${escapeHtml(n.published_date || '')}${srcLabel}) — <a href="${escapeHtml(n.url)}" target="_blank" rel="noopener">${sourceWord}</a></li>`;
 }
 
 const ISO3_TO_ISO2 = {
@@ -4691,6 +4697,7 @@ function renderRadarCards() {
               <div>
                 <span class="badge badge-navy">${a.language_code.toUpperCase()} · ${escapeHtml(a.language_native)}</span>
                 <span class="badge ${dInfo.cls}">${escapeHtml(dInfo[state.lang])}</span>
+                ${a.regulatory_stage === 'product_launch' ? `<span class="badge badge-purple">${escapeHtml(state.lang === 'pt' ? 'Lançamento (aditivo/sabor)' : 'Product launch')}</span>` : ''}
               </div>
               <span class="badge badge-slate">${scorePrefix} ${a.relevance_score}</span>
             </div>

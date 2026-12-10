@@ -78,7 +78,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("MYS", "Malaysia", "Malásia", ["malaysia", "malaysian", "malásia"]),
     ("SGP", "Singapore", "Singapura", ["singapore", "singapura", "hsa"]),
     ("KIR", "Kiribati", "Kiribati", ["kiribati"]),
-    ("NZL", "New Zealand", "Nova Zelândia", ["new zealand", "nova zelândia"]),
+    ("NZL", "New Zealand", "Nova Zelândia", ["new zealand", "nova zelândia", "kids nz", "special nz"]),
     ("MEX", "Mexico", "México", ["mexico", "mexican", "méxico", "cofepris"]),
     ("ARG", "Argentina", "Argentina", ["argentina"]),
     ("CHL", "Chile", "Chile", ["chile"]),
@@ -126,7 +126,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
 # National media/institution hints used when headline/snippet itself mentions no country (or to corroborate)
 SOURCE_COUNTRY_HINTS: list[tuple[str, str, str, list[str]]] = [
     ("URY", "Uruguay", "Uruguai", ["el país uruguay", "diario río uruguay"]),
-    ("USA", "United States of America", "Estados Unidos da América", ["nj.com", "al.com"]),
+    ("USA", "United States of America", "Estados Unidos da América", ["nj.com", "al.com", "colorado public radio"]),
     ("ESP", "Spain", "Espanha", ["demócrata", "el país", "el economista", "el mundo", "noticias de navarra", "diario de sevilla", "forbes españa", "mundo deportivo", "lavozdelsur.es", "europa press", "rtve", "20minutos", "abc.es", "diario en positivo", "la razón", "cadena ser", "cadenaser", "infocop.es", "infocop", "teleceuta", "cronica norte", "vandal"]),
     ("BRA", "Brazil", "Brasil", ["o joio e o trigo", "agência brasil", "agência cidades", "consultor jurídico", "jota info", "migalhas", "campo grande news", "folha de s.paulo", "estadão", "cnn brasil", "poder360", "metrópoles"]),
     ("IDN", "Indonesia", "Indonésia", ["suara merdeka", "pikiran-rakyat", "prohealth.id", "kabarprima", "ekbisbanten", "kompas", "detikcom", "detik.com", "detik", "tempo.co", "ayojakarta", "topik.id", "antaranews", "cnn indonesia", "liputan6", "tribunnews"]),
@@ -209,6 +209,23 @@ MENTHOL_EXEMPT_CUES = re.compile(
     r"(exempt\w* menthol|allow\w* menthol|except menthol|withdrew.*menthol|menthol.*allowed|isento.*mentol|excepto mentol)",
     re.I,
 )
+STAGE_PRODUCT_LAUNCH = re.compile(
+    r"(debuts?\s+at|world\s+vape\s+show|redefining\s+flavou?r|launches?\s+(?:a\s+|its\s+|new\s+|the\s+)?(?:dual[- ]mode\s+|flavou?red\s+|menthol\s+|vape|pod|nicotine|e-cig|heated|solidarity\s+range)|unveils?\s+(?:a\s+|its\s+|new\s+)?(?:flavou?red\s+|menthol\s+|vape|pod|nicotine|e-cig|heated)|introduces?\s+(?:new\s+|limited[- ]edition\s+)?(?:flavou?r|vape|pod|nicotine|capsule)|new\s+flavou?r(?:s|ed)?\s+(?:line|lineup|range|edition|pod|capsule)|flavou?r(?:s)?\s+(?:lineup|collection)\s+(?:launch|debut)|cooling\s+(?:blend|solution)|re-cool|sentia.{0,40}(?:capsule|カプセル)|センティア.{0,20}カプセル|lança(?:mento)?s?\b.*(?:pod|vape|sabor|aroma|tabaco aquecido|nicotina|cigarro eletr)|lanza(?:miento)?\b.*(?:pod|vape|sabor|aroma|tabaco calentado|nicotina|cigarrillo eletr)|expande la línea|lance(?:ment)?\b.*(?:pod|vape|saveur|arôme|puff|nicotine|tabac chauffé)|markteinführung|lanciert|neue(?:r|s)?\s+geschmacksrichtung|新発売|新フレーバー|新カプセル銘柄|が登場|新品发布|推出.*(?:口味|风味|电子烟|加热烟草|尼古丁)|신제품\s*출시|새\s*맛\s*출시|플레이버\s*출시|выпустил[аи]?.*(?:вкус|вейп|под|никотин)|meluncurkan.*(?:rasa|vape|rokok elektrik|pod)|ra\s+mắt.*(?:hương vị|vape|pod|thuốc lá điện tử)|lancia.*(?:gusto|aroma|pod|vape|sigaretta elettronica)|yeni\s+aroma.*(?:vape|pod|nikotin)|piyasaya\s+sür|yazindua.*(?:ladha|vape|sigara|nikotini))",
+    re.I,
+)
+_STRONG_REGULATOR_ACTION_CUES = re.compile(
+    r"(?:\b(?:fda|anvisa|who|ministry|parliament|senate|congress|court|attorney\s+general|government|sues|lawsuit|bans?|prohibits?|bill|decree|ordinance|directive|regulations?|restrictions?|rules?|postpones?|delays?|legislat\w*|enforcement|seizes?|fine|prison|penalty|marufuku|sheria|proibição|prohibición|interdiction|verbot|liminar|stf)\b|calls?\s+for\s+(?:immediate\s+)?(?:action|ban|restrictions?|rules?)|запрет|禁止|規制|금지|cấm|حظر)",
+    re.I,
+)
+_PRESS_RELEASE_WIRES = (
+    "pr newswire", "prnewswire", "globenewswire", "business wire", "businesswire",
+    "markets.businessinsider.com", "accesswire", "ein presswire", "vaping360",
+)
+_NATION_MEDIA_OUTLETS = (
+    "the eastafrican", "the citizen", "thecitizen.co.tz", "daily nation", "daily monitor",
+)
+_ARCHIVE_MIGRATION_DATES = {"2026-06-04", "2026-06-05", "2026-06-06"}
+
 STAGE_LITIGATION = re.compile(r"(court|lawsuit|injunction|sued|litigation|appeal|liminar|stf|tribunal|gericht|суд|состояние суда|mahkeme)", re.I)
 STAGE_REVERSED = re.compile(
     r"(withdrew|withdraw(?:n|s|ing)?(?!\s+from\s+(?:retail|sale|shelves|the\s+market|stores|shops))|repeal|revers|overturn|scrap|abandon|revog|anul|отмен|撤回|لغو)",
@@ -245,7 +262,7 @@ OUT_OF_SCOPE_CRIME_CUES = re.compile(
     re.I,
 )
 OUT_OF_SCOPE_NONREG_CUES = re.compile(
-    r"(investment in icbc|agricultural bank|dismantle.*tobacco.*monopoly|motorways and tobacco|\$32\.5 billion settlement|tobacco victims|excise dispute|record tax revenue|tobacco and alcohol revenue|billion-rupee paradox|hikes cigarette prices|tobacco tax act|where couples go for their honeymoon|world no tobacco day|quit all forms of smoking|first cigarette starts as early|fdi ban on tobacco manufacturing|eu tobacco tax directive|vape excise law|shoring up banks|cigarette butt(?:s)?\s+(?:pollution|on playgrounds)|5 harms of e-cigarettes|age quickly,\s*die young|inaccessible to generations born after|minimum age to buy these products will rise|tobacco-free farms|tobacco farmers trained|forest that pays its way|hidden cost of cheap cigarettes|raising tobacco taxes is a win-win)",
+    r"(investment in icbc|agricultural bank|dismantle.*tobacco.*monopoly|motorways and tobacco|\$32\.5 billion settlement|tobacco victims|excise dispute|record tax revenue|tobacco and alcohol revenue|billion-rupee paradox|hikes cigarette prices|tobacco tax act|where couples go for their honeymoon|world no tobacco day|quit all forms of smoking|first cigarette starts as early|fdi ban on tobacco manufacturing|eu tobacco tax directive|vape excise law|shoring up banks|cigarette butt(?:s)?\s+(?:pollution|on playgrounds)|5 harms of e-cigarettes|age quickly,\s*die young|inaccessible to generations born after|minimum age to buy these products will rise|tobacco-free farms|tobacco farmers trained|forest that pays its way|hidden cost of cheap cigarettes|raising tobacco taxes is a win-win|caffeine pouch|sachês de cafeína|milk tea|ミルクティー|リプトン|\blipton\b|cookie.{0,12}cream.{0,18}tea|energy pouch)",
     re.I,
 )
 OUT_OF_SCOPE_SMOKEFREE_CUES = re.compile(
@@ -441,9 +458,15 @@ class RegulatoryClassifierAgent:
 
     def is_article_in_scope(self, article: dict[str, Any]) -> bool:
         """Return False for crime/smuggling, pure tax/finance/monopoly, or outdoor smoke-free articles lacking additive/product-regulation cues."""
+        pub_date = (article.get("published_date") or "").strip()
+        src_low = (article.get("source") or "").strip().lower()
+        if pub_date in _ARCHIVE_MIGRATION_DATES and any(m in src_low for m in _NATION_MEDIA_OUTLETS):
+            return False
         title_blob = f"{article.get('title_en') or ''} {article.get('title_original') or ''}"
         blob = f"{title_blob} {article.get('snippet_original') or ''}"
         if OUT_OF_SCOPE_HEALTH_PSA_CUES.search(blob) and not _REGULATORY_ACTION_CUES.search(title_blob):
+            return False
+        if OUT_OF_SCOPE_NONREG_CUES.search(blob) and not _STRONG_REGULATOR_ACTION_CUES.search(title_blob):
             return False
         has_core = bool(CORE_IN_SCOPE_CUES.search(blob))
         if has_core:
@@ -455,6 +478,57 @@ class RegulatoryClassifierAgent:
         if OUT_OF_SCOPE_SMOKEFREE_CUES.search(blob):
             return False
         return True
+
+    def _is_product_launch(self, title_blob: str, blob: str, source: str = "") -> bool:
+        """Detect commercial product launches with additives/flavours, excluding regulator enforcement/rules."""
+        if re.search(r"(?:re-cool|cooling\s+(?:blend|solution)|world\s+vape\s+show)", blob, re.I):
+            return True
+        if _STRONG_REGULATOR_ACTION_CUES.search(title_blob):
+            return False
+        if STAGE_PRODUCT_LAUNCH.search(blob):
+            return True
+        src_low = (source or "").strip().lower()
+        if any(w in src_low for w in _PRESS_RELEASE_WIRES):
+            if re.search(
+                r"\b(?:launch(?:es|ed)?|debuts?|unveils?|introduces?|reviews?|edition|redefining|cartridges?|coolant|cooling\s+(?:blend|solution)|lineup|series|kit|refills?|\d+k\s*puff)\b",
+                blob,
+                re.I,
+            ) and re.search(
+                r"(flavou?r|menthol|sabor|aroma|saveur|arôme|capsule|cápsula|フレーバー|口味|nikotin|nicotine|vape|pod|puff|iqos|cool)",
+                blob,
+                re.I,
+            ):
+                return True
+        return False
+
+    def reclassify_article_stage(self, article: dict[str, Any]) -> bool:
+        """Ensure commercial product-launch press releases are classified under `product_launch` and fix misclassified items."""
+        title_orig = article.get("title_original") or ""
+        title_en = article.get("title_en") or ""
+        clean_snip = self._strip_source_from_snippet(article.get("snippet_original") or "", article.get("source") or "")
+        title_blob = f"{title_orig} {title_en}".strip()
+        blob = f"{title_blob} {clean_snip}".strip()
+        is_launch = self._is_product_launch(title_blob, blob, source=article.get("source") or "")
+        if is_launch:
+            if article.get("regulatory_stage") != "product_launch":
+                article["regulatory_stage"] = "product_launch"
+                return True
+            return False
+        if article.get("regulatory_stage") == "product_launch":
+            if STAGE_LITIGATION.search(blob):
+                article["regulatory_stage"] = "litigation_challenge"
+            elif STAGE_REVERSED.search(blob):
+                article["regulatory_stage"] = "reversed_repealed"
+            elif STAGE_PROPOSED.search(blob):
+                article["regulatory_stage"] = "proposed_bill"
+            elif STAGE_ENACTED_PENDING.search(blob):
+                article["regulatory_stage"] = "enacted_pending"
+            elif STAGE_ENACTED.search(blob):
+                article["regulatory_stage"] = "enacted_in_force"
+            else:
+                article["regulatory_stage"] = "enforcement_update"
+            return True
+        return False
 
     def _strip_source_from_snippet(self, snippet: str, source: str) -> str:
         s = (snippet or "").strip()
@@ -561,7 +635,9 @@ class RegulatoryClassifierAgent:
         if not products:
             products = ["cigarettes"]
 
-        if STAGE_LITIGATION.search(blob):
+        if self._is_product_launch(title_blob, blob, source=source):
+            stage = "product_launch"
+        elif STAGE_LITIGATION.search(blob):
             stage = "litigation_challenge"
         elif STAGE_REVERSED.search(blob):
             stage = "reversed_repealed"

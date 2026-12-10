@@ -130,7 +130,7 @@ def aggregate_monitoring_watchlist(
     for art in classified:
         delta = art.get("baseline_delta")
         iso3 = art.get("country_iso3")
-        if not iso3:
+        if not iso3 or art.get("regulatory_stage") == "product_launch":
             continue
         if delta == "potential_new_jurisdiction":
             watch_type = "new_jurisdiction"
@@ -308,6 +308,11 @@ _ABBREV_BEFORE_DOT_RE = re.compile(
 )
 
 
+def _sanitize_source(source: str | None) -> str:
+    """Strip stray separator punctuation from publisher source strings."""
+    return re.sub(r"\s+", " ", str(source or "")).strip(" -–—|:")
+
+
 def _sanitize_headline(text: str | None, max_len: int = 165) -> str:
     """Normalize Unicode styling, join paragraph headers, collapse whitespace, and trim long social posts."""
     s = unicodedata.normalize("NFKC", str(text or "")).strip()
@@ -316,7 +321,7 @@ def _sanitize_headline(text: str | None, max_len: int = 165) -> str:
         r"\1 — ",
         s,
     )
-    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\s+", " ", s).strip(" -–—|:")
     if len(s) <= max_len:
         return s
     sent_ends: list[int] = []
@@ -577,7 +582,11 @@ def build_country_recent_alerts(
     grouped: dict[str, list[dict[str, Any]]] = {iso: [] for iso in sorted(known_isos)}
     ordered = sorted(
         articles,
-        key=lambda x: (x.get("published_date", ""), int(x.get("relevance_score", 0))),
+        key=lambda x: (
+            x.get("regulatory_stage") != "product_launch",
+            x.get("published_date", ""),
+            int(x.get("relevance_score", 0)),
+        ),
         reverse=True,
     )
     for art in ordered:
@@ -716,10 +725,13 @@ def run_radar(
 
     backfill_missing_translations(classified)
     for art in classified:
+        if art.get("source"):
+            art["source"] = _sanitize_source(art["source"])
         for fld in ("title_en", "title_original", "title_pt"):
             if art.get(fld):
                 art[fld] = _sanitize_headline(art[fld])
         classifier.reclassify_article_country(art)
+        classifier.reclassify_article_stage(art)
     classified = [a for a in classified if classifier.is_article_in_scope(a)]
     classified = deduplicate_classified_articles(classified)
 
@@ -850,10 +862,13 @@ def reprocess_existing_radar(
     backfill_missing_translations(articles)
     classifier = RegulatoryClassifierAgent(known_isos=known_isos, use_llm=use_llm)
     for art in articles:
+        if art.get("source"):
+            art["source"] = _sanitize_source(art["source"])
         for fld in ("title_en", "title_original", "title_pt"):
             if art.get(fld):
                 art[fld] = _sanitize_headline(art[fld])
         classifier.reclassify_article_country(art)
+        classifier.reclassify_article_stage(art)
     articles = [a for a in articles if classifier.is_article_in_scope(a)]
     cleaned = deduplicate_classified_articles(articles)
 

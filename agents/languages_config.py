@@ -19,6 +19,9 @@ LANGUAGES_20: list[dict] = [
             "flavored tobacco OR menthol cigarette ban regulation",
             "vape flavor ban OR nicotine pouch flavor regulation OR tobacco additives",
         ],
+        "press_release_queries": [
+            '("PR Newswire" OR "GlobeNewswire" OR "Business Wire" OR "World Vape Show" OR debuts OR unveils) (flavor OR flavour OR menthol OR capsule) (vape OR "nicotine pouch" OR "heated tobacco" OR IQOS OR "e-cigarette")',
+        ],
         "tobacco_terms": ["tobacco", "cigarette", "vape", "vaping", "e-cigarette", "nicotine", "menthol", "heated tobacco", "pouch", "snus", "cigar", "shisha"],
         "additive_terms": ["flavor", "flavour", "menthol", "additive", "sweetener", "capsule", "coolant", "trpm8", "mint", "fruit", "ammonia", "cmr"],
         "policy_terms": ["ban", "prohibit", "restrict", "regulation", "law", "bill", "fda", "directive", "court", "ordinance", "enforce"],
@@ -35,6 +38,9 @@ LANGUAGES_20: list[dict] = [
         "queries": [
             "电子烟 口味 禁止 OR 加味卷烟 法规",
             "薄荷烟 禁令 OR 烟草 添加剂 监管",
+        ],
+        "press_release_queries": [
+            "(推出 OR 发布 OR 新品) (口味 OR 风味 OR 薄荷 OR 爆珠) (电子烟 OR 加热烟草 OR 尼古丁袋)",
         ],
         "tobacco_terms": ["烟草", "卷烟", "香烟", "电子烟", "尼古丁", "薄荷烟", "加热烟草", "烟弹", "加味烟"],
         "additive_terms": ["口味", "风味", "调味", "添加剂", "薄荷", "果味", "爆珠", "凉味剂", "甜味"],
@@ -70,6 +76,9 @@ LANGUAGES_20: list[dict] = [
             "prohibición cigarrillos saborizados mentol OR aditivos tabaco",
             "prohibición sabores vapeo cigarrillos electrónicos regulación",
         ],
+        "press_release_queries": [
+            '(lanza OR lanzamiento OR presenta) (sabor OR sabores OR mentol OR cápsula) (vape OR pod OR "cigarrillo electrónico" OR "bolsas de nicotina" OR "tabaco calentado")',
+        ],
         "tobacco_terms": ["tabaco", "cigarrillo", "cigarro", "vapeo", "vapeador", "cigarrillo electrónico", "nicotina", "cachimba"],
         "additive_terms": ["sabor", "saborizante", "aroma", "aditivo", "mentol", "mentolado", "cápsula", "edulcorante"],
         "policy_terms": ["prohib", "ley", "regulación", "decreto", "norma", "restric", "veto", "tribunal", "vigencia"],
@@ -87,6 +96,9 @@ LANGUAGES_20: list[dict] = [
             "interdiction arômes tabac cigarette électronique menthol",
             "additifs tabac réglementation sachets de nicotine arômes",
         ],
+        "press_release_queries": [
+            '(lance OR lancement OR dévoile) (saveur OR arôme OR menthol) (vape OR pod OR "sachets de nicotine" OR "tabac chauffé" OR puff)',
+        ],
         "tobacco_terms": ["tabac", "cigarette", "vapote", "e-cigarette", "nicotine", "chicha", "sachet"],
         "additive_terms": ["arôme", "saveur", "additif", "menthol", "mentholé", "édulcorant", "capsule"],
         "policy_terms": ["interdi", "loi", "décret", "règlement", "directive", "projet", "tribunal", "restriction"],
@@ -103,6 +115,9 @@ LANGUAGES_20: list[dict] = [
         "queries": [
             "حظر نكهات السجائر الإلكترونية التبغ المنثول",
             "منع إضافات التبغ المعسل السجائر المنكهة قانون",
+        ],
+        "press_release_queries": [
+            "(إطلاق OR تطلق OR نكهة جديدة) (الفيب OR السجائر الإلكترونية OR التبغ المسخن OR النيكوتين)",
         ],
         "tobacco_terms": ["التبغ", "السجائر", "سجائر", "الفيب", "الشيشة", "المعسل", "النيكوتين", "تبغ"],
         "additive_terms": ["نكهة", "نكهات", "منكه", "منثول", "إضافات", "مضافات", "معطر"],
@@ -138,6 +153,9 @@ LANGUAGES_20: list[dict] = [
             "aditivos tabaco mentol anvisa proibição cigarros com sabor",
             "cigarro eletrônico sabores proibição tabaco aquecido diretiva",
         ],
+        "press_release_queries": [
+            '(lança OR lançamento OR apresenta) (sabor OR sabores OR mentol OR aroma OR cápsula) (vape OR pod OR "tabaco aquecido" OR "cigarro eletrônico" OR "sachê de nicotina")',
+        ],
         "tobacco_terms": ["tabaco", "cigarro", "vape", "cigarro eletrônico", "nicotina", "narguilé", "tabaco aquecido", "def"],
         "additive_terms": ["aditivo", "sabor", "aroma", "aromatizante", "mentol", "mentolado", "cápsula", "açúcar"],
         "policy_terms": ["proibi", "rdc", "anvisa", "lei", "decreto", "regula", "liminar", "stf", "diretiva", "veto"],
@@ -154,6 +172,9 @@ LANGUAGES_20: list[dict] = [
         "queries": [
             "запрет ароматизаторов вейпы электронные сигареты",
             "запрет ментоловых сигарет добавки табак закон",
+        ],
+        "press_release_queries": [
+            '(выпустил OR новинка OR запуск) (вкус OR ароматизатор OR ментол) (вейп OR "электронные сигареты" OR никотин)',
         ],
         "tobacco_terms": ["табак", "сигарет", "вейп", "никотин", "кальян", "электронн"],
         "additive_terms": ["ароматизатор", "вкус", "ментол", "добавк", "капсул", "подсластител"],
@@ -189,6 +210,9 @@ LANGUAGES_20: list[dict] = [
             "larangan rokok rasa mentol aditif tembakau peraturan",
             "larangan rasa vape rokok elektrik nikotin",
         ],
+        "press_release_queries": [
+            '(meluncurkan OR peluncuran OR varian rasa) (vape OR pod OR "rokok elektrik" OR nikotin)',
+        ],
         "tobacco_terms": ["tembakau", "rokok", "vape", "nikotin", "kretek", "elektrik"],
         "additive_terms": ["rasa", "perisa", "mentol", "aditif", "cengkeh", "pemanis", "kapsul"],
         "policy_terms": ["larangan", "dilarang", "peraturan", "pp ", "regulasi", "pembatasan", "undang"],
@@ -205,6 +229,9 @@ LANGUAGES_20: list[dict] = [
         "queries": [
             "Aromenverbot Tabakerhitzer E-Zigaretten Menthol",
             "Tabakzusatzstoffe Verbot Nikotinbeutel Gesetz",
+        ],
+        "press_release_queries": [
+            '(lanciert OR Markteinführung OR "neue Sorte" OR "neuer Geschmack") (Vape OR Nikotinbeutel OR Tabakerhitzer OR E-Zigarette OR Menthol)',
         ],
         "tobacco_terms": ["tabak", "zigarette", "e-zigarette", "tabakerhitzer", "nikotin", "vape", "shisha"],
         "additive_terms": ["aroma", "aromen", "menthol", "zusatzstoff", "kapsel", "geschmack", "süßstoff"],
@@ -223,6 +250,9 @@ LANGUAGES_20: list[dict] = [
             "たばこ フレーバー 禁止 メンソール 規制",
             "加熱式たばこ 電子タバコ 添加物 香料 禁止",
         ],
+        "press_release_queries": [
+            "(新発売 OR 発売 OR 新フレーバー OR 新カプセル) (加熱式たばこ OR 電子タバコ OR メンソール OR IQOS OR Ploom OR glo)",
+        ],
         "tobacco_terms": ["たばこ", "タバコ", "煙草", "電子タバコ", "加熱式", "ニコチン"],
         "additive_terms": ["フレーバー", "メンソール", "香料", "添加物", "カプセル", "甘味"],
         "policy_terms": ["禁止", "規制", "法律", "改正", "法案", "方針", "規則"],
@@ -240,6 +270,9 @@ LANGUAGES_20: list[dict] = [
             "shisha marufuku",
             "tumbaku sheria",
             "sigara za kielektroniki",
+        ],
+        "press_release_queries": [
+            '("ladha mpya" OR "yazindua") (vape OR sigara OR nikotini OR shisha)',
         ],
         "bing_news_queries": [
             {"mkt": "sw-KE", "q": "shisha marufuku"},
@@ -286,6 +319,9 @@ LANGUAGES_20: list[dict] = [
             "aromalı sigara mentol yasağı tütün katkı maddesi",
             "elektronik sigara aroma yasak nikotin düzenleme",
         ],
+        "press_release_queries": [
+            '(piyasaya OR yeni aroma OR lansman) (vape OR "elektronik sigara" OR nikotin OR mentol)',
+        ],
         "tobacco_terms": ["tütün", "sigara", "nikotin", "puro", "nargile", "elektronik sigara"],
         "additive_terms": ["aroma", "aromalı", "mentol", "katkı", "tatlandırıcı", "kapsül"],
         "policy_terms": ["yasak", "yönetmelik", "kanun", "düzenleme", "tebliğ", "mahkeme"],
@@ -302,6 +338,9 @@ LANGUAGES_20: list[dict] = [
         "queries": [
             "cấm thuốc lá điện tử hương liệu tinh dầu bạc hà",
             "quy định phụ gia thuốc lá hương vị luật",
+        ],
+        "press_release_queries": [
+            '(ra mắt OR hương vị mới) (vape OR pod OR "thuốc lá điện tử" OR nicotine)',
         ],
         "tobacco_terms": ["thuốc lá", "thuốc lá điện tử", "nicotine", "vape", "nung nóng"],
         "additive_terms": ["hương liệu", "hương vị", "bạc hà", "menthol", "phụ gia", "tạo mùi"],
@@ -320,6 +359,9 @@ LANGUAGES_20: list[dict] = [
             "가향담배 멘솔 규제 금지 법안",
             "전자담배 향료 첨가물 금지 니코틴",
         ],
+        "press_release_queries": [
+            "(출시 OR 신제품) (맛 OR 플레이버 OR 멘솔 OR 캡슐) (전자담배 OR 궐련형 OR 니코틴)",
+        ],
         "tobacco_terms": ["담배", "전자담배", "가향담배", "니코틴", "궐련"],
         "additive_terms": ["가향", "향료", "멘솔", "첨가물", "캡슐", "감미료"],
         "policy_terms": ["금지", "규제", "법안", "개정", "시행", "보건복지부", "국회"],
@@ -336,6 +378,9 @@ LANGUAGES_20: list[dict] = [
         "queries": [
             "divieto aromi tabacco riscaldato sigarette elettroniche mentolo",
             "additivi tabacco normativa nicotina aromi vietati",
+        ],
+        "press_release_queries": [
+            '(lancia OR lancio OR presenta) (gusto OR aroma OR mentolo) (vape OR "sigaretta elettronica" OR "tabacco riscaldato" OR nicotina)',
         ],
         "tobacco_terms": ["tabacco", "sigarett", "svapo", "e-cig", "nicotina", "riscaldato"],
         "additive_terms": ["aroma", "aromi", "mentolo", "additiv", "capsul", "dolcificant"],
@@ -370,6 +415,9 @@ LANGUAGES_20: list[dict] = [
         "queries": [
             "ห้าม บุหรี่ กลิ่นรส เมนทอล สารปรุงแต่ง กฎหมาย",
             "บุหรี่ไฟฟ้า สารแต่งกลิ่น นิโคติน ควบคุม",
+        ],
+        "press_release_queries": [
+            "(เปิดตัว OR รสชาติใหม่) (บุหรี่ไฟฟ้า OR พอต OR นิโคติน)",
         ],
         "tobacco_terms": ["บุหรี่", "ยาสูบ", "บุหรี่ไฟฟ้า", "นิโคติน", "บารากู่"],
         "additive_terms": ["กลิ่น", "รส", "เมนทอล", "สารปรุงแต่ง", "แต่งกลิ่น", "แคปซูล"],
