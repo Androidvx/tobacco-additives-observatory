@@ -2582,6 +2582,7 @@ code {
   letter-spacing: 0.02em;
 }
 
-.radar-filters-bar #radar-lang-filter {
+.radar-filters-bar #radar-lang-filter,
+.radar-filters-bar #radar-product-filter {
   min-width: 210px;
 }

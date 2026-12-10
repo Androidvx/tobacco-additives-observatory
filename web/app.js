@@ -33,6 +33,7 @@ const state = {
   dirSelectedIsos: new Set(),
   dirVisibleIsos: [],
   radarLang: 'all',
+  radarProduct: 'all',
   radarCountryIso: null,
   radarYear: null,
   projectionType: 'equalEarth',
@@ -293,6 +294,7 @@ const I18N = {
     radar_search_placeholder: 'Buscar título, fonte ou país...',
     radar_lang_filter_aria: 'Filtrar por idioma',
     opt_radar_lang_all: 'Todos os idiomas',
+    radar_prod_filter_aria: 'Filtrar por produto',
     opt_radar_cat_all: 'Todas as categorias regulatórias',
     opt_stage_all: 'Todos os estágios',
     opt_stage_enacted_in_force: 'Lei/Regra promulgada',
@@ -551,6 +553,7 @@ const I18N = {
     radar_search_placeholder: 'Search title, source or country...',
     radar_lang_filter_aria: 'Filter by language',
     opt_radar_lang_all: 'All languages',
+    radar_prod_filter_aria: 'Filter by product',
     opt_radar_cat_all: 'All regulatory categories',
     opt_stage_all: 'All stages',
     opt_stage_enacted_in_force: 'Enacted rule / in force',
@@ -4436,6 +4439,39 @@ function exportWatchlistCsv() {
   URL.revokeObjectURL(url);
 }
 
+function getNormalizedRadarArticleProducts(a) {
+  const out = new Set();
+  for (const raw of a?.products || []) {
+    if (raw === 'e_cigarettes') {
+      out.add('e_cigarettes_nicotine');
+    } else if (raw === 'smokeless') {
+      out.add('smokeless_tobacco');
+    } else if (raw === 'flavour_accessories') {
+      out.add('flavour_capsules');
+      out.add('flavour_accessories_external');
+    } else if (raw === 'all_combustible') {
+      ALL_COMBUSTIBLE_EXPANSION.forEach((p) => out.add(p));
+    } else if (raw === 'all_tobacco') {
+      ALL_TOBACCO_EXPANSION.forEach((p) => out.add(p));
+    } else if (raw === 'all_tobacco_and_nicotine') {
+      ALL_TOBACCO_AND_NICOTINE_EXPANSION.forEach((p) => out.add(p));
+    } else if (raw) {
+      out.add(raw);
+    }
+  }
+  return out;
+}
+
+function articleMatchesRadarProduct(a, prodFilter) {
+  if (!prodFilter || prodFilter === 'all') return true;
+  const pset = getNormalizedRadarArticleProducts(a);
+  if (prodFilter.startsWith('group:')) {
+    const members = PRODUCT_GROUPS[prodFilter.slice(6)] || [];
+    return members.some((m) => pset.has(m));
+  }
+  return pset.has(prodFilter);
+}
+
 function formatRadarLanguageLabel(ls) {
   const native = (ls.native_name || ls.code || '').trim();
   const localizedRaw = state.lang === 'pt'
@@ -4543,6 +4579,41 @@ function renderRadar() {
     langSelect.value = state.radarLang || 'all';
   }
 
+  const prodSelect = document.getElementById('radar-product-filter');
+  if (prodSelect) {
+    const articles = state.newsData.articles || [];
+    const prodCounts = {};
+    for (const art of articles) {
+      for (const p of getNormalizedRadarArticleProducts(art)) {
+        prodCounts[p] = (prodCounts[p] || 0) + 1;
+      }
+    }
+    const allPrefix = state.lang === 'pt' ? 'Todos — ' : 'All — ';
+    const groupsHtml = PRODUCT_GROUP_ORDER.map(([grpKey, i18nKey]) => {
+      const members = PRODUCT_GROUPS[grpKey] || [];
+      const grpLabel = t(i18nKey);
+      const grpCount = articles.filter((art) => {
+        const pset = getNormalizedRadarArticleProducts(art);
+        return members.some((m) => pset.has(m));
+      }).length;
+      const itemsHtml = members
+        .map((p) => {
+          const pLabel = PRODUCT_LABELS[p]?.[state.lang] || p;
+          const cnt = prodCounts[p] || 0;
+          return `<option value="${escapeHtml(p)}">${escapeHtml(pLabel)} · ${cnt}</option>`;
+        })
+        .join('');
+      return `
+        <optgroup label="${escapeHtml(grpLabel)}">
+          <option value="group:${escapeHtml(grpKey)}">${escapeHtml(`${allPrefix}${grpLabel}`)} · ${grpCount}</option>
+          ${itemsHtml}
+        </optgroup>
+      `;
+    }).join('');
+    prodSelect.innerHTML = `<option value="all">${escapeHtml(`${t('opt_prod_all')} · ${articles.length}`)}</option>${groupsHtml}`;
+    prodSelect.value = state.radarProduct || 'all';
+  }
+
   renderWatchlistTable(watchlist);
   renderRadarCards();
 }
@@ -4565,6 +4636,7 @@ function renderRadarCards() {
   const items = state.newsData.articles
     .filter((a) => {
       if (state.radarLang !== 'all' && a.language_code !== state.radarLang) return false;
+      if (!articleMatchesRadarProduct(a, state.radarProduct)) return false;
       if (state.radarCountryIso && a.country_iso3 !== state.radarCountryIso) return false;
       if (cat !== 'all' && !(a.policy_categories || []).includes(cat)) return false;
       if (stage !== 'all' && a.regulatory_stage !== stage) return false;
@@ -4573,7 +4645,10 @@ function renderRadarCards() {
         if (a.baseline_delta !== delta) return false;
       }
       if (q) {
-        const blob = `${a.title_original} ${a.title_en} ${a.title_pt} ${a.source} ${a.country_name_en} ${a.country_name_pt}`.toLowerCase();
+        const prodSearchText = [...getNormalizedRadarArticleProducts(a)]
+          .map((p) => `${PRODUCT_LABELS[p]?.en || ''} ${PRODUCT_LABELS[p]?.pt || ''}`)
+          .join(' ');
+        const blob = `${a.title_original} ${a.title_en} ${a.title_pt} ${a.source} ${a.country_name_en} ${a.country_name_pt} ${prodSearchText}`.toLowerCase();
         if (!blob.includes(q)) return false;
       }
       return true;
@@ -5385,6 +5460,10 @@ function bindEvents() {
   document.getElementById('radar-lang-filter')?.addEventListener('change', (e) => {
     state.radarLang = e.target.value || 'all';
     renderRadar();
+  });
+  document.getElementById('radar-product-filter')?.addEventListener('change', (e) => {
+    state.radarProduct = e.target.value || 'all';
+    renderRadarCards();
   });
   document.getElementById('radar-cat-filter').addEventListener('change', renderRadarCards);
   document.getElementById('radar-stage-filter').addEventListener('change', renderRadarCards);
