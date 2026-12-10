@@ -537,7 +537,7 @@ const I18N = {
     th_pct_coverage: '% Coverage',
     radar_title: 'Global Regulatory Radar',
     radar_disclaimer: 'Disclaimer: The news items displayed in this section are collected and classified automatically. Their listing is for informational purposes only and does not constitute endorsement, validation, or recommendation of the content of the reports. All information, as well as the reliability of its original sources, should be independently verified.',
-    radar_langs_heading: 'Addressing the multilingual limitation noted in Oliveira da Silva & Bialous (2024), 20 autonomous scout agents conduct weekly monitoring of updates on additives, flavours, and menthol in tobacco and nicotine products across the 20 most widely spoken languages.',
+    radar_langs_heading: 'Addressing the multilingual limitation noted in Oliveira da Silva & Bialous (2024), news is monitored weekly for updates on additives, flavours, and menthol in tobacco and nicotine products across the 20 most widely spoken languages.',
     radar_watchlist_heading: 'Monitoring Watchlist (Potential New Jurisdictions & Legislative Changes)',
     radar_watchlist_sub: 'Countries not yet mapped and mapped countries showing signals of potential legislative changes on additives (each country counted once).',
     opt_wl_all: 'All monitored',
@@ -4406,7 +4406,7 @@ window.filterRadarByCountry = function (iso) {
   state.radarCountryIso = state.radarCountryIso === iso ? null : iso;
   renderRadar();
   if (state.radarCountryIso) {
-    document.getElementById('radar-result-count')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    document.getElementById('radar-result-count')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 };
 
