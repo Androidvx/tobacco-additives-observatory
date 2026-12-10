@@ -2224,15 +2224,15 @@ function getCountryRegionalAlerts(j, nationalAlerts = []) {
 
   if (EAST_AFRICA_ISOS.has(j.iso3)) {
     return {
-      labelPt: 'Reforço Regional — África Oriental (Suaíli / Inglês)',
-      labelEn: 'Regional Reinforcement — East Africa (Swahili / English)',
+      labelPt: 'Radar Regional — África Oriental (Suaíli / Inglês)',
+      labelEn: 'Regional Radar — East Africa (Swahili / English)',
       items: deduped(articles.filter((a) => a.country_iso3 && EAST_AFRICA_ISOS.has(a.country_iso3) && a.country_iso3 !== j.iso3)),
     };
   }
   if (j.regional_bloc === 'EU') {
     return {
-      labelPt: 'Contexto Regional — União Europeia',
-      labelEn: 'Regional Context — European Union',
+      labelPt: 'Radar Regional — União Europeia',
+      labelEn: 'Regional Radar — European Union',
       items: deduped(articles.filter((a) => a.country_iso3 === 'EUR')),
     };
   }
