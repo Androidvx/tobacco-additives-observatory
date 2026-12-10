@@ -281,6 +281,9 @@ const I18N = {
     radar_langs_heading: 'Monitoramento semanal do tema nos 20 idiomas mais falados e nas línguas das jurisdições listadas no mapa.',
     radar_watchlist_heading: 'Jurisdições em Monitoramento (Potenciais Novas Jurisdições e Mudanças Legislativas)',
     radar_watchlist_sub: 'Países ainda não listados no mapa e países já mapeados com sinais de possível alteração legislativa sobre aditivos (cada país contabilizado uma única vez).',
+    btn_jump_watchlist: 'Ir para Monitoring Watchlist ↓',
+    btn_back_multilingual: '↑ Voltar para Notícias (20 Idiomas)',
+    btn_watchlist_top: '↑ Início da Monitoring Watchlist',
     opt_wl_all: 'Todos os monitorados',
     opt_wl_new: 'Novas jurisdições (não listadas no mapa)',
     opt_wl_change: 'Possíveis mudanças legislativas (já no mapa)',
@@ -540,6 +543,9 @@ const I18N = {
     radar_langs_heading: 'Addressing the multilingual limitation noted in Oliveira da Silva & Bialous (2024), news is monitored weekly for updates on additives, flavours, and menthol in tobacco and nicotine products across the 20 most widely spoken languages.',
     radar_watchlist_heading: 'Monitoring Watchlist (Potential New Jurisdictions & Legislative Changes)',
     radar_watchlist_sub: 'Countries not yet mapped and mapped countries showing signals of potential legislative changes on additives (each country counted once).',
+    btn_jump_watchlist: 'Go to Monitoring Watchlist ↓',
+    btn_back_multilingual: '↑ Back to News (20 Languages)',
+    btn_watchlist_top: '↑ Top of Monitoring Watchlist',
     opt_wl_all: 'All monitored',
     opt_wl_new: 'New jurisdictions (not yet mapped)',
     opt_wl_change: 'Potential legislative changes (already mapped)',
@@ -5470,6 +5476,16 @@ function bindEvents() {
   document.getElementById('radar-delta-filter').addEventListener('change', renderRadarCards);
   document.getElementById('watchlist-type-filter').addEventListener('change', () => renderWatchlistTable());
   document.getElementById('btn-export-watchlist').addEventListener('click', exportWatchlistCsv);
+  const scrollToWatchlist = () => {
+    document.getElementById('radar-watchlist-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+  const scrollToMultilingual = () => {
+    document.getElementById('radar-multilingual-heading')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+  document.getElementById('btn-jump-watchlist')?.addEventListener('click', scrollToWatchlist);
+  document.getElementById('btn-watchlist-top')?.addEventListener('click', scrollToWatchlist);
+  document.getElementById('btn-back-multilingual-top')?.addEventListener('click', scrollToMultilingual);
+  document.getElementById('btn-back-multilingual-bottom')?.addEventListener('click', scrollToMultilingual);
 
   const authorshipModal = document.getElementById('authorship-modal');
   const ackModal = document.getElementById('acknowledgements-modal');

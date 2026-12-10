@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261210b" />
+  <link rel="stylesheet" href="styles.css?v=20261210d" />
 </head>
 <body>
   <header class="topbar">
@@ -422,17 +422,22 @@
     <!-- VIEW 5: 20-LANGUAGE NEWS & UPDATES RADAR -->
     <section id="view-radar" class="view-section">
       <div class="page-panel">
-        <div class="panel-header">
-          <div>
+        <div class="panel-header radar-top-header">
+          <div class="radar-header-main">
             <h2 data-i18n="radar_title">Global Regulatory Radar</h2>
             <p class="panel-sub radar-disclaimer" data-i18n="radar_disclaimer">
               Disclaimer: The news items displayed in this section are collected and classified automatically. Their listing is for informational purposes only and does not constitute endorsement, validation, or recommendation of the content of the reports. All information, as well as the reliability of its original sources, should be independently verified.
             </p>
           </div>
+          <div class="radar-header-jump">
+            <button id="btn-jump-watchlist" class="btn-radar-jump" type="button" data-i18n="btn_jump_watchlist">
+              Go to Monitoring Watchlist ↓
+            </button>
+          </div>
           <div class="radar-meta-pills" id="radar-meta-pills"></div>
         </div>
 
-        <h3 class="section-heading mt-16" data-i18n="radar_langs_heading">Addressing the multilingual limitation noted in Oliveira da Silva &amp; Bialous (2024), news is monitored weekly for updates on additives, flavours, and menthol in tobacco and nicotine products across the 20 most widely spoken languages.</h3>
+        <h3 id="radar-multilingual-heading" class="section-heading mt-16" data-i18n="radar_langs_heading">Addressing the multilingual limitation noted in Oliveira da Silva &amp; Bialous (2024), news is monitored weekly for updates on additives, flavours, and menthol in tobacco and nicotine products across the 20 most widely spoken languages.</h3>
         <div class="lang-matrix" id="radar-lang-matrix"></div>
 
         <div class="radar-filters-bar mt-24">
@@ -490,6 +495,7 @@
                 <option value="potential_legislative_change" data-i18n="opt_wl_change">Potential legislative changes (already mapped)</option>
               </select>
               <button id="btn-export-watchlist" class="btn-secondary" type="button" data-i18n="btn_export_csv">Export CSV</button>
+              <button id="btn-back-multilingual-top" class="btn-secondary" type="button" data-i18n="btn_back_multilingual">↑ Back to News (20 Languages)</button>
             </div>
           </div>
           <div class="table-wrap">
@@ -508,6 +514,10 @@
               </thead>
               <tbody id="radar-watchlist-tbody"></tbody>
             </table>
+          </div>
+          <div class="radar-bottom-nav mt-16">
+            <button id="btn-watchlist-top" class="btn-secondary" type="button" data-i18n="btn_watchlist_top">↑ Top of Monitoring Watchlist</button>
+            <button id="btn-back-multilingual-bottom" class="btn-radar-jump" type="button" data-i18n="btn_back_multilingual">↑ Back to News (20 Languages)</button>
           </div>
         </div>
       </div>
@@ -738,6 +748,6 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261210c"></script>
+  <script src="app.js?v=20261210d"></script>
 </body>
 </html>

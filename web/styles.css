@@ -2586,3 +2586,65 @@ code {
 .radar-filters-bar #radar-product-filter {
   min-width: 210px;
 }
+
+.radar-top-header {
+  align-items: flex-start;
+}
+
+.radar-header-main {
+  flex: 1 1 560px;
+  max-width: 920px;
+}
+
+.radar-header-jump {
+  display: flex;
+  align-items: center;
+  margin-top: 28px;
+  flex-shrink: 0;
+}
+
+.radar-top-header .radar-meta-pills {
+  flex-basis: 100%;
+}
+
+.btn-radar-jump {
+  border: 1px solid #0284c7;
+  background: #e0f2fe;
+  color: #0f2942;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+}
+
+.btn-radar-jump:hover {
+  background: #bae6fd;
+  border-color: #0369a1;
+}
+
+.radar-bottom-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#radar-multilingual-heading,
+#radar-watchlist-section {
+  scroll-margin-top: 84px;
+}
+
+@media (max-width: 768px) {
+  .radar-header-jump {
+    margin-top: 0;
+    width: 100%;
+  }
+  .radar-header-jump .btn-radar-jump,
+  .radar-bottom-nav > button {
+    width: 100%;
+  }
+}
