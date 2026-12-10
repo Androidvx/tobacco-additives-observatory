@@ -4458,18 +4458,18 @@ function renderRadar() {
   const watchlist = getMonitoringWatchlist();
   const uniqueNewCount = watchlist.filter((w) => w.watch_type === 'new_jurisdiction').length;
   const uniqueChangesCount = watchlist.filter((w) => w.watch_type === 'potential_legislative_change').length;
-  const modeLabel =
-    meta.classifier_mode === 'gemini_llm'
-      ? 'Gemini LLM'
-      : state.lang === 'pt'
-      ? 'Busca por palavras-chave'
-      : 'Keyword search';
+  const productLaunchCount = (state.newsData.articles || []).filter(
+    (a) => a.regulatory_stage === 'product_launch'
+  ).length;
   const newJurisdictionsPill = state.lang === 'pt'
     ? (uniqueNewCount === 1 ? '1 potencial nova jurisdição' : `${uniqueNewCount} potenciais novas jurisdições`)
     : (uniqueNewCount === 1 ? '1 potential new jurisdiction' : `${uniqueNewCount} potential new jurisdictions`);
   const changesPill = state.lang === 'pt'
     ? (uniqueChangesCount === 1 ? '1 possível mudança legislativa' : `${uniqueChangesCount} possíveis mudanças legislativas`)
     : (uniqueChangesCount === 1 ? '1 potential legislative change' : `${uniqueChangesCount} potential legislative changes`);
+  const productLaunchPill = state.lang === 'pt'
+    ? (productLaunchCount === 1 ? '1 lançamento de produto' : `${productLaunchCount} lançamentos de produto`)
+    : (productLaunchCount === 1 ? '1 product release' : `${productLaunchCount} product releases`);
 
   const minYear = (meta.min_date || '2025-01-01').slice(0, 4);
   const sinceBadgePt = `Desde ${escapeHtml(minYear)}`;
@@ -4486,22 +4486,20 @@ function renderRadar() {
     ? `
       <span class="badge badge-navy">${meta.languages_succeeded}/${meta.languages_configured} idiomas</span>
       ${coveragePillPt}
-      <span class="badge badge-blue">Método: ${escapeHtml(modeLabel)}</span>
       <span class="badge badge-green">${meta.total_items} notícias</span>
       <span class="badge badge-amber">${newJurisdictionsPill}</span>
       <span class="badge badge-purple">${changesPill}</span>
+      <span class="badge badge-sky">${productLaunchPill}</span>
       <span class="badge badge-slate">${sinceBadgePt}</span>
-      <span class="badge badge-slate">Última varredura: ${escapeHtml(meta.generated_at_utc.slice(0, 16).replace('T', ' '))} UTC</span>
     `
     : `
       <span class="badge badge-navy">${meta.languages_succeeded}/${meta.languages_configured} languages</span>
       ${coveragePillEn}
-      <span class="badge badge-blue">Method: ${escapeHtml(modeLabel)}</span>
       <span class="badge badge-green">${meta.total_items} articles</span>
       <span class="badge badge-amber">${newJurisdictionsPill}</span>
       <span class="badge badge-purple">${changesPill}</span>
+      <span class="badge badge-sky">${productLaunchPill}</span>
       <span class="badge badge-slate">${sinceBadgeEn}</span>
-      <span class="badge badge-slate">Last scan: ${escapeHtml(meta.generated_at_utc.slice(0, 16).replace('T', ' '))} UTC</span>
     `;
 
   const allTitle = state.lang === 'pt' ? 'Todos (20)' : 'All (20)';
