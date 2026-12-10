@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T19:10:53Z",
+  "generated_at_utc": "2026-12-10T09:19:49Z",
   "lookback_days": 14,
   "baseline_entries_count": 453,
   "has_updates": true,
@@ -49,91 +49,50 @@
     }
   ],
   "new_localities_detected": [],
-  "new_litigation_items": [],
+  "new_litigation_items": [
+    {
+      "topic": "litigation",
+      "title": "County board takes no action on proposed tobacco ordinance",
+      "published_date": "2026-12-09",
+      "source": "pinecountynews.com",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONUtQVEhyTjZkRU9yYkR2U2cwNzZtWi15elhwNlNxQm4ta0steHQ3TDV0WGR3MTZ6bG1yRGp6bTBqZ205OEpKczk0V0l5YlNiWGhESFlJS1FCakpZRVpRZFFwZkt3b2lCdGtSSWFzRHRIR2pQOGNjSGdzaHJRNzh1RkF0dy1GNnRLdjhmZTk2SmxyN3p1aXZlbk5Zai0tRnpvVVJWTzhIQlB0dnVlR1JLczBZQTRlQXZ4NHdqZ1AzV016Ql9RbVVrWndQZGhYZlVENE1oeWRpTzNpcmg5clJKYWVELTgwQUlMdXN6OVpZMW5aUUU5STBiakRkVUdoYnRPeVRtRg?oc=5",
+      "snippet": "County board takes no action on proposed tobacco ordinance pinecountynews.com"
+    }
+  ],
   "new_ordinance_items": [
     {
       "topic": "statewide_policy",
-      "title": "Long Beach Council to Weigh Tobacco Permit Moratorium",
-      "published_date": "2026-12-07",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWt1SEtqdnRRZElXallnWmNqWFoxSlJlMjNZRkIwX1d2VUxZemtEVkp1Tl8wSnN3Sm9oX3dadjliaVNLU0ptdVg3UTlEM25ubnJXQkE2Z0NpTjNmSjhwSVIwbGFjYXBhYXhtR1FIdVpLQVc0bmN1bjMyRWRZVWZsWk1OVHpPZGVhanBpVzBMNDFtYzlwUHln?oc=5",
-      "snippet": "Long Beach Council to Weigh Tobacco Permit Moratorium Wisevoter"
-    },
-    {
-      "topic": "local_ordinance",
-      "title": "State senator plans to propose a statewide ban on flavored tobacco and nicotine products",
-      "published_date": "2026-12-05",
-      "source": "Colorado Public Radio",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYURmS1lQTFpITXd0TGkyeWs4NGEyUk9uMG95cVE1R3pyYTNoNVF1d1BTTDZxQTFyeG8zU0hNTmpObmZEWDVhWUMxWGdieFI5S0dOY1B0MWpOTFMxY3pMYjRhMjgxS0kzMW8zRzg2TlJBczJyVmhmU1VjMWdBakVncFJoM2g1U0U?oc=5",
-      "snippet": "State senator plans to propose a statewide ban on flavored tobacco and nicotine products Colorado Public Radio"
-    },
-    {
-      "topic": "local_ordinance",
-      "title": "New Mexico Flavored Nicotine Ban Proposal Returns in 2026",
-      "published_date": "2026-12-05",
-      "source": "Hoodline",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQWtKYzl3enRCNVZRdEtPaXRSMTJBYUMtd2x4cEtQd3YzYU9JZzZuYmhiMGN0bmJDWHQ4LXc2NGtzOVZYNUJOTng5TTB6d08zUlVhVU1nM2ZiZzE2REtRRnE4Q1JQQVp4ZlBnVlVSRW1rOURibWlMaWdaZHdpWDhFNXRYRXhNMHpFMFpHMWlrZ1pIS05zQ2pzOGpXckNVdw?oc=5",
-      "snippet": "New Mexico Flavored Nicotine Ban Proposal Returns in 2026 Hoodline"
+      "title": "Banning flavored tobacco was a top issue in Maine. What happened?",
+      "published_date": "2026-12-09",
+      "source": "The Portland Press Herald",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43Rm85WUJUU212X0VMb1Vzdk5FQWp0alFsckNieHIyRE9sWnUyYVBoMGZidmtqSVBXNFl1b1dEb01ZLVdCaTM4bUNhY3AtMm8?oc=5",
+      "snippet": "Banning flavored tobacco was a top issue in Maine. What happened? The Portland Press Herald"
     },
     {
       "topic": "statewide_policy",
-      "title": "Mullica Proposes Statewide Flavored Tobacco Ban",
-      "published_date": "2026-12-05",
-      "source": "Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaURKRzNvZHlyS0RFeUFPeHIxRFpndFV1MzB5ZFBiQmhsUHlKRzFBSWhRYlh3eTRJVWVISlhGaFFQOHRxNWFpekdJcmdfY3dza3VnZTJudDR6Vy1VUzFjMGJKWWN0UWtqQkUyVURpSFBUTEk3OS0ydjVxcWw1d1RINFRPaWFNa1N0NG85cnlvMWVOWjJBeV80UA?oc=5",
-      "snippet": "Mullica Proposes Statewide Flavored Tobacco Ban Wisevoter"
+      "title": "New Mexico, Colorado Revisit Flavor Bans",
+      "published_date": "2026-12-09",
+      "source": "Tobacco Reporter",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1lvbDhrNVJVRTRQT0RwUGVXLWQ2ZjFqYTBVWmNueHhyWXB2QkhNQ2JtSFVwdFA3QW9zUmJscGlhRnpSdGk2OThfb3dZVklDeTVQMUVEM3JEYktWMnBwakJnZ2FaZm5UOGZFMk9vcFV4NHZZcGdwNlBwTTRCNTlYS1dIZ3ZXdw?oc=5",
+      "snippet": "New Mexico, Colorado Revisit Flavor Bans Tobacco Reporter"
     },
     {
       "topic": "local_ordinance",
-      "title": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
-      "published_date": "2026-12-03",
-      "source": "KATU",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNcjNtRmhxYWl3X0hRMFVsS0RIOGh3dTFIeE9zV3RVUU8td2lNWmZpVmNDUkNKVVZ4cEF2Y2d2QnZJZlBOU1VwaFQyZmdCM0dEbG1DTVNjcVF5SmVSZDBNSTdRM1lGbUhraDA2YUpERzQ4Rmg5Z2JlVDJEcUpoYkh2Ulo2RjRzNElFbkVhYlNWdVlKb29rWEl5bER5YUJOdzdFNHkwVThoQkVrUXVob3hObXBPSldlRlJvRU4yM3NUMDRxaXRycG9WcnlEWkpGaGNOQnR4VzJGeXNMRnYwZlpCNFlXakVyMk9BQTY4NTFES2RWT1pXZ0hoQWhtNnBpeFJLckVsZUo1Z0tnZmI5ajBkZDVjdUcxcjc3LVZBZ09nV3ZLb2l3Y0VVcC1hTEs?oc=5",
-      "snippet": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027 KATU"
-    },
-    {
-      "topic": "local_ordinance",
-      "title": "California plans to phase out disposable vapes starting Jan. 1",
-      "published_date": "2026-12-03",
-      "source": "Action News Now",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTkxvcTJZSHJwOV9YQV82MFBHZE82czJPbHVuSVpUZW12YXp2Um9ZT0E0ZXVOMWJRdlhuMlRtWWs1QUx3UVNGc2xvX0JYR0wxSW4zS1U4Y1pURExBZ1VEWTdCZ01naDIwcFV6cjdKeEZMLUFpNE1yV25ZT1RzcWZYTGMyZV9mckctRkRNZzVua2tLb1ZJS1FDakhNb00yOW5DZjJ4OThZYWNJdmlsaGhZR0FIVjNJSzZiNDhHekp1WUJDRUlWNk0xeGpJVVpFS0huVkRYRkQ5SlhldkNLOXkwM2JqRGZneVhxZHVKZmFiNA?oc=5",
-      "snippet": "California plans to phase out disposable vapes starting Jan. 1 Action News Now"
-    },
-    {
-      "topic": "statewide_policy",
-      "title": "Tackling Tobacco: November 2026 Legislative & Regulatory Roundup",
-      "published_date": "2026-12-03",
-      "source": "Convenience Store News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUFE2VTFFbTZjNFNlNDNRREM0dGxmTmloZU9aUXd4R0EwUkstR0JWTkNfcXNzajFxX0l2ZFNZVXdyNG1YamthYV9XUVBHSUhRZ2IzQ0JYVkphWmdpd1g0TnRBR1EzTjFzMGJSTUpNVnI3YXk1RVZFaDBZNmZkOHl2UFFzZmVrSjg?oc=5",
-      "snippet": "Tackling Tobacco: November 2026 Legislative & Regulatory Roundup Convenience Store News"
-    },
-    {
-      "topic": "local_ordinance",
-      "title": "Clackamas County cities call for banning flavored tobacco",
-      "published_date": "2026-12-01",
-      "source": "Oregon City News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWt4aDR1eXRyakFReEppWHRfQU5mQUE3U3VZMVR0WGlrNHBHQmFWRVNxaTl4YlpNckhpQU1ac1U4VjdJUHZDc2dPVE9KNV9SMzdNUzFoU2dGVUtaX1k1Z2JrdkdqQVhzN3NrR2Z0al8zVUVIQU05elZDMmNRazF4UmVUMjVmdWZ6R2puWE5Oc3JlUm56Mjg2TDViV2NLWEUzQVFoQQ?oc=5",
-      "snippet": "Clackamas County cities call for banning flavored tobacco Oregon City News"
-    },
-    {
-      "topic": "statewide_policy",
-      "title": "Berkeley to consider a cap on number of tobacco shops",
-      "published_date": "2026-12-01",
-      "source": "Berkeleyside",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVlNyZWh0REFDTWF4OThqd25rRnVULUxsSUNWLXlJNTREc3l5aDFQUzVUZ19fdjRFNTIwZzBoUnBPa1RJWEJiVUFPd2lKaFF3bUF6OFBoRTlPaDdqT3pkdVN0TWR3TVFzTzFUVFQzR1U5WHVSc2ZCa2hYRF9icEVGLXpyWGIxeERZb09zVw?oc=5",
-      "snippet": "Berkeley to consider a cap on number of tobacco shops Berkeleyside"
-    },
-    {
-      "topic": "statewide_policy",
-      "title": "Richfield convenience store demands hearing over pending tobacco license revocation",
-      "published_date": "2026-11-30",
+      "title": "Orono OKs ban on flavored tobacco products",
+      "published_date": "2026-12-08",
       "source": "hometownsource.com",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRzlpRUI4eXVaWlE0UWlyVHhzV1A3bDFjRk5mRjNydkQzUm1KLXlCWS1hOVNqU1c0Q2xYY2tuQ0dXNXh4RnN2MlUtOEVKODFac09nd3lKYUpSZWJlN1BkRFR2WGhJc0tiVExFb3N4Mi1GSkFZMkZXVEY3QWFTam1od084SWctY3gyNGxoUXVOSEU1eE9Ba3F6al9zX25XMGR1V3BwTTJkVk1hdjdPQ0s5MFhrdGhkUlFoTndGNDN5UzJSZ1R2cVB0TU4tNDhETGdVazNJMDA2MjFKTzBfdVJJWWs0eEFDTDFHZ3UwOXpvMkM1ODBYdlN0MzN3bGsyaXRFN1pKV1dVMU1NZXJzbUVpYnBUVzVsZw?oc=5",
-      "snippet": "Richfield convenience store demands hearing over pending tobacco license revocation hometownsource.com"
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN0NieXY5eFgyZnpNMVltWGpJVEdTRTI0TGpEQVdlZVBWbXBkVTBWM2kwYWlmaksxWVRvVmh2QlVMWU9OTEFCak1MVWV4VHE1NjFvNnR3RDVTMUJlTGRFQXk4LWM3NlJ6QWFQLVQ3aXJFeDR6RHJTaDhVcEpfN1cxSlJQQVY3RmVpUlBfTzBfLWx5Tmh0c3o4YzhkUkotSHdlRmhJOV9fQ01JZ1hzaGpvSmhFMl9MVDdteDlhM3lEdkVNM2NBRWhEcC1oVFBFajM0d2hlZnBsMUZTWTJuWmhxRw?oc=5",
+      "snippet": "Orono OKs ban on flavored tobacco products hometownsource.com"
+    },
+    {
+      "topic": "local_ordinance",
+      "title": "California Disposable Vape Ban Begins in 2027, Full Sales Ban Starts in 2028",
+      "published_date": "2026-12-07",
+      "source": "SierraDailyNews.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFRJTnQwN3JxQS1JdDVoTFBLTkpSbGRveUx3SFFZVzdoZDhmNHJiN1ZDWW1tbHp3QURCUEJMU2hMaXU0SnVqUllHem45a190bjQ4NjNYeGZCdGZGZm1XSkVSVGxja2g0SFd0Z1M5LXlwMDR1T3FZWVBUTUNxTmV3Z2JvSlhaVWdpWTRKelhTVjl4T1pRRE9xWXhxdm5pZm1jYWFOVmRERVhoQXZxeDhkcHhmeG0?oc=5",
+      "snippet": "California Disposable Vape Ban Begins in 2027, Full Sales Ban Starts in 2028 SierraDailyNews.com"
     }
   ],
-  "total_scanned_news": 11,
-  "rss_errors": [
-    "local_ordinance: HTTPError"
-  ]
+  "total_scanned_news": 9,
+  "rss_errors": []
 }
