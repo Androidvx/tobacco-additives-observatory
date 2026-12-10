@@ -1,12 +1,12 @@
 # Global Observatory on Additives in Tobacco and Nicotine Products — 20-Language Regulatory Radar
 
-- **Generated at (UTC):** 2026-12-10T09:18:16Z
+- **Generated at (UTC):** 2026-12-10T09:26:58Z
 - **Monitoring Window:** `>= 2025-01-01`
 - **Classifier Mode:** `multilingual_lexicon`
 - **Taxonomy Baseline:** Oliveira da Silva & Bialous (*Tobacco Control* 2024; doi:10.1136/tc-2024-058622)
 - **Active Language Scouts:** 20 / 20
 - **Mapped Jurisdiction Coverage:** 45 / 63 (country scouts run: 65)
-- **Total Classified Items:** 280 (merged history: 83)
+- **Total Classified Items:** 278 (merged history: 83)
 - **Potential New Jurisdictions Flagged:** 16
 
 ## Coverage by Language (20 Scouts)
@@ -27,8 +27,8 @@
 | `de` | German | Deutsch | EUR | 9 | ok |
 | `ja` | Japanese | 日本語 | WPR | 3 | ok |
 | `sw` | Swahili | Kiswahili | AFR | 3 | ok |
-| `tr` | Turkish | Türkçe | EUR | 7 | ok |
-| `vi` | Vietnamese | Tiếng Việt | WPR | 11 | ok |
+| `tr` | Turkish | Türkçe | EUR | 6 | ok |
+| `vi` | Vietnamese | Tiếng Việt | WPR | 10 | ok |
 | `ko` | Korean | 한국어 | WPR | 6 | ok |
 | `it` | Italian | Italiano | EUR | 2 | ok |
 | `fa` | Persian | فارسی | EMR | 0 | ok |
@@ -39,11 +39,11 @@
 | ISO3 | Country | Watch Type | Mentions | Languages | 2024 Taxonomy | Stage | Latest Headline |
 |---|---|---|---:|---|---|---|---|
 | `KEN` | Kenya | `new_jurisdiction` | 6 | en, sw | design_sensorial | `proposed_bill, enforcement_update, enacted_in_force` | Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws (2026-12-09) |
-| `ALB` | Albania | `potential_legislative_change` | 3 | en | design_sensorial | `enacted_in_force, proposed_bill` | EU towards new rules on tobacco and nicotine: What awaits Albania? (2026-12-08) |
+| `ALB` | Albania | `potential_legislative_change` | 2 | en | design_sensorial | `enacted_in_force, proposed_bill` | EU towards new rules on tobacco and nicotine: What awaits Albania? (2026-12-08) |
 | `USA` | United States of America | `potential_legislative_change` | 7 | en, it | sales_ban, design_sensorial | `enacted_pending, proposed_bill, enacted_in_force` | California Disposable Vape Ban Begins in 2027, Full Sales Ban Starts in 2028 (2026-12-07) |
 | `VNM` | Vietnam | `new_jurisdiction` | 9 | vi | sales_ban, design_sensorial | `enacted_in_force, proposed_bill` | Tightening the management of tobacco products, banning the sale of tobacco in the online environment (2026-12-07) |
 | `NZL` | New Zealand | `new_jurisdiction` | 1 | en | design_sensorial | `enforcement_update` | Vape-Free Kids NZ unveils controversial campaign to limit vape flavours aimed at kids via Special NZ (2026-12-07) |
-| `IDN` | Indonesia | `new_jurisdiction` | 6 | id | design_sensorial | `proposed_bill, enacted_in_force, enforcement_update` | The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic… (2026-12-05) |
+| `IDN` | Indonesia | `new_jurisdiction` | 6 | id | design_sensorial | `proposed_bill, enacted_in_force, enforcement_update` | The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic... (2026-12-05) |
 | `IND` | India | `new_jurisdiction` | 4 | bn, hi | design_sensorial | `enacted_in_force` | Gutkha-Pan Masala: A major step! Gutkha is banned in this state, and pan masala containing tobacco cannot be sold | Hindustan Times Bangla (2026-12-05) |
 | `ESP` | Spain | `potential_legislative_change` | 3 | es, it | design_sensorial | `enacted_in_force` | The ban on flavored vapes is worrying Córdoba's businesses: "For other stores, it would mean closing down" (2026-12-05) |
 | `RUS` | Russia | `new_jurisdiction` | 8 | ru, vi | sales_ban, design_sensorial | `enacted_in_force, proposed_bill, enforcement_update` | "We won't close!": Have vape shops found a loophole in the sales ban? (2026-12-01) |
@@ -51,7 +51,7 @@
 | `URY` | Uruguay | `potential_legislative_change` | 4 | es | design_sensorial, sales_ban | `enacted_in_force, reversed_repealed` | This Thursday, the law regulating flavors and aromas in nicotine products, such as vapes, will come into force. (2026-11-30) |
 | `BEL` | Belgium | `potential_legislative_change` | 9 | en, id, zh | design_sensorial, packaging_labelling | `enacted_pending, enacted_in_force, reversed_repealed, proposed_bill` | Belgium to ban flavored e-cigarettes from the market, with regulations set to take effect in September 2028 (2026-11-26) |
 | `CAN` | Canada | `potential_legislative_change` | 8 | en, fr, zh | design_sensorial, sales_ban | `proposed_bill, enacted_in_force, enforcement_update` | Newfoundland and Labrador postpone flavored e-cigarette ban after objections and calls for broader consultations (2026-11-25) |
-| `ITA` | Italy | `potential_legislative_change` | 3 | en | design_sensorial | `proposed_bill, enacted_in_force` | Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for… (2026-11-24) |
+| `ITA` | Italy | `potential_legislative_change` | 3 | en | design_sensorial | `proposed_bill, enacted_in_force` | Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for... (2026-11-24) |
 | `BHR` | Bahrain | `potential_legislative_change` | 1 | en | design_sensorial | `litigation_challenge` | Bahrain court fines UP man Rs 18L for tobacco packet in luggage (2026-11-24) |
 | `IRL` | Ireland | `potential_legislative_change` | 8 | en | design_sensorial, packaging_labelling | `enacted_in_force, proposed_bill` | More than eight in ten people in Ireland support lifetime tobacco ban for children, research finds (2026-11-11) |
 | `POL` | Poland | `potential_legislative_change` | 5 | de, en | design_sensorial, sales_ban, design_health_concerns | `proposed_bill, enacted_in_force` | Poland — EU TRIS 2026/0223/PL: Bill proposing ban on non-tobacco flavours in nicotine pouches and restrictions on disposable vapes (standstill ended 6 Nov 2026) (2026-11-06) |
@@ -78,7 +78,7 @@
 | `OMN` | Oman | `potential_legislative_change` | 2 | en | design_sensorial | `enacted_in_force` | Experts warn of rising tobacco threat, seek stronger laws (2026-06-09) |
 | `RWA` | Rwanda | `new_jurisdiction` | 1 | en | design_sensorial | `enacted_in_force` | Rwanda bans shisha smoking following Tanzania's lead (2026-06-04) |
 | `PRT` | Portugal | `potential_legislative_change` | 2 | en, tr | sales_ban, design_sensorial | `enforcement_update` | Nicotine pouches are spreading in Portugal: The debate over regulation and prohibition (2026-06-01) |
-| `PHL` | Philippines | `potential_legislative_change` | 6 | en | design_sensorial | `enacted_in_force` | More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s… (2026-05-29) |
+| `PHL` | Philippines | `potential_legislative_change` | 6 | en | design_sensorial | `enacted_in_force` | More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s... (2026-05-29) |
 | `QAT` | Qatar | `potential_legislative_change` | 1 | en | design_sensorial | `enacted_in_force` | Understanding The Strict Ban On Vapes And Chewing Tobacco In Qatar (2026-05-13) |
 | `ARG` | Argentina | `new_jurisdiction` | 1 | fr | design_sensorial | `enacted_in_force` | Argentina: The government lifts the ban on heated tobacco, nicotine pouches and vaping products (2026-05-13) |
 | `FIN` | Finland | `potential_legislative_change` | 1 | en | design_sensorial | `proposed_bill` | Finland’s Kokoomus Plans Generational Tobacco Ban (2026-05-11) |
@@ -91,7 +91,7 @@
 | `TZA` | Tanzania | `new_jurisdiction` | 1 | sw | design_sensorial | `proposed_bill` | TTFC Wants Government To Control Tobacco (2026-04-01) |
 | `CYP` | Cyprus | `potential_legislative_change` | 5 | en | design_sensorial | `enacted_in_force, proposed_bill` | Keve welcome snus law as Cyprus moves to regulate market (2026-03-27) |
 | `BGR` | Bulgaria | `potential_legislative_change` | 4 | en | design_sensorial | `enacted_in_force, proposed_bill` | EU Approves Bulgaria’s Vape Ban (2026-03-17) |
-| `AZE` | Azerbaijan | `new_jurisdiction` | 2 | tr | sales_ban | `enacted_in_force` | E-liquids for e-cigarettes have been banned in Azerbaijan (2025-12-30) |
+| `AZE` | Azerbaijan | `new_jurisdiction` | 1 | tr | sales_ban | `enacted_in_force` | E-liquids for e-cigarettes have been banned in Azerbaijan (2025-12-30) |
 | `CZE` | Czechia | `potential_legislative_change` | 1 | en | design_sensorial | `enacted_in_force` | Czech Republic Bans Candy-Flavored Vapes (2025-12-04) |
 | `LUX` | Luxembourg | `potential_legislative_change` | 4 | en, fr | design_sensorial | `enacted_in_force` | Luxembourg Snus Law Draws Criticism as ‘De Facto Ban’ (2025-12-01) |
 | `GRC` | Greece | `potential_legislative_change` | 3 | en | sales_ban, design_sensorial | `enacted_in_force, proposed_bill` | Greece launches digital tools to enforce alcohol and tobacco sales ban (2025-11-20) |
@@ -169,7 +169,7 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** mbm news network (2026-12-05) · [Link](https://news.google.com/rss/articles/CBMi4gJBVV95cUxNaEdXVl9EbHo2eFg4MHRHY2Y2RC1hOHl0Y2NBZjhfT2t2QTZZM0NZWXlCX0RwSm1JcEJaRWRocWYwTVJVZnRHUDlIbnZDckt1eC04REktanhNbE1KTGZSWkRWRmE1bUY1eEI4QUYyT1R0ZUlsVlNIWWgyTVRpTHFHU3pkT2FvWmlxaVNkMkhjNy1MVTdkeFhfM0FoaXZUQ1Ezelo2M1lvbFNJT05RUW9IY3gwMHFNdFg1XzNTeXZ4cWhsZVRWd05KakRGYW9JRC1nWXBYbXB6aUNROGk2cUpuTWZzUmdHWlJZbTU1Y19IOEsxM1pFalJlaGk4ZFFYQUNXd1lpUWJzQUozVlNUZ3lDalcxMDEwX3d4endhZmNxa0k4ZUtLWW1JUDZKNXBGNURwbWhMNkU1S2dhMXY1LWtXLWlIMnhtc1BJNkw1M3R6c1Q2LVpfQ01Dbm8wY19jTkNyX2c?oc=5)
 
-### 15. [ID] The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic…
+### 15. [ID] The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic...
 - **Jurisdiction:** Indonesia (`IDN`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `proposed_bill`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** AyoJakarta.com (2026-12-05) · [Link](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXBmbkVGODFLSjhZdWVObnFUYkxkcnZaeTZOQnNoQ243TVFZdHYyTzd0NllWbDh6ZE9NLUw1UEs2ZjFtY2FnNVRDMG5vbVVxMW9MMF9uM0c0NFhFNFZ1NXR1b1AycUJOTjM1SFVHSmJ6U1hrNnVYM1Q3b1ByWjl2c2laWXZWcWoyN3Zna3dWb0JUdXJsUl9oT0otSFRqMkVsX0MzYm43eGZiR0pubFJBY21RdWZMNjVWQUxBTEhXZ2swZHRad1JTX25yNWN0T0hjLU1LSlpjeWNFTVFBNzRQUGFR?oc=5)
@@ -239,7 +239,7 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** The Siasat Daily (2026-11-24) · [Link](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZmJqSVpaSDFNZjl6NURvSGZZX3NpQ3VhcmljOTNHNmlDdkdjRnZucjhmX2I1MWp2bFNNcDZXc01pdGctR2w3MmEyVTFIMWItTzl3WmtXSEFCZldOeWQzNzg1eXJrSUNRd2FTUXY2NUZlVE5Rc0x2bjkwei1pTUJrMFZMNXl2UUUyQk9jR2pJUnBRWHVYaHhmSzdTd9IBoAFBVV95cUxOMDNFS25hZDhYaFNDSGdHSWc0Z3F1LVFMSFVMRHBEX3lQeFVZS3drYjJRWDZvR1hGQ2JHdmliMV9DNllQMTlKWUpwMUEtYVVSOHNZUnBRUjlOcjFnUEx0eXA1YmtYTzRsZ2hmbTI1c1hoWGRvMDFxM2Jtb2F4WHdlMzV1R29mdExrQXhNMmdPVVFGRkRVcVZXdTFaQW1Lendx?oc=5)
 
-### 29. [EN] Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…
+### 29. [EN] Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...
 - **Jurisdiction:** Italy (`ITA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `proposed_bill`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine, nicotine_pouches`
 - **Source:** 2Firsts (2026-11-24) · [Link](https://news.google.com/rss/articles/CBMirAJBVV95cUxPSURJTGpqQUdFUWRtN0haRlFvZXhRVFg5VzFwdWpreHVpeFU4Y0Q0bzNkS0dVYVlpOEE5dFZ5QmNvSV9zNnZkOEFMdkc5SHM5ZmVjWjEtT2pQSnNIUEJNN0RwbFVqX3IzVWRPc0UwN0g2dnU0YUJHOWtUSVVCU0xzekY1Zy1xcjhhblNoUzdKVEhFTTlPWm8tWHJSUy1WMWtaUDZGYXVuLUt0OWpqa2hlQURGR3l2ejB2ZTE1R041YWM4OXliZWpOUGtCdjE4RW5kQlRMei0yOUotaXB3dGI2MURzaWRjMy14am9mZEMwV3hPRWV6TnZ6RjFOS3BvcjhRTFdPMVpaYUFtTjdEY0lFQnBUdUd0YkhxRnAza1F6WHpVN1NMMFdFdjJJSlM?oc=5)

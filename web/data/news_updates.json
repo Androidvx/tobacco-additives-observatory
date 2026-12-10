@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-10T09:18:16Z",
+    "generated_at_utc": "2026-12-10T09:26:58Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
@@ -59,24 +59,24 @@
       "HRV": 1
     },
     "history_merged_items": 83,
-    "total_items": 280,
+    "total_items": 278,
     "monitoring_watchlist_count": 58,
     "potential_new_jurisdictions_count": 16,
     "potential_legislative_changes_count": 42,
-    "potential_new_articles_count": 54,
+    "potential_new_articles_count": 53,
     "known_jurisdiction_updates_count": 207,
     "category_counts": {
-      "design_sensorial": 258,
-      "sales_ban": 18,
+      "design_sensorial": 257,
+      "sales_ban": 17,
       "design_functional": 6,
       "packaging_labelling": 5,
       "design_health_concerns": 2
     },
     "stage_counts": {
       "proposed_bill": 42,
-      "enforcement_update": 65,
-      "product_launch": 9,
-      "enacted_in_force": 148,
+      "enforcement_update": 64,
+      "product_launch": 10,
+      "enacted_in_force": 146,
       "enacted_pending": 5,
       "litigation_challenge": 9,
       "reversed_repealed": 2
@@ -269,7 +269,7 @@
       "who_regions": [
         "EUR"
       ],
-      "items_count": 7,
+      "items_count": 6,
       "status": "ok",
       "errors": []
     },
@@ -281,7 +281,7 @@
       "who_regions": [
         "WPR"
       ],
-      "items_count": 11,
+      "items_count": 10,
       "status": "ok",
       "errors": []
     },
@@ -371,7 +371,7 @@
       "country_name_en": "Albania",
       "country_name_pt": "Albânia",
       "watch_type": "potential_legislative_change",
-      "articles_count": 3,
+      "articles_count": 2,
       "languages": [
         "en"
       ],
@@ -380,8 +380,7 @@
       ],
       "products": [
         "cigarettes",
-        "e_cigarettes_nicotine",
-        "htp"
+        "e_cigarettes_nicotine"
       ],
       "stages": [
         "enacted_in_force",
@@ -514,7 +513,7 @@
       "menthol_signals": [],
       "latest_date": "2026-12-05",
       "max_relevance_score": 80,
-      "top_headline_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic…",
+      "top_headline_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic...",
       "top_headline_original": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik",
       "top_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXBmbkVGODFLSjhZdWVObnFUYkxkcnZaeTZOQnNoQ243TVFZdHYyTzd0NllWbDh6ZE9NLUw1UEs2ZjFtY2FnNVRDMG5vbVVxMW9MMF9uM0c0NFhFNFZ1NXR1b1AycUJOTjM1SFVHSmJ6U1hrNnVYM1Q3b1ByWjl2c2laWXZWcWoyN3Zna3dWb0JUdXJsUl9oT0otSFRqMkVsX0MzYm43eGZiR0pubFJBY21RdWZMNjVWQUxBTEhXZ2swZHRad1JTX25yNWN0T0hjLU1LSlpjeWNFTVFBNzRQUGFR?oc=5",
       "top_source": "AyoJakarta.com"
@@ -765,8 +764,8 @@
       "menthol_signals": [],
       "latest_date": "2026-11-24",
       "max_relevance_score": 80,
-      "top_headline_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
-      "top_headline_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "top_headline_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
+      "top_headline_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
       "top_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSURJTGpqQUdFUWRtN0haRlFvZXhRVFg5VzFwdWpreHVpeFU4Y0Q0bzNkS0dVYVlpOEE5dFZ5QmNvSV9zNnZkOEFMdkc5SHM5ZmVjWjEtT2pQSnNIUEJNN0RwbFVqX3IzVWRPc0UwN0g2dnU0YUJHOWtUSVVCU0xzekY1Zy1xcjhhblNoUzdKVEhFTTlPWm8tWHJSUy1WMWtaUDZGYXVuLUt0OWpqa2hlQURGR3l2ejB2ZTE1R041YWM4OXliZWpOUGtCdjE4RW5kQlRMei0yOUotaXB3dGI2MURzaWRjMy14am9mZEMwV3hPRWV6TnZ6RjFOS3BvcjhRTFdPMVpaYUFtTjdEY0lFQnBUdUd0YkhxRnAza1F6WHpVN1NMMFdFdjJJSlM?oc=5",
       "top_source": "2Firsts"
     },
@@ -1554,8 +1553,8 @@
       "menthol_signals": [],
       "latest_date": "2026-05-29",
       "max_relevance_score": 80,
-      "top_headline_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
-      "top_headline_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+      "top_headline_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
+      "top_headline_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
       "top_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNzBEekVxSzF4VVF3VG93YVZ0WTNqSXZrek9DZzRSM1B3VnZGVS1vcjh4THVnZ2NjdHZxc3JNWUtDeDBQQlRSTXRIaWx2QUlOdllqWEhTeTlfZHlBbUVrX2tSQzlGTW1xRzdRUEo5bjMwZXZaT1k5OWlTVVQzV2swZVNYZ0JNcTVVTExIb2FURTNtMm83eE10dDMtMkdnUFQxaFVjMVdPWUphM3daNDVGMTNjYXlkaWRybkxycU1nS2U0bWlLWUtGZHpXU3JSWmRGbGpIU2E1N0FISW16?oc=5",
       "top_source": "Facebook"
     },
@@ -1907,7 +1906,7 @@
       "country_name_en": "Azerbaijan",
       "country_name_pt": "Azerbaijão",
       "watch_type": "new_jurisdiction",
-      "articles_count": 2,
+      "articles_count": 1,
       "languages": [
         "tr"
       ],
@@ -2159,7 +2158,7 @@
       "menthol_signals": [],
       "latest_date": "2026-12-05",
       "max_relevance_score": 80,
-      "top_headline_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic…",
+      "top_headline_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic...",
       "top_headline_original": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik",
       "top_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXBmbkVGODFLSjhZdWVObnFUYkxkcnZaeTZOQnNoQ243TVFZdHYyTzd0NllWbDh6ZE9NLUw1UEs2ZjFtY2FnNVRDMG5vbVVxMW9MMF9uM0c0NFhFNFZ1NXR1b1AycUJOTjM1SFVHSmJ6U1hrNnVYM1Q3b1ByWjl2c2laWXZWcWoyN3Zna3dWb0JUdXJsUl9oT0otSFRqMkVsX0MzYm43eGZiR0pubFJBY21RdWZMNjVWQUxBTEhXZ2swZHRad1JTX25yNWN0T0hjLU1LSlpjeWNFTVFBNzRQUGFR?oc=5",
       "top_source": "AyoJakarta.com"
@@ -2486,7 +2485,7 @@
       "country_name_en": "Azerbaijan",
       "country_name_pt": "Azerbaijão",
       "watch_type": "new_jurisdiction",
-      "articles_count": 2,
+      "articles_count": 1,
       "languages": [
         "tr"
       ],
@@ -2533,16 +2532,6 @@
         "relevance_score": 80
       },
       {
-        "title_en": "Philip Morris International Launches IQOS ILUMA i Heated Tobacco Device in Albania",
-        "title_original": "Philip Morris International Launches IQOS ILUMA i Heated Tobacco Device in Albania",
-        "language_code": "en",
-        "published_date": "2025-07-14",
-        "source": "2Firsts",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR29IZ3E4dHJwRlVyRXUxdGhoRU1qNmYxQU1mUXE3emZidmpINmtKM29FOGtRZUttbU5TYm9tQ1ViZC15TElObFRmRXdvUFdZalNTTmdVcUFHWmlMWEs4bmtaeFhQMnl4Tm5xU0NFdlZGRHR5MkdFMW1maFE1WmU2V29WeDJxV0VtcHU2dk1fMjJBOWZ2R2NFdlRYM0hUVnpt?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
         "title_en": "Tobacco’s price increases by 20-30 lek, experts: Aim to prevent consumption",
         "title_original": "Tobacco’s price increases by 20-30 lek, experts: Aim to prevent consumption",
         "language_code": "en",
@@ -2550,6 +2539,16 @@
         "source": "Euronews Albania",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVk5LLTRiMUdQYmZvNktGZUdOWUloNUdXUkIzak44QTYzbUdyV0F3a0NJZGg5VDRSYV9DbEVBcUxmOWRlbkM4V1hVZXp5NlVoeFBSc2xhUlQ1SmJNMHlvTGxqbE45YkZtNTdZY25xVHRLamU2Y2xLWlZUZmhUYU9uMzQzX0NnSG8ybF9LNWdJdDBFVVMtX0Zqb1cyN0o?oc=5",
         "regulatory_stage": "enforcement_update",
+        "relevance_score": 80
+      },
+      {
+        "title_en": "Philip Morris International Launches IQOS ILUMA i Heated Tobacco Device in Albania",
+        "title_original": "Philip Morris International Launches IQOS ILUMA i Heated Tobacco Device in Albania",
+        "language_code": "en",
+        "published_date": "2025-07-14",
+        "source": "2Firsts",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR29IZ3E4dHJwRlVyRXUxdGhoRU1qNmYxQU1mUXE3emZidmpINmtKM29FOGtRZUttbU5TYm9tQ1ViZC15TElObFRmRXdvUFdZalNTTmdVcUFHWmlMWEs4bmtaeFhQMnl4Tm5xU0NFdlZGRHR5MkdFMW1maFE1WmU2V29WeDJxV0VtcHU2dk1fMjJBOWZ2R2NFdlRYM0hUVnpt?oc=5",
+        "regulatory_stage": "product_launch",
         "relevance_score": 80
       }
     ],
@@ -3426,8 +3425,8 @@
     "IRN": [],
     "ITA": [
       {
-        "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
-        "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+        "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
+        "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
         "language_code": "en",
         "published_date": "2026-11-24",
         "source": "2Firsts",
@@ -3783,8 +3782,8 @@
     ],
     "PHL": [
       {
-        "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
-        "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+        "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
+        "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
         "language_code": "en",
         "published_date": "2026-05-29",
         "source": "Facebook",
@@ -4839,7 +4838,7 @@
       ],
       "regulatory_stage": "proposed_bill",
       "baseline_delta": "potential_new_jurisdiction",
-      "title_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic…",
+      "title_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic...",
       "is_translated_en": true,
       "title_pt": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik",
       "summary_en": "Pengguna Vape di RI Melonjak Tembus 6 Juta Jiwa, Kemenkes Kaji Pelarangan Total Peredaran Rokok Elektrik AyoJakarta.com",
@@ -5361,7 +5360,7 @@
         "EUR"
       ],
       "query_used": "(\"Italy\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
       "snippet_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts",
       "source": "2Firsts",
       "source_url": "https://www.2firsts.com",
@@ -5385,9 +5384,9 @@
       ],
       "regulatory_stage": "proposed_bill",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
       "is_translated_en": false,
-      "title_pt": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "title_pt": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
       "summary_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts",
       "summary_pt": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts"
     },
@@ -9058,43 +9057,6 @@
       "summary_pt": "OXVA 发布了 NeXLIM 2 和 NeXLIM 2 MINI：重新挑战风味。 Vaping360"
     },
     {
-      "language_code": "vi",
-      "language_name_en": "Vietnamese",
-      "language_name_pt": "Vietnamita",
-      "language_native": "Tiếng Việt",
-      "who_regions": [
-        "WPR"
-      ],
-      "query_used": "(ra mắt OR hương vị mới) (vape OR pod OR \"thuốc lá điện tử\" OR nicotine)",
-      "title_original": "OXVA Giới thiệu NeXLIM 2 & NeXLIM 2 MINI: Đưa Hương Vị Lên Tầm Cao Mới",
-      "snippet_original": "OXVA Giới thiệu NeXLIM 2 & NeXLIM 2 MINI: Đưa Hương Vị Lên Tầm Cao Mới Vaping360",
-      "source": "Vaping360",
-      "source_url": "https://vaping360.com",
-      "published_date": "2026-06-29",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPek9ON1JrUkRCZjd6ZC1PMm1qMkptZm5fUExRaDBpU2JyQzhQZjhuMU9LcjJvdU9JR0k0ZVJLcmVIWUUwSnVucjJiR3dHMXQwWXJUenV2UUxfb3pER1lRaFFKS0ZGcTFIUDVPanprSUlUVW8tbm1IeXFRRGZKVV9mMERPYw?oc=5",
-      "is_press_release_query": true,
-      "is_relevant": true,
-      "relevance_score": 70,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": null,
-      "country_name_en": "Global / Regional",
-      "country_name_pt": "Global / Regional",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enforcement_update",
-      "baseline_delta": "regional_watch",
-      "title_en": "OXVA Introduces NeXLIM 2 & NeXLIM 2 MINI: Taking Taste to New Heights",
-      "is_translated_en": true,
-      "title_pt": "OXVA Giới thiệu NeXLIM 2 & NeXLIM 2 MINI: Đưa Hương Vị Lên Tầm Cao Mới",
-      "summary_en": "OXVA Giới thiệu NeXLIM 2 & NeXLIM 2 MINI: Đưa Hương Vị Lên Tầm Cao Mới Vaping360",
-      "summary_pt": "OXVA Giới thiệu NeXLIM 2 & NeXLIM 2 MINI: Đưa Hương Vị Lên Tầm Cao Mới Vaping360"
-    },
-    {
       "scout_type": "country_targeted",
       "target_iso3": "IRL",
       "target_name_en": "Ireland",
@@ -10130,7 +10092,7 @@
         "WPR"
       ],
       "query_used": "(\"Philippines\") (vape OR tobacco OR flavor OR flavour OR menthol) (ban OR regulation OR law)",
-      "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+      "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
       "snippet_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. Read the full story in our comments. Facebook",
       "source": "Facebook",
       "source_url": "https://www.facebook.com",
@@ -10153,9 +10115,9 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+      "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
       "is_translated_en": false,
-      "title_pt": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+      "title_pt": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
       "summary_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. Read the full story in our comments. Facebook",
       "summary_pt": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. Read the full story in our comments. Facebook"
     },
@@ -12724,44 +12686,6 @@
       "summary_pt": "Azerbaycan'da sıvı elektronik sigara yasaklandı Diken"
     },
     {
-      "language_code": "tr",
-      "language_name_en": "Turkish",
-      "language_name_pt": "Turco",
-      "language_native": "Türkçe",
-      "who_regions": [
-        "EUR"
-      ],
-      "query_used": "elektronik sigara aroma yasak nikotin düzenleme",
-      "title_original": "Azerbaycan'da sıvı elektronik sigaralara yasak getirildi",
-      "snippet_original": "Azerbaycan'da sıvı elektronik sigaralara yasak getirildi Başka Gazete",
-      "source": "Başka Gazete",
-      "source_url": "https://www.baskagazete.com",
-      "published_date": "2025-12-30",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnptbTlCTHBqNjFxMnUwZ2NoZlRmVWZlSEJ1ZGlxMUFNQzU3anNPcGdNS0VGQVZ4Rl95VEdhMHQxcXZmVkdfVl9yWmdNdklEN0kxSVQybWJWOFVKZW5zSExrREsxSFZ0NmFNRXd3YUdhZFFDUTZMV0kwSEVlNW1URGVvUDktRXlrVWpNX28xSG5LM1BuQUhtb2wwUTh5ZzZnWmRNTtIBpwFBVV95cUxQV1Vrd0V6U3c1Mmxmbmh5VnZrTDB4SmlaZ19ad1daUGI3MC1oYXJUbmVXUUd4UzNzNldZVGt4Z1dYTUFaR2EtbkYtMkpfUWlHRGNPQjlqRllWcExBV2d6RXZEek11clhzLUdBS3hzT09zQVp6ZVNJOW5Rci1RQnIwYlVQSzZPbnVXZkpXLWdIVjJ4MndBZE9tbjFyUGl0cTFoTVhRd0VBRQ?oc=5",
-      "is_relevant": true,
-      "relevance_score": 65,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "AZE",
-      "country_name_en": "Azerbaijan",
-      "country_name_pt": "Azerbaijão",
-      "policy_categories": [
-        "sales_ban"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars",
-        "e_cigarettes_nicotine"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "potential_new_jurisdiction",
-      "title_en": "A ban has been imposed on liquid e-cigarettes in Azerbaijan",
-      "is_translated_en": true,
-      "title_pt": "Azerbaycan'da sıvı elektronik sigaralara yasak getirildi",
-      "summary_en": "Azerbaycan'da sıvı elektronik sigaralara yasak getirildi Başka Gazete",
-      "summary_pt": "Azerbaycan'da sıvı elektronik sigaralara yasak getirildi Başka Gazete"
-    },
-    {
       "language_code": "fr",
       "language_name_en": "French",
       "language_name_pt": "Francês",
@@ -13882,7 +13806,7 @@
       "products": [
         "htp"
       ],
-      "regulatory_stage": "enacted_in_force",
+      "regulatory_stage": "product_launch",
       "baseline_delta": "known_jurisdiction_update",
       "title_en": "Philip Morris International Launches IQOS ILUMA i Heated Tobacco Device in Albania",
       "is_translated_en": false,

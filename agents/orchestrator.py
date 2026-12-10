@@ -420,7 +420,7 @@ _DEDUP_STOPWORDS = {
     "state", "states", "nation", "national", "government", "gov", "official", "officially", "said",
     "warn", "warns", "highlights", "report", "news", "opinion", "article", "story", "update", "latest",
     "throughout", "around", "move", "moves", "moving", "change", "changing", "start", "starting", "allowed",
-    "explains", "declare", "declares", "declared", "issue", "issues", "push", "face", "faces",
+    "explains", "declare", "declares", "declared", "imposed", "imposes", "impose", "issue", "issues", "push", "face", "faces",
 }
 
 _DEDUP_SUBNATIONAL_GUARDS = {
@@ -520,9 +520,13 @@ def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict
             jacc_all = inter_all / union_all if union_all else 0.0
             overlap_all = inter_all / min(len(toks), len(ktoks))
 
+            inter_spec = len(spec & kspec)
             same_src = bool(src and src == ksrc)
             if same_src:
                 if day_diff <= 3 and jacc_all >= 0.30:
+                    is_dup = True
+                    break
+                if day_diff <= 2 and inter_spec >= 2 and (iso == kiso or "GLOBAL" in (iso, kiso)):
                     is_dup = True
                     break
                 if day_diff <= 3 and iso != "GLOBAL" and iso == kiso and inter_all >= 2:
@@ -537,7 +541,6 @@ def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict
             if sub and ksub and not (sub & ksub):
                 continue
 
-            inter_spec = len(spec & kspec)
             overlap_spec = inter_spec / min(len(spec), len(kspec)) if (spec and kspec) else 0.0
             same_country = (iso == kiso) and (iso not in ("GLOBAL", "EUR"))
 
@@ -548,6 +551,7 @@ def deduplicate_classified_articles(articles: list[dict[str, Any]]) -> list[dict
                     or (inter_spec >= 2 and overlap_spec >= 0.45 and inter_all >= 3)
                     or (inter_spec >= 2 and inter_all >= 4)
                     or (day_diff <= 2 and jacc_all >= 0.80 and inter_all >= 2)
+                    or (day_diff <= 1 and overlap_all >= 0.65 and inter_all >= 2)
                 ):
                     is_dup = True
                     break
