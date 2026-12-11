@@ -4567,7 +4567,8 @@ function renderRadar() {
 
   matrix.querySelectorAll('.lang-chip').forEach((btn) => {
     btn.addEventListener('click', () => {
-      state.radarLang = btn.dataset.code;
+      const code = btn.dataset.code;
+      state.radarLang = (code !== 'all' && state.radarLang === code) ? 'all' : code;
       state.radarYear = state.radarLang === 'all' ? null : 'all';
       renderRadar();
     });
