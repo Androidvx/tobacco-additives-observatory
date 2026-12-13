@@ -2309,7 +2309,12 @@ function getCountryFlagUrls(j) {
 function openCountryDrawer(iso) {
   const j = state.policies.jurisdictions.find((x) => x.iso3 === iso);
   if (!j) return;
+  const wasAlreadyOpenSameIso =
+    state.selectedIso === iso && document.getElementById('country-drawer')?.classList.contains('open');
   state.selectedIso = iso;
+  if (!wasAlreadyOpenSameIso) {
+    trackAnalyticsEvent(`drawer/${j.iso3}`, `Country Drawer: ${j.name_en || j.iso3} (${j.iso3})`);
+  }
 
   const stInfo = STATUS_LABELS[j.status] || { pt: j.status, en: j.status, cls: 'badge-slate' };
   const menInfo = getMentholBadgeInfo(j);
@@ -3683,8 +3688,13 @@ function renderUsaLocalTable() {
 }
 
 function activateSubtab(tabId) {
+  const prevBtn = document.querySelector('.subtab-btn.active');
+  const prevTab = prevBtn ? prevBtn.dataset.subtab : null;
   document.querySelectorAll('.subtab-btn').forEach((b) => b.classList.toggle('active', b.dataset.subtab === tabId));
   document.querySelectorAll('.subtab-pane').forEach((p) => p.classList.toggle('active', p.id === `subtab-${tabId}`));
+  if (prevTab !== tabId) {
+    trackAnalyticsEvent(`subtab/${tabId}`, SUBTAB_ANALYTICS_TITLES[tabId] || `Subnational Tab: ${tabId}`);
+  }
 }
 
 /* FRAMEWORK (2024 ARTICLE + WHO TRS 1066) */
@@ -4848,10 +4858,44 @@ function renderRadarCards() {
 }
 
 /* UI EVENTS & LANGUAGE */
+const VIEW_ANALYTICS_TITLES = {
+  map: 'Tab: Interactive Map',
+  directory: 'Tab: Directory & Search',
+  subnational: 'Tab: Subnational Explorer',
+  framework: 'Tab: Regulatory Classification',
+  radar: 'Tab: Regulatory Radar',
+};
+
+const SUBTAB_ANALYTICS_TITLES = {
+  usa: 'Subnational Tab: USA',
+  canada: 'Subnational Tab: Canada',
+  australia: 'Subnational Tab: Australia',
+};
+
+function trackAnalyticsEvent(path, title) {
+  try {
+    if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+      window.goatcounter.count({ path, title, event: true });
+    } else {
+      setTimeout(() => {
+        if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+          window.goatcounter.count({ path, title, event: true });
+        }
+      }, 700);
+    }
+  } catch (_) {
+    /* ignore analytics blockers */
+  }
+}
+
 function switchView(viewId) {
+  const prevView = state.view;
   state.view = viewId;
   document.querySelectorAll('.nav-btn').forEach((b) => b.classList.toggle('active', b.dataset.view === viewId));
   document.querySelectorAll('.view-section').forEach((s) => s.classList.toggle('active', s.id === `view-${viewId}`));
+  if (prevView !== viewId) {
+    trackAnalyticsEvent(`tab/${viewId}`, VIEW_ANALYTICS_TITLES[viewId] || `Tab: ${viewId}`);
+  }
   if (viewId === 'map') {
     setTimeout(() => resizeMap(), 60);
   }
