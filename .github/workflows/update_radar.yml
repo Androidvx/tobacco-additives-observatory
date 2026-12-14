@@ -2,7 +2,7 @@ name: Weekly 20-Language Tobacco Additives Radar & Deploy
 
 on:
   schedule:
-    - cron: '0 6 * * 1'
+    - cron: '23 8 * * 1'
   workflow_dispatch:
   push:
     branches: [ main ]

@@ -2,7 +2,7 @@ name: Propose Regulatory Profile Updates (PR)
 
 on:
   schedule:
-    - cron: '30 6 * * 1'
+    - cron: '51 8 * * 1'
   workflow_dispatch:
     inputs:
       since_date:
@@ -79,7 +79,7 @@ jobs:
 
           EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
           if [ -n "$EXISTING_PR" ]; then
-            gh pr edit "$EXISTING_PR" --body-file agents/output/profile_update_pr_body.md
+            gh pr edit "$EXISTING_PR" --title "Radar: Proposed Regulatory Profile Updates (${{ steps.analyze.outputs.proposals_count }})" --body-file agents/output/profile_update_pr_body.md
           else
             gh pr create \
               --base main \

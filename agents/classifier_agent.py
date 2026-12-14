@@ -19,7 +19,7 @@ from agents.translator import TitleTranslator
 
 # Multilingual country/jurisdiction matcher -> (ISO3, EN, PT)
 COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
-    ("USA", "United States of America", "Estados Unidos da América", ["united states", "u.s.", "fda", "truth initiative", "california", "massachusetts", "new york", "new jersey", "n.j.", "denver", "ohio", "oregon", "pennsylvania", "philly", "philadelphia", "colorado", "steamboat springs", "rutgers", "rhode island", "alabama", "minnesota", "maine", "texas", "florida", "illinois", "michigan", "federal comment process", "trump administration", "u.s. senator", "米トランプ政権", "eua", "estados unidos", "ee.uu.", "états-unis", "сша", "アメリカ", "米国", "미국"]),
+    ("USA", "United States of America", "Estados Unidos da América", ["united states", "u.s.", "fda", "truth initiative", "california", "massachusetts", "new york", "new jersey", "n.j.", "denver", "ohio", "oregon", "pennsylvania", "philly", "philadelphia", "colorado", "steamboat springs", "santa cruz", "rutgers", "rhode island", "alabama", "minnesota", "maine", "texas", "florida", "illinois", "michigan", "federal comment process", "trump administration", "u.s. senator", "米トランプ政権", "eua", "estados unidos", "ee.uu.", "états-unis", "сша", "アメリカ", "米国", "미국"]),
     ("BRA", "Brazil", "Brasil", ["brazil", "brazilian", "brasil", "brasileiro", "brasileira", "anvisa", "rdc 14", "stf", "inca", "act promoção da saúde", "são paulo", "rio de janeiro", "brasília", "бразилия", "ブラジル"]),
     ("CAN", "Canada", "Canadá", ["canada", "canadá", "canadian", "health canada", "santé canada", "ontario", "quebec", "québec", "british columbia", "alberta", "nova scotia", "new brunswick", "newfoundland", "manitoba", "saskatchewan", "nunavut", "加拿大", "канада", "カナダ"]),
     ("GBR", "United Kingdom", "Reino Unido", ["united kingdom", "u.k.", "uk", "britain", "british", "england", "scotland", "wales", "westminster", "tobacco and vapes bill", "reino unido", "royaume-uni", "großbritannien", "великобритания", "イギリス", "영국"]),
@@ -67,7 +67,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("KWT", "Kuwait", "Kuwait", ["kuwait", "الكويت"]),
     ("OMN", "Oman", "Omã", ["oman", "oman's", "sultanate of oman", "سلطنة عمان"]),
     ("QAT", "Qatar", "Catar", ["qatar", "catar", "قطر"]),
-    ("IND", "India", "Índia", ["india", "indian", "índia", "भारत", "индия", "gutka", "gutkha", "pan masala", "paan masala", "zarda", "khaini", "bjp", "fssai", "cotpa", "himachal pradesh", "himachal", "हिमाचल", "गुटखा", "जर्दा", "खैनी", "গুটখা", "পান মশলা", "haryana", "maharashtra", "karnataka", "tamil nadu", "west bengal", "uttar pradesh", "delhi", "mumbai", "kolkata", "bengaluru"]),
+    ("IND", "India", "Índia", ["india", "indian", "índia", "भारत", "индия", "gutka", "gutkha", "pan masala", "paan masala", "zarda", "khaini", "bjp", "fssai", "cotpa", "himachal pradesh", "himachal", "हिमाचल", "गुटखा", "जर्दा", "खैनी", "গুটখা", "পান মশলা", "haryana", "gurugram", "maharashtra", "karnataka", "tamil nadu", "west bengal", "uttar pradesh", "delhi", "mumbai", "kolkata", "bengaluru"]),
     ("LKA", "Sri Lanka", "Sri Lanka", ["sri lanka"]),
     ("IDN", "Indonesia", "Indonésia", ["indonesia", "indonesian", "indonésia", "bpom", "kemenkes", "iyctc", "mui", "jakarta", "badan narkotika nasional", "bnn", "jatim", "jawa timur", "jawa barat", "jawa tengah", "surabaya", "bandung", "kementerian kesehatan"]),
     ("JPN", "Japan", "Japão", ["japan", "japanese", "japão", "日本", "厚労省"]),
@@ -210,7 +210,7 @@ MENTHOL_EXEMPT_CUES = re.compile(
     re.I,
 )
 STAGE_PRODUCT_LAUNCH = re.compile(
-    r"(debuts?\s+at|world\s+vape\s+show|redefining\s+flavou?r|launches?\s+(?:a\s+|its\s+|new\s+|the\s+)?(?:dual[- ]mode\s+|flavou?red\s+|menthol\s+|vape|pod|nicotine|e-cig|heated|iqos|ploom|glo|solidarity\s+range)|unveils?\s+(?:a\s+|its\s+|new\s+)?(?:flavou?red\s+|menthol\s+|vape|pod|nicotine|e-cig|heated|iqos)|introduces?\s+(?:new\s+|limited[- ]edition\s+)?(?:flavou?r|vape|pod|nicotine|capsule|nexlim|iqos)|new\s+flavou?r(?:s|ed)?\s+(?:line|lineup|range|edition|pod|capsule)|flavou?r(?:s)?\s+(?:lineup|collection)\s+(?:launch|debut)|cooling\s+(?:blend|solution)|re-cool|sentia.{0,40}(?:capsule|カプセル)|センティア.{0,20}カプセル|lança(?:mento)?s?\b.*(?:pod|vape|sabor|aroma|tabaco aquecido|nicotina|cigarro eletr)|lanza(?:miento)?\b.*(?:pod|vape|sabor|aroma|tabaco calentado|nicotina|cigarrillo eletr)|expande la línea|lance(?:ment)?\b.*(?:pod|vape|saveur|arôme|puff|nicotine|tabac chauffé)|markteinführung|lanciert|neue(?:r|s)?\s+geschmacksrichtung|新発売|新フレーバー|新カプセル銘柄|が登場|新品发布|推出.*(?:口味|风味|电子烟|加热烟草|尼古丁)|신제품\s*출시|새\s*맛\s*출시|플레이버\s*출시|выпустил[аи]?.*(?:вкус|вейп|под|никотин)|meluncurkan.*(?:rasa|vape|rokok elektrik|pod)|ra\s+mắt.*(?:hương vị|vape|pod|thuốc lá điện tử)|lancia.*(?:gusto|aroma|pod|vape|sigaretta elettronica)|yeni\s+aroma.*(?:vape|pod|nikotin)|piyasaya\s+sür|yazindua.*(?:ladha|vape|sigara|nikotini))",
+    r"(debuts?\s+at|world\s+vape\s+show|redefining\s+flavou?r|launches?\s+(?:a\s+|its\s+|new\s+|the\s+)?(?:dual[- ]mode\s+|flavou?red\s+|menthol\s+|vape|pod|nicotine|e-cig|heated|iqos|ploom|glo|solidarity\s+range)|unveils?\s+(?:a\s+|its\s+|new\s+)?(?:flavou?red\s+|menthol\s+|vape|pod|nicotine|e-cig|heated|iqos)|introduces?\s+(?:new\s+|limited[- ]edition\s+)?(?:flavou?r|vape|pod|nicotine|capsule|nexlim|iqos)|new\s+flavou?r(?:s|ed)?\s+(?:line|lineup|range|edition|pod|capsule)|flavou?r(?:s)?\s+(?:lineup|collection)\s+(?:launch|debut)|cooling\s+(?:blend|solution)|re-cool|sentia.{0,40}(?:capsule|カプセル)|センティア.{0,20}カプセル|glo.{0,30}(?:lucky\s+strike|refresh|menthol)|lança(?:mento)?s?\b.*(?:pod|vape|sabor|aroma|tabaco aquecido|nicotina|cigarro eletr)|lanza(?:miento)?\b.*(?:pod|vape|sabor|aroma|tabaco calentado|nicotina|cigarrillo eletr)|expande la línea|lance(?:ment)?\b.*(?:pod|vape|saveur|arôme|puff|nicotine|tabac chauffé)|markteinführung|lanciert|neue(?:r|s)?\s+geschmacksrichtung|新発売|新フレーバー|新カプセル銘柄|が登場|新品发布|推出.*(?:口味|风味|电子烟|加热烟草|尼古丁)|신제품\s*출시|새\s*맛\s*출시|플레이버\s*출시|выпустил[аи]?.*(?:вкус|вейп|под|никотин)|meluncurkan.*(?:rasa|vape|rokok elektrik|pod)|ra\s+mắt.*(?:hương vị|vape|pod|thuốc lá điện tử)|lancia.*(?:gusto|aroma|pod|vape|sigaretta elettronica)|yeni\s+aroma.*(?:vape|pod|nikotin)|piyasaya\s+sür|yazindua.*(?:ladha|vape|sigara|nikotini))",
     re.I,
 )
 _STRONG_REGULATOR_ACTION_CUES = re.compile(
@@ -258,7 +258,7 @@ CORE_IN_SCOPE_CUES = re.compile(
     re.I,
 )
 OUT_OF_SCOPE_CRIME_CUES = re.compile(
-    r"(assault|injur(?:ed|ing)\s+police|mater dei|denied a cigarette|cigarette theft|smuggl|contraband|balloons from belarus|seize[d]?\s+(?:more than|over|\$)?[\d,\.]*\s*(?:million\s+)?(?:contraband\s+)?cigarettes|siezed.*cigarettes|convictions in cigarette|customs seizes|seizes?\s+(?:over|more than)?\s*[\d,\.]*\s*(?:kg|ton|prohibited)|cpa seizes|illicit tobacco cost estimate|alleged marijuana use|zilinaswa|seized in an operation|seizes \d+ vapes|smuggled vapes|uingizaji wa bidhaa haramu)",
+    r"(assault|injur(?:ed|ing)\s+police|mater dei|denied a cigarette|cigarette theft|smuggl|contraband|balloons from belarus|seize[d]?\s+(?:more than|over|\$)?[\d,\.]*\s*(?:million\s+)?(?:contraband\s+|banned\s+|foreign\s+)?(?:e-)?cigarettes|siezed.*cigarettes|convictions in cigarette|customs seizes|seizes?\s+(?:over|more than)?\s*[\d,\.]*\s*(?:kg|ton|prohibited)|seized in (?:three|police|\d+)\s+operat|packs of foreign cigarettes seized|cpa seizes|illicit tobacco cost estimate|alleged marijuana use|zilinaswa|seized in an operation|seizes \d+ vapes|smuggled vapes|uingizaji wa bidhaa haramu)",
     re.I,
 )
 OUT_OF_SCOPE_NONREG_CUES = re.compile(
@@ -270,7 +270,7 @@ OUT_OF_SCOPE_SMOKEFREE_CUES = re.compile(
     re.I,
 )
 OUT_OF_SCOPE_HEALTH_PSA_CUES = re.compile(
-    r"(risk of ['\"]?popcorn lung['\"]?|mistaking it for a pen or a smartwatch|news about arrests related to e-cigarettes|จับกุมบุหรี่ไฟฟ้า|alleged marijuana use|libel case|madhara ya kuvuta sigara|harms of (?:smoking )?e-cigarettes|harmful effects of e-cigarettes)",
+    r"(risk of ['\"]?popcorn lung['\"]?|mistaking it for a pen or a smartwatch|news about arrests related to e-cigarettes|จับกุมบุหรี่ไฟฟ้า|alleged marijuana use|libel case|madhara ya kuvuta sigara|harms of (?:smoking )?e-cigarettes|harmful effects of e-cigarettes|why vapes are dangerous to health)",
     re.I,
 )
 _REGULATORY_ACTION_CUES = re.compile(

@@ -162,6 +162,8 @@ def generate_proposals(
         if effective_since and pub_date < effective_since:
             continue
         stage = art.get("regulatory_stage", "")
+        if stage == "product_launch":
+            continue
         score = int(art.get("relevance_score", 0))
         if stage in STRONG_STAGES or (score >= min_score and _has_legislative_change_signal(art)):
             grouped[iso3].append(art)

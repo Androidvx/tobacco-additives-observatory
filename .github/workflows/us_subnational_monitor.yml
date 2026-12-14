@@ -2,7 +2,7 @@ name: Weekly US Subnational Tobacco Monitor
 
 on:
   schedule:
-    - cron: '15 6 * * 1'
+    - cron: '37 8 * * 1'
   workflow_dispatch:
     inputs:
       lookback_days:
