@@ -3,6 +3,7 @@ name: Weekly Consolidated Email Digest
 on:
   schedule:
     - cron: '7 9 * * 1'
+    - cron: '17 10 * * 2'
   workflow_dispatch:
     inputs:
       to_email:
@@ -44,7 +45,11 @@ jobs:
           INPUT_WINDOW: ${{ github.event.inputs.window_days }}
         run: |
           WIN="${INPUT_WINDOW:-7}"
-          python -m agents.email_notifier --to "$NOTIFY_EMAIL" --window-days "$WIN"
+          SKIP_FLAG=""
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            SKIP_FLAG="--skip-if-recent-days 4"
+          fi
+          python -m agents.email_notifier --to "$NOTIFY_EMAIL" --window-days "$WIN" $SKIP_FLAG
 
       - name: Persist weekly digest snapshot and delivery state
         run: |

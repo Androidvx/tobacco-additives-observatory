@@ -435,7 +435,31 @@ def main() -> None:
     parser.add_argument("--window-days", type=int, default=7, help="Lookback window in days")
     parser.add_argument("--dry-run", action="store_true", help="Generate report files without sending email or updating state")
     parser.add_argument("--strict", action="store_true", help="Exit non-zero if no email secret is configured")
+    parser.add_argument(
+        "--skip-if-recent-days",
+        type=int,
+        default=0,
+        help="Skip sending if a digest was already sent within the last N days",
+    )
     args = parser.parse_args()
+
+    if args.skip_if_recent_days > 0 and not args.dry_run:
+        prev_state = _load_json(DIGEST_STATE_PATH, {}) or {}
+        last_sent_raw = (prev_state.get("last_sent_utc") or "").strip()
+        if last_sent_raw:
+            try:
+                last_dt = datetime.fromisoformat(last_sent_raw.replace("Z", "+00:00"))
+                if last_dt.tzinfo is None:
+                    last_dt = last_dt.replace(tzinfo=timezone.utc)
+                age = datetime.now(timezone.utc) - last_dt
+                if age < timedelta(days=args.skip_if_recent_days):
+                    print(
+                        f"[EmailNotifier] Skipping: digest already sent at {last_sent_raw} "
+                        f"({age.total_seconds() / 3600:.1f}h ago < {args.skip_if_recent_days}d)."
+                    )
+                    return
+            except ValueError:
+                pass
 
     to_email = (args.to or os.environ.get("NOTIFY_EMAIL") or DEFAULT_EMAIL).strip() or DEFAULT_EMAIL
     digest = build_digest(window_days=args.window_days)
