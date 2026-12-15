@@ -10,22 +10,22 @@
     "anrf_no_exemptions": 147,
     "appendix_named_rows": 453,
     "states_districts_covered": 20,
-    "context_text": "2026 DATA CONTEXT: Truth Initiative (30 June 2026) tracked 437 U.S. jurisdictions (7 states, 13 full counties, 22 unincorporated counties, 217 cities, 176 towns, 2 villages; 27.04% population coverage) plus 3 sovereign Native American tribes. Cross-referencing CTFK (May 2026), ANRF (July 2026), and 2026 judicial filings yields 453 verified deduplicated named entries (7 statewide + 443 local + 3 tribal). Active Home Rule preemption litigation remains pending at the Ohio Supreme Court (Case No. 2025-1057, oral argument 9 June 2026). [80–83, 131–133]"
+    "context_text": "2026 DATA CONTEXT: Truth Initiative (30 June 2026) tracked 437 U.S. jurisdictions (7 states, 13 full counties, 22 unincorporated counties, 217 cities, 176 towns, 2 villages; 27.04% population coverage) plus 3 sovereign Native American tribes. Cross-referencing CTFK (May 2026), ANRF (July 2026), and 2026 judicial filings yields 453 verified deduplicated named entries (7 statewide + 443 local + 3 tribal). Active Home Rule preemption litigation remains pending at the Ohio Supreme Court (Case No. 2025-1057, oral argument 9 June 2026). [80–83, 129–131]"
   },
   "states": [
     {
       "state": "California",
       "status_category": "statewide_comprehensive",
       "truth_q2_2026_count": "159 (appx: 161)",
-      "summary": "Statewide comprehensive sale restriction (AB 3218 / SB 1230 Unflavored Tobacco List enforced Jan 2026; narrow exemptions for licensed-lounge hookah and ≥$12 wholesale premium cigars); menthol cigarettes restricted. In Rocky Patel Premium Cigars, Inc. et al. v. Bonta, E.D. Cal. (Dec 2025) and the 9th Cir. (Jan 2026) denied injunctions against UTL enforcement while merits appeal proceeds. Consolidated local appendix: 160 cities/counties + 1 statewide rule (2026). [80–85, 132]",
-      "summary_pt": "Restrição estadual abrangente (Lista de Tabaco sem Sabor AB 3218 / SB 1230 em vigor desde jan/2026; exceções restritas para narguilé em lounges 21+ e charutos premium ≥ US$ 12); cigarros mentolados proibidos. Em Rocky Patel v. Bonta, liminares contra a UTL foram negadas (E.D. Cal. dez/2025; 9º Circuito jan/2026) durante recurso de mérito. Apêndice consolidado: 160 cidades/condados + 1 norma estadual (2026). [80–85, 132]",
+      "summary": "Statewide comprehensive sale restriction (AB 3218 / SB 1230 Unflavored Tobacco List enforced Jan 2026; narrow exemptions for licensed-lounge hookah and ≥$12 wholesale premium cigars); menthol cigarettes restricted. In Rocky Patel Premium Cigars, Inc. et al. v. Bonta, E.D. Cal. (Dec 2025) and the 9th Cir. (Jan 2026) denied injunctions against UTL enforcement while merits appeal proceeds. Consolidated local appendix: 160 cities/counties + 1 statewide rule (2026). [80–85, 130]",
+      "summary_pt": "Restrição estadual abrangente (Lista de Tabaco sem Sabor AB 3218 / SB 1230 em vigor desde jan/2026; exceções restritas para narguilé em lounges 21+ e charutos premium ≥ US$ 12); cigarros mentolados proibidos. Em Rocky Patel v. Bonta, liminares contra a UTL foram negadas (E.D. Cal. dez/2025; 9º Circuito jan/2026) durante recurso de mérito. Apêndice consolidado: 160 cidades/condados + 1 norma estadual (2026). [80–85, 130]",
       "reference_ids": [
         80,
         81,
         82,
         84,
         85,
-        132
+        130
       ]
     },
     {
@@ -168,29 +168,29 @@
       "state": "Ohio",
       "status_category": "litigation_or_pending",
       "truth_q2_2026_count": "6 (plaintiffs: 21 cities)",
-      "summary": "Active municipal Home Rule litigation: City of Columbus et al. v. State of Ohio (Ohio Supreme Court Case No. 2025-1057). Lower courts issued permanent injunctions declaring state preemption R.C. 9.681 unconstitutional, keeping local bans operative; oral argument held 9 June 2026 (final decision pending Dec 2026). Coalition comprises 21 Ohio cities; 6 enforce local flavour/ENDS restrictions listed in appendix (Bexley, Columbus, Grandview Heights, Heath, Toledo, Worthington) (2026). [80–82, 87, 131]",
-      "summary_pt": "Litígio municipal ativo sob Home Rule constitucional: City of Columbus et al. v. State of Ohio (Suprema Corte de Ohio nº 2025-1057). Instâncias inferiores concederam liminar permanente declarando inconstitucional a preempção estadual R.C. 9.681; sustentação oral em 09/06/2026 (decisão final pendente em dez/2026). Coalizão reúne 21 municípios; 6 mantêm restrições locais listadas no apêndice (Bexley, Columbus, Grandview Heights, Heath, Toledo, Worthington) (2026). [80–82, 87, 131]",
+      "summary": "Active municipal Home Rule litigation: City of Columbus et al. v. State of Ohio (Ohio Supreme Court Case No. 2025-1057). Lower courts issued permanent injunctions declaring state preemption R.C. 9.681 unconstitutional, keeping local bans operative; oral argument held 9 June 2026 (final decision pending Dec 2026). Coalition comprises 21 Ohio cities; 6 enforce local flavour/ENDS restrictions listed in appendix (Bexley, Columbus, Grandview Heights, Heath, Toledo, Worthington) (2026). [80–82, 87, 129]",
+      "summary_pt": "Litígio municipal ativo sob Home Rule constitucional: City of Columbus et al. v. State of Ohio (Suprema Corte de Ohio nº 2025-1057). Instâncias inferiores concederam liminar permanente declarando inconstitucional a preempção estadual R.C. 9.681; sustentação oral em 09/06/2026 (decisão final pendente em dez/2026). Coalizão reúne 21 municípios; 6 mantêm restrições locais listadas no apêndice (Bexley, Columbus, Grandview Heights, Heath, Toledo, Worthington) (2026). [80–82, 87, 129]",
       "reference_ids": [
         80,
         81,
         82,
         87,
-        131
+        129
       ]
     },
     {
       "state": "Oregon",
       "status_category": "litigation_or_pending",
       "truth_q2_2026_count": "2 counties (+2027 rollout)",
-      "summary": "County bans litigation resolved in 2026: Washington County Ordinance 878 (comprehensive no-exemption ban) was upheld by the Oregon Supreme Court on 7 May 2026; Multnomah County Ordinance 1311 cleared remaining court challenges in October 2026 with merchant education beginning January 2027 and enforcement mid-2027. Separately, 12 Clackamas County cities urged a countywide ban in Aug–Fall 2026. [80–82, 88, 89, 133]",
-      "summary_pt": "Contencioso judicial encerrado em 2026 nos condados do Oregon: a Ordinance 878 do Condado de Washington (proibição abrangente sem exceções) foi confirmada pela Suprema Corte do Oregon em 07/05/2026; a Ordinance 1311 do Condado de Multnomah teve ações encerradas em out/2026, com educação em jan/2027 e fiscalização em meados de 2027. Em ago–nov/2026, 12 cidades do Condado de Clackamas propuseram proibição condadal. [80–82, 88, 89, 133]",
+      "summary": "County bans litigation resolved in 2026: Washington County Ordinance 878 (comprehensive no-exemption ban) was upheld by the Oregon Supreme Court on 7 May 2026; Multnomah County Ordinance 1311 cleared remaining court challenges in October 2026 with merchant education beginning January 2027 and enforcement mid-2027. Separately, 12 Clackamas County cities urged a countywide ban in Aug–Fall 2026. [80–82, 88, 89, 131]",
+      "summary_pt": "Contencioso judicial encerrado em 2026 nos condados do Oregon: a Ordinance 878 do Condado de Washington (proibição abrangente sem exceções) foi confirmada pela Suprema Corte do Oregon em 07/05/2026; a Ordinance 1311 do Condado de Multnomah teve ações encerradas em out/2026, com educação em jan/2027 e fiscalização em meados de 2027. Em ago–nov/2026, 12 cidades do Condado de Clackamas propuseram proibição condadal. [80–82, 88, 89, 131]",
       "reference_ids": [
         80,
         81,
         82,
         88,
         89,
-        133
+        131
       ]
     },
     {
@@ -256,7 +256,7 @@
       "jurisdiction_level": "state",
       "category": "partial_exemptions",
       "menthol_restricted": true,
-      "source": "[80, 82, 84, 85, 132]",
+      "source": "[80, 82, 84, 85, 130]",
       "description": "Statewide law (SB 793 / AB 3218 / SB 1230; effective 21 Dec 2022, Unflavored Tobacco List enforced Jan 2026) prohibits retail sale of flavoured tobacco products including menthol cigarettes and flavoured e-cigarettes, with narrow statutory exemptions for flavoured hookah (licensed 21+ stores), loose-leaf pipe tobacco, and wholesale ≥$12 premium cigars (Rocky Patel v. Bonta injunction requests denied Dec 2025 / Jan 2026). Supersedes weaker local ordinances.",
       "description_pt": "Lei estadual (SB 793 / AB 3218 / SB 1230; em vigor desde 21/12/2022, Unflavored Tobacco List fiscalizada desde jan/2026) proíbe a venda de produtos de tabaco com sabor, inclusive cigarros mentolados e cigarros eletrônicos, com exceções estreitas para narguilé (lojas 21+), fumo de cachimbo solto e charutos premium (atacado ≥ US$ 12); liminares negadas em Rocky Patel v. Bonta (dez/2025 e jan/2026). Prevalece sobre normas locais mais brandas.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
@@ -265,7 +265,7 @@
         82,
         84,
         85,
-        132
+        130
       ],
       "id": 1
     },
@@ -7250,7 +7250,7 @@
       "jurisdiction_level": "local",
       "category": "litigation_contested",
       "menthol_restricted": true,
-      "source": "[80, 81, 82, 87, 131]",
+      "source": "[80, 81, 82, 87, 129]",
       "description": "Comprehensive local ban on all flavoured tobacco products including menthol cigarettes; active co-plaintiff in City of Columbus et al. v. State of Ohio (Ohio Supreme Court Case No. 2025-1057). Lower-court permanent injunction keeps local ordinance in force following June 9, 2026 oral argument (ruling pending Dec 2026).",
       "description_pt": "Proibição local abrangente de todos os produtos de tabaco com sabor, incluindo cigarros mentolados; colitigante em City of Columbus et al. v. State of Ohio (Suprema Corte de Ohio nº 2025-1057). Liminar permanente de instâncias inferiores mantém a norma vigente após sustentação oral de 09/06/2026 (mérito pendente em dez/2026).",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
@@ -7259,7 +7259,7 @@
         81,
         82,
         87,
-        131
+        129
       ],
       "id": 433
     },
@@ -7269,7 +7269,7 @@
       "jurisdiction_level": "local",
       "category": "litigation_contested",
       "menthol_restricted": false,
-      "source": "[80, 82, 87, 131]",
+      "source": "[80, 82, 87, 129]",
       "description": "Local flavoured tobacco restriction including menthol; exempts hookah tobacco/bars; lead/co-plaintiff in City of Columbus et al. v. State of Ohio (Ohio Supreme Court Case No. 2025-1057). Lower-court permanent injunction against R.C. 9.681 keeps local ordinance in force following June 9, 2026 oral argument (final decision pending Dec 2026).",
       "description_pt": "Restrição local ao tabaco com sabor incluindo mentol; isenta tabaco/bares de narguilé; autor/colitigante em City of Columbus et al. v. State of Ohio (Suprema Corte de Ohio nº 2025-1057). Liminar permanente contra a R.C. 9.681 mantém a lei em vigor após sustentação oral de 09/06/2026 (decisão final pendente em dez/2026).",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
@@ -7277,7 +7277,7 @@
         80,
         82,
         87,
-        131
+        129
       ],
       "id": 434
     },
@@ -7287,7 +7287,7 @@
       "jurisdiction_level": "local",
       "category": "litigation_contested",
       "menthol_restricted": true,
-      "source": "[80, 81, 82, 87, 131]",
+      "source": "[80, 81, 82, 87, 129]",
       "description": "Comprehensive local ban on all flavoured tobacco products including menthol cigarettes; active co-plaintiff in City of Columbus et al. v. State of Ohio (Ohio Supreme Court Case No. 2025-1057). Lower-court permanent injunction keeps local ordinance in force following June 9, 2026 oral argument (ruling pending Dec 2026).",
       "description_pt": "Proibição local abrangente de todos os produtos de tabaco com sabor, incluindo cigarros mentolados; colitigante em City of Columbus et al. v. State of Ohio (Suprema Corte de Ohio nº 2025-1057). Liminar permanente de instâncias inferiores mantém a norma vigente após sustentação oral de 09/06/2026 (mérito pendente em dez/2026).",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
@@ -7296,7 +7296,7 @@
         81,
         82,
         87,
-        131
+        129
       ],
       "id": 435
     },
@@ -7306,14 +7306,14 @@
       "jurisdiction_level": "local",
       "category": "litigation_contested",
       "menthol_restricted": true,
-      "source": "[82, 87, 131]",
+      "source": "[82, 87, 129]",
       "description": "City ENDS retail ordinance (effective 1 Jan 2025) requiring explicit FDA authorization; co-plaintiff in City of Columbus et al. v. State of Ohio (Ohio Supreme Court Case No. 2025-1057) defending local authority against state preemption (R.C. 9.681), under lower-court injunction after June 9, 2026 oral argument (final ruling pending Dec 2026).",
       "description_pt": "Lei municipal de ENDS (vigente desde 1º/01/2025) exigindo autorização expressa da FDA; município colitigante em City of Columbus et al. v. State of Ohio (Suprema Corte de Ohio nº 2025-1057) contra preempção estadual (R.C. 9.681), mantida por liminar após sustentação oral de 09/06/2026 (mérito pendente em dez/2026).",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
       "reference_ids": [
         82,
         87,
-        131
+        129
       ],
       "id": 436
     },
@@ -7323,7 +7323,7 @@
       "jurisdiction_level": "local",
       "category": "litigation_contested",
       "menthol_restricted": false,
-      "source": "[80, 82, 87, 131]",
+      "source": "[80, 82, 87, 129]",
       "description": "Local restriction on flavoured e-cigarettes (with 60% tobacco specialty store / smoking bar exemptions); active plaintiff in City of Columbus et al. v. State of Ohio (Ohio Supreme Court Case No. 2025-1057) under permanent injunction blocking R.C. 9.681 state preemption (ruling pending Dec 2026).",
       "description_pt": "Restrição local para cigarros eletrônicos com sabor (isentando smoking bars e tabacarias com ≥60% de receita em tabaco); colitigante em City of Columbus et al. v. State of Ohio (Suprema Corte de Ohio nº 2025-1057) sob liminar contra a preempção estadual R.C. 9.681 (decisão pendente em dez/2026).",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
@@ -7331,7 +7331,7 @@
         80,
         82,
         87,
-        131
+        129
       ],
       "id": 437
     },
@@ -7341,7 +7341,7 @@
       "jurisdiction_level": "local",
       "category": "litigation_contested",
       "menthol_restricted": false,
-      "source": "[80, 82, 87, 131]",
+      "source": "[80, 82, 87, 129]",
       "description": "Local flavoured tobacco restriction including menthol; lead/co-plaintiff in City of Columbus et al. v. State of Ohio (Ohio Supreme Court Case No. 2025-1057). Lower-court permanent injunction against R.C. 9.681 keeps local ordinance in force following June 9, 2026 oral argument (final decision pending Dec 2026).",
       "description_pt": "Restrição local ao tabaco com sabor incluindo mentol; autor/colitigante em City of Columbus et al. v. State of Ohio (Suprema Corte de Ohio nº 2025-1057). Liminar permanente contra a R.C. 9.681 mantém a lei em vigor após sustentação oral de 09/06/2026 (decisão final pendente em dez/2026).",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
@@ -7349,7 +7349,7 @@
         80,
         82,
         87,
-        131
+        129
       ],
       "id": 438
     },
@@ -7359,7 +7359,7 @@
       "jurisdiction_level": "local",
       "category": "enacted_not_operative",
       "menthol_restricted": true,
-      "source": "[80, 82, 88, 133]",
+      "source": "[80, 82, 88, 131]",
       "description": "Comprehensive countywide ban on all flavoured tobacco and nicotine products including menthol (Ordinance 1311). Judicial challenges concluded in October 2026; phased rollout sets merchant education for January 2027 and enforcement for mid-2027.",
       "description_pt": "Proibição abrangente de todos os produtos de tabaco e nicotina com sabor, inclusive mentol (Ordinance 1311). Ações judiciais encerradas em outubro/2026; implantação escalonada prevê orientação educativa em janeiro/2027 e fiscalização em meados de 2027.",
       "national_context": "US federal 2009 TCA excludes menthol cigarettes and lacks a comprehensive federal flavour standard for OTP/ENDS (2022 FDA proposed rules withdrawn Jan 2025); state/local/tribal retail restrictions close gaps [79, 80, 82].",
@@ -7367,7 +7367,7 @@
         80,
         82,
         88,
-        133
+        131
       ],
       "id": 439
     },
