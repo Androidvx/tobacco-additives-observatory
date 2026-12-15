@@ -1657,10 +1657,20 @@ function buildTooltipHtml(reg, fallbackName, fallbackWhoRegion = '') {
     return `<strong>${escapeHtml(formatWithWhoRegion(fallbackName, fallbackWhoRegion))}</strong><br/><span>${escapeHtml(t('no_reg'))}</span>`;
   }
   const st = STATUS_LABELS[reg.status]?.[state.lang] || reg.status;
-  const men = getMentholBadgeInfo(reg)[state.lang];
+  const stCore = st.replace(/\)+$/, '').trim();
+  let men = getMentholBadgeInfo(reg)[state.lang];
+  if (stCore && men && men.toLowerCase().startsWith(stCore.toLowerCase())) {
+    const rest = men
+      .slice(stCore.length)
+      .replace(/^[\s;,(]+/, '')
+      .replace(/\)+$/, '')
+      .trim();
+    men = rest ? rest.charAt(0).toUpperCase() + rest.slice(1) : '';
+  }
+  const subline = men ? `${st} · ${men}` : st;
   return `
     <strong>${escapeHtml(getJurisdictionName(reg))}</strong><br/>
-    <span>${escapeHtml(st)} · ${escapeHtml(men)}</span>
+    <span>${escapeHtml(subline)}</span>
   `;
 }
 
