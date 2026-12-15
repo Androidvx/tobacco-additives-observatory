@@ -1040,12 +1040,12 @@
       "taxonomy_2024": {
         "packaging_labelling": true,
         "sales_ban": true,
-        "design_sensorial": false,
-        "design_functional": true,
-        "design_health_concerns": true,
+        "design_sensorial": true,
+        "design_functional": false,
+        "design_health_concerns": false,
         "health_concerns_detail": "",
         "health_concerns_detail_pt": "",
-        "primary_category": "sales_and_design_functional"
+        "primary_category": "sales_and_design_sensorial"
       },
       "menthol_status": "not_applicable",
       "menthol_note_en": "Carved out from Phase 1 (non-menthol ban after 1 December 2027) and scheduled for prohibition in a subsequent second phase.",
