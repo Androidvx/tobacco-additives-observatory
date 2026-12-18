@@ -667,8 +667,8 @@
       "year_first_implemented": 2012,
       "last_update_year": 2026,
       "has_2025_2026_update": true,
-      "update_2025_2026_summary_en": "2026: Remains under Supreme Federal Court review (STF Tema 1252 / ARE 1348238); on 12 May 2026, Justice Gilmar Mendes requested a 'destaque' (a procedural request that removes the case from the virtual session), transferring the merits judgment to the in-person Plenary (latest procedural update: 29 Oct 2026), while court injunctions continue to keep some flavoured products on the market.",
-      "update_2025_2026_summary_pt": "2026: Segue em julgamento no STF (Tema 1252 / ARE 1348238); em 12/05/2026, o Min. Gilmar Mendes pediu destaque (retirando o caso do Plenário Virtual), remetendo o mérito ao Plenário Presencial (última movimentação em 29/10/2026), enquanto liminares judiciais ainda mantêm alguns produtos saborizados no mercado.",
+      "update_2025_2026_summary_en": "2026: Remains under Supreme Federal Court review (STF Tema 1252 / ARE 1348238). After Justice Gilmar Mendes requested an in-person Plenary judgment in May 2026, on 16 December 2026 the Plenary accepted a proposal by rapporteur Justice Dias Toffoli to suspend the trial for 90 days and refer the case to the STF Consensual Conflict Resolution Center (Nusol) for a conciliation attempt (if no agreement is reached, the in-person trial will resume), while court injunctions continue to keep some flavoured products on the market.",
+      "update_2025_2026_summary_pt": "2026: Segue em julgamento no STF (Tema 1252 / ARE 1348238). Após pedido de destaque do Min. Gilmar Mendes em maio de 2026 remetendo o caso ao Plenário Presencial, em 16/12/2026 o Plenário acolheu proposta do relator, Min. Dias Toffoli, para suspender o julgamento por 90 dias e encaminhar o processo ao Núcleo de Solução Consensual de Conflitos (Nusol) para tentativa de conciliação (caso não haja acordo, o julgamento presencial será retomado), enquanto liminares judiciais ainda mantêm alguns produtos saborizados no mercado.",
       "taxonomy_2024": {
         "packaging_labelling": false,
         "sales_ban": false,
@@ -680,8 +680,8 @@
         "primary_category": "design_functional"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol banned under ANVISA RDC 14/2012, suspended in part by court injunctions pending STF Tema 1252 (ARE 1348238) judgment in the in-person Plenary.",
-      "menthol_note_pt": "Mentol proibido pela RDC Anvisa nº 14/2012, com aplicação parcialmente suspensa por liminares enquanto aguarda julgamento presencial do Tema 1252 (ARE 1348238) no STF.",
+      "menthol_note_en": "Menthol banned under ANVISA RDC 14/2012, suspended in part by court injunctions pending STF Tema 1252 (ARE 1348238), which was suspended for 90 days on 16 Dec 2026 for conciliation at Nusol.",
+      "menthol_note_pt": "Mentol proibido pela RDC Anvisa nº 14/2012, com aplicação parcialmente suspensa por liminares enquanto aguarda o Tema 1252 (ARE 1348238) no STF, cujo julgamento foi suspenso por 90 dias em 16/12/2026 para tentativa de conciliação no Nusol.",
       "products_covered": [
         "all_tobacco",
         "htp",
@@ -691,19 +691,21 @@
       "governance_levels": [
         "national"
       ],
-      "national_summary_en": "2012: ANVISA RDC 14/2012 banned tobacco additives that alter the flavour and aroma of smoke across all tobacco products regardless of concentration.\n2026: Remains under Supreme Federal Court review (STF Tema 1252 / ARE 1348238); on 12 May 2026, Justice Gilmar Mendes requested a 'destaque' (a procedural request that removes the case from the virtual session), transferring the merits judgment to the in-person Plenary (latest procedural update: 29 Oct 2026), while court injunctions continue to keep some flavoured products on the market.",
-      "national_summary_pt": "2012: A RDC Anvisa nº 14/2012 proibiu aditivos que alteram o sabor e o aroma da fumaça em todos os produtos fumígenos derivados do tabaco, independentemente da concentração.\n2026: Segue em julgamento no STF (Tema 1252 / ARE 1348238); em 12/05/2026, o Min. Gilmar Mendes pediu destaque (retirando o caso do Plenário Virtual), remetendo o mérito ao Plenário Presencial (última movimentação em 29/10/2026), enquanto liminares judiciais ainda mantêm alguns produtos saborizados no mercado.",
+      "national_summary_en": "2012: ANVISA RDC 14/2012 banned tobacco additives that alter the flavour and aroma of smoke across all tobacco products regardless of concentration.\n2026: Remains under Supreme Federal Court review (STF Tema 1252 / ARE 1348238). After Justice Gilmar Mendes requested an in-person Plenary judgment in May 2026, on 16 December 2026 the Plenary accepted a proposal by rapporteur Justice Dias Toffoli to suspend the trial for 90 days and refer the case to the STF Consensual Conflict Resolution Center (Nusol) for a conciliation attempt (if no agreement is reached, the in-person trial will resume), while court injunctions continue to keep some flavoured products on the market.",
+      "national_summary_pt": "2012: A RDC Anvisa nº 14/2012 proibiu aditivos que alteram o sabor e o aroma da fumaça em todos os produtos fumígenos derivados do tabaco, independentemente da concentração.\n2026: Segue em julgamento no STF (Tema 1252 / ARE 1348238). Após pedido de destaque do Min. Gilmar Mendes em maio de 2026 remetendo o caso ao Plenário Presencial, em 16/12/2026 o Plenário acolheu proposta do relator, Min. Dias Toffoli, para suspender o julgamento por 90 dias e encaminhar o processo ao Núcleo de Solução Consensual de Conflitos (Nusol) para tentativa de conciliação (caso não haja acordo, o julgamento presencial será retomado), enquanto liminares judiciais ainda mantêm alguns produtos saborizados no mercado.",
       "regional_baseline_en": "",
       "regional_baseline_pt": "",
       "subnational_entries": [],
       "subnational_entries_pt": [],
-      "legal_notes_en": "2026: ANVISA RDC 14/2012 remains under Supreme Federal Court review (STF Tema 1252 / ARE 1348238): on 12 May 2026, Justice Gilmar Mendes requested a 'destaque' (a procedural request that removes the case from the virtual session), transferring the merits judgment to the in-person Plenary (latest procedural update: 29 Oct 2026); court injunctions still keep some flavoured products on the market [11, 12, 126, 127].",
-      "legal_notes_pt": "2026: A RDC Anvisa nº 14/2012 segue em julgamento no STF (Tema 1252 / ARE 1348238): em 12/05/2026, o Min. Gilmar Mendes pediu destaque (retirando o caso do Plenário Virtual), remetendo o mérito ao Plenário Presencial (última movimentação em 29/10/2026); liminares judiciais ainda mantêm alguns produtos saborizados no mercado [11, 12, 126, 127].",
+      "legal_notes_en": "2026: ANVISA RDC 14/2012 remains under Supreme Federal Court review (STF Tema 1252 / ARE 1348238): after transfer to the in-person Plenary in May 2026, on 16 December 2026 the Plenary suspended the trial for 90 days and referred the case to Nusol for a conciliation attempt; court injunctions still keep some flavoured products on the market [11, 12, 126, 127, 132, 133].",
+      "legal_notes_pt": "2026: A RDC Anvisa nº 14/2012 segue em julgamento no STF (Tema 1252 / ARE 1348238): após remessa ao Plenário Presencial em maio de 2026, em 16/12/2026 o Plenário suspendeu o julgamento por 90 dias e encaminhou o caso ao Nusol para tentativa de conciliação; liminares judiciais ainda mantêm alguns produtos saborizados no mercado [11, 12, 126, 127, 132, 133].",
       "reference_ids": [
         11,
         12,
         126,
-        127
+        127,
+        132,
+        133
       ],
       "products_note_en": "RDC 14/2012 covers all tobacco products (under STF review); ANVISA RDC 855/2024 prohibits the manufacture, import, and sale of electronic smoking devices (e-cigarettes and HTPs) outright.",
       "products_note_pt": "A RDC 14/2012 abrange todos os produtos fumígenos derivados do tabaco (em julgamento no STF); a RDC Anvisa nº 855/2024 proíbe integralmente a fabricação, importação e comercialização de dispositivos eletrônicos para fumar (cigarros eletrônicos e tabaco aquecido).",

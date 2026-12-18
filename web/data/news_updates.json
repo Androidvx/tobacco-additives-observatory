@@ -12,7 +12,7 @@
     "mapped_jurisdictions_with_news": 46,
     "countries_with_5_alerts": 25,
     "country_coverage": {
-      "BRA": 6,
+      "BRA": 8,
       "LKA": 9,
       "ITA": 4,
       "USA": 9,
@@ -60,21 +60,21 @@
       "HRV": 1
     },
     "history_merged_items": 125,
-    "total_items": 316,
+    "total_items": 318,
     "monitoring_watchlist_count": 58,
     "potential_new_jurisdictions_count": 16,
     "potential_legislative_changes_count": 42,
     "potential_new_articles_count": 62,
-    "known_jurisdiction_updates_count": 224,
+    "known_jurisdiction_updates_count": 226,
     "category_counts": {
-      "design_functional": 7,
+      "design_functional": 9,
       "design_sensorial": 290,
       "sales_ban": 22,
       "packaging_labelling": 6,
       "design_health_concerns": 2
     },
     "stage_counts": {
-      "litigation_challenge": 13,
+      "litigation_challenge": 15,
       "proposed_bill": 49,
       "product_launch": 13,
       "enforcement_update": 74,
@@ -2848,6 +2848,26 @@
         "relevance_score": 80
       },
       {
+        "title_en": "STF suspends judgment on cigarettes with additives for conciliation attempt",
+        "title_original": "STF suspende julgamento sobre cigarros com aditivos para tentativa de conciliação",
+        "language_code": "pt",
+        "published_date": "2026-12-16",
+        "source": "Notícias STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-suspende-julgamento-sobre-cigarros-com-aditivos-para-tentativa-de-conciliacao/",
+        "regulatory_stage": "litigation_challenge",
+        "relevance_score": 95
+      },
+      {
+        "title_en": "STF refers case on cigarette additives to conciliation",
+        "title_original": "STF encaminha à conciliação caso sobre aditivos em cigarros",
+        "language_code": "pt",
+        "published_date": "2026-12-16",
+        "source": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/470684/stf-encaminha-a-conciliacao-caso-sobre-aditivos-em-cigarros",
+        "regulatory_stage": "litigation_challenge",
+        "relevance_score": 92
+      },
+      {
         "title_en": "Brazil and Netherlands Vape Crackdowns Highlight Limits of Nicotine Prohibition",
         "title_original": "Brazil and Netherlands Vape Crackdowns Highlight Limits of Nicotine Prohibition",
         "language_code": "en",
@@ -2865,26 +2885,6 @@
         "source": "O Joio e O Trigo",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU2t1YWVUQTFTRnBTWmVSaHJrQmsySk1yNzd1cjdaeXdkVGZIME51V2ZBRkVDcVR4RVBORGRyX0RKQnFVMlhwai1CaXlDMWRYQk1NbHlqVy1xUXZVTV9Cb0F3WWZmTlhQVURkNFpfTVlIMklaUDk0aURBVjd0MGo5bm95R3k4ODdPZXpEcTlCel94YjR1RE1GOUxSOGFUNW5sSVdpSmR4Y3UyVVFXV19XdXY2a0Vqa1JPbms1QW9IS1ZZeVVYMWc?oc=5",
         "regulatory_stage": "enforcement_update",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "INCA warns of the risks of flavored and scented cigarettes among young people",
-        "title_original": "INCA alerta para os riscos de cigarros com sabor e aroma entre jovens",
-        "language_code": "pt",
-        "published_date": "2026-05-30",
-        "source": "Agência Brasil",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRmFUU0VBRmNWZ05MRE9KQXltbXEyN0piYWM3bnRiQVdJUHVZem1zOFdpTDVZWlRoUlNlSHlrVmRxUjF1VV94X2dJZzVUN1YzQmtMblBwUDRlOFFQTWtMckgxVkxocVJqOWpTdkdYTjduVFNvM0Z0SHVLWWRoZHFVcV9TQU9fREVKWGJncFBaOTg3ZnZ1R0xueC1veWhYV1ZZWXlsbVhSeW84ekFGcWo3WGZBZTdxX2lNOGZnbDQ0aUNHQQ?oc=5",
-        "regulatory_stage": "enforcement_update",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Supreme Court to resume review of ban on cigarettes with additives",
-        "title_original": "STF vai reiniciar análise sobre proibição de cigarros com aditivos",
-        "language_code": "pt",
-        "published_date": "2026-05-01",
-        "source": "Consultor Jurídico",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzhvdU1nc2VqakRYTFhmMEhIWWozc1c0anA3Wnd1VE8xNUZIQS1hakhBY3F6QXE5bDZDYjc2Y1lQNGVkT0JOVjBQNXF1SGdiSnJkMjR5elZQR0NoYlo4NU8ya0dmaUFLWGppekVQTHRkeWxrT2FfUWRfZW1HSkF0cTZFdjQ5Z3BvRTRlX1l0UG1wWjVIUjBJbVBiNjNwY0lUYUZMR2ZvVQ?oc=5",
-        "regulatory_stage": "litigation_challenge",
         "relevance_score": 80
       }
     ],
@@ -4441,6 +4441,88 @@
       "title_pt": "AGU defende no STF resolução da Anvisa que proíbe aditivos em cigarros",
       "summary_en": "AGU defende no STF resolução da Anvisa que proíbe aditivos em cigarros O Cafezinho",
       "summary_pt": "AGU defende no STF resolução da Anvisa que proíbe aditivos em cigarros O Cafezinho"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "BRA",
+      "target_name_en": "Brazil",
+      "target_name_pt": "Brasil",
+      "language_code": "pt",
+      "language_name_en": "Portuguese",
+      "language_name_pt": "Português",
+      "language_native": "Português",
+      "who_regions": [
+        "AMR"
+      ],
+      "query_used": "(\"Brasil\" OR \"Brazil\" OR \"Anvisa\" OR \"STF\") (aditivos OR mentol OR sabor OR aroma) (cigarro OR tabaco OR \"cigarro eletrônico\" OR vape)",
+      "title_original": "STF suspende julgamento sobre cigarros com aditivos para tentativa de conciliação",
+      "snippet_original": "O STF suspendeu por 90 dias o julgamento do ARE 1348238 (Tema 1252) sobre a RDC 14/2012 da Anvisa e encaminhou o caso ao Nusol para tentativa de conciliação.",
+      "source": "Notícias STF",
+      "source_url": "https://noticias.stf.jus.br",
+      "published_date": "2026-12-16",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-suspende-julgamento-sobre-cigarros-com-aditivos-para-tentativa-de-conciliacao/",
+      "is_relevant": true,
+      "relevance_score": 95,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "BRA",
+      "country_name_en": "Brazil",
+      "country_name_pt": "Brasil",
+      "policy_categories": [
+        "design_functional"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes",
+        "all_tobacco"
+      ],
+      "regulatory_stage": "litigation_challenge",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "STF suspends judgment on cigarettes with additives for conciliation attempt",
+      "is_translated_en": true,
+      "title_pt": "STF suspende julgamento sobre cigarros com aditivos para tentativa de conciliação",
+      "summary_en": "On 16 December 2026, following a proposal by rapporteur Justice Dias Toffoli, the STF Plenary suspended the judgment of ARE 1348238 (Tema 1252) on ANVISA RDC 14/2012 for 90 days and referred the case to the Court's Consensual Conflict Resolution Center (Nusol) for a conciliation attempt.",
+      "summary_pt": "Em 16/12/2026, por proposta do relator, ministro Dias Toffoli, o Plenário do STF suspendeu por 90 dias o julgamento do ARE 1348238 (Tema 1252) sobre a RDC Anvisa nº 14/2012 e encaminhou o caso ao Núcleo de Solução Consensual de Conflitos (Nusol) para tentativa de acordo."
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "BRA",
+      "target_name_en": "Brazil",
+      "target_name_pt": "Brasil",
+      "language_code": "pt",
+      "language_name_en": "Portuguese",
+      "language_name_pt": "Português",
+      "language_native": "Português",
+      "who_regions": [
+        "AMR"
+      ],
+      "query_used": "(\"Brasil\" OR \"Brazil\" OR \"Anvisa\" OR \"STF\") (aditivos OR mentol OR sabor OR aroma) (cigarro OR tabaco OR \"cigarro eletrônico\" OR vape)",
+      "title_original": "STF encaminha à conciliação caso sobre aditivos em cigarros",
+      "snippet_original": "Por proposta do relator, ministro Dias Toffoli, Corte suspendeu julgamento e fixou prazo de 90 dias para tentativa de acordo.",
+      "source": "Migalhas",
+      "source_url": "https://www.migalhas.com.br",
+      "published_date": "2026-12-16",
+      "url": "https://www.migalhas.com.br/quentes/470684/stf-encaminha-a-conciliacao-caso-sobre-aditivos-em-cigarros",
+      "is_relevant": true,
+      "relevance_score": 92,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "BRA",
+      "country_name_en": "Brazil",
+      "country_name_pt": "Brasil",
+      "policy_categories": [
+        "design_functional"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes",
+        "all_tobacco"
+      ],
+      "regulatory_stage": "litigation_challenge",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "STF refers case on cigarette additives to conciliation",
+      "is_translated_en": true,
+      "title_pt": "STF encaminha à conciliação caso sobre aditivos em cigarros",
+      "summary_en": "On a proposal by rapporteur Justice Dias Toffoli, the STF Plenary suspended the judgment of Tema 1252 (ARE 1348238) and set a 90-day deadline for a conciliation attempt at Nusol regarding ANVISA RDC 14/2012; if no agreement is reached, the in-person trial will resume.",
+      "summary_pt": "Por proposta do relator, ministro Dias Toffoli, o Plenário do STF suspendeu o julgamento do Tema 1.252 (ARE 1348238) e fixou prazo de 90 dias para tentativa de acordo no Nusol sobre a RDC 14/2012 da Anvisa; caso não haja acordo, o julgamento presencial será retomado."
     },
     {
       "scout_type": "country_targeted",
