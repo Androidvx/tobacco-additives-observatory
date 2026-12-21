@@ -1,6 +1,6 @@
 # Global Observatory on Additives in Tobacco and Nicotine Products — 20-Language Regulatory Radar
 
-- **Generated at (UTC):** 2026-12-21T18:25:28Z
+- **Generated at (UTC):** 2026-12-21T18:32:27Z
 - **Monitoring Window:** `>= 2025-01-01`
 - **Classifier Mode:** `multilingual_lexicon`
 - **Taxonomy Baseline:** Oliveira da Silva & Bialous (*Tobacco Control* 2024; doi:10.1136/tc-2024-058622)
@@ -101,7 +101,7 @@
 ## Top Classified Regulatory Updates
 
 ### 1. [JA] Image 7/7> The first capsule in the "Black" series! "TEREA Black Mint Pearl" is now available from "TEREA," the tobacco stick exclusively for the "IQOS ILUMA" series.
-- **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `product_launch`
+- **Jurisdiction:** Japan (`JPN`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `product_launch`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, htp, flavour_capsules`
 - **Source:** ウォーカープラス (2026-12-21) · [Link](https://news.google.com/rss/articles/CBMibkFVX3lxTE5LVExySWpJcjlyNVkxNWZmelVzMEUyVkRoR1NPX0t3bkM1NUo4Mzk4T3JaTllOV2JFQzFoaURPbjAtLW9fTUs3Sm1SaTBoNEpxcFo5SE1DODIzNFhmMHNsTmpVLTU2NVI2RVU0UTFn?oc=5)
 

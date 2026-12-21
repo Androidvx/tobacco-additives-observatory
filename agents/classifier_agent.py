@@ -144,6 +144,7 @@ SOURCE_COUNTRY_HINTS: list[tuple[str, str, str, list[str]]] = [
     ("KEN", "Kenya", "Quênia", ["taifa leo", "taifaleo.nation.co.ke", "the star, kenya", "the-star.co.ke", "citizen digital", "nation.africa", "standardmedia.co.ke", "kbc.co.ke", "tuko.co.ke"]),
     ("TZA", "Tanzania", "Tanzânia", ["mwananchi", "mwananchi.co.tz", "the citizen", "thecitizen.co.tz", "habarileo", "dailynews.co.tz", "ippmedia"]),
     ("UGA", "Uganda", "Uganda", ["daily monitor", "monitor.co.ug", "new vision", "newvision.co.ug", "nile post", "chimpreports"]),
+    ("JPN", "Japan", "Japão", ["ウォーカープラス", "東京ウォーカー", "walkerplus", "impress watch"]),
 ]
 
 # Country-code TLD hints extracted from publisher domains (source, source_url, or non-Google-News url)

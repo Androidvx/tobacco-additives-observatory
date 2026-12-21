@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-21T18:25:28Z",
+    "generated_at_utc": "2026-12-21T18:32:27Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
@@ -4494,11 +4494,11 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LVExySWpJcjlyNVkxNWZmelVzMEUyVkRoR1NPX0t3bkM1NUo4Mzk4T3JaTllOV2JFQzFoaURPbjAtLW9fTUs3Sm1SaTBoNEpxcFo5SE1DODIzNFhmMHNsTmpVLTU2NVI2RVU0UTFn?oc=5",
       "is_press_release_query": true,
       "is_relevant": true,
-      "relevance_score": 70,
+      "relevance_score": 80,
       "classification_mode": "multilingual_lexicon",
-      "country_iso3": null,
-      "country_name_en": "Global / Regional",
-      "country_name_pt": "Global / Regional",
+      "country_iso3": "JPN",
+      "country_name_en": "Japan",
+      "country_name_pt": "Japão",
       "policy_categories": [
         "design_sensorial"
       ],
@@ -4509,7 +4509,7 @@
         "flavour_capsules"
       ],
       "regulatory_stage": "product_launch",
-      "baseline_delta": "regional_watch",
+      "baseline_delta": "potential_new_jurisdiction",
       "title_en": "Image 7/7> The first capsule in the \"Black\" series! \"TEREA Black Mint Pearl\" is now available from \"TEREA,\" the tobacco stick exclusively for the \"IQOS ILUMA\" series.",
       "is_translated_en": true,
       "title_pt": "画像7 / 7>「ブラック」シリーズ初のカプセル搭載!「IQOS ILUMA」シリーズ専用たばこスティック「TEREA」から「テリア ブラック ミント パール」が発売",
