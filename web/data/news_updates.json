@@ -1,24 +1,24 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-21T18:32:27Z",
+    "generated_at_utc": "2026-12-21T19:04:57Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
     "languages_configured": 20,
     "languages_succeeded": 20,
     "languages_with_hits": 18,
-    "country_scouts_run": 65,
+    "country_scouts_run": 1,
     "mapped_jurisdictions_total": 63,
     "mapped_jurisdictions_with_news": 47,
     "countries_with_5_alerts": 26,
     "country_coverage": {
+      "USA": 16,
       "SWE": 6,
       "LKA": 10,
       "GBR": 8,
       "IRL": 9,
       "BRA": 7,
       "ITA": 4,
-      "USA": 9,
       "CAN": 8,
       "ESP": 4,
       "CHN": 8,
@@ -60,27 +60,27 @@
       "SLE": 2,
       "HRV": 1
     },
-    "history_merged_items": 136,
-    "total_items": 332,
+    "history_merged_items": 323,
+    "total_items": 339,
     "monitoring_watchlist_count": 59,
     "potential_new_jurisdictions_count": 16,
     "potential_legislative_changes_count": 43,
     "potential_new_articles_count": 62,
-    "known_jurisdiction_updates_count": 239,
+    "known_jurisdiction_updates_count": 246,
     "category_counts": {
-      "design_sensorial": 305,
+      "design_sensorial": 312,
       "design_functional": 8,
       "sales_ban": 23,
       "packaging_labelling": 6,
       "design_health_concerns": 2
     },
     "stage_counts": {
+      "litigation_challenge": 17,
+      "enforcement_update": 81,
       "product_launch": 12,
-      "enacted_in_force": 164,
+      "enacted_in_force": 167,
       "proposed_bill": 53,
-      "litigation_challenge": 16,
-      "enforcement_update": 79,
-      "enacted_pending": 6,
+      "enacted_pending": 7,
       "reversed_repealed": 2
     }
   },
@@ -97,7 +97,7 @@
         "AFR",
         "SEAR"
       ],
-      "items_count": 188,
+      "items_count": 195,
       "status": "ok",
       "errors": []
     },
@@ -491,6 +491,44 @@
       "top_source": "O Cafezinho"
     },
     {
+      "iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "watch_type": "potential_legislative_change",
+      "articles_count": 11,
+      "languages": [
+        "en",
+        "it",
+        "zh"
+      ],
+      "policy_categories": [
+        "design_sensorial",
+        "sales_ban"
+      ],
+      "products": [
+        "cigarettes",
+        "e_cigarettes_nicotine",
+        "cigars",
+        "e_cigarettes"
+      ],
+      "stages": [
+        "enacted_pending",
+        "enforcement_update",
+        "enacted_in_force",
+        "proposed_bill"
+      ],
+      "menthol_signals": [
+        "banned",
+        "mentioned"
+      ],
+      "latest_date": "2026-12-17",
+      "max_relevance_score": 90,
+      "top_headline_en": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
+      "top_headline_original": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
+      "top_url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPOW9MXzhuRXB2MG1GaVlQU2lJQmxXNjlKbk5vVTNqUlJod1JISUhzTWdJSjlpdEJOWll4eGVqdjBpZDR6LUNJX3BNZHpISlA2anZEek9qbmJVUDE1V1A5cjBuMzAyMjQ4aGVTRVpFSlhpREl2WENQZThqZVpCa19YTGxNbUZOeWxlYmtOcWY1UUpTWHBuVmFMSjRybWxZOVgxQmhRVVRvWkNqalFSTkZMY0tCbGs0RHZwOEIxQVN1TENSNzVUZy1FSTNmMzc1eDR2ZGFTYUdJMWgwcjN4cmd5TGlscGJGVTUyb0VsdmkwQ1Vqd3V3V0JXbEk1S1JSM2xkN0dTdG1Uc0NPWEZERlhYbGplUFFLTXRrb3U2a3BCa0g5N0NhMXd4blEtLUJMYm8?oc=5",
+      "top_source": "KATU"
+    },
+    {
       "iso3": "KOR",
       "country_name_en": "South Korea",
       "country_name_pt": "Coreia do Sul",
@@ -586,42 +624,6 @@
       "top_headline_original": "ई-सिगरेट: किन व्यवहारों पर सख्त प्रतिबंध है?",
       "top_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRDRLczVIMDJfTDg5OTViVzF3eUFEYWJkYTgybzdJYXhZbUdTMklyQXVWLXotNlRMREJFdzExR3UzV3hWdWowdWYwTGZBaGVwU2VXN3A3Mk9VTmN2bFNqbEExSFB5X2xTa0wwVFRhXzFTb00zYWotR05laWJRMHc?oc=5",
       "top_source": "Vietnam.vn"
-    },
-    {
-      "iso3": "USA",
-      "country_name_en": "United States of America",
-      "country_name_pt": "Estados Unidos da América",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 7,
-      "languages": [
-        "en",
-        "it",
-        "zh"
-      ],
-      "policy_categories": [
-        "sales_ban",
-        "design_sensorial"
-      ],
-      "products": [
-        "cigarettes",
-        "cigars",
-        "e_cigarettes_nicotine",
-        "e_cigarettes"
-      ],
-      "stages": [
-        "proposed_bill",
-        "enacted_in_force",
-        "enacted_pending"
-      ],
-      "menthol_signals": [
-        "banned"
-      ],
-      "latest_date": "2026-12-13",
-      "max_relevance_score": 90,
-      "top_headline_en": "California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products",
-      "top_headline_original": "California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products",
-      "top_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2xHdlVrbXZnaTdwQ2VPUDNsVW1rak5fQTJRVUZaUGI1MzFrZVRGMTZMbXZMUlF2XzdVTUVvUjZwN1BRcHJ4LW1kQ3VxNVpNNnVMUzNlNkZJOFJGRGZ6T2hhLXluemJCeERLODdES0xUTC1KN1BGUmJISld3bTFUQ0UzbXBsRVZBb1p4b1NMRQ?oc=5",
-      "top_source": "MultiState"
     },
     {
       "iso3": "CAN",
@@ -4425,58 +4427,138 @@
     ],
     "USA": [
       {
-        "title_en": "California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products",
-        "title_original": "California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products",
+        "title_en": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+        "title_original": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
         "language_code": "en",
-        "published_date": "2026-12-13",
-        "source": "MultiState",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2xHdlVrbXZnaTdwQ2VPUDNsVW1rak5fQTJRVUZaUGI1MzFrZVRGMTZMbXZMUlF2XzdVTUVvUjZwN1BRcHJ4LW1kQ3VxNVpNNnVMUzNlNkZJOFJGRGZ6T2hhLXluemJCeERLODdES0xUTC1KN1BGUmJISld3bTFUQ0UzbXBsRVZBb1p4b1NMRQ?oc=5",
-        "regulatory_stage": "proposed_bill",
-        "relevance_score": 90
+        "published_date": "2026-12-21",
+        "source": "WSYX",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ0hUMXE0NE9FSjF6c3ItZ1YtT2VKWVBxX2NtZm4wMjY5QWhNdW1wMW93SlpSVl9lWGJidm1JQUhQX0twWEVWZjFaSmhoeGxOWnFhanBTT2didWJ6RmpsR0dMYVhybmZVSGsya1A5eEZKdHNVZHNzQW5XRzVXajFaUmp0TG5VaFJvSDg1MGNrZ2NZaDVucjBjaUpBcHFuVk84c3dLam5sQThfelZCYkR4ZWZSVTIwb092c2MtQlR2dWQzWG5jV25LdFBselBfdzhMUld5WjRpX3JaZ0V2eG9HZE1WanlQVUZadWVpVkZSLXhOaC03bXhicU9zMlZaNXBj?oc=5",
+        "regulatory_stage": "litigation_challenge",
+        "relevance_score": 80
       },
       {
-        "title_en": "Nation’s first cigarette filter ban coming Jan. 1 to Santa Cruz County, city",
-        "title_original": "Nation’s first cigarette filter ban coming Jan. 1 to Santa Cruz County, city",
+        "title_en": "SF Cracks Down On Online Sales Of Popular Flavored Nicotine Pouches",
+        "title_original": "SF Cracks Down On Online Sales Of Popular Flavored Nicotine Pouches",
         "language_code": "en",
-        "published_date": "2026-12-12",
-        "source": "Santa Cruz Local",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORnJxbl9DNE05b2ZjYmRZQXBDb0d3Tnl5akRUcktKYW1IODFseFN3SHg3LTBnQWZQWFRkMm1UR1BmQVlCWkR2Z09kYWpTWm0tbkFtN0ZIX2l4MnRrQ3VWV1VRbGRiNVh0amJPcVIwOGRBaHU2WEJnd1BOOWFHV1R6eVoxWXhZMnpPMkZvbEQ3RlA3ZjhFbnc1UmdTRVQxaHphazAzdVhMVHk?oc=5",
+        "published_date": "2026-12-21",
+        "source": "Patch",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTZPU0JWem5BOWoxTGNZbVFBM0FjRnIxY3NPUUpxbWdmOWJqNkxDdW8wSzNYSlVqcXA5RXlwZTVjb3FidGtPM2NoWGdkLWtPWFZvZVVTMjhSVjZ0Z1BFWFBUYlJaTnIyQ2xZbFU2VDJrck96RTVoWGZmWWRQc1lfeTBfNTdJTVdCNERCdUFYamtlMVd6ak02bExtSGFTaUFFYnBPampOc9IBwAFBVV95cUxOaVNER1VZUHB3RUVVZWNyX2V6dlVaUGxtT24zbV9yM2dacEFhdnl5SmExeTdKdUFXLWxPbVVJa01FSWRMeFZqeTg0a2owNkd0TW1VXy1jVE8zLXJNVzZuTmJYRHF5TUVHQnI2Q0JrVnBnMTBHS2FRZS1jRndJQXEwY3Axeldnam9ncmhUeDd4US1DR19Fa05MX2xzMmZQMVhNSldQNm1XbTRCeGhxLU83LUNvN2dkR1l5bjJ3VGN1VWo?oc=5",
+        "regulatory_stage": "enforcement_update",
+        "relevance_score": 80
+      },
+      {
+        "title_en": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
+        "title_original": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
+        "language_code": "en",
+        "published_date": "2026-12-17",
+        "source": "KATU",
+        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPOW9MXzhuRXB2MG1GaVlQU2lJQmxXNjlKbk5vVTNqUlJod1JISUhzTWdJSjlpdEJOWll4eGVqdjBpZDR6LUNJX3BNZHpISlA2anZEek9qbmJVUDE1V1A5cjBuMzAyMjQ4aGVTRVpFSlhpREl2WENQZThqZVpCa19YTGxNbUZOeWxlYmtOcWY1UUpTWHBuVmFMSjRybWxZOVgxQmhRVVRvWkNqalFSTkZMY0tCbGs0RHZwOEIxQVN1TENSNzVUZy1FSTNmMzc1eDR2ZGFTYUdJMWgwcjN4cmd5TGlscGJGVTUyb0VsdmkwQ1Vqd3V3V0JXbEk1S1JSM2xkN0dTdG1Uc0NPWEZERlhYbGplUFFLTXRrb3U2a3BCa0g5N0NhMXd4blEtLUJMYm8?oc=5",
+        "regulatory_stage": "enacted_pending",
+        "relevance_score": 80
+      },
+      {
+        "title_en": "Crystal City Council approves restrictions on flavored tobacco sales",
+        "title_original": "Crystal City Council approves restrictions on flavored tobacco sales",
+        "language_code": "en",
+        "published_date": "2026-12-16",
+        "source": "kare11.com",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnlmVWlVWXFzVXA0M2FTTlBzYmh6cS1qQnJuMmhvdlpqMFRFM2d1d2RfNEpLcmRnNVR2YUZZSmxNVUNJVDVGVDUxNjdhZ05GdElsY3dRaXZzMVh3MmNoTjJSaVFTNmtZUHdFd1hiOVFfOEljTGhNY3F1c1ctM1NZVjhacmVBcTA4THN6RUJ3ZXhwTWNsclZGTTVDOHBQQnd3dk1zV1h1TnI5WW9TZ19jSUxnMnk2cXpLdGpsTEdLMzc2QzVmVUxiN2RZd25uT3lkWm92UnFNaUtnVnpoTHJZeQ?oc=5",
+        "regulatory_stage": "enforcement_update",
+        "relevance_score": 80
+      },
+      {
+        "title_en": "More taxes on gambling and tobacco? “Bleagh,” says one top Colorado lawmaker.",
+        "title_original": "More taxes on gambling and tobacco? “Bleagh,” says one top Colorado lawmaker.",
+        "language_code": "en",
+        "published_date": "2026-12-14",
+        "source": "The Colorado Sun",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnhNNmcwNWdCcG81WmtYMDVHM3ctNDAxcVI3cEdnSVljVXB3NTRiVS1oNWEwVFp6ZUprdVRDSGtpYkJVVExOZ01la1ZTV2hqNThkZ2xuNDBHeS1uTWM0UlJZZFJ5eUxrcEotUjlCS2EtNGpiLURIRGhlZVp4NmxDX0lXUEZETE9leGJXOG4xYVIwZld2WDNpcGpLMFhoaG9XSkwwM0ZPSFliMjVE?oc=5",
         "regulatory_stage": "enacted_in_force",
         "relevance_score": 80
-      },
-      {
-        "title_en": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry...",
-        "title_original": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry...",
-        "language_code": "en",
-        "published_date": "2026-12-10",
-        "source": "2Firsts",
-        "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYUJxNkRiYnZpa3lDZm5IckpZMlZRUGlQTlVRNlZBLXZFR3d0QzQxNVlOMDAxMjJKSnVGbXFHdjVudVVaWlQwaDZ3dloxMmFPU1hTWG5QQjI0cWlGMWU1U21KTjNtY1hUUWJQc3d6d1duOHltOEFNZllQbDVhWTBraXMwMm1pZFFIRjZ1M1lOREp4WUdsSmQxS0xYRUh4YXVvN0NEUnlKT1h5bXBMVlRGUF9zclk0dm9mdmM4R09ZU2JNMU1HWk1xWmE5OXdNTmRmOGFXVlY0aDJmSURXYVhmeUE0dzl2blpkenRLOUdMdVBCTmQzeE5tSHR3ODV2ZzgzTWlKaElXVEplcUp1TngyOUhKRDRCOWNSd0VJSHhObXBxTWk4Y3dEdTYyd25RU2tPUmpDUjhlSWo5eElJTENuSnRySzRnZ3UzT2JQVWRPcFVhUQ?oc=5",
-        "regulatory_stage": "enforcement_update",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "The FDA's Big Chance to Get Vaping Right",
-        "title_original": "The FDA's Big Chance to Get Vaping Right",
-        "language_code": "en",
-        "published_date": "2026-12-07",
-        "source": "RealClearHealth",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmtjOEdFUi0wb0d2RHI1dTM5YlJwMkNoQm96bThleWlKQnVLdW10WkI1UTdQUG5TUWJTOXp5MDF5YzhNek1FLVRYR1BMS1RmTXQzai1PcnZyWmVaN1g1TEgyM0kyU2w1T1RDb0h1Uk9GNVdEV29ZVk02bDdHV280Qkh6ck1xanN6SG1DeUdUQTBrZ3k2MEJ6dHFLYkVlcmNsdDBMMHZ3aTNFdkVLNWMxUA?oc=5",
-        "regulatory_stage": "enforcement_update",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "California Disposable Vape Ban Begins in 2027, Full Sales Ban Starts in 2028",
-        "title_original": "California Disposable Vape Ban Begins in 2027, Full Sales Ban Starts in 2028",
-        "language_code": "en",
-        "published_date": "2026-12-07",
-        "source": "SierraDailyNews.com",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFRJTnQwN3JxQS1JdDVoTFBLTkpSbGRveUx3SFFZVzdoZDhmNHJiN1ZDWW1tbHp3QURCUEJMU2hMaXU0SnVqUllHem45a190bjQ4NjNYeGZCdGZGZm1XSkVSVGxja2g0SFd0Z1M5LXlwMDR1T3FZWVBUTUNxTmV3Z2JvSlhaVWdpWTRKelhTVjl4T1pRRE9xWXhxdm5pZm1jYWFOVmRERVhoQXZxeDhkcHhmeG0?oc=5",
-        "regulatory_stage": "enacted_pending",
-        "relevance_score": 65
       }
     ]
   },
   "articles": [
+    {
+      "scout_type": "us_subnational",
+      "target_iso3": "USA",
+      "target_name_en": "United States of America",
+      "target_name_pt": "Estados Unidos da América",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR"
+      ],
+      "query_used": "us_subnational:local_ordinance",
+      "title_original": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+      "snippet_original": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+      "source": "WSYX",
+      "source_url": "",
+      "published_date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ0hUMXE0NE9FSjF6c3ItZ1YtT2VKWVBxX2NtZm4wMjY5QWhNdW1wMW93SlpSVl9lWGJidm1JQUhQX0twWEVWZjFaSmhoeGxOWnFhanBTT2didWJ6RmpsR0dMYVhybmZVSGsya1A5eEZKdHNVZHNzQW5XRzVXajFaUmp0TG5VaFJvSDg1MGNrZ2NZaDVucjBjaUpBcHFuVk84c3dLam5sQThfelZCYkR4ZWZSVTIwb092c2MtQlR2dWQzWG5jV25LdFBselBfdzhMUld5WjRpX3JaZ0V2eG9HZE1WanlQVUZadWVpVkZSLXhOaC03bXhicU9zMlZaNXBj?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "litigation_challenge",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+      "is_translated_en": false,
+      "title_pt": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+      "summary_en": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+      "summary_pt": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus"
+    },
+    {
+      "scout_type": "us_subnational",
+      "target_iso3": "USA",
+      "target_name_en": "United States of America",
+      "target_name_pt": "Estados Unidos da América",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR"
+      ],
+      "query_used": "us_subnational:local_ordinance",
+      "title_original": "SF Cracks Down On Online Sales Of Popular Flavored Nicotine Pouches",
+      "snippet_original": "SF Cracks Down On Online Sales Of Popular Flavored Nicotine Pouches",
+      "source": "Patch",
+      "source_url": "",
+      "published_date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTZPU0JWem5BOWoxTGNZbVFBM0FjRnIxY3NPUUpxbWdmOWJqNkxDdW8wSzNYSlVqcXA5RXlwZTVjb3FidGtPM2NoWGdkLWtPWFZvZVVTMjhSVjZ0Z1BFWFBUYlJaTnIyQ2xZbFU2VDJrck96RTVoWGZmWWRQc1lfeTBfNTdJTVdCNERCdUFYamtlMVd6ak02bExtSGFTaUFFYnBPampOc9IBwAFBVV95cUxOaVNER1VZUHB3RUVVZWNyX2V6dlVaUGxtT24zbV9yM2dacEFhdnl5SmExeTdKdUFXLWxPbVVJa01FSWRMeFZqeTg0a2owNkd0TW1VXy1jVE8zLXJNVzZuTmJYRHF5TUVHQnI2Q0JrVnBnMTBHS2FRZS1jRndJQXEwY3Axeldnam9ncmhUeDd4US1DR19Fa05MX2xzMmZQMVhNSldQNm1XbTRCeGhxLU83LUNvN2dkR1l5bjJ3VGN1VWo?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "nicotine_pouches"
+      ],
+      "regulatory_stage": "enforcement_update",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "SF Cracks Down On Online Sales Of Popular Flavored Nicotine Pouches",
+      "is_translated_en": false,
+      "title_pt": "SF Cracks Down On Online Sales Of Popular Flavored Nicotine Pouches",
+      "summary_en": "SF Cracks Down On Online Sales Of Popular Flavored Nicotine Pouches",
+      "summary_pt": "SF Cracks Down On Online Sales Of Popular Flavored Nicotine Pouches"
+    },
     {
       "language_code": "ja",
       "language_name_en": "Japanese",
@@ -4712,6 +4794,46 @@
       "summary_pt": "Ireland Bans Nicotine Sales to Under-18s Tobacco Reporter"
     },
     {
+      "scout_type": "us_subnational",
+      "target_iso3": "USA",
+      "target_name_en": "United States of America",
+      "target_name_pt": "Estados Unidos da América",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR"
+      ],
+      "query_used": "us_subnational:local_ordinance",
+      "title_original": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
+      "snippet_original": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
+      "source": "KATU",
+      "source_url": "",
+      "published_date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPOW9MXzhuRXB2MG1GaVlQU2lJQmxXNjlKbk5vVTNqUlJod1JISUhzTWdJSjlpdEJOWll4eGVqdjBpZDR6LUNJX3BNZHpISlA2anZEek9qbmJVUDE1V1A5cjBuMzAyMjQ4aGVTRVpFSlhpREl2WENQZThqZVpCa19YTGxNbUZOeWxlYmtOcWY1UUpTWHBuVmFMSjRybWxZOVgxQmhRVVRvWkNqalFSTkZMY0tCbGs0RHZwOEIxQVN1TENSNzVUZy1FSTNmMzc1eDR2ZGFTYUdJMWgwcjN4cmd5TGlscGJGVTUyb0VsdmkwQ1Vqd3V3V0JXbEk1S1JSM2xkN0dTdG1Uc0NPWEZERlhYbGplUFFLTXRrb3U2a3BCa0g5N0NhMXd4blEtLUJMYm8?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "enacted_pending",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
+      "is_translated_en": false,
+      "title_pt": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
+      "summary_en": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
+      "summary_pt": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027"
+    },
+    {
       "scout_type": "country_targeted",
       "target_iso3": "BRA",
       "target_name_en": "Brazil",
@@ -4792,6 +4914,46 @@
       "title_pt": "STF suspende julgamento sobre cigarros com aditivos para tentativa de conciliação",
       "summary_en": "On 16 December 2026, following a proposal by rapporteur Justice Dias Toffoli, the STF Plenary suspended the judgment of ARE 1348238 (Tema 1252) on ANVISA RDC 14/2012 for 90 days and referred the case to the Court's Consensual Conflict Resolution Center (Nusol) for a conciliation attempt.",
       "summary_pt": "Em 16/12/2026, por proposta do relator, ministro Dias Toffoli, o Plenário do STF suspendeu por 90 dias o julgamento do ARE 1348238 (Tema 1252) sobre a RDC Anvisa nº 14/2012 e encaminhou o caso ao Núcleo de Solução Consensual de Conflitos (Nusol) para tentativa de acordo."
+    },
+    {
+      "scout_type": "us_subnational",
+      "target_iso3": "USA",
+      "target_name_en": "United States of America",
+      "target_name_pt": "Estados Unidos da América",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR"
+      ],
+      "query_used": "us_subnational:local_ordinance",
+      "title_original": "Crystal City Council approves restrictions on flavored tobacco sales",
+      "snippet_original": "Crystal City Council approves restrictions on flavored tobacco sales",
+      "source": "kare11.com",
+      "source_url": "",
+      "published_date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnlmVWlVWXFzVXA0M2FTTlBzYmh6cS1qQnJuMmhvdlpqMFRFM2d1d2RfNEpLcmRnNVR2YUZZSmxNVUNJVDVGVDUxNjdhZ05GdElsY3dRaXZzMVh3MmNoTjJSaVFTNmtZUHdFd1hiOVFfOEljTGhNY3F1c1ctM1NZVjhacmVBcTA4THN6RUJ3ZXhwTWNsclZGTTVDOHBQQnd3dk1zV1h1TnI5WW9TZ19jSUxnMnk2cXpLdGpsTEdLMzc2QzVmVUxiN2RZd25uT3lkWm92UnFNaUtnVnpoTHJZeQ?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "enforcement_update",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Crystal City Council approves restrictions on flavored tobacco sales",
+      "is_translated_en": false,
+      "title_pt": "Crystal City Council approves restrictions on flavored tobacco sales",
+      "summary_en": "Crystal City Council approves restrictions on flavored tobacco sales",
+      "summary_pt": "Crystal City Council approves restrictions on flavored tobacco sales"
     },
     {
       "scout_type": "country_targeted",
@@ -5109,6 +5271,46 @@
       "summary_pt": "glo用ラッキーストライクに「フレッシュ・メンソール」 主要3銘柄刷新も Impress Watch"
     },
     {
+      "scout_type": "us_subnational",
+      "target_iso3": "USA",
+      "target_name_en": "United States of America",
+      "target_name_pt": "Estados Unidos da América",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR"
+      ],
+      "query_used": "us_subnational:statewide_policy",
+      "title_original": "More taxes on gambling and tobacco? “Bleagh,” says one top Colorado lawmaker.",
+      "snippet_original": "More taxes on gambling and tobacco? “Bleagh,” says one top Colorado lawmaker.",
+      "source": "The Colorado Sun",
+      "source_url": "",
+      "published_date": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnhNNmcwNWdCcG81WmtYMDVHM3ctNDAxcVI3cEdnSVljVXB3NTRiVS1oNWEwVFp6ZUprdVRDSGtpYkJVVExOZ01la1ZTV2hqNThkZ2xuNDBHeS1uTWM0UlJZZFJ5eUxrcEotUjlCS2EtNGpiLURIRGhlZVp4NmxDX0lXUEZETE9leGJXOG4xYVIwZld2WDNpcGpLMFhoaG9XSkwwM0ZPSFliMjVE?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "More taxes on gambling and tobacco? “Bleagh,” says one top Colorado lawmaker.",
+      "is_translated_en": false,
+      "title_pt": "More taxes on gambling and tobacco? “Bleagh,” says one top Colorado lawmaker.",
+      "summary_en": "More taxes on gambling and tobacco? “Bleagh,” says one top Colorado lawmaker.",
+      "summary_pt": "More taxes on gambling and tobacco? “Bleagh,” says one top Colorado lawmaker."
+    },
+    {
       "language_code": "hi",
       "language_name_en": "Hindi",
       "language_name_pt": "Hindi",
@@ -5186,47 +5388,6 @@
       "title_pt": "California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products",
       "summary_en": "California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products MultiState",
       "summary_pt": "California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products MultiState"
-    },
-    {
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "AMR",
-        "EUR",
-        "WPR",
-        "AFR",
-        "SEAR"
-      ],
-      "query_used": "flavored tobacco OR menthol cigarette ban regulation",
-      "title_original": "Nation’s first cigarette filter ban coming Jan. 1 to Santa Cruz County, city",
-      "snippet_original": "Nation’s first cigarette filter ban coming Jan. 1 to Santa Cruz County, city Santa Cruz Local",
-      "source": "Santa Cruz Local",
-      "source_url": "https://santacruzlocal.org",
-      "published_date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORnJxbl9DNE05b2ZjYmRZQXBDb0d3Tnl5akRUcktKYW1IODFseFN3SHg3LTBnQWZQWFRkMm1UR1BmQVlCWkR2Z09kYWpTWm0tbkFtN0ZIX2l4MnRrQ3VWV1VRbGRiNVh0amJPcVIwOGRBaHU2WEJnd1BOOWFHV1R6eVoxWXhZMnpPMkZvbEQ3RlA3ZjhFbnc1UmdTRVQxaHphazAzdVhMVHk?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "USA",
-      "country_name_en": "United States of America",
-      "country_name_pt": "Estados Unidos da América",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Nation’s first cigarette filter ban coming Jan. 1 to Santa Cruz County, city",
-      "is_translated_en": false,
-      "title_pt": "Nation’s first cigarette filter ban coming Jan. 1 to Santa Cruz County, city",
-      "summary_en": "Nation’s first cigarette filter ban coming Jan. 1 to Santa Cruz County, city Santa Cruz Local",
-      "summary_pt": "Nation’s first cigarette filter ban coming Jan. 1 to Santa Cruz County, city Santa Cruz Local"
     },
     {
       "scout_type": "country_targeted",
@@ -7218,6 +7379,46 @@
       "summary_pt": "Albanian health ministry proposes new curbs on tobacco, vaping products SeeNews"
     },
     {
+      "scout_type": "country_targeted",
+      "target_iso3": "USA",
+      "target_name_en": "United States of America",
+      "target_name_pt": "Estados Unidos da América",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR"
+      ],
+      "query_used": "(\"FDA\" OR \"United States\" OR \"California\" OR \"Massachusetts\" OR \"Denver\" OR \"Truth Initiative\") (menthol OR flavored OR flavour) (tobacco OR cigarette OR vape OR \"nicotine pouch\") (ban OR regulation OR court)",
+      "title_original": "Denver Retailers Challenge Flavor Ban Over Unclear Rules",
+      "snippet_original": "Denver Retailers Challenge Flavor Ban Over Unclear Rules Tobacco Reporter",
+      "source": "Tobacco Reporter",
+      "source_url": "https://tobaccoreporter.com",
+      "published_date": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNzU3SHFmRWp4cEdNR29KdmEtR2VpVTVzQ3JuWG1oaEhOblJpRmNxX09jZjZfSkpyVlpocktvOXoxSUtHQTJNRjlRdFFUWGswYXRTVnlYa1Faa3BLRlJFTXZscFJjTkk5TWFULVRrWU1NSUFlbHpDcWs2QzE4QjFmcVVQc1B1Rno2bUpLYTBrYmhFaktkRlFzTUJFZmk?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Denver Retailers Challenge Flavor Ban Over Unclear Rules",
+      "is_translated_en": false,
+      "title_pt": "Denver Retailers Challenge Flavor Ban Over Unclear Rules",
+      "summary_en": "Denver Retailers Challenge Flavor Ban Over Unclear Rules Tobacco Reporter",
+      "summary_pt": "Denver Retailers Challenge Flavor Ban Over Unclear Rules Tobacco Reporter"
+    },
+    {
       "language_code": "tr",
       "language_name_en": "Turkish",
       "language_name_pt": "Turco",
@@ -8911,6 +9112,47 @@
         "SEAR"
       ],
       "query_used": "flavored tobacco OR menthol cigarette ban regulation",
+      "title_original": "How Big Tobacco flooded the FDA with public comments to kill a menthol cigarette ban",
+      "snippet_original": "How Big Tobacco flooded the FDA with public comments to kill a menthol cigarette ban The Examination",
+      "source": "The Examination",
+      "source_url": "https://www.theexamination.org",
+      "published_date": "2026-09-24",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWtLZFIwTzhHMTRVb09qMU5JWTZQUmtNM1puUHVQY05famZ3dHI0MWlZbVlHaENROTh6MGJ4YmRoeHl0Yi1jRWhFLTZ3NmRVOHNCWkRZWTBiNVdlWUQ5TnV6Q2dYN29lcTJnZGczMFhUY0NkYzg1QjdXSE9TSG9jbHkwTW52a3RpUV9pLTdpVWp3Zw?oc=5",
+      "is_relevant": true,
+      "relevance_score": 90,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "mentioned",
+      "products": [
+        "cigarettes",
+        "cigars"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "How Big Tobacco flooded the FDA with public comments to kill a menthol cigarette ban",
+      "is_translated_en": false,
+      "title_pt": "How Big Tobacco flooded the FDA with public comments to kill a menthol cigarette ban",
+      "summary_en": "How Big Tobacco flooded the FDA with public comments to kill a menthol cigarette ban The Examination",
+      "summary_pt": "How Big Tobacco flooded the FDA with public comments to kill a menthol cigarette ban The Examination"
+    },
+    {
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR",
+        "EUR",
+        "WPR",
+        "AFR",
+        "SEAR"
+      ],
+      "query_used": "flavored tobacco OR menthol cigarette ban regulation",
       "title_original": "State-Level Flavored Tobacco Bans: Are They Working in Youth?",
       "snippet_original": "State-Level Flavored Tobacco Bans: Are They Working in Youth? Penn LDI",
       "source": "Penn LDI",
@@ -9920,6 +10162,47 @@
       "title_pt": "Australia’s Backwards Nicotine Policy Leaves Cigarettes Legal and Safer Alternatives Restricted",
       "summary_en": "Australia’s Backwards Nicotine Policy Leaves Cigarettes Legal and Safer Alternatives Restricted Vaping Post",
       "summary_pt": "Australia’s Backwards Nicotine Policy Leaves Cigarettes Legal and Safer Alternatives Restricted Vaping Post"
+    },
+    {
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR",
+        "EUR",
+        "WPR",
+        "AFR",
+        "SEAR"
+      ],
+      "query_used": "flavored tobacco OR menthol cigarette ban regulation",
+      "title_original": "Tobacco Companies Flooded Federal Comment Process That Stalled Menthol Cigarette Ban",
+      "snippet_original": "Tobacco Companies Flooded Federal Comment Process That Stalled Menthol Cigarette Ban Rutgers University",
+      "source": "Rutgers University",
+      "source_url": "https://www.rutgers.edu",
+      "published_date": "2026-08-25",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR3dhNElrY1ExZUkxeEhrTzNVTk1FTWFPb0Izb1VqQWRsS2ExWDh2SGlVV0xQQ2otemc1SEE4M0tCenhjU3lqM2NoNjcyVUU0WllLUFVCdm9zLTgtNThGQlRILWhYS0l4LWF3bWxoVUlTZVBFNHh0NjZ6WmQ3Z1dLekxEQjZxNnNuSmIzejU4Z3g2ZzdJM1kyNGtvY1ZPdWNUNzR3VWU2ZjZ1c0Fu?oc=5",
+      "is_relevant": true,
+      "relevance_score": 90,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "mentioned",
+      "products": [
+        "cigarettes",
+        "cigars"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Tobacco Companies Flooded Federal Comment Process That Stalled Menthol Cigarette Ban",
+      "is_translated_en": false,
+      "title_pt": "Tobacco Companies Flooded Federal Comment Process That Stalled Menthol Cigarette Ban",
+      "summary_en": "Tobacco Companies Flooded Federal Comment Process That Stalled Menthol Cigarette Ban Rutgers University",
+      "summary_pt": "Tobacco Companies Flooded Federal Comment Process That Stalled Menthol Cigarette Ban Rutgers University"
     },
     {
       "scout_type": "country_targeted",

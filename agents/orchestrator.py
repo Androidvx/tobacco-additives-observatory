@@ -291,7 +291,12 @@ def _merge_with_history(
     hist_kept = 0
     for art, is_hist in combined:
         iso_bucket = art.get("country_iso3") or "GLOBAL"
-        limit = 30 if iso_bucket in ("GLOBAL", "EUR") else max(1, max_per_country)
+        if iso_bucket in ("GLOBAL", "EUR"):
+            limit = 30
+        elif iso_bucket == "USA":
+            limit = max(20, max_per_country)
+        else:
+            limit = max(1, max_per_country)
         if per_iso_counts[iso_bucket] >= limit:
             continue
         per_iso_counts[iso_bucket] += 1
@@ -611,6 +616,45 @@ def build_country_recent_alerts(
     return grouped
 
 
+def _load_us_subnational_news(min_date: str = "2025-01-01") -> list[dict[str, Any]]:
+    """Load state/local/litigation news collected by us_subnational_agent into Radar format."""
+    us_path = ROOT / "agents" / "output" / "us_subnational_latest.json"
+    if not us_path.exists():
+        return []
+    try:
+        data = json.loads(us_path.read_text(encoding="utf-8"))
+    except Exception:
+        return []
+    out: list[dict[str, Any]] = []
+    for key in ("new_litigation_items", "new_ordinance_items"):
+        for it in data.get(key) or []:
+            title = (it.get("title") or "").strip()
+            pub_date = (it.get("published_date") or "").strip()
+            if not title or not pub_date or (min_date and pub_date < min_date):
+                continue
+            out.append(
+                {
+                    "scout_type": "us_subnational",
+                    "target_iso3": "USA",
+                    "target_name_en": "United States of America",
+                    "target_name_pt": "Estados Unidos da América",
+                    "language_code": "en",
+                    "language_name_en": "English",
+                    "language_name_pt": "Inglês",
+                    "language_native": "English",
+                    "who_regions": ["AMR"],
+                    "query_used": f"us_subnational:{it.get('topic', key)}",
+                    "title_original": title,
+                    "snippet_original": title,
+                    "source": (it.get("source") or "US Subnational Monitor").strip(),
+                    "source_url": "",
+                    "published_date": pub_date,
+                    "url": (it.get("url") or "").strip(),
+                }
+            )
+    return out
+
+
 def run_radar(
     selected_langs: list[dict[str, Any]],
     max_per_lang: int = 6,
@@ -666,6 +710,8 @@ def run_radar(
                 selected_countries.append(ea_j)
                 seen_scouts.add(ea_j["iso3"])
     country_scouts_run = len(selected_countries)
+    if country_mode != "none" and (not country_isos or "USA" in {x.upper() for x in country_isos}):
+        raw_items.extend(_load_us_subnational_news(min_date=min_date))
     if selected_countries:
         with ThreadPoolExecutor(max_workers=6) as cpool:
             cfutures = {

@@ -1,19 +1,19 @@
 # Global Observatory on Additives in Tobacco and Nicotine Products — 20-Language Regulatory Radar
 
-- **Generated at (UTC):** 2026-12-21T18:32:27Z
+- **Generated at (UTC):** 2026-12-21T19:04:57Z
 - **Monitoring Window:** `>= 2025-01-01`
 - **Classifier Mode:** `multilingual_lexicon`
 - **Taxonomy Baseline:** Oliveira da Silva & Bialous (*Tobacco Control* 2024; doi:10.1136/tc-2024-058622)
 - **Active Language Scouts:** 20 / 20
-- **Mapped Jurisdiction Coverage:** 47 / 63 (country scouts run: 65)
-- **Total Classified Items:** 332 (merged history: 136)
+- **Mapped Jurisdiction Coverage:** 47 / 63 (country scouts run: 1)
+- **Total Classified Items:** 339 (merged history: 323)
 - **Potential New Jurisdictions Flagged:** 16
 
 ## Coverage by Language (20 Scouts)
 
 | Code | Language | Native | WHO Regions | Items | Status |
 |---|---|---|---|---:|---|
-| `en` | English | English | AMR, EUR, WPR, AFR, SEAR | 188 | ok |
+| `en` | English | English | AMR, EUR, WPR, AFR, SEAR | 195 | ok |
 | `zh` | Chinese | 中文 | WPR | 14 | ok |
 | `hi` | Hindi | हिन्दी | SEAR | 4 | ok |
 | `es` | Spanish | Español | AMR, EUR | 13 | ok |
@@ -43,10 +43,10 @@
 | `IRL` | Ireland | `potential_legislative_change` | 8 | en | design_sensorial, packaging_labelling | `enacted_in_force, proposed_bill` | Ireland Bans Nicotine Sales to Under-18s (2026-12-18) |
 | `GBR` | United Kingdom | `potential_legislative_change` | 5 | en | design_sensorial, packaging_labelling | `enacted_in_force, proposed_bill, litigation_challenge` | Vape Club Offers Retailer Guide as UK’s Generational Ban Nears (2026-12-18) |
 | `BRA` | Brazil | `potential_legislative_change` | 5 | en, pt | design_functional, design_sensorial | `litigation_challenge, enforcement_update` | The Attorney General's Office (AGU) defends an Anvisa resolution before the Federal Supreme Court (STF) that prohibits additives in cigarettes (2026-12-17) |
+| `USA` | United States of America | `potential_legislative_change` | 11 | en, it, zh | design_sensorial, sales_ban | `enacted_pending, enforcement_update, enacted_in_force, proposed_bill` | Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027 (2026-12-17) |
 | `KOR` | South Korea | `new_jurisdiction` | 7 | ko | design_functional, design_sensorial | `enforcement_update` | Full-scale management of harmful substances in cigarettes... “Regulations should be expanded to include additives and new products” (2026-12-15) |
 | `ITA` | Italy | `potential_legislative_change` | 4 | en, it | sales_ban, design_sensorial | `enacted_in_force, proposed_bill` | Petition · No to the ban on the online sale of e-cigarette flavorings. - Italy (2026-12-14) |
 | `VNM` | Vietnam | `new_jurisdiction` | 10 | hi, vi | design_sensorial, sales_ban | `enforcement_update, enacted_in_force, proposed_bill` | E-cigarettes: Which practices are strictly prohibited? (2026-12-14) |
-| `USA` | United States of America | `potential_legislative_change` | 7 | en, it, zh | sales_ban, design_sensorial | `proposed_bill, enacted_in_force, enacted_pending` | California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products (2026-12-13) |
 | `CAN` | Canada | `potential_legislative_change` | 6 | en, zh | design_sensorial | `enacted_in_force, proposed_bill` | Quebec Flavour Ban Shows No Significant Short-Term Vaping Differences (2026-12-12) |
 | `NZL` | New Zealand | `new_jurisdiction` | 2 | en, fr | design_sensorial | `enforcement_update` | New Zealand: The “Nicotine Sweets” campaign denounces the sweet flavors of e-cigarettes (2026-12-12) |
 | `ESP` | Spain | `potential_legislative_change` | 4 | es, zh | design_sensorial, sales_ban | `enacted_in_force, enacted_pending` | Spain's flavor ban also applies to nicotine-free e-cigarettes. (2026-12-10) |
@@ -100,202 +100,202 @@
 
 ## Top Classified Regulatory Updates
 
-### 1. [JA] Image 7/7> The first capsule in the "Black" series! "TEREA Black Mint Pearl" is now available from "TEREA," the tobacco stick exclusively for the "IQOS ILUMA" series.
+### 1. [EN] What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus
+- **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `litigation_challenge`
+- **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
+- **Source:** WSYX (2026-12-21) · [Link](https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ0hUMXE0NE9FSjF6c3ItZ1YtT2VKWVBxX2NtZm4wMjY5QWhNdW1wMW93SlpSVl9lWGJidm1JQUhQX0twWEVWZjFaSmhoeGxOWnFhanBTT2didWJ6RmpsR0dMYVhybmZVSGsya1A5eEZKdHNVZHNzQW5XRzVXajFaUmp0TG5VaFJvSDg1MGNrZ2NZaDVucjBjaUpBcHFuVk84c3dLam5sQThfelZCYkR4ZWZSVTIwb092c2MtQlR2dWQzWG5jV25LdFBselBfdzhMUld5WjRpX3JaZ0V2eG9HZE1WanlQVUZadWVpVkZSLXhOaC03bXhicU9zMlZaNXBj?oc=5)
+
+### 2. [EN] SF Cracks Down On Online Sales Of Popular Flavored Nicotine Pouches
+- **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
+- **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `nicotine_pouches`
+- **Source:** Patch (2026-12-21) · [Link](https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTZPU0JWem5BOWoxTGNZbVFBM0FjRnIxY3NPUUpxbWdmOWJqNkxDdW8wSzNYSlVqcXA5RXlwZTVjb3FidGtPM2NoWGdkLWtPWFZvZVVTMjhSVjZ0Z1BFWFBUYlJaTnIyQ2xZbFU2VDJrck96RTVoWGZmWWRQc1lfeTBfNTdJTVdCNERCdUFYamtlMVd6ak02bExtSGFTaUFFYnBPampOc9IBwAFBVV95cUxOaVNER1VZUHB3RUVVZWNyX2V6dlVaUGxtT24zbV9yM2dacEFhdnl5SmExeTdKdUFXLWxPbVVJa01FSWRMeFZqeTg0a2owNkd0TW1VXy1jVE8zLXJNVzZuTmJYRHF5TUVHQnI2Q0JrVnBnMTBHS2FRZS1jRndJQXEwY3Axeldnam9ncmhUeDd4US1DR19Fa05MX2xzMmZQMVhNSldQNm1XbTRCeGhxLU83LUNvN2dkR1l5bjJ3VGN1VWo?oc=5)
+
+### 3. [JA] Image 7/7> The first capsule in the "Black" series! "TEREA Black Mint Pearl" is now available from "TEREA," the tobacco stick exclusively for the "IQOS ILUMA" series.
 - **Jurisdiction:** Japan (`JPN`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `product_launch`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, htp, flavour_capsules`
 - **Source:** ウォーカープラス (2026-12-21) · [Link](https://news.google.com/rss/articles/CBMibkFVX3lxTE5LVExySWpJcjlyNVkxNWZmelVzMEUyVkRoR1NPX0t3bkM1NUo4Mzk4T3JaTllOV2JFQzFoaURPbjAtLW9fTUs3Sm1SaTBoNEpxcFo5SE1DODIzNFhmMHNsTmpVLTU2NVI2RVU0UTFn?oc=5)
 
-### 2. [AR] JTI continued to sell menthol cigarettes despite the ban.
+### 4. [AR] JTI continued to sell menthol cigarettes despite the ban.
 - **Jurisdiction:** Sweden (`SWE`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `mentioned` · **Products:** `cigarettes, cigars`
 - **Source:** Tobaksfakta (2026-12-20) · [Link](https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWZWRWJBcHh1MmtZREFIdjJ2clI3NHBzZkJWcGVEby1vMnozSkVhZHp1czRzNmZ4aUNnZWt3OWhmY2RXNUNmWlljbm9XX3N5ajhXS0JMRmdCdUFDSXhQTV9hMVNLMmVPZk1FcHBOTTZ4aTF6TjQyVlA4RDVLSTFCNjhaMXB4QQ?oc=5)
 
-### 3. [EN] Principle of cost reflectivity for electricity bills and fuel prices but not for economic consequences of tobacco and alcohol
+### 5. [EN] Principle of cost reflectivity for electricity bills and fuel prices but not for economic consequences of tobacco and alcohol
 - **Jurisdiction:** Sri Lanka (`LKA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `proposed_bill`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** The Sunday Times, Sri Lanka (2026-12-20) · [Link](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY1J6MUtQNkJXMjZjeUZFbEd5bmtZbUlsZHpuV0thSlZlX3dwUTI5TzJaRTBwVjRkZFVjbG1YZE9HcDl5bEhIVi1BNUFfd3RIalY4eDBFWWZaSHkzTmttVk4tbnZWSmp1YVlsWmg1NllvRVZmSG43MXlnWUMzcXhjZjJpMVNwTHhHTDBBem1JVXlQbXQ5MmRqQWdLb1hNY1NKSGw5UF9mU21tYzR4dHpWV1BrQjRpbkFmNmVmX192Z3FYaVNscFBvdDVXWWViNUp2aVRELU1FME9ES0FGQXVMVklFaTd0TElUbXduc0dsd2lXWUhHRHJFemhweTlUQ0gxLXQ2dWMwZGJ2c2c?oc=5)
 
-### 4. [AR] A new study confirms the appeal of flavored nicotine products to young people - Facts about tobacco
+### 6. [AR] A new study confirms the appeal of flavored nicotine products to young people - Facts about tobacco
 - **Jurisdiction:** Sweden (`SWE`) · **Delta:** `known_jurisdiction_update` · **Stage:** `litigation_challenge`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** Tobaksfakta (2026-12-20) · [Link](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGs5Sk5GbmxaOHp0Ni13VEs4VTFmNXhGQ0w4bG83ZEFwZkVaOGtueV80eHQzNVFMMmpCSFdHcUVyQ2tUeXVxTHp1dDJpX0d4dXlHUl9FMDEyWXFpSzg5NDREX0tzNjcyV05rNjJuQUdQWFFpeEJ3cmtPRl9RRTdVM0dKa0VKbXE1dFU4TDNhcXdsOEl0SGYxSnZaVEIyT1RHa2c?oc=5)
 
-### 5. [EN] Vape Club Offers Retailer Guide as UK’s Generational Ban Nears
+### 7. [EN] Vape Club Offers Retailer Guide as UK’s Generational Ban Nears
 - **Jurisdiction:** United Kingdom (`GBR`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** Tobacco Reporter (2026-12-18) · [Link](https://news.google.com/rss/articles/CBMiowFBVV95cUxQa29pMGh0b2hRZFlQNlFkMjV2QkVZZ0lQQjIwVkF3elR6U0wzbTk5aWEwbUNoanc0VTRTSWxzN2tsUUEwWDUzWVpOc3l5aUxZZ2VqT21fUjMtMWtmMzI3RDZKVTdSVGhVbTlsOFlqRGpIUDQ3R1VheTlVTUpxbzMyNnB3R3hoWnA1cy13MmNJNUItMllZRVE3NEFrRGZVcUZEaTk4?oc=5)
 
-### 6. [EN] Ireland Bans Nicotine Sales to Under-18s
+### 8. [EN] Ireland Bans Nicotine Sales to Under-18s
 - **Jurisdiction:** Ireland (`IRL`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** Tobacco Reporter (2026-12-18) · [Link](https://news.google.com/rss/articles/CBMihwFBVV95cUxQdW1zVGM5WjhJbmtCeTU5YVRMUE5GS19pT2o2NGdiUVdkckVyQXNSUS0xbk5DWkhYU29rV1RYSko4SjNJcmstQ0ptcUhJa3V5eGRIeGNNV29sNGwyRElzT25mRUNIQjV1ZXRFMlYyX0NVOGljRnROeEdyNGhoVl9majFYNF8zZDA?oc=5)
 
-### 7. [PT] The Attorney General's Office (AGU) defends an Anvisa resolution before the Federal Supreme Court (STF) that prohibits additives in cigarettes
+### 9. [EN] Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027
+- **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_pending`
+- **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
+- **Source:** KATU (2026-12-17) · [Link](https://news.google.com/rss/articles/CBMirwJBVV95cUxPOW9MXzhuRXB2MG1GaVlQU2lJQmxXNjlKbk5vVTNqUlJod1JISUhzTWdJSjlpdEJOWll4eGVqdjBpZDR6LUNJX3BNZHpISlA2anZEek9qbmJVUDE1V1A5cjBuMzAyMjQ4aGVTRVpFSlhpREl2WENQZThqZVpCa19YTGxNbUZOeWxlYmtOcWY1UUpTWHBuVmFMSjRybWxZOVgxQmhRVVRvWkNqalFSTkZMY0tCbGs0RHZwOEIxQVN1TENSNzVUZy1FSTNmMzc1eDR2ZGFTYUdJMWgwcjN4cmd5TGlscGJGVTUyb0VsdmkwQ1Vqd3V3V0JXbEk1S1JSM2xkN0dTdG1Uc0NPWEZERlhYbGplUFFLTXRrb3U2a3BCa0g5N0NhMXd4blEtLUJMYm8?oc=5)
+
+### 10. [PT] The Attorney General's Office (AGU) defends an Anvisa resolution before the Federal Supreme Court (STF) that prohibits additives in cigarettes
 - **Jurisdiction:** Brazil (`BRA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `litigation_challenge`
 - **2024 Taxonomy:** `design_functional` · **Menthol:** `none` · **Products:** `cigarettes, cigars`
 - **Source:** O Cafezinho (2026-12-17) · [Link](https://news.google.com/rss/articles/CBMirgFBVV95cUxONjc0a2NaNnpZVGtaelZHNGllZ215S1hOeHRpX19JdW9aZFZ0V2FndVU1am5LYnFSek1tejdicms2R3N3Q3A4VHUxV1dCQXdFcldnVVk4WV9qTkNRRnNzcTNmbVkwZGNRamtXdU42dnVfT0dEcXoyNU9Dc2Z6OWNCS3pJM2ZIUndEbG5EQWtMdjBZWFVLOXl6TnFudl9NcW1VbENmRGxGTk9qdnVsdkHSAbMBQVVfeXFMTVh3eTZrNVFjT1lCZ1d0eEI3dkptU0UwWmxIZWRNVFhMeFJlTzhHZFFEaS1HM3JhNmx1ckR3V1doeUgzenVWT20yRUM4SDlVUlNyUUd3UnVxV0N1akZSakExSm92dTNGbXNqT0lfWmo5RHdUOWl4M05OOEc4Y0Fzb2JwQjZ6Y3RVYl9pdlNZNEZUa1ljbGstazV2TUVlRGNhYjE3RjA5NjNLd3l6cHdheUN6bGM?oc=5)
 
-### 8. [PT] STF suspends judgment on cigarettes with additives for conciliation attempt
+### 11. [PT] STF suspends judgment on cigarettes with additives for conciliation attempt
 - **Jurisdiction:** Brazil (`BRA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `litigation_challenge`
 - **2024 Taxonomy:** `design_functional` · **Menthol:** `none` · **Products:** `cigarettes, all_tobacco`
 - **Source:** Notícias STF (2026-12-16) · [Link](https://noticias.stf.jus.br/postsnoticias/stf-suspende-julgamento-sobre-cigarros-com-aditivos-para-tentativa-de-conciliacao/)
 
-### 9. [EN] 89.3% back proposed tobacco ban for next generation
+### 12. [EN] Crystal City Council approves restrictions on flavored tobacco sales
+- **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
+- **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
+- **Source:** kare11.com (2026-12-16) · [Link](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnlmVWlVWXFzVXA0M2FTTlBzYmh6cS1qQnJuMmhvdlpqMFRFM2d1d2RfNEpLcmRnNVR2YUZZSmxNVUNJVDVGVDUxNjdhZ05GdElsY3dRaXZzMVh3MmNoTjJSaVFTNmtZUHdFd1hiOVFfOEljTGhNY3F1c1ctM1NZVjhacmVBcTA4THN6RUJ3ZXhwTWNsclZGTTVDOHBQQnd3dk1zV1h1TnI5WW9TZ19jSUxnMnk2cXpLdGpsTEdLMzc2QzVmVUxiN2RZd25uT3lkWm92UnFNaUtnVnpoTHJZeQ?oc=5)
+
+### 13. [EN] 89.3% back proposed tobacco ban for next generation
 - **Jurisdiction:** Sri Lanka (`LKA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `proposed_bill`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** Daily Mirror - Sri Lanka (2026-12-16) · [Link](https://news.google.com/rss/articles/CBMipAFBVV95cUxON1RfUnJMV2h0NnBJYmN1b2dFeVlMbW5DUWFlUlJFaFpSTDNIU1ItTkRkUDNJQlh3M21nS1VVSmd6VTRGRjNlcVJPS3JpNmE5Nm9EdkJNYzVPVWUxc3hDY2pqdnJCTmpyUWRXUHZ6d19wWVliLUtjMDhYOVpBWEdQY3F1alJLZzU0TVpzT0Jna1diMHR4NzB5bkhkcUQ5cHVrWHJPMg?oc=5)
 
-### 10. [PT] At the Supreme Court, a lawyer questions the settlement on cigarettes, and Toffoli responds: "disloyalty"
+### 14. [PT] At the Supreme Court, a lawyer questions the settlement on cigarettes, and Toffoli responds: "disloyalty"
 - **Jurisdiction:** Brazil (`BRA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `litigation_challenge`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars`
 - **Source:** Migalhas (2026-12-16) · [Link](https://news.google.com/rss/articles/CBMisAFBVV95cUxOV2c3My1Gd1I4SzF2TVptM2VoUHZqRlZyS2xSSzhmSHBGeld1TU5nRTVEd013VzY2cjBWNW9TQktBSVp4ODlBcU1xdm9oU0NZb25BN0lGVVhFVEd6Z1ZyYk5zVDI0TnRfdzV3V3pTRzNON0NxdFN4cTdoTUc5TnU2X2pGS3dnY1QzQkJQeDZId2dkSGZNMjFqVXlTUm1jOTdtZl9vcEpOamlhSzdIbXU3dg?oc=5)
 
-### 11. [JA] [Refreshing grapefruit that bursts and spreads] The new "Sentia" for IQOS ILUMA has been released! A total of 21 brands with menthol capsules for 590 yen
+### 15. [JA] [Refreshing grapefruit that bursts and spreads] The new "Sentia" for IQOS ILUMA has been released! A total of 21 brands with menthol capsules for 590 yen
 - **Jurisdiction:** Japan (`JPN`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `product_launch`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `mentioned` · **Products:** `htp, flavour_capsules`
 - **Source:** MonoMax web (2026-12-15) · [Link](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZZEVBRUtmU1FESVNiUDd2UkdISjFSdXJ2d29jd1VqdVU4QjRMVmltblBTR0ZUVXdvTmdOalJaU2o3Mk8wVll4U2c1UQ?oc=5)
 
-### 12. [KO] Full-scale management of harmful substances in cigarettes... “Regulations should be expanded to include additives and new products”
+### 16. [KO] Full-scale management of harmful substances in cigarettes... “Regulations should be expanded to include additives and new products”
 - **Jurisdiction:** South Korea (`KOR`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_functional` · **Menthol:** `none` · **Products:** `cigarettes, cigars`
 - **Source:** 이투데이 (2026-12-15) · [Link](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiNm5HMEhrNnZRaEV6UmRIcDIxVnNReTNsekJCV2dkTmpQOFdTczhCR1BCTFFFejJVd1Iwd0hsa0xkU0tpUUs0QXFGcWRuay1NSU9KcA?oc=5)
 
-### 13. [EN] Vaping - International Vaping Bans and Regulations
+### 17. [EN] Vaping - International Vaping Bans and Regulations
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** Britannica (2026-12-15) · [Link](https://news.google.com/rss/articles/CBMikwFBVV95cUxNb0s5cVFqTkhRaWMzdHkybXhBWGJ4VDdkWlE2SGxickFIQkV0Wl83V2pPMFNPXzhZaE5vX09VNy1FdS14VTNrQ2pUZHItV0tINHhtSk1aZXMyMHJieHBVbUx2ZDBmVUhQSUVPRDE0TU5qLWdFcjV0RUJiSXdQTHU4YnR2alN4WWFBeHdLNzI2QnZGU3c?oc=5)
 
-### 14. [TR] Beware of the flavor trap in e-cigarettes
+### 18. [TR] Beware of the flavor trap in e-cigarettes
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** Türkiye'de İş Dünyası (2026-12-15) · [Link](https://news.google.com/rss/articles/CBMijgFBVV95cUxNcDhGUFc2OXVRWGpFY09iTk9saS1WS2ZUWkh1Zkx6RWRVbHhWVVBGRHpuYVpudFdoR3I4X1dSdDBZU2dBODloZEcxVTJOc2FhdHF5M1YxU3JTSWRCUVdsRlZRRFkzSTRURjhjNDV6VG1wZnVqMU9UallRVU50MFBNeG5qT2tWNGtiUmNobUxR?oc=5)
 
-### 15. [IT] Petition · No to the ban on the online sale of e-cigarette flavorings. - Italy
+### 19. [IT] Petition · No to the ban on the online sale of e-cigarette flavorings. - Italy
 - **Jurisdiction:** Italy (`ITA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `sales_ban, design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** Change.org (2026-12-14) · [Link](https://news.google.com/rss/articles/CBMimwFBVV95cUxONXpKWWRqMFd2bmxWelIwVGM4RWg5Q2pqNDdUdDdDNXB0Y1cxQnJzQVgyb1ROMjRGOUdETU9Va3FQQmRIUUNELWZCY2RTUlJoNzFqckNBeGR0ZFRrM2lqbkNjOHJqNE1FRjgtUkxDZjItY3ZXTm1ocER1dHBhT0tlMl9qSEMtaTR1bkxtbzVPejNXVHV0M21veHRITQ?oc=5)
 
-### 16. [JA] "Fresh Menthol" for glo Lucky Strike, and a refresh of the three main brands
+### 20. [JA] "Fresh Menthol" for glo Lucky Strike, and a refresh of the three main brands
 - **Jurisdiction:** Japan (`JPN`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `product_launch`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `mentioned` · **Products:** `cigarettes`
 - **Source:** Impress Watch (2026-12-14) · [Link](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBScUF4b21DUHFtblpkbkxIX3hFUXhoUW1jRzhtSEIzYU80b2tpcERiUnFnYVJmZWYzejF4LTI3OEpka0FyV2c2bEY0amp4LTc2emZpRGxKdEF6ZVJWSjlmMDFUV3Y?oc=5)
 
-### 17. [HI] E-cigarettes: Which practices are strictly prohibited?
+### 21. [EN] More taxes on gambling and tobacco? “Bleagh,” says one top Colorado lawmaker.
+- **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
+- **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
+- **Source:** The Colorado Sun (2026-12-14) · [Link](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnhNNmcwNWdCcG81WmtYMDVHM3ctNDAxcVI3cEdnSVljVXB3NTRiVS1oNWEwVFp6ZUprdVRDSGtpYkJVVExOZ01la1ZTV2hqNThkZ2xuNDBHeS1uTWM0UlJZZFJ5eUxrcEotUjlCS2EtNGpiLURIRGhlZVp4NmxDX0lXUEZETE9leGJXOG4xYVIwZld2WDNpcGpLMFhoaG9XSkwwM0ZPSFliMjVE?oc=5)
+
+### 22. [HI] E-cigarettes: Which practices are strictly prohibited?
 - **Jurisdiction:** Vietnam (`VNM`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** Vietnam.vn (2026-12-14) · [Link](https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRDRLczVIMDJfTDg5OTViVzF3eUFEYWJkYTgybzdJYXhZbUdTMklyQXVWLXotNlRMREJFdzExR3UzV3hWdWowdWYwTGZBaGVwU2VXN3A3Mk9VTmN2bFNqbEExSFB5X2xTa0wwVFRhXzFTb00zYWotR05laWJRMHc?oc=5)
 
-### 18. [EN] California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products
+### 23. [EN] California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products
 - **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `proposed_bill`
 - **2024 Taxonomy:** `sales_ban, design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** MultiState (2026-12-13) · [Link](https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2xHdlVrbXZnaTdwQ2VPUDNsVW1rak5fQTJRVUZaUGI1MzFrZVRGMTZMbXZMUlF2XzdVTUVvUjZwN1BRcHJ4LW1kQ3VxNVpNNnVMUzNlNkZJOFJGRGZ6T2hhLXluemJCeERLODdES0xUTC1KN1BGUmJISld3bTFUQ0UzbXBsRVZBb1p4b1NMRQ?oc=5)
 
-### 19. [EN] Nation’s first cigarette filter ban coming Jan. 1 to Santa Cruz County, city
-- **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
-- **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars`
-- **Source:** Santa Cruz Local (2026-12-12) · [Link](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORnJxbl9DNE05b2ZjYmRZQXBDb0d3Tnl5akRUcktKYW1IODFseFN3SHg3LTBnQWZQWFRkMm1UR1BmQVlCWkR2Z09kYWpTWm0tbkFtN0ZIX2l4MnRrQ3VWV1VRbGRiNVh0amJPcVIwOGRBaHU2WEJnd1BOOWFHV1R6eVoxWXhZMnpPMkZvbEQ3RlA3ZjhFbnc1UmdTRVQxaHphazAzdVhMVHk?oc=5)
-
-### 20. [EN] Quebec Flavour Ban Shows No Significant Short-Term Vaping Differences
+### 24. [EN] Quebec Flavour Ban Shows No Significant Short-Term Vaping Differences
 - **Jurisdiction:** Canada (`CAN`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** Bioengineer.org (2026-12-12) · [Link](https://news.google.com/rss/articles/CBMimgFBVV95cUxNc1luLTBCdUtSWHhYeUxoM1hmT0VqOVhPWTA2YjhxblViNC10U1pfOVNwbC00OTA4MzJZZDBUZk5sNG41LWRLbFZFVDlEUThaYkdXSTZSUzlyTjA1a0lxLUxVcTJBb2JjNDlURFJJRkhuNXRJcXV3MnJhbldZNUhpV19YWUg3NXBaUGtfbXV2X3hmNE9aRkQyX2tR?oc=5)
 
-### 21. [FR] New Zealand: The “Nicotine Sweets” campaign denounces the sweet flavors of e-cigarettes
+### 25. [FR] New Zealand: The “Nicotine Sweets” campaign denounces the sweet flavors of e-cigarettes
 - **Jurisdiction:** New Zealand (`NZL`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** Génération sans tabac (2026-12-12) · [Link](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTjU5V1RkZ0RKOEtTZ1dMUmNkb1NZbnIzajJwS2Q5WUJkVmpJOTd5M180NDRBT18tMkY1V2lKZ1QtNG05YTlPZ3FRdWtYbXpsUm1ndnBadklyWWRRd3o4bFNKMnNSX0dnM0VXOFhSamhfaHI0cmNWb0tUVmZGMldfZjBwSlNLWE5rR0FJME1oT1gxRno3dHNTcXRxUlBrSkxkbVRjalpBRkV1bW1ZSlNZVk1LSVBYa0h4NDZvUWFtVFJUUy1mdklXRXZXLWNkQVFSX3ljbGZGaTFuQWNrLUtubmxidENpM2pQd2ZYeA?oc=5)
 
-### 22. [EN] THE LEGAL CIGARETTE INDUSTRY CONTRIBUTES RS.74. BILLION TO SRI LANKA’S ECONOMY AND RS.181 BILLION IN TAX REVENUE, NEW OXFORD ECONOMICS STUDY FINDS
+### 26. [EN] THE LEGAL CIGARETTE INDUSTRY CONTRIBUTES RS.74. BILLION TO SRI LANKA’S ECONOMY AND RS.181 BILLION IN TAX REVENUE, NEW OXFORD ECONOMICS STUDY FINDS
 - **Jurisdiction:** Sri Lanka (`LKA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `proposed_bill`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars`
 - **Source:** Gossip Lanka News (2026-12-11) · [Link](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcTZkNWZxbEVOcE5jQ0hEa25lZ1hseVNzOTZJTFl3eHlVQWpSMXEzbUU1SmdDN2pGb3MyY0RHVVRkX3Z3TzhzeHdJUTBObVB6aDUtZWxSOTRlN1haUU5UNm9fQU9qVGxyY0ZvYmQ3aEZsMFhJZjlVd3dEN0xBZ3EwLTlFSQ?oc=5)
 
-### 23. [FR] VAPORESSO launches the VIBE PRO: a 2400 mAh rechargeable pod featuring DUAL MESH technology, for longer vaping with more flavor
+### 27. [FR] VAPORESSO launches the VIBE PRO: a 2400 mAh rechargeable pod featuring DUAL MESH technology, for longer vaping with more flavor
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `product_launch`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** Vaping Post (2026-12-11) · [Link](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbWs2ZUg5UmxWMGRtYndIeFByY0xPVnRaMl9NSEw4bnM1b3N5XzBwdjZXbWJPblN2RVJLVTNMRFNsZ2RJWnQ3TFlkdkFLa0JYTEt5TXpCalYya3NaU29uYW5waUloX3dGa0RKUmNyUU1zeUxiOXUzVHctWkV1Q2JyNnYydExSQ2lRbjY5cFpnZWpvMWk4MEE2NVRVUVNqMERiMFJuWWF3Zk1FUzhNc1hMZmN5OXpKRU5tMUQ5NWlhcG1FU1k4MkdSVDctM21hYTExdVNpSVNpZ3o1bFpMUU5ma0xjSnJRd294SVI2T0xVYkwwNGpPY0lIS2JEWQ?oc=5)
 
-### 24. [EN] U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry...
+### 28. [EN] U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry...
 - **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** 2Firsts (2026-12-10) · [Link](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYUJxNkRiYnZpa3lDZm5IckpZMlZRUGlQTlVRNlZBLXZFR3d0QzQxNVlOMDAxMjJKSnVGbXFHdjVudVVaWlQwaDZ3dloxMmFPU1hTWG5QQjI0cWlGMWU1U21KTjNtY1hUUWJQc3d6d1duOHltOEFNZllQbDVhWTBraXMwMm1pZFFIRjZ1M1lOREp4WUdsSmQxS0xYRUh4YXVvN0NEUnlKT1h5bXBMVlRGUF9zclk0dm9mdmM4R09ZU2JNMU1HWk1xWmE5OXdNTmRmOGFXVlY0aDJmSURXYVhmeUE0dzl2blpkenRLOUdMdVBCTmQzeE5tSHR3ODV2ZzgzTWlKaElXVEplcUp1TngyOUhKRDRCOWNSd0VJSHhObXBxTWk4Y3dEdTYyd25RU2tPUmpDUjhlSWo5eElJTENuSnRySzRnZ3UzT2JQVWRPcFVhUQ?oc=5)
 
-### 25. [ZH] Spain's flavor ban also applies to nicotine-free e-cigarettes.
+### 29. [ZH] Spain's flavor ban also applies to nicotine-free e-cigarettes.
 - **Jurisdiction:** Spain (`ESP`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine, e_cigarettes_nicotine_free`
 - **Source:** Vaping360 (2026-12-10) · [Link](https://news.google.com/rss/articles/CBMifEFVX3lxTE5XSTIxY050WlVZbkV6WktNb1FWMDlXekZ2Ry1CT0ZBbi1yT3ZLSTloX2VERnA2NVFGNFBncmF2OW9Mdnlwd2Q2VzZfemJhU09SVU96UlE4V2ZhbXNhM1lKZHdIbFpiZGV1ZXhHWU5YUGJvaHpBemtJRHRaUDI?oc=5)
 
-### 26. [ES] The ban on flavored vapes arrives in Spain to curb their use among teenagers
+### 30. [ES] The ban on flavored vapes arrives in Spain to curb their use among teenagers
 - **Jurisdiction:** Spain (`ESP`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** Qué.es (2026-12-10) · [Link](https://news.google.com/rss/articles/CBMid0FVX3lxTFBqYVFMTUVlbjlWZDRRQksyelFUT0F5dnN3ejcxRllmOUpWN3FyMFJDUjYzQWpEaXZlWkd0bnE5Ukdqa2hLZWZpcFAxdzZZdDhJNWlsMjhsUGFSaFdNN2ZyWEJka1hYTUtycmUyZVJpOHkzMFdybmpv?oc=5)
 
-### 27. [ZH] The U.S. Government Accountability Office (GAO) has released a report on e-cigarette regulation: The proportion of import declarations from China has decreased...
+### 31. [ZH] The U.S. Government Accountability Office (GAO) has released a report on e-cigarette regulation: The proportion of import declarations from China has decreased...
 - **Jurisdiction:** China (`CHN`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** cn.2firsts.com (2026-12-10) · [Link](https://news.google.com/rss/articles/CBMilgNBVV95cUxOaGV4VFpuMFhNT1FFWldSakx1LWExOFdYWkdhdGRncDB6MDY0aFNyQy1HRDNOM240bzhFaGtUV3pZN09ydWlWcTZYcDVTOXhISW1vUVNzZ0l1aGJPWHNlMDNGZFM4ckZhNENoRGhpb01udVV6VHU4ZERKT1pvM3RUcXUyYnBfLXNZVk5ubE84S1BhakRPRnlLRzJDUEViZGlyNExRb2liRTZpRHEyVmt3Z0NqN045UGhaWktXYm9lTUlzREhNZEE1a1Zod0JxMnFiS2dyOV9HLUczT1FSNF8wRk5JbWlHUW9PRjN5eTUxcDlPemxPb1hQZFpEVnJ6cDg1amhZNXdUZVIzdEVBZ1hUMGdGdmdJT2cyMXRUbEoxTGlta01zWkNlb2g2T2I3NldwR3JIekpFelhVMHlEWmh4bnVsbHh1SUE0UTZNSGtvN1hhUk90Z3Rrd1QxZFlKUThrWWdPUzdhLWxBb0RXN1o2dzdaQl9QRjZpclpRN2JnWlVYRWxadjBPd01IbmYxajdHVm04dEhn?oc=5)
 
-### 28. [ES] It's now official: The government is changing the rules and, starting in 2027, will ban the sale of flavored vapes throughout Spain.
+### 32. [ES] It's now official: The government is changing the rules and, starting in 2027, will ban the sale of flavored vapes throughout Spain.
 - **Jurisdiction:** Spain (`ESP`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_pending`
 - **2024 Taxonomy:** `sales_ban, design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** Mundo Deportivo (2026-12-09) · [Link](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY1RLUHQ1NXUxcTVlYk9KYnAxdTZPLUVPbm54NkQyT2JaTFZQWjREb1BGdjUtYVFNM05fN09LOFYxRjJ1bTZUUnlUel9FSkd6ckpGZzMzZkR3X083cFR4UTBrOFlMNmFaUmQweXBWWkV2dzJMeU8wVGdqNlJXRzFfR21QQVNQdGd3SHJ5ejdaS0NWSzNOeHd1cE1YSkNic3daTFhydEN2MEVQTVJzeDFrbE5iazlueHhVeFlYSXlzRHpoY1ZucDU2Y2IybTI2NGFrUDhzdTRfZVF4a1luNmJqMHB6cXJ5dnlPVGh2RHlLWXVtQdIB_wFBVV95cUxQd0ppZEwySEM5ZUVPcnNxcHhjbk9VSnZ6TkMxbTFKN24tYzk0Y3JHMnk5LW5MOFdDX0pkanEzRi1mU1VXUUt3VW5oOVRBZER6WURRcmhDYUNKa2owcURKTEoyUDEwdnVCbnZ5M21oRUM1OWpHU0lPWkl4NmVxa2xHdUtHVFBMOG9nZVY3NC1zeUJnN25QSDdwS2puMnYzajFNcndmTzBqX2hrRVZDTkZyb1A5SmVfQ0NWTzY1ZUNSLVZsYncyLWw4dU5YY2FUQnF4VkVWVGFpUEVwZWtOY0dSV2ExUU13eTEwbXRXN3NFa3pwOHhDMmFCZU80Q0Q4b00?oc=5)
 
-### 29. [EN] Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws
+### 33. [EN] Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws
 - **Jurisdiction:** Kenya (`KEN`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `proposed_bill`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** Health Business (2026-12-09) · [Link](https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzdYN050NGhWQnVIWWxOREUwWVZBRGpiTFluZ2tfUTVyNjVLRS12NTVOMzlUX3pXNE9FTWg1QTBTOUd4MmF1cVNTRk95YnpKTHRqTElOVEtoYzJQNU10dHhDbDZocy1VWXd5NnJZVFp6Q2hza2Q3YjNiaG1iR203dXhneFMtclZvc2hLWnBMdG44Z0pkZURZS0ZIMmtiMDMwTVlCY3BER0pVSC05S21SanBhTnFDVGFrakU5dEdjOW1ROWp0SUNpd1c0akE?oc=5)
 
-### 30. [EN] Vape-Free Kids NZ unveils controversial campaign to limit vape flavours aimed at kids via Special NZ
+### 34. [EN] Vape-Free Kids NZ unveils controversial campaign to limit vape flavours aimed at kids via Special NZ
 - **Jurisdiction:** New Zealand (`NZL`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** Campaign Brief (2026-12-08) · [Link](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa3hBMmVqZkVWV3g5Zzc1UGNHZGs0cUh4YTdyVmpydFRMM0I4bjFMQjVkU19Ba19BZHRxbFgyb0EtSC0tX0ZFbjZlQ0MtMXhOSEk5aUJnMzg2WUMtLWhaN2k1UnVyN0NWc1NJSlFKUWgxT0tPVk9YdXVxb08zTFVzbS1JcUFFN3dKYUtNclVuNW9MbHRaVlFlZWtZQ1JKTnNtNFV5QVkwa3owRU9lZ3gyb3E2cG9BOEstN2dfZGJUSDNtQjg?oc=5)
 
-### 31. [EN] EU towards new rules on tobacco and nicotine: What awaits Albania?
+### 35. [EN] EU towards new rules on tobacco and nicotine: What awaits Albania?
 - **Jurisdiction:** Albania (`ALB`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_in_force`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes`
 - **Source:** Politiko.al (2026-12-08) · [Link](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUp6WHBXNjZKcGdrQUMwQjd4dTVrSEFVUmRsSkZuTDJHdFNaY055TkhEUjZfS1lkS1NFS1ZPcmdpUTRFUDk2Z3drY0Qta0Q4UUw0NGZkcndaUGdxeXZnWF9RYVBkOUJuRzA1ZmV2ak9QRng3RC01YUp5ZXktYWlleFhwR09XaVVVa3BlOFFxME5FUXlHbllVTG5scmZPX3NUUVBxZEhBd2lQeS1lWXF1TkxrRmJMdk0?oc=5)
 
-### 32. [ZH] Canadian Federal Inspection Report: 43% of 546 Vape Shops Fail to Comply with Relevant Regulations
+### 36. [ZH] Canadian Federal Inspection Report: 43% of 546 Vape Shops Fail to Comply with Relevant Regulations
 - **Jurisdiction:** Canada (`CAN`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** cn.2firsts.com (2026-12-08) · [Link](https://news.google.com/rss/articles/CBMizwFBVV95cUxOX3ZKM1hoSlRxOEYyaGNKNlVUaHVxUElDTERDdFhQemlTNkFIUllPdFlKU1U4U2FnMG9FYW84U2QyWWFrZVdZMldqSWJqLVNOWVU1a0J5d3RTM19fMmZyWG1mc1l5VXJNTXdsSWE3enQ2Q1dRMDRxOC1ZYWJMa0hDZW81V3FzRnBVdjhLR0Y1Y2o4SjJLRmhFX0dCY1BTcUdjVmNPN0NxdjhZYkJ5dWVLYmZxbUNxeEROY1EwWEstZDMyRXpVc2REQ0lMNUdXeDg?oc=5)
 
-### 33. [ZH] Exclusive | China launches mandatory national standard-setting process for heated cigarettes and nicotine pouches
+### 37. [ZH] Exclusive | China launches mandatory national standard-setting process for heated cigarettes and nicotine pouches
 - **Jurisdiction:** China (`CHN`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, nicotine_pouches`
 - **Source:** cn.2firsts.com (2026-12-08) · [Link](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMWlJb25TSDBSc29yNEl5VWJSbURVdEFCU3VqZTRwLUtqRjVudERhYTBpdGRocW9nT20wclU5NGJId1lTVXFQU29uaTNpbk9OcUdZTUJVMHZlcXVrMDlXejZCTkVHR3pxR1g1VWMwN0F0dzVQQktTMDBQa1d6UmtsRzF3M0RnT3Y0d0ZKbjZXUWR1WlFvUVFyb3pwMFFfdVVtRHpLRTdORGpSc2dLcmtFWEZKQmhfSDZkNVZGQ3JMWi1PdEU1XzZFZksxM0ZIRktNMGhqVA?oc=5)
 
-### 34. [EN] The FDA's Big Chance to Get Vaping Right
+### 38. [EN] The FDA's Big Chance to Get Vaping Right
 - **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** RealClearHealth (2026-12-07) · [Link](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmtjOEdFUi0wb0d2RHI1dTM5YlJwMkNoQm96bThleWlKQnVLdW10WkI1UTdQUG5TUWJTOXp5MDF5YzhNek1FLVRYR1BMS1RmTXQzai1PcnZyWmVaN1g1TEgyM0kyU2w1T1RDb0h1Uk9GNVdEV29ZVk02bDdHV280Qkh6ck1xanN6SG1DeUdUQTBrZ3k2MEJ6dHFLYkVlcmNsdDBMMHZ3aTNFdkVLNWMxUA?oc=5)
 
-### 35. [ZH] Police dismantle illegal chain of online sales of flavored e-cigarettes
+### 39. [ZH] Police dismantle illegal chain of online sales of flavored e-cigarettes
 - **Jurisdiction:** China (`CHN`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** 中国新闻网 (2026-12-07) · [Link](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xZEZKVFJUSlNiRWhpRnU4NnNBazhUcWM3T2pPaE56QUZXSng0S09Jd3dUaWl0LVdoUDlFNExkNDVEUWFxcE1PajktN0NsMzBYdXB3WjlvUlRON1VWR21jaWJ5QjVOMEli?oc=5)
 
-### 36. [JA] "SENTIA Grapefruit Capsule" from the "SENTIA" tobacco stick range, exclusively for the "IQOS ILUMA" series, will be released in phases starting Monday, December 7...
+### 40. [JA] "SENTIA Grapefruit Capsule" from the "SENTIA" tobacco stick range, exclusively for the "IQOS ILUMA" series, will be released in phases starting Monday, December 7...
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `product_launch`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, htp, flavour_capsules`
 - **Source:** PR TIMES (2026-12-07) · [Link](https://news.google.com/rss/articles/CBMia0FVX3lxTE1MYVI0SXVvdTJNNDRrWDJ0WTgzRUM3dDNqUWVudjV5eGdFbzFzUFUzTnUtRHdJZEh1ay1qTkhmTVNIQ0NNdV9XeWgyN2d4d0FJX2RIdjFrRjJkU1pIam42S2xlai1LLXpXWDJj?oc=5)
-
-### 37. [EN] California Disposable Vape Ban Begins in 2027, Full Sales Ban Starts in 2028
-- **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enacted_pending`
-- **2024 Taxonomy:** `sales_ban` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
-- **Source:** SierraDailyNews.com (2026-12-07) · [Link](https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFRJTnQwN3JxQS1JdDVoTFBLTkpSbGRveUx3SFFZVzdoZDhmNHJiN1ZDWW1tbHp3QURCUEJMU2hMaXU0SnVqUllHem45a190bjQ4NjNYeGZCdGZGZm1XSkVSVGxja2g0SFd0Z1M5LXlwMDR1T3FZWVBUTUNxTmV3Z2JvSlhaVWdpWTRKelhTVjl4T1pRRE9xWXhxdm5pZm1jYWFOVmRERVhoQXZxeDhkcHhmeG0?oc=5)
-
-### 38. [VI] Tightening the management of tobacco products, banning the sale of tobacco in the online environment
-- **Jurisdiction:** Vietnam (`VNM`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `enacted_in_force`
-- **2024 Taxonomy:** `sales_ban` · **Menthol:** `none` · **Products:** `cigarettes`
-- **Source:** Báo Hànộimới (2026-12-07) · [Link](https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ2xaaEpIRFhGcjJySXNmSTRqOFQtelRFQTRuREVWcTlqX3YxdU13QlVpeXdGdWZlb2ltdlNobzM0dGtaTkVFVHYybWxiMHJGWV94XzJJRVlZTXg0TnlWZXJNRnFvaGZ2NDdnMEJoYmszS2M3OXlSbVBBQ0t3d3BnRTZ2YUdPQzN0UVZqR2tjVW00dk9Ybmh3TjJIWnJiWnNoMGZiSDNFcGl2SEJn?oc=5)
-
-### 39. [BN] Gutkha-Pan Masala: A major step! Gutkha is banned in this state, and pan masala containing tobacco cannot be sold | Hindustan Times Bangla
-- **Jurisdiction:** India (`IND`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `enacted_in_force`
-- **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `smokeless_tobacco`
-- **Source:** Hindustan Times (2026-12-05) · [Link](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb3ZhNFM3SFJqaXBqOWI3ZDhEbjZTZHZVajNvbXZTZVFmdEZtajZoRXZpU0xjM1E3Vldtb1hpSlRCN1ZIeUJULXlRd2U2VnJkZVBTV3VFOVphMkFTM0ZBTE8yaHMta1drNWM0OUNfN1NJZzVTdUhGcnhsSlJ3ZENZQnZ0M1ZaOFd3U2ZORk80enNIc2w0bURTQ2lyeXAyTElScDBlZEY3bkhUMmNJaFpMUjdxQUwzSzZiQ3pmb3ZoTExfczVFbnVib2R1aDU3djV5YmhndXBLRHJiT0pIUlJoOGZTanjSAeoBQVVfeXFMUHRPOFAyWXU3bzc4Nk9iRkVTRDJkd0RaNU11OFVhOVBEU2RjcWRiNnhRWHJ5MmNqM1k5Q19BQTZwVFpRTVBnTDhGSGFkNUlES1FZNXdXaW1Sa0tlamlBV0MwSENMemhlSkgwc0ZnN3FPemF5b21QWXhveHVyMFVhQTVJaWN4Y0cxRTAwaldWaWNZLWRnSFUyaU5fRjQteTVsMkMyTldxUkNMcG5DSE51Ym9jM0hCM1JCSms2cjAyUkt0XzRwTDktTUh5amNHMUUxcXk3dVZfWktIenJfTHFPMm0xLVlWQTFSUjBB?oc=5)
-
-### 40. [HI] Ban on gutkha and tobacco products in Himachal Pradesh, from manufacturing to sale, for one year; order issued
-- **Jurisdiction:** India (`IND`) · **Delta:** `potential_new_jurisdiction` · **Stage:** `litigation_challenge`
-- **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `smokeless_tobacco`
-- **Source:** हिन्दुस्थान समाचार (2026-12-05) · [Link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmozUGt2bFk1Q2FTOTJKb19UUzFjYkYxXzNheUNrbEdCNmpJUThMM2hQYlliYW04MGpLU3owQjdBT2cxM2hfejNHWkNvNlNEdEU4Uk95UzlMRHczZ2dLaGVOOXM3VGI0MENITG9MRHZUNEs2ZWsxamQ0YkNkR3FMUmFka0pqeGlwS0lYQQ?oc=5)
