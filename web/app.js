@@ -3644,6 +3644,13 @@ function usMunicipalityLabel(r) {
   return String(r.municipality || '').replace(r.state, usStateLabel(r.state)).replace('(Statewide)', '(estadual)');
 }
 
+function getEffectiveUsaLocalCategory(r) {
+  if (r.effective_date && r.category_after_effective_date && getLocalIsoDate() >= r.effective_date) {
+    return r.category_after_effective_date;
+  }
+  return r.category;
+}
+
 function renderUsaLocalTable() {
   const stFilter = document.getElementById('usa-state-filter').value;
   const catFilter = document.getElementById('usa-cat-filter').value;
@@ -3652,7 +3659,7 @@ function renderUsaLocalTable() {
   const catLabels = {
     comprehensive_no_exemption: { pt: 'Abrangente / Sem exceções', en: 'Comprehensive / No exemptions', cls: 'badge-green' },
     partial_exemptions: { pt: 'Parcial / Exceções', en: 'Partial / Exemptions', cls: 'badge-amber' },
-    enacted_not_operative: { pt: 'Promulgada (2027)', en: 'Enacted (2027)', cls: 'badge-purple' },
+    enacted_not_operative: { pt: 'Promulgada, ainda não vigente (2027)', en: 'Enacted (not yet in force — 2027)', cls: 'badge-purple' },
     litigation_contested: { pt: 'Em litígio', en: 'Litigation-contested', cls: 'badge-red' },
     trigger_law_preempted: { pt: 'Bloqueada por lei estadual (lei gatilho)', en: 'Blocked by state law (trigger law)', cls: 'badge-slate' },
   };
@@ -3668,8 +3675,9 @@ function renderUsaLocalTable() {
   };
 
   const rows = state.usLocal.local_jurisdictions.filter((r) => {
+    const effCat = getEffectiveUsaLocalCategory(r);
     if (stFilter !== 'all' && r.state !== stFilter) return false;
-    if (catFilter !== 'all' && r.category !== catFilter) return false;
+    if (catFilter !== 'all' && effCat !== catFilter) return false;
     if (q && !`${r.state} ${usStateLabel(r.state)} ${r.municipality} ${r.jurisdiction_level || ''} ${r.source || ''} ${r.description} ${r.description_pt || ''}`.toLowerCase().includes(q)) return false;
     return true;
   });
@@ -3681,7 +3689,8 @@ function renderUsaLocalTable() {
 
   document.getElementById('usa-local-tbody').innerHTML = rows
     .map((r) => {
-      const catInfo = catLabels[r.category] || { pt: r.category, en: r.category, cls: 'badge-slate' };
+      const effCat = getEffectiveUsaLocalCategory(r);
+      const catInfo = catLabels[effCat] || { pt: effCat, en: effCat, cls: 'badge-slate' };
       const descText = state.lang === 'pt' ? (r.description_pt || r.description) : r.description;
       return `
         <tr>
