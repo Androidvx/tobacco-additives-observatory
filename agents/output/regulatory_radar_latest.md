@@ -1,6 +1,6 @@
 # Global Observatory on Additives in Tobacco and Nicotine Products — 20-Language Regulatory Radar
 
-- **Generated at (UTC):** 2026-12-21T18:01:03Z
+- **Generated at (UTC):** 2026-12-21T18:25:28Z
 - **Monitoring Window:** `>= 2025-01-01`
 - **Classifier Mode:** `multilingual_lexicon`
 - **Taxonomy Baseline:** Oliveira da Silva & Bialous (*Tobacco Control* 2024; doi:10.1136/tc-2024-058622)
@@ -66,7 +66,7 @@
 | `KAZ` | Kazakhstan | `new_jurisdiction` | 1 | ru | design_sensorial | `enacted_in_force` | Ban on Vapes in Kazakhstan: Fines, Excise Taxes, and Cigarette Prices in 2026 (2026-11-02) |
 | `UKR` | Ukraine | `potential_legislative_change` | 5 | en | design_sensorial | `enforcement_update, enacted_in_force, litigation_challenge` | Advertising of nicotine products in Ukraine is prohibited: what you need to know about the restrictions (2026-10-29) |
 | `TZA` | Tanzania | `new_jurisdiction` | 3 | en, sw | design_sensorial | `litigation_challenge, proposed_bill` | Tanzania High Court: Upholds Imani Pickisoni Kalinga Mkwawa Leaf Tobacco Dismissal (2026-10-23) |
-| `THA` | Thailand | `new_jurisdiction` | 2 | th | design_sensorial | `enacted_in_force` | UPDATE: Medical students from 29 institutions have submitted a letter to the Public Health Committee opposing the legalization of ‘e-cigarettes and novel tobacco… (2026-10-22) |
+| `THA` | Thailand | `new_jurisdiction` | 2 | th | design_sensorial | `enacted_in_force` | UPDATE: Medical students from 29 institutions have submitted a letter to the Public Health Committee opposing the legalization of ‘e-cigarettes and novel tobacco... (2026-10-22) |
 | `AUT` | Austria | `potential_legislative_change` | 5 | de, fr | design_sensorial | `enacted_in_force, proposed_bill` | New nicotine laws – disposable vapes facing the end: What will be banned in Austria from January (2026-10-21) |
 | `SEN` | Senegal | `potential_legislative_change` | 5 | fr | design_sensorial | `enacted_in_force, proposed_bill` | Mbour – Combating smoking in Senegal: Towards a revision of the 2014 law to counter “vaginal tobacco” and new products (2026-09-21) |
 | `BGD` | Bangladesh | `new_jurisdiction` | 4 | bn | design_sensorial | `enacted_in_force, enforcement_update` | Companies are attracting young people with new nicotine products, calls for a ban (2026-09-16) |
@@ -81,7 +81,7 @@
 | `OMN` | Oman | `potential_legislative_change` | 2 | en | design_sensorial | `enacted_in_force` | Experts warn of rising tobacco threat, seek stronger laws (2026-06-09) |
 | `RWA` | Rwanda | `new_jurisdiction` | 1 | en | design_sensorial | `enacted_in_force` | Rwanda bans shisha smoking following Tanzania's lead (2026-06-04) |
 | `PRT` | Portugal | `potential_legislative_change` | 2 | en, tr | sales_ban, design_sensorial | `enforcement_update` | Nicotine pouches are spreading in Portugal: The debate over regulation and prohibition (2026-06-01) |
-| `PHL` | Philippines | `potential_legislative_change` | 7 | en | design_sensorial | `enacted_in_force` | More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s… (2026-05-29) |
+| `PHL` | Philippines | `potential_legislative_change` | 7 | en | design_sensorial | `enacted_in_force` | More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s... (2026-05-29) |
 | `QAT` | Qatar | `potential_legislative_change` | 1 | en | design_sensorial | `enacted_in_force` | Understanding The Strict Ban On Vapes And Chewing Tobacco In Qatar (2026-05-13) |
 | `ARG` | Argentina | `new_jurisdiction` | 1 | fr | design_sensorial | `enacted_in_force` | Argentina: The government lifts the ban on heated tobacco, nicotine pouches and vaping products (2026-05-13) |
 | `CHN` | China | `potential_legislative_change` | 3 | en, zh | design_sensorial | `enacted_in_force, enforcement_update` | Code-word marketing, public domain traffic, private domain transactions – why are online sales of flavored e-cigarettes persistently banned? (2026-05-11) |
@@ -101,7 +101,7 @@
 ## Top Classified Regulatory Updates
 
 ### 1. [JA] Image 7/7> The first capsule in the "Black" series! "TEREA Black Mint Pearl" is now available from "TEREA," the tobacco stick exclusively for the "IQOS ILUMA" series.
-- **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `enforcement_update`
+- **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `product_launch`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, htp, flavour_capsules`
 - **Source:** ウォーカープラス (2026-12-21) · [Link](https://news.google.com/rss/articles/CBMibkFVX3lxTE5LVExySWpJcjlyNVkxNWZmelVzMEUyVkRoR1NPX0t3bkM1NUo4Mzk4T3JaTllOV2JFQzFoaURPbjAtLW9fTUs3Sm1SaTBoNEpxcFo5SE1DODIzNFhmMHNsTmpVLTU2NVI2RVU0UTFn?oc=5)
 
@@ -215,7 +215,7 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** Vaping Post (2026-12-11) · [Link](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbWs2ZUg5UmxWMGRtYndIeFByY0xPVnRaMl9NSEw4bnM1b3N5XzBwdjZXbWJPblN2RVJLVTNMRFNsZ2RJWnQ3TFlkdkFLa0JYTEt5TXpCalYya3NaU29uYW5waUloX3dGa0RKUmNyUU1zeUxiOXUzVHctWkV1Q2JyNnYydExSQ2lRbjY5cFpnZWpvMWk4MEE2NVRVUVNqMERiMFJuWWF3Zk1FUzhNc1hMZmN5OXpKRU5tMUQ5NWlhcG1FU1k4MkdSVDctM21hYTExdVNpSVNpZ3o1bFpMUU5ma0xjSnJRd294SVI2T0xVYkwwNGpPY0lIS2JEWQ?oc=5)
 
-### 24. [EN] U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry…
+### 24. [EN] U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry...
 - **Jurisdiction:** United States of America (`USA`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** 2Firsts (2026-12-10) · [Link](https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYUJxNkRiYnZpa3lDZm5IckpZMlZRUGlQTlVRNlZBLXZFR3d0QzQxNVlOMDAxMjJKSnVGbXFHdjVudVVaWlQwaDZ3dloxMmFPU1hTWG5QQjI0cWlGMWU1U21KTjNtY1hUUWJQc3d6d1duOHltOEFNZllQbDVhWTBraXMwMm1pZFFIRjZ1M1lOREp4WUdsSmQxS0xYRUh4YXVvN0NEUnlKT1h5bXBMVlRGUF9zclk0dm9mdmM4R09ZU2JNMU1HWk1xWmE5OXdNTmRmOGFXVlY0aDJmSURXYVhmeUE0dzl2blpkenRLOUdMdVBCTmQzeE5tSHR3ODV2ZzgzTWlKaElXVEplcUp1TngyOUhKRDRCOWNSd0VJSHhObXBxTWk4Y3dEdTYyd25RU2tPUmpDUjhlSWo5eElJTENuSnRySzRnZ3UzT2JQVWRPcFVhUQ?oc=5)
@@ -230,7 +230,7 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `e_cigarettes_nicotine`
 - **Source:** Qué.es (2026-12-10) · [Link](https://news.google.com/rss/articles/CBMid0FVX3lxTFBqYVFMTUVlbjlWZDRRQksyelFUT0F5dnN3ejcxRllmOUpWN3FyMFJDUjYzQWpEaXZlWkd0bnE5Ukdqa2hLZWZpcFAxdzZZdDhJNWlsMjhsUGFSaFdNN2ZyWEJka1hYTUtycmUyZVJpOHkzMFdybmpv?oc=5)
 
-### 27. [ZH] The U.S. Government Accountability Office (GAO) has released a report on e-cigarette regulation: The proportion of import declarations from China has decreased…
+### 27. [ZH] The U.S. Government Accountability Office (GAO) has released a report on e-cigarette regulation: The proportion of import declarations from China has decreased...
 - **Jurisdiction:** China (`CHN`) · **Delta:** `known_jurisdiction_update` · **Stage:** `enforcement_update`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** cn.2firsts.com (2026-12-10) · [Link](https://news.google.com/rss/articles/CBMilgNBVV95cUxOaGV4VFpuMFhNT1FFWldSakx1LWExOFdYWkdhdGRncDB6MDY0aFNyQy1HRDNOM240bzhFaGtUV3pZN09ydWlWcTZYcDVTOXhISW1vUVNzZ0l1aGJPWHNlMDNGZFM4ckZhNENoRGhpb01udVV6VHU4ZERKT1pvM3RUcXUyYnBfLXNZVk5ubE84S1BhakRPRnlLRzJDUEViZGlyNExRb2liRTZpRHEyVmt3Z0NqN045UGhaWktXYm9lTUlzREhNZEE1a1Zod0JxMnFiS2dyOV9HLUczT1FSNF8wRk5JbWlHUW9PRjN5eTUxcDlPemxPb1hQZFpEVnJ6cDg1amhZNXdUZVIzdEVBZ1hUMGdGdmdJT2cyMXRUbEoxTGlta01zWkNlb2g2T2I3NldwR3JIekpFelhVMHlEWmh4bnVsbHh1SUE0UTZNSGtvN1hhUk90Z3Rrd1QxZFlKUThrWWdPUzdhLWxBb0RXN1o2dzdaQl9QRjZpclpRN2JnWlVYRWxadjBPd01IbmYxajdHVm04dEhn?oc=5)
@@ -275,7 +275,7 @@
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, cigars, e_cigarettes_nicotine`
 - **Source:** 中国新闻网 (2026-12-07) · [Link](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xZEZKVFJUSlNiRWhpRnU4NnNBazhUcWM3T2pPaE56QUZXSng0S09Jd3dUaWl0LVdoUDlFNExkNDVEUWFxcE1PajktN0NsMzBYdXB3WjlvUlRON1VWR21jaWJ5QjVOMEli?oc=5)
 
-### 36. [JA] "SENTIA Grapefruit Capsule" from the "SENTIA" tobacco stick range, exclusively for the "IQOS ILUMA" series, will be released in phases starting Monday, December 7…
+### 36. [JA] "SENTIA Grapefruit Capsule" from the "SENTIA" tobacco stick range, exclusively for the "IQOS ILUMA" series, will be released in phases starting Monday, December 7...
 - **Jurisdiction:** Global / Regional (`N/A`) · **Delta:** `regional_watch` · **Stage:** `product_launch`
 - **2024 Taxonomy:** `design_sensorial` · **Menthol:** `none` · **Products:** `cigarettes, htp, flavour_capsules`
 - **Source:** PR TIMES (2026-12-07) · [Link](https://news.google.com/rss/articles/CBMia0FVX3lxTE1MYVI0SXVvdTJNNDRrWDJ0WTgzRUM3dDNqUWVudjV5eGdFbzFzUFUzTnUtRHdJZEh1ay1qTkhmTVNIQ0NNdV9XeWgyN2d4d0FJX2RIdjFrRjJkU1pIam42S2xlai1LLXpXWDJj?oc=5)

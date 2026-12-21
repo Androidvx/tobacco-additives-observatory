@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-21T18:01:03Z",
+    "generated_at_utc": "2026-12-21T18:25:28Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
@@ -75,11 +75,11 @@
       "design_health_concerns": 2
     },
     "stage_counts": {
-      "enforcement_update": 80,
+      "product_launch": 12,
       "enacted_in_force": 164,
       "proposed_bill": 53,
       "litigation_challenge": 16,
-      "product_launch": 11,
+      "enforcement_update": 79,
       "enacted_pending": 6,
       "reversed_repealed": 2
     }
@@ -1218,8 +1218,8 @@
       "menthol_signals": [],
       "latest_date": "2026-10-22",
       "max_relevance_score": 80,
-      "top_headline_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Public Health Committee opposing the legalization of ‘e-cigarettes and novel tobacco…",
-      "top_headline_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ…",
+      "top_headline_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Public Health Committee opposing the legalization of ‘e-cigarettes and novel tobacco...",
+      "top_headline_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ...",
       "top_url": "https://news.google.com/rss/articles/CBMihwdBVV95cUxPdkgxckhQc295dC0wRHJYTW9lQ0tOM3B1eXVmVEVDVTdXdXhNdmV6Smhwc2VHQVJIVXdlV3dOSGNEeFV5ejF3dEYzX0hjaktaQ3kzeW1GTk1Td0FPTmZtOGlWcmgyc1ZSYmFLUHowM2tjZVVVUG9ONGlJSlZ0VXk2ZHBIUkZGTW00YTJjVVBodlRBZ0ZKOHhacDVvTnQ4UlRic19FQ2lwR3NZalBXbzc2aEVPVU5hZmE5NWp4OGRyU1JrYTk4U1RZaFhkX1RlaG9QemtvekRUMlVPamdnVG9SYXh3SVlmdElBdC05dFNQT2QwX05sZFZWcWl0YlhYckJ6MHJia2tQVzhEbXRsTE1GNUZoaDRUZlpDVElsU2oycVktUmlJY3p0M3VQSjg0VTZlY0xSTlpLaU5Ia0daQUtNU3dNc2l3RENRYWRPcjZyUGdLWHF2UUdKQ3o3eDJXZGItNGlZNDA3cndMak9zRks0V3U1dlFlUzRQQXBtaGVOeTBYTkdXVTgxNnFyQ1pkbmNPNFhHYWt0SEVxWE4wQlIwYVJRdG40cHdsdURLTmhWaDFJcUdrQXBNdWFmRGt0aU5oU0QxRFE4dGtneUt0b2RfU0wwejZ6bFRxbFBEd3p1VWhiekY5OU5Qd04xZkVqS1JHR2wzM2t2MnNBeVpaQVE0ejJ1Nm5vQlFuT1AzX0RQNDJQUXZJVjJ6SDFHaE12MUpDbWphc3Bmdm0yT3BfTF9FWVVOOGsxRjRfaWp0Y1dkakRvTS1LWF9vaWZEclhPTjlTM29pNkFxcG41UjZueWN0M2pmajJsOEwxUUtrZnc2UmpNZXlfUU1SaFh1VFVpUi0tbHQxM2thNmVtWnM2bUtyUl9Kcy1pc0hUSDhoQnEzNHIzSHhjNmlJbmt6ZmIwczAyRmxXSktIUUtEZllhTi10MXJUUk1JSmpJZ1d4VlJDUnM0eWJaVmJqdy0wbDFQVngyX0ptVjdFcm11OEk2WDdsTThibXUyZlRuR0R6SnAyQTBlaVRiaUhmdjJJUHRDbUd6d1BvSV9zaTRSRDZUZ2JJS1QtSDNSTVFrNzJKRkxaZkJmbXJlOFdObXpNenkwN0YyMGVLd2k0S0RGRnNsUjFIMzBSU1gwTThEczhVTG15R3V5UDcwdjJNYW5MekYxUVFkRmY2dDdQeGc2cWIyRk5iRDZhUzJrNzQ?oc=5",
       "top_source": "Facebook"
     },
@@ -1652,8 +1652,8 @@
       "menthol_signals": [],
       "latest_date": "2026-05-29",
       "max_relevance_score": 80,
-      "top_headline_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
-      "top_headline_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+      "top_headline_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
+      "top_headline_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
       "top_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNzBEekVxSzF4VVF3VG93YVZ0WTNqSXZrek9DZzRSM1B3VnZGVS1vcjh4THVnZ2NjdHZxc3JNWUtDeDBQQlRSTXRIaWx2QUlOdllqWEhTeTlfZHlBbUVrX2tSQzlGTW1xRzdRUEo5bjMwZXZaT1k5OWlTVVQzV2swZVNYZ0JNcTVVTExIb2FURTNtMm83eE10dDMtMkdnUFQxaFVjMVdPWUphM3daNDVGMTNjYXlkaWRybkxycU1nS2U0bWlLWUtGZHpXU3JSWmRGbGpIU2E1N0FISW16?oc=5",
       "top_source": "Facebook"
     },
@@ -2387,8 +2387,8 @@
       "menthol_signals": [],
       "latest_date": "2026-10-22",
       "max_relevance_score": 80,
-      "top_headline_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Public Health Committee opposing the legalization of ‘e-cigarettes and novel tobacco…",
-      "top_headline_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ…",
+      "top_headline_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Public Health Committee opposing the legalization of ‘e-cigarettes and novel tobacco...",
+      "top_headline_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ...",
       "top_url": "https://news.google.com/rss/articles/CBMihwdBVV95cUxPdkgxckhQc295dC0wRHJYTW9lQ0tOM3B1eXVmVEVDVTdXdXhNdmV6Smhwc2VHQVJIVXdlV3dOSGNEeFV5ejF3dEYzX0hjaktaQ3kzeW1GTk1Td0FPTmZtOGlWcmgyc1ZSYmFLUHowM2tjZVVVUG9ONGlJSlZ0VXk2ZHBIUkZGTW00YTJjVVBodlRBZ0ZKOHhacDVvTnQ4UlRic19FQ2lwR3NZalBXbzc2aEVPVU5hZmE5NWp4OGRyU1JrYTk4U1RZaFhkX1RlaG9QemtvekRUMlVPamdnVG9SYXh3SVlmdElBdC05dFNQT2QwX05sZFZWcWl0YlhYckJ6MHJia2tQVzhEbXRsTE1GNUZoaDRUZlpDVElsU2oycVktUmlJY3p0M3VQSjg0VTZlY0xSTlpLaU5Ia0daQUtNU3dNc2l3RENRYWRPcjZyUGdLWHF2UUdKQ3o3eDJXZGItNGlZNDA3cndMak9zRks0V3U1dlFlUzRQQXBtaGVOeTBYTkdXVTgxNnFyQ1pkbmNPNFhHYWt0SEVxWE4wQlIwYVJRdG40cHdsdURLTmhWaDFJcUdrQXBNdWFmRGt0aU5oU0QxRFE4dGtneUt0b2RfU0wwejZ6bFRxbFBEd3p1VWhiekY5OU5Qd04xZkVqS1JHR2wzM2t2MnNBeVpaQVE0ejJ1Nm5vQlFuT1AzX0RQNDJQUXZJVjJ6SDFHaE12MUpDbWphc3Bmdm0yT3BfTF9FWVVOOGsxRjRfaWp0Y1dkakRvTS1LWF9vaWZEclhPTjlTM29pNkFxcG41UjZueWN0M2pmajJsOEwxUUtrZnc2UmpNZXlfUU1SaFh1VFVpUi0tbHQxM2thNmVtWnM2bUtyUl9Kcy1pc0hUSDhoQnEzNHIzSHhjNmlJbmt6ZmIwczAyRmxXSktIUUtEZllhTi10MXJUUk1JSmpJZ1d4VlJDUnM0eWJaVmJqdy0wbDFQVngyX0ptVjdFcm11OEk2WDdsTThibXUyZlRuR0R6SnAyQTBlaVRiaUhmdjJJUHRDbUd6d1BvSV9zaTRSRDZUZ2JJS1QtSDNSTVFrNzJKRkxaZkJmbXJlOFdObXpNenkwN0YyMGVLd2k0S0RGRnNsUjFIMzBSU1gwTThEczhVTG15R3V5UDcwdjJNYW5MekYxUVFkRmY2dDdQeGc2cWIyRk5iRDZhUzJrNzQ?oc=5",
       "top_source": "Facebook"
     },
@@ -2977,7 +2977,7 @@
     ],
     "CHN": [
       {
-        "title_en": "The U.S. Government Accountability Office (GAO) has released a report on e-cigarette regulation: The proportion of import declarations from China has decreased…",
+        "title_en": "The U.S. Government Accountability Office (GAO) has released a report on e-cigarette regulation: The proportion of import declarations from China has decreased...",
         "title_original": "美国政府问责局(GAO)发布电子烟监管报告:中国来源进口申报占比由81%降至51%、印尼达28%,相关口味产品进口拒绝率近67%,未获授权电子烟专项零售检查不足1%",
         "language_code": "zh",
         "published_date": "2026-12-10",
@@ -3530,8 +3530,8 @@
         "relevance_score": 90
       },
       {
-        "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
-        "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+        "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
+        "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
         "language_code": "en",
         "published_date": "2026-11-24",
         "source": "2Firsts",
@@ -3928,8 +3928,8 @@
     ],
     "PHL": [
       {
-        "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
-        "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+        "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
+        "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
         "language_code": "en",
         "published_date": "2026-05-29",
         "source": "Facebook",
@@ -4445,8 +4445,8 @@
         "relevance_score": 80
       },
       {
-        "title_en": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry…",
-        "title_original": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry…",
+        "title_en": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry...",
+        "title_original": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry...",
         "language_code": "en",
         "published_date": "2026-12-10",
         "source": "2Firsts",
@@ -4508,7 +4508,7 @@
         "htp",
         "flavour_capsules"
       ],
-      "regulatory_stage": "enforcement_update",
+      "regulatory_stage": "product_launch",
       "baseline_delta": "regional_watch",
       "title_en": "Image 7/7> The first capsule in the \"Black\" series! \"TEREA Black Mint Pearl\" is now available from \"TEREA,\" the tobacco stick exclusively for the \"IQOS ILUMA\" series.",
       "is_translated_en": true,
@@ -5401,7 +5401,7 @@
         "WPR"
       ],
       "query_used": "(\"China\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry…",
+      "title_original": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry...",
       "snippet_original": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry Lines Refused and Targeted Retail Inspections Below 1% 2Firsts",
       "source": "2Firsts",
       "source_url": "https://www.2firsts.com",
@@ -5424,9 +5424,9 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry…",
+      "title_en": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry...",
       "is_translated_en": false,
-      "title_pt": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry…",
+      "title_pt": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry...",
       "summary_en": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry Lines Refused and Targeted Retail Inspections Below 1% 2Firsts",
       "summary_pt": "U.S. GAO Report: China's Share of E-Cigarette Import Entry Lines Falls From 81% to 51%, Indonesia Reaches 28%, With Nearly 67% of Certain Flavored Import Entry Lines Refused and Targeted Retail Inspections Below 1% 2Firsts"
     },
@@ -5542,7 +5542,7 @@
       ],
       "regulatory_stage": "enforcement_update",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "The U.S. Government Accountability Office (GAO) has released a report on e-cigarette regulation: The proportion of import declarations from China has decreased…",
+      "title_en": "The U.S. Government Accountability Office (GAO) has released a report on e-cigarette regulation: The proportion of import declarations from China has decreased...",
       "is_translated_en": true,
       "title_pt": "美国政府问责局(GAO)发布电子烟监管报告:中国来源进口申报占比由81%降至51%、印尼达28%,相关口味产品进口拒绝率近67%,未获授权电子烟专项零售检查不足1%",
       "summary_en": "美国政府问责局（GAO）发布电子烟监管报告：中国来源进口申报占比由81%降至51%、印尼达28%，相关口味产品进口拒绝率近67%，未获授权电子烟专项零售检查不足1% cn.2firsts.com",
@@ -5900,7 +5900,7 @@
       ],
       "regulatory_stage": "product_launch",
       "baseline_delta": "regional_watch",
-      "title_en": "\"SENTIA Grapefruit Capsule\" from the \"SENTIA\" tobacco stick range, exclusively for the \"IQOS ILUMA\" series, will be released in phases starting Monday, December 7…",
+      "title_en": "\"SENTIA Grapefruit Capsule\" from the \"SENTIA\" tobacco stick range, exclusively for the \"IQOS ILUMA\" series, will be released in phases starting Monday, December 7...",
       "is_translated_en": true,
       "title_pt": "「IQOS ILUMA」シリーズ専用たばこスティック「SENTIA (センティア)」から 「センティア グレープフルーツ カプセル」を2026年12月7日(月)より順次発売",
       "summary_en": "「IQOS ILUMA」シリーズ専用たばこスティック「SENTIA (センティア)」から 「センティア グレープフルーツ カプセル」を2026年12月7日（月）より順次発売 PR TIMES",
@@ -6920,7 +6920,7 @@
         "EUR"
       ],
       "query_used": "(\"Italy\") (tobacco OR cigarette OR vape OR \"e-cigarette\" OR nicotine OR menthol OR flavour OR flavor OR shisha) (ban OR regulation OR law OR tax OR policy)",
-      "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "title_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
       "snippet_original": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts",
       "source": "2Firsts",
       "source_url": "https://www.2firsts.com",
@@ -6944,9 +6944,9 @@
       ],
       "regulatory_stage": "proposed_bill",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "title_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
       "is_translated_en": false,
-      "title_pt": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for…",
+      "title_pt": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for...",
       "summary_en": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts",
       "summary_pt": "Italy Plans Overhaul of €1.8 Billion Vape Market With Tighter Distribution, Online Sales and Pricing Rules, Alongside Nicotine Pouch Reforms; BAT Calls for Cigarette-Style Controls 2Firsts"
     },
@@ -8244,7 +8244,7 @@
         "SEAR"
       ],
       "query_used": "บุหรี่ไฟฟ้า สารแต่งกลิ่น นิโคติน ควบคุม",
-      "title_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ…",
+      "title_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ...",
       "snippet_original": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา นายสกลธี ภัททิยกุล สส.บัญชีรายชื่อ พรรคประชาธิปัตย์ ",
       "source": "Facebook",
       "source_url": "https://www.facebook.com",
@@ -8267,9 +8267,9 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "potential_new_jurisdiction",
-      "title_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Public Health Committee opposing the legalization of ‘e-cigarettes and novel tobacco…",
+      "title_en": "UPDATE: Medical students from 29 institutions have submitted a letter to the Public Health Committee opposing the legalization of ‘e-cigarettes and novel tobacco...",
       "is_translated_en": true,
-      "title_pt": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ…",
+      "title_pt": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ...",
       "summary_en": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา นายสกลธี ภัททิยกุล สส.บัญชีรายชื่อ พรรคประชาธิปัตย์ ",
       "summary_pt": "UPDATE: นิสิต-นักศึกษาแพทย์ 29 สถาบัน ยื่นหนังสือถึง กมธ.สาธารณสุข ค้านปลดล็อก ‘บุหรี่ไฟฟ้า-ผลิตภัณฑ์ยาสูบแบบใหม่’ พบ เด็กไทย 7 ขวบเริ่มสูบ ขณะตัวเลขเยาวชนสูบบุหรี่ไฟฟ้าพุ่งสูงแตะ 4.2 แสนราย จี้คงกฎหมายห้ามนำเข้า-ขาย คุ้มครองสุขภาพเยาวชน วันนี้ (22 ต.ค. 69) ที่รัฐสภา นายสกลธี ภัททิยกุล สส.บัญชีรายชื่อ พรรคประชาธิปัตย์ "
     },
@@ -12491,7 +12491,7 @@
         "WPR"
       ],
       "query_used": "(\"Philippines\") (vape OR tobacco OR flavor OR flavour OR menthol) (ban OR regulation OR law)",
-      "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+      "title_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
       "snippet_original": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. Read the full story in our comments. Facebook",
       "source": "Facebook",
       "source_url": "https://www.facebook.com",
@@ -12514,9 +12514,9 @@
       ],
       "regulatory_stage": "enacted_in_force",
       "baseline_delta": "known_jurisdiction_update",
-      "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+      "title_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
       "is_translated_en": false,
-      "title_pt": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s…",
+      "title_pt": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s...",
       "summary_en": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. Read the full story in our comments. Facebook",
       "summary_pt": "More than 6,000 young people across the Philippines joined a nationwide campaign calling for an immediate ban on vapes and e-cigarettes during the country’s largest youth-led World No Tobacco Day celebration, organizers said. Read the full story in our comments. Facebook"
     },
