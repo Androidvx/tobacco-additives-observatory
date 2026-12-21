@@ -62,6 +62,10 @@ jobs:
           BRANCH="radar/us-subnational-updates"
           git checkout -B "$BRANCH"
           git push -f origin "$BRANCH"
+          if [ -z "$(git log main.."$BRANCH" --oneline)" ]; then
+            echo "No branch diff vs main; skipping PR creation."
+            exit 0
+          fi
           EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
           if [ -n "$EXISTING_PR" ]; then
             gh pr edit "$EXISTING_PR" --body-file agents/output/us_subnational_latest.md
