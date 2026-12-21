@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-21T19:04:57Z",
+    "generated_at_utc": "2026-12-21T21:02:10Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
@@ -12,7 +12,7 @@
     "mapped_jurisdictions_with_news": 47,
     "countries_with_5_alerts": 26,
     "country_coverage": {
-      "USA": 16,
+      "USA": 15,
       "SWE": 6,
       "LKA": 10,
       "GBR": 8,
@@ -61,14 +61,14 @@
       "HRV": 1
     },
     "history_merged_items": 323,
-    "total_items": 339,
+    "total_items": 338,
     "monitoring_watchlist_count": 59,
     "potential_new_jurisdictions_count": 16,
     "potential_legislative_changes_count": 43,
     "potential_new_articles_count": 62,
-    "known_jurisdiction_updates_count": 246,
+    "known_jurisdiction_updates_count": 245,
     "category_counts": {
-      "design_sensorial": 312,
+      "design_sensorial": 311,
       "design_functional": 8,
       "sales_ban": 23,
       "packaging_labelling": 6,
@@ -80,7 +80,7 @@
       "product_launch": 12,
       "enacted_in_force": 167,
       "proposed_bill": 53,
-      "enacted_pending": 7,
+      "enacted_pending": 6,
       "reversed_repealed": 2
     }
   },
@@ -97,7 +97,7 @@
         "AFR",
         "SEAR"
       ],
-      "items_count": 195,
+      "items_count": 194,
       "status": "ok",
       "errors": []
     },
@@ -495,7 +495,7 @@
       "country_name_en": "United States of America",
       "country_name_pt": "Estados Unidos da América",
       "watch_type": "potential_legislative_change",
-      "articles_count": 11,
+      "articles_count": 10,
       "languages": [
         "en",
         "it",
@@ -512,21 +512,21 @@
         "e_cigarettes"
       ],
       "stages": [
-        "enacted_pending",
         "enforcement_update",
         "enacted_in_force",
-        "proposed_bill"
+        "proposed_bill",
+        "enacted_pending"
       ],
       "menthol_signals": [
         "banned",
         "mentioned"
       ],
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-16",
       "max_relevance_score": 90,
-      "top_headline_en": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
-      "top_headline_original": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
-      "top_url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPOW9MXzhuRXB2MG1GaVlQU2lJQmxXNjlKbk5vVTNqUlJod1JISUhzTWdJSjlpdEJOWll4eGVqdjBpZDR6LUNJX3BNZHpISlA2anZEek9qbmJVUDE1V1A5cjBuMzAyMjQ4aGVTRVpFSlhpREl2WENQZThqZVpCa19YTGxNbUZOeWxlYmtOcWY1UUpTWHBuVmFMSjRybWxZOVgxQmhRVVRvWkNqalFSTkZMY0tCbGs0RHZwOEIxQVN1TENSNzVUZy1FSTNmMzc1eDR2ZGFTYUdJMWgwcjN4cmd5TGlscGJGVTUyb0VsdmkwQ1Vqd3V3V0JXbEk1S1JSM2xkN0dTdG1Uc0NPWEZERlhYbGplUFFLTXRrb3U2a3BCa0g5N0NhMXd4blEtLUJMYm8?oc=5",
-      "top_source": "KATU"
+      "top_headline_en": "Crystal City Council approves restrictions on flavored tobacco sales",
+      "top_headline_original": "Crystal City Council approves restrictions on flavored tobacco sales",
+      "top_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnlmVWlVWXFzVXA0M2FTTlBzYmh6cS1qQnJuMmhvdlpqMFRFM2d1d2RfNEpLcmRnNVR2YUZZSmxNVUNJVDVGVDUxNjdhZ05GdElsY3dRaXZzMVh3MmNoTjJSaVFTNmtZUHdFd1hiOVFfOEljTGhNY3F1c1ctM1NZVjhacmVBcTA4THN6RUJ3ZXhwTWNsclZGTTVDOHBQQnd3dk1zV1h1TnI5WW9TZ19jSUxnMnk2cXpLdGpsTEdLMzc2QzVmVUxiN2RZd25uT3lkWm92UnFNaUtnVnpoTHJZeQ?oc=5",
+      "top_source": "kare11.com"
     },
     {
       "iso3": "KOR",
@@ -4447,16 +4447,6 @@
         "relevance_score": 80
       },
       {
-        "title_en": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
-        "title_original": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
-        "language_code": "en",
-        "published_date": "2026-12-17",
-        "source": "KATU",
-        "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPOW9MXzhuRXB2MG1GaVlQU2lJQmxXNjlKbk5vVTNqUlJod1JISUhzTWdJSjlpdEJOWll4eGVqdjBpZDR6LUNJX3BNZHpISlA2anZEek9qbmJVUDE1V1A5cjBuMzAyMjQ4aGVTRVpFSlhpREl2WENQZThqZVpCa19YTGxNbUZOeWxlYmtOcWY1UUpTWHBuVmFMSjRybWxZOVgxQmhRVVRvWkNqalFSTkZMY0tCbGs0RHZwOEIxQVN1TENSNzVUZy1FSTNmMzc1eDR2ZGFTYUdJMWgwcjN4cmd5TGlscGJGVTUyb0VsdmkwQ1Vqd3V3V0JXbEk1S1JSM2xkN0dTdG1Uc0NPWEZERlhYbGplUFFLTXRrb3U2a3BCa0g5N0NhMXd4blEtLUJMYm8?oc=5",
-        "regulatory_stage": "enacted_pending",
-        "relevance_score": 80
-      },
-      {
         "title_en": "Crystal City Council approves restrictions on flavored tobacco sales",
         "title_original": "Crystal City Council approves restrictions on flavored tobacco sales",
         "language_code": "en",
@@ -4475,6 +4465,16 @@
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnhNNmcwNWdCcG81WmtYMDVHM3ctNDAxcVI3cEdnSVljVXB3NTRiVS1oNWEwVFp6ZUprdVRDSGtpYkJVVExOZ01la1ZTV2hqNThkZ2xuNDBHeS1uTWM0UlJZZFJ5eUxrcEotUjlCS2EtNGpiLURIRGhlZVp4NmxDX0lXUEZETE9leGJXOG4xYVIwZld2WDNpcGpLMFhoaG9XSkwwM0ZPSFliMjVE?oc=5",
         "regulatory_stage": "enacted_in_force",
         "relevance_score": 80
+      },
+      {
+        "title_en": "California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products",
+        "title_original": "California Proposition 31 (2022): Referendum on Ban on Sale of Flavored Tobacco Products",
+        "language_code": "en",
+        "published_date": "2026-12-13",
+        "source": "MultiState",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2xHdlVrbXZnaTdwQ2VPUDNsVW1rak5fQTJRVUZaUGI1MzFrZVRGMTZMbXZMUlF2XzdVTUVvUjZwN1BRcHJ4LW1kQ3VxNVpNNnVMUzNlNkZJOFJGRGZ6T2hhLXluemJCeERLODdES0xUTC1KN1BGUmJISld3bTFUQ0UzbXBsRVZBb1p4b1NMRQ?oc=5",
+        "regulatory_stage": "proposed_bill",
+        "relevance_score": 90
       }
     ]
   },
@@ -4792,46 +4792,6 @@
       "title_pt": "Ireland Bans Nicotine Sales to Under-18s",
       "summary_en": "Ireland Bans Nicotine Sales to Under-18s Tobacco Reporter",
       "summary_pt": "Ireland Bans Nicotine Sales to Under-18s Tobacco Reporter"
-    },
-    {
-      "scout_type": "us_subnational",
-      "target_iso3": "USA",
-      "target_name_en": "United States of America",
-      "target_name_pt": "Estados Unidos da América",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "AMR"
-      ],
-      "query_used": "us_subnational:local_ordinance",
-      "title_original": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
-      "snippet_original": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
-      "source": "KATU",
-      "source_url": "",
-      "published_date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPOW9MXzhuRXB2MG1GaVlQU2lJQmxXNjlKbk5vVTNqUlJod1JISUhzTWdJSjlpdEJOWll4eGVqdjBpZDR6LUNJX3BNZHpISlA2anZEek9qbmJVUDE1V1A5cjBuMzAyMjQ4aGVTRVpFSlhpREl2WENQZThqZVpCa19YTGxNbUZOeWxlYmtOcWY1UUpTWHBuVmFMSjRybWxZOVgxQmhRVVRvWkNqalFSTkZMY0tCbGs0RHZwOEIxQVN1TENSNzVUZy1FSTNmMzc1eDR2ZGFTYUdJMWgwcjN4cmd5TGlscGJGVTUyb0VsdmkwQ1Vqd3V3V0JXbEk1S1JSM2xkN0dTdG1Uc0NPWEZERlhYbGplUFFLTXRrb3U2a3BCa0g5N0NhMXd4blEtLUJMYm8?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "USA",
-      "country_name_en": "United States of America",
-      "country_name_pt": "Estados Unidos da América",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enacted_pending",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
-      "is_translated_en": false,
-      "title_pt": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
-      "summary_en": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027",
-      "summary_pt": "Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027"
     },
     {
       "scout_type": "country_targeted",
