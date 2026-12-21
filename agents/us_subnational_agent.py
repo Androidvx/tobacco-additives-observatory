@@ -45,9 +45,9 @@ TRUTH_FALLBACK_PDF_URL = (
     "https://truthinitiative.org/sites/default/files/media/files/2026/11/"
     "Flavored-Tobacco-Sales-Restrictions-Q2-2026.pdf"
 )
-PHLC_MAP_URL = (
-    "https://www.publichealthlawcenter.org/"
-    "us-sales-restrictions-flavored-tobacco-products-map"
+PHLC_PDF_URL = (
+    "https://www.publichealthlawcenter.org/sites/default/files/resources/"
+    "US-sales-restrictions-flavored-tobacco-products.pdf"
 )
 
 ST_ABBR: dict[str, str] = {
@@ -335,36 +335,37 @@ def _check_truth_initiative(session: requests.Session, prev: dict[str, Any]) -> 
 
 
 def _check_phlc(session: requests.Session, prev: dict[str, Any]) -> dict[str, Any]:
-    """Check PHLC US Sales Restrictions page for visible updates."""
+    """Check PHLC US Sales Restrictions PDF tracker for binary hash and edition updates."""
     res: dict[str, Any] = {
         "id": "phlc",
         "name": "Public Health Law Center (PHLC)",
-        "url": PHLC_MAP_URL,
+        "url": PHLC_PDF_URL,
         "status": "error",
         "changed": False,
         "edition": None,
         "summary": "",
     }
     try:
-        html_bytes = _http_get_bytes(session, PHLC_MAP_URL, timeout=20)
-        soup = BeautifulSoup(html_bytes.decode("utf-8", errors="ignore"), "html.parser")
-        main_el = soup.find("main") or soup
-        clean_text = re.sub(r"\s+", " ", main_el.get_text(" ", strip=True))
-        sha = hashlib.sha256(clean_text.encode("utf-8")).hexdigest()
-        m_upd = re.search(
-            r"(?:Last updated|Updated|as of)[:\s]+([A-Za-z]+\s+\d{1,2},?\s+\d{4}|\d{1,2}/\d{1,2}/\d{2,4})",
-            clean_text,
+        pdf_bytes = _http_get_bytes(session, PHLC_PDF_URL, timeout=30)
+        sha = hashlib.sha256(pdf_bytes).hexdigest()
+        text = _extract_pdf_text(pdf_bytes)
+        head = re.sub(r"\s+", " ", text[:800])
+        m_ed = re.search(
+            r"\b((?:January|February|March|April|May|June|July|August|September|October|November|December)\s+(?:\d{1,2},\s+)?202\d)\b",
+            head,
             re.IGNORECASE,
         )
-        edition = m_upd.group(1) if m_upd else None
-        changed = bool(prev.get("sha256") and prev["sha256"] != sha)
+        edition = m_ed.group(1) if m_ed else None
+        same_source = prev.get("url") == PHLC_PDF_URL
+        changed = bool(same_source and prev.get("sha256") and prev["sha256"] != sha)
         res.update(
             {
                 "status": "ok",
+                "url": PHLC_PDF_URL,
                 "sha256": sha,
                 "edition": edition,
                 "changed": changed,
-                "summary": f"Page monitored (updated {edition or 'verified active'})",
+                "summary": f"PDF tracker monitored (edition: {edition or 'n/d'})",
             }
         )
     except Exception as exc:
@@ -600,6 +601,7 @@ def run_us_subnational_agent(
             "baseline_entries_count": baseline_count,
             "trackers": {
                 tc["id"]: {
+                    "url": tc.get("url"),
                     "sha256": tc.get("sha256"),
                     "edition": tc.get("edition"),
                     "count": tc.get("count"),
