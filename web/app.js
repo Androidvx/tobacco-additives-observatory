@@ -5565,7 +5565,6 @@ function renderSiteDates() {
   if (footerEl) {
     footerEl.innerHTML = `
       <span class="site-footer-item"><strong>${escapeHtml(origLabel)}:</strong> ${escapeHtml(origFormatted)}</span>
-      <span class="site-footer-item"><strong>${escapeHtml(cutoffLbl)}:</strong> ${escapeHtml(cutoffFormatted)}</span>
       <span class="site-footer-item"><strong>${escapeHtml(reviewLbl)}:</strong> ${escapeHtml(reviewFormatted)}</span>
       <span class="site-footer-item"><strong>${escapeHtml(newsLbl)}:</strong> ${escapeHtml(newsFormatted)}</span>
       <span class="site-footer-item"><strong>${escapeHtml(licLabel)}:</strong> ${
