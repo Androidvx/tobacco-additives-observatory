@@ -234,6 +234,10 @@ STAGE_REVERSED = re.compile(
 )
 STAGE_PROPOSED = re.compile(r"(propos|bill|draft|plan|consider|consult|projeto de lei|proyecto de ley|projekt|entwurf|законопроект|草案|法案|법안|dự thảo|مقترح|muswada|pendekezo)", re.I)
 STAGE_ENACTED_PENDING = re.compile(r"(2027|2028|upcoming|scheduled|effective next|commence|entra em vigor|vigência futura|予定|예정)", re.I)
+STAGE_ENFORCEMENT_ACTION = re.compile(
+    r"\b(?:arrest(?:ed|s)?|criminal\s+charges|seiz(?:ed|es|ure)|confiscat(?:ed|es|ion)|contraband|smuggl(?:ed|ing|er)|raid(?:ed|s)?|crackdown|police|customs|apreensão|apreendid[oa]s?|pres[oa]s?|contrabando)\b",
+    re.I,
+)
 STAGE_ENACTED = re.compile(r"(ban|enact|law|ordinance|directive|effective|in force|entra en vigor|entrou em vigor|proib|interdi|verbot|запрет|禁止|시행|cấm|حظر|ممنوع|marufuku|piga marufuku|kanuni|sheria)", re.I)
 
 PRODUCT_PATTERNS = {
@@ -467,6 +471,8 @@ class RegulatoryClassifierAgent:
         blob = f"{title_blob} {article.get('snippet_original') or ''}"
         if OUT_OF_SCOPE_HEALTH_PSA_CUES.search(blob) and not _REGULATORY_ACTION_CUES.search(title_blob):
             return False
+        if re.search(r"\b(?:diazepam|cut\s+tobacco\s+and|criminal\s+charges\s+filed|citizen\s+arrested)\b", blob, re.I) and not CORE_IN_SCOPE_CUES.search(blob):
+            return False
         if OUT_OF_SCOPE_NONREG_CUES.search(blob) and not _STRONG_REGULATOR_ACTION_CUES.search(title_blob):
             return False
         has_core = bool(CORE_IN_SCOPE_CUES.search(blob))
@@ -515,6 +521,10 @@ class RegulatoryClassifierAgent:
                 article["regulatory_stage"] = "product_launch"
                 return True
             return False
+        if STAGE_ENFORCEMENT_ACTION.search(title_blob) and not re.search(r"\b(?:enacted|passed|signed\s+into\s+law|ordinance|statute|directive|decree)\b", title_blob, re.I):
+            if article.get("regulatory_stage") == "enacted_in_force":
+                article["regulatory_stage"] = "enforcement_update"
+                return True
         if article.get("regulatory_stage") == "product_launch":
             if STAGE_LITIGATION.search(blob):
                 article["regulatory_stage"] = "litigation_challenge"
@@ -524,6 +534,8 @@ class RegulatoryClassifierAgent:
                 article["regulatory_stage"] = "proposed_bill"
             elif STAGE_ENACTED_PENDING.search(blob):
                 article["regulatory_stage"] = "enacted_pending"
+            elif STAGE_ENFORCEMENT_ACTION.search(title_blob):
+                article["regulatory_stage"] = "enforcement_update"
             elif STAGE_ENACTED.search(blob):
                 article["regulatory_stage"] = "enacted_in_force"
             else:

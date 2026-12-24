@@ -101,22 +101,22 @@ US_SUBNATIONAL_QUERIES: list[tuple[str, str]] = [
 
 
 def _extract_pdf_text(pdf_bytes: bytes) -> str:
-    """Extract text from PDF bytes using pypdf, PyMuPDF (fitz), or PyPDF2."""
+    """Extract text from PDF bytes using PyMuPDF (fitz) first, then pypdf or PyPDF2."""
     try:
-        from pypdf import PdfReader  # type: ignore
+        import fitz  # type: ignore
 
-        reader = PdfReader(io.BytesIO(pdf_bytes))
-        return "\n".join((p.extract_text() or "") for p in reader.pages)
+        doc = fitz.open(stream=pdf_bytes, filetype="pdf")
+        return "\n".join(page.get_text("text") for page in doc)
     except ImportError:
         pass
     except Exception:
         pass
 
     try:
-        import fitz  # type: ignore
+        from pypdf import PdfReader  # type: ignore
 
-        doc = fitz.open(stream=pdf_bytes, filetype="pdf")
-        return "\n".join(page.get_text("text") for page in doc)
+        reader = PdfReader(io.BytesIO(pdf_bytes))
+        return "\n".join((p.extract_text() or "") for p in reader.pages)
     except ImportError:
         pass
     except Exception:
@@ -133,14 +133,22 @@ def _extract_pdf_text(pdf_bytes: bytes) -> str:
 
 def _norm_name(s: str) -> str:
     s = s.replace("\u2019", "'").replace("’", "'")
+    s = re.sub(r"\s*-\s*", "-", s)
     s = re.sub(r"\s+", " ", s).strip()
     s = re.sub(r"^E\.\s+", "East ", s)
     s = re.sub(r"^W\.\s+", "West ", s)
     s = re.sub(r"^N\.\s+", "North ", s)
     s = re.sub(r"^S\.\s+", "South ", s)
+    s = s.replace("Breckenr idge", "Breckenridge")
+    s = s.replace("Silvert horne", "Silverthorne")
     s = s.replace("Manchester-By-The-Sea", "Manchester-by-the-Sea")
     s = s.replace("San Juan Batista", "San Juan Bautista")
     return s
+
+
+def _canon_key(state: str, muni: str) -> tuple[str, str]:
+    cleaned = re.sub(r"\s*\(.*?\)\s*", "", muni)
+    return (state.strip().lower(), re.sub(r"[^a-z0-9]+", "", _norm_name(cleaned).lower()))
 
 
 def _make_session() -> requests.Session:
@@ -211,6 +219,41 @@ def _check_ctfk(session: requests.Session, prev: dict[str, Any]) -> dict[str, An
     return res
 
 
+def _parse_anrf_text(text: str) -> tuple[str | None, int | None, list[tuple[str, str]]]:
+    """Parse ANRF PDF text whether Municipality and State appear on the same line or separate lines."""
+    norm_text = re.sub(r"(?<=\d)\s+(?=\d)", "", text)
+    m_ed = re.search(r"Enacted as of\s+([A-Za-z]+\s+\d{1,2},\s*\d{4})", norm_text, re.IGNORECASE)
+    edition = re.sub(r"\s+", " ", m_ed.group(1)).strip() if m_ed else None
+
+    m_tot = re.search(r"(\d+)\s+municipalities\s+in\s+total", text, re.IGNORECASE)
+    total_restricted = int(m_tot.group(1)) if m_tot else None
+
+    cleaned = re.sub(r"\bMunicipality\s+State\b", "\n", text)
+    lines = [ln.strip() for ln in cleaned.splitlines() if ln.strip()]
+    parsed: list[tuple[str, str]] = []
+    i = 0
+    while i < len(lines):
+        m_num = re.match(r"^(\d+)\.\s*(.*)$", lines[i])
+        if m_num:
+            rest = m_num.group(2).strip()
+            if not rest and i + 1 < len(lines):
+                i += 1
+                rest = lines[i].strip()
+            m_same = re.match(r"^(.+?)\s+([A-Z]{2})$", rest)
+            if m_same and m_same.group(2) in ST_ABBR:
+                abbr = m_same.group(2)
+                parsed.append((ST_ABBR[abbr], _norm_name(m_same.group(1))))
+                i += 1
+                continue
+            if i + 1 < len(lines) and re.match(r"^[A-Z]{2}$", lines[i + 1]) and lines[i + 1] in ST_ABBR:
+                abbr = lines[i + 1]
+                parsed.append((ST_ABBR[abbr], _norm_name(rest)))
+                i += 2
+                continue
+        i += 1
+    return edition, total_restricted, parsed
+
+
 def _check_anrf(
     session: requests.Session,
     prev: dict[str, Any],
@@ -224,7 +267,8 @@ def _check_anrf(
         "status": "error",
         "changed": False,
         "edition": None,
-        "count": 0,
+        "count": prev.get("count", 0) or 0,
+        "total_restricted": prev.get("total_restricted"),
         "summary": "",
     }
     new_locs: list[dict[str, str]] = []
@@ -232,40 +276,37 @@ def _check_anrf(
         content = _http_get_bytes(session, ANRF_PDF_URL, timeout=25)
         sha = hashlib.sha256(content).hexdigest()
         text = _extract_pdf_text(content)
-        m_ed = re.search(r"Enacted as of\s+([A-Za-z]+\s+\d{1,2},\s+\d{4})", text, re.IGNORECASE)
-        edition = m_ed.group(1) if m_ed else None
+        edition, total_restricted, parsed = _parse_anrf_text(text)
 
-        lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
-        parsed: list[tuple[str, str]] = []
-        i = 0
-        while i < len(lines):
-            m_num = re.match(r"^(\d+)\.\s*(.*)$", lines[i])
-            if m_num:
-                name = m_num.group(2).strip()
-                if not name and i + 1 < len(lines):
-                    i += 1
-                    name = lines[i].strip()
-                if i + 1 < len(lines) and re.match(r"^[A-Z]{2}$", lines[i + 1]):
-                    abbr = lines[i + 1]
-                    st_name = ST_ABBR.get(abbr, abbr)
-                    parsed.append((st_name, _norm_name(name)))
-                    i += 2
-                    continue
-            i += 1
+        if len(parsed) < 50:
+            res["parse_error"] = True
+            preserved = prev.get("count", 0) or 0
+            res["count"] = preserved
+            res["edition"] = prev.get("edition") or edition
+            res["sha256"] = prev.get("sha256")
+            res["total_restricted"] = prev.get("total_restricted") or total_restricted
+            res["summary"] = (
+                f"Parse error: extracted {len(parsed)} localities from ANRF PDF; "
+                f"preserved last validated count ({preserved}, as of {res['edition'] or 'n/d'})"
+            )
+            return res, new_locs
 
+        known_canon = {_canon_key(st, mu) for st, mu in known_keys}
         for st_name, muni in parsed:
-            if (st_name, muni.lower()) not in known_keys:
+            if (st_name, muni.lower()) not in known_keys and _canon_key(st_name, muni) not in known_canon:
                 new_locs.append({"state": st_name, "municipality": muni, "source": "ANRF"})
 
         changed = bool(prev.get("sha256") and prev["sha256"] != sha) or bool(new_locs)
+        tot_part = f" of {total_restricted} with some restriction" if total_restricted else ""
         res.update(
             {
                 "status": "ok",
                 "sha256": sha,
                 "edition": edition,
                 "count": len(parsed),
+                "total_restricted": total_restricted,
                 "changed": changed,
-                "summary": f"{len(parsed)} no-exception municipalities (as of {edition or 'n/d'})",
+                "summary": f"{len(parsed)} no-exception municipalities{tot_part} (as of {edition or 'n/d'})",
             }
         )
     except Exception as exc:
@@ -274,6 +315,7 @@ def _check_anrf(
             res["sha256"] = prev["sha256"]
             res["edition"] = prev.get("edition")
             res["count"] = prev.get("count", 0)
+            res["total_restricted"] = prev.get("total_restricted")
     return res, new_locs
 
 
@@ -605,6 +647,7 @@ def run_us_subnational_agent(
                     "sha256": tc.get("sha256"),
                     "edition": tc.get("edition"),
                     "count": tc.get("count"),
+                    **({"total_restricted": tc.get("total_restricted")} if tc.get("total_restricted") is not None else {}),
                     "status": tc["status"],
                 }
                 for tc in tracker_checks

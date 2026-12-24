@@ -38,7 +38,7 @@ Foram identificadas **16** novas notícias/sinais regulatórios desde `2026-12-1
 | :--- | :--- | :--- | :--- |
 | Truth Initiative (Quarterly Flavored Policy Report) | `ok` | 437 jurisdictions (as of June 30, 2026) | Sem alteração |
 | CTFK (Campaign for Tobacco-Free Kids) | `ok` | Over 420 localities (ed. 5/13/26) | Sem alteração |
-| ANRF (American Nonsmokers' Rights Foundation) | `ok` | 0 no-exception municipalities (as of July 1, 2026) | Sem alteração |
+| ANRF (American Nonsmokers' Rights Foundation) | `ok` | 147 no-exception municipalities of 336 with some restriction (as of July 1, 2026) | Sem alteração |
 | Public Health Law Center (PHLC) | `ok` | Page monitored (updated verified active) | **ATUALIZADO** |
 
 ### Novas notícias sobre leis estaduais/municipais nos EUA (5)

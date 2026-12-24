@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-21T20:48:43Z",
+  "generated_at_utc": "2026-12-24T02:38:08Z",
   "lookback_days": 14,
   "baseline_entries_count": 453,
-  "has_updates": false,
+  "has_updates": true,
   "has_tracker_changes": false,
   "tracker_checks": [
     {
@@ -33,8 +33,9 @@
       "status": "ok",
       "changed": false,
       "edition": "July 1, 2026",
-      "count": 0,
-      "summary": "0 no-exception municipalities (as of July 1, 2026)",
+      "count": 147,
+      "total_restricted": 336,
+      "summary": "147 no-exception municipalities of 336 with some restriction (as of July 1, 2026)",
       "sha256": "b6a6461f824c63607b455cc988ccb4677fbc6cd4d81ea931980bd2834b6633ae"
     },
     {
@@ -50,7 +51,48 @@
   ],
   "new_localities_detected": [],
   "new_litigation_items": [],
-  "new_ordinance_items": [],
-  "total_scanned_news": 10,
+  "new_ordinance_items": [
+    {
+      "topic": "local_ordinance",
+      "title": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case",
+      "published_date": "2026-12-23",
+      "source": "Ohio Capital Journal",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEJZVFRhZlRyN2JPbURtMWoyVEw4Y1kxVkdqT0RyV0hWa3dCZ1dvTHVyRzQwVzV3YUM5V3g0VUhRZmJaNThCUi13bEdzblRLSXVKUUczalJQNUVxeUxiY19QSlFKclVJUFdBZE1rZWRNX0JRZFM4aFdCeEZ6ZnNTNEt6TmNwbTZGOTRYdWNybW4talF2aV85REFPNkwzSndQYXhlRXpkNDhsSEFrRHRpUUptcUJKSWpSaTFvWXc3OA?oc=5",
+      "snippet": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case Ohio Capital Journal"
+    },
+    {
+      "topic": "local_ordinance",
+      "title": "Buffalo Menthol Ban Push Stalls in Council, Advocates Vow to Keep Fighting",
+      "published_date": "2026-12-23",
+      "source": "Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUR6SjV5TWFCdnpBYUFhSll0TFQzdVpXN3RLYkNTdlI0aTZqc0ZIMFBKRmFBVW1oR0w2dnBBbGV0T2F1VURzZlBKZ2tua1ozaWlSNURreTg4S2ktZHhubmdHT19vQ1BJc3V3VUNrdG1pTGJMbGswc1ZXbm1DZFA5eTJXVHJCOEFLZ0dzOHpncUxZSDhuQlliRk9WRlRFb093WkUzRXhn?oc=5",
+      "snippet": "Buffalo Menthol Ban Push Stalls in Council, Advocates Vow to Keep Fighting Hoodline"
+    },
+    {
+      "topic": "local_ordinance",
+      "title": "Ohio can go after illegal vape sellers, Supreme Court rules",
+      "published_date": "2026-12-23",
+      "source": "The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUnBXRzdiMUhRejNwZGpZbXB5c1A4WkRWU01sNFh5T0lsVHpRXzl4RXBsZG45WlY0RTFLVmwxQ3pTaXlKVFVGYXlIa1RlTS1pWmdNRDJDem9nUnY5dDVfTWtWRFZ6VXNuTFRaeDJ0eTVrYkRxcWg5MXliWjMycC1JazhVNVBKVVJvVVdhaWttbG9tMUhPRUl5SERKVWZneldmbzhwZGtERDBBV1E?oc=5",
+      "snippet": "Ohio can go after illegal vape sellers, Supreme Court rules The Columbus Dispatch"
+    },
+    {
+      "topic": "local_ordinance",
+      "title": "No Menthol Buffalo-Niagara Movement continues fight to ban flavored tobacco in Buffalo",
+      "published_date": "2026-12-22",
+      "source": "WKBW",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTF6Zy1mb1k1R29Zc3dGZWlsMW93R2ljWWxrYVR3R1BVTDBvbWRnQTM0NmIyQjRzczh5Z2ZkOWxjeWtfbUdYb0VaeENPZWZjaTVSYV9LNmprQ25JTGltVGcwMTdfeGo2VDFDcWVwSy1oaGhweFRZa2VMdmlrdVFWaFcxUER0aVFQUjBxY2ZzeE5Ydl91Q3Ewal94ckNUQzVhTnkzcXBENlQtQzFPR3M5cXc0NGRwRXpLOVhha1hxZ3NDSXcxeHNfM0dWOA?oc=5",
+      "snippet": "No Menthol Buffalo-Niagara Movement continues fight to ban flavored tobacco in Buffalo WKBW"
+    },
+    {
+      "topic": "local_ordinance",
+      "title": "Ohio Supreme Court shakes up Columbus tobacco ban as businesses report lost sales",
+      "published_date": "2026-12-22",
+      "source": "WSYX",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOeHd1VFRCa3NuRElEQnFFOVhua3FTdVZyNTRKa2NWczN6OUl1aWtfNF9SNloxMk02Y25vaXMyLVZEMnJlNDQ5TmN4ZFFFSkFOcmR4ZDZwZXlRX2x4TnJmZXNUQTNGYmx1bTBGcWJZYy14RUViaHc0aGNCYS1RZ2JpNVk3d1BjYVR6MzB2RF9BeUVKdkM0cUNmdF9DZU1BVzdMRllsRnNqRFNWLUdnQi0yQndpaS1tTWdNMGNyNW9Wcm1GclFNeExoM0QtWWJsREp0ang1YS1pWUNkWHZzYzZGeGFaY2tnVHVBR3dBWmNpS09HUEsyLTBqT0VIT21aOS1ZRHNna0VOaW14d214cmRqUWlJSzlMUE5OSHdHOXdZa21Ub3F3YzV3NXk1SWpRUkVrMkdVcGpGaXFQbDJXdldSSzY0aW5oUnh0MkJQaTFVZmxSWm1RVHNoOFZkNmczV25wY1c0VEFvSEJZd0RrdERJaFVBUVRIODZ2SVowV1Y0S1ZNeF9zZS0yZ0xZNjBBcnBpNzZ4bnNuaHNVVXM?oc=5",
+      "snippet": "Ohio Supreme Court shakes up Columbus tobacco ban as businesses report lost sales WSYX"
+    }
+  ],
+  "total_scanned_news": 9,
   "rss_errors": []
 }

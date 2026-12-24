@@ -3,7 +3,7 @@
     "title_en": "Global Observatory on Additives in Tobacco and Nicotine Products",
     "title_pt": "Observatório Global de Aditivos em Produtos de Tabaco e de Nicotina",
     "baseline_date": "2026-12-02",
-    "original_article_baseline": "2024-10-04",
+    "original_article_baseline": "2024-07-01",
     "total_mapped_jurisdictions": 63,
     "sovereign_countries_count": 61,
     "in_force_count": 60,
@@ -16,7 +16,7 @@
         {
           "id": "docx_2026",
           "title": "Consolidated Global Nicotine and Tobacco Product Additive/Flavour Regulation (as of 2 Dec 2026)",
-          "role": "Primary authoritative policy inventory (61 WHO Member States + 2 territories [Bermuda, Hong Kong, China] + 453 exhaustive US subnational rows, Refs 1–131)"
+          "role": "Primary authoritative policy inventory (61 WHO Member States + 2 non-sovereign territories [Bermuda; Hong Kong, China] = 63 mapped profiles + 453 US subnational entries, Refs 1–141)"
         },
         {
           "id": "paper_2024",
@@ -26,7 +26,7 @@
         },
         {
           "id": "who_2025",
-          "title": "WHO Study Group on Tobacco Product Regulation, Tenth Report (WHO Technical Report Series No. 1066, 2025)",
+          "title": "WHO Study Group on Tobacco Product Regulation, Tenth Report (WHO Technical Report Series No. 1066, 2025; Chapter 3 by El-Hellani A et al.; Licence: CC BY-NC-SA 3.0 IGO)",
           "reference_id": 96,
           "role": "Table 3.2 Country Matrix & Table 3.3 Advantages/Disadvantages of Additive Policy Approaches"
         }
@@ -188,7 +188,16 @@
         }
       ]
     },
-    "content_updated": "2026-12-15"
+    "content_updated": "2026-12-23",
+    "dataset_version": "v2026.12.23",
+    "original_publication_date": "2026-11-27",
+    "original_article_published_online": "2024-10-14",
+    "inventory_cutoff_date": "2026-12-02",
+    "last_legal_review_date": "2026-12-23",
+    "territories_count": 2,
+    "references_count": 141,
+    "in_force_uncontested_count": 59,
+    "in_force_litigation_count": 1
   },
   "jurisdictions": [
     {
@@ -245,7 +254,53 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "ALB-M1",
+          "jurisdiction_iso3": "ALB",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Albania)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Albânia)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned (Law No. 56/2019 prohibits characterizing flavours including menthol).",
+          "exceptions_pt": "Mentol proibido (Lei nº 56/2019 proíbe sabores característicos, incluindo mentol).",
+          "period": {
+            "enacted_year": 2019,
+            "effective_from": "2019-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            1
+          ]
+        }
+      ]
     },
     {
       "iso3": "ATG",
@@ -304,7 +359,47 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "ATG-M1",
+          "jurisdiction_iso3": "ATG",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Antigua and Barbuda)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Antígua e Barbuda)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned across any component or technical feature.",
+          "exceptions_pt": "Mentol proibido em qualquer componente ou recurso técnico.",
+          "period": {
+            "enacted_year": 2018,
+            "effective_from": "2018-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            2
+          ]
+        }
+      ]
     },
     {
       "iso3": "AUS",
@@ -334,8 +429,8 @@
         "primary_category": "sales_and_design_functional"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol banned in combustibles (and flavour accessories/filters) alongside WS-23/WS-3 coolants under 2025 enforcement; e-cigarettes restricted to tobacco, mint, or menthol under therapeutic framework.",
-      "menthol_note_pt": "Mentol proibido em produtos combustíveis (e em cápsulas/cartões/filtros) junto a agentes refrescantes sintéticos WS-23/WS-3 desde 2025; cigarros eletrônicos restritos a tabaco, menta ou mentol sob regime terapêutico (TGA).",
+      "menthol_note_en": "Menthol is banned in combustible tobacco products (and flavour capsules/cards/filters) alongside WS-23/WS-3 coolants under 2025 enforcement [140]; by contrast, pharmacy-supplied therapeutic vaping goods under TGA TGO 110 are restricted to tobacco, mint, or menthol (menthol is specifically permitted in therapeutic vapes, while non-therapeutic retail vapes are banned outright) [141].",
+      "menthol_note_pt": "Mentol proibido em produtos de tabaco combustíveis (e em cápsulas/cartões/filtros) junto a agentes refrescantes WS-23/WS-3 desde 2025 [140]; em contraste, produtos terapêuticos de vaporização dispensados em farmácias sob a norma TGA TGO 110 são restritos a tabaco, menta ou mentol (o mentol é expressamente permitido em vaporizadores terapêuticos, enquanto vapes não terapêuticos são proibidos no varejo) [141].",
       "products_covered": [
         "all_combustible",
         "e_cigarettes_nicotine",
@@ -386,7 +481,9 @@
         102,
         103,
         119,
-        120
+        120,
+        140,
+        141
       ],
       "has_local_litigation": false,
       "coverage_scope": "all_combustible",
@@ -400,7 +497,133 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-23",
+      "last_change_reason_en": "Linked primary Dept. of Health [140] and TGA TGO 110 [141] sources clarifying that menthol is banned in combustible tobacco while explicitly permitted (alongside mint and tobacco) in pharmacy-supplied therapeutic vapes.",
+      "last_change_reason_pt": "Vinculadas as fontes primárias do Dept. of Health [140] e da TGA TGO 110 [141], distinguindo a proibição de mentol em combustíveis da permissão específica de mentol, menta e tabaco em vaporizadores terapêuticos de farmácia.",
+      "regulatory_measures": [
+        {
+          "measure_id": "AUS-M1",
+          "jurisdiction_iso3": "AUS",
+          "governance_level": "national",
+          "legal_act_en": "Public Health (Tobacco and Other Products) Act 2023 & Regulations 2024",
+          "legal_act_pt": "Public Health (Tobacco and Other Products) Act 2023 e Regulamentos de 2024",
+          "provision": "Part 2 / Regulations (prohibited ingredients & flavour accessories)",
+          "substances": [
+            "menthol",
+            "ws23_ws3_synthetic_coolants",
+            "characterizing_flavours",
+            "sugars_sweeteners",
+            "clove_eugenol",
+            "caffeine_taurine_vitamins"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "herbal_smoking",
+            "flavour_capsules",
+            "flavour_accessories_external"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "import",
+            "retail_sale"
+          ],
+          "exceptions_en": "None for retail combustible tobacco products (retail compliance from 1 July 2025).",
+          "exceptions_pt": "Sem exceções para produtos de tabaco combustíveis no varejo (fiscalização a partir de 01/07/2025).",
+          "period": {
+            "enacted_year": 2023,
+            "effective_from": "2025-07-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            66,
+            67,
+            140
+          ]
+        },
+        {
+          "measure_id": "AUS-M2",
+          "jurisdiction_iso3": "AUS",
+          "governance_level": "national",
+          "legal_act_en": "Therapeutic Goods and Other Legislation Amendment (Vaping Reforms) Act 2024",
+          "legal_act_pt": "Therapeutic Goods and Other Legislation Amendment (Vaping Reforms) Act 2024",
+          "provision": "General retail supply prohibition (non-therapeutic vaping goods)",
+          "substances": [
+            "device_category_non_therapeutic"
+          ],
+          "menthol_treatment": "device_banned_outright",
+          "products": [
+            "e_cigarettes_nicotine",
+            "e_cigarettes_nicotine_free"
+          ],
+          "regulated_conduct": [
+            "commercial_retail_sale",
+            "import_without_licence",
+            "supply_outside_pharmacy"
+          ],
+          "exceptions_en": "Therapeutic vaping goods lawfully supplied via pharmacies under TGA standards.",
+          "exceptions_pt": "Produtos terapêuticos de vaporização dispensados legalmente em farmácias sob normas da TGA.",
+          "period": {
+            "enacted_year": 2024,
+            "effective_from": "2024-07-01",
+            "effective_to": null
+          },
+          "rule_scope": "product_category_ban_outright",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            101,
+            102,
+            103,
+            141
+          ]
+        },
+        {
+          "measure_id": "AUS-M3",
+          "jurisdiction_iso3": "AUS",
+          "governance_level": "national",
+          "legal_act_en": "Therapeutic Goods (Standard for Therapeutic Vaping Goods) (TGO 110) Order",
+          "legal_act_pt": "Norma TGA TGO 110 — Padrão para Produtos Terapêuticos de Vaporização",
+          "provision": "TGO 110 Flavour restrictions for therapeutic vapes",
+          "substances": [
+            "non_tobacco_non_mint_non_menthol_flavours"
+          ],
+          "menthol_treatment": "permitted_specific",
+          "products": [
+            "e_cigarettes_nicotine",
+            "e_cigarettes_nicotine_free"
+          ],
+          "regulated_conduct": [
+            "therapeutic_pharmacy_supply",
+            "product_standard"
+          ],
+          "exceptions_en": "Explicitly permits tobacco, mint, and menthol flavours in therapeutic vaping goods supplied through pharmacies.",
+          "exceptions_pt": "Permite expressamente os sabores tabaco, menta e mentol em produtos terapêuticos de vaporização dispensados em farmácias.",
+          "period": {
+            "enacted_year": 2024,
+            "effective_from": "2024-03-01",
+            "effective_to": null
+          },
+          "rule_scope": "partial_flavour_restriction_permitting_menthol",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            101,
+            141
+          ]
+        }
+      ]
     },
     {
       "iso3": "AUT",
@@ -469,7 +692,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "AUT-M1",
+          "jurisdiction_iso3": "AUT",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Austria)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Áustria)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "BHR",
@@ -524,7 +791,52 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "BHR-M1",
+          "jurisdiction_iso3": "BHR",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Bahrain)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Bahrein)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol is not prohibited under GCC GSO 2390-2014.",
+          "exceptions_pt": "Mentol não é proibido pela norma GSO 2390-2014 do GCC.",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "health_hazard_additive_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            29
+          ]
+        }
+      ]
     },
     {
       "iso3": "BEL",
@@ -594,7 +906,52 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "BEL-M1",
+          "jurisdiction_iso3": "BEL",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Belgium)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Bélgica)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2012,
+            "effective_from": "2012-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            34,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "BMU",
@@ -650,7 +1007,52 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "BMU-M1",
+          "jurisdiction_iso3": "BMU",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Bermuda)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Bermudas)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol is explicitly exempted from the 2015 flavoured tobacco sales ban.",
+          "exceptions_pt": "Mentol é explicitamente isento da proibição de venda de tabaco saborizado de 2015.",
+          "period": {
+            "enacted_year": 2015,
+            "effective_from": "2015-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            10
+          ]
+        }
+      ]
     },
     {
       "iso3": "BRA",
@@ -697,18 +1099,19 @@
       "regional_baseline_pt": "",
       "subnational_entries": [],
       "subnational_entries_pt": [],
-      "legal_notes_en": "2026: ANVISA RDC 14/2012 remains under Supreme Federal Court review (STF Tema 1252 / ARE 1348238): after transfer to the in-person Plenary in May 2026, on 16 December 2026 the Plenary suspended the trial for 90 days and referred the case to Nusol for a conciliation attempt; court injunctions still keep some flavoured products on the market [11, 12, 126, 127, 132, 133].",
-      "legal_notes_pt": "2026: A RDC Anvisa nº 14/2012 segue em julgamento no STF (Tema 1252 / ARE 1348238): após remessa ao Plenário Presencial em maio de 2026, em 16/12/2026 o Plenário suspendeu o julgamento por 90 dias e encaminhou o caso ao Nusol para tentativa de conciliação; liminares judiciais ainda mantêm alguns produtos saborizados no mercado [11, 12, 126, 127, 132, 133].",
+      "legal_notes_en": "2026 (RDC 14/2012 — conventional tobacco additives): ANVISA RDC 14/2012 remains legally valid and in force nationally, while party-specific lower-court injunctions temporarily allow covered litigants to market flavoured tobacco products pending Supreme Federal Court review (STF Tema 1252 / ARE 1348238). After transfer to the in-person Plenary in May 2026, on 16 December 2026 the Plenary suspended the trial for 90 days and referred the case to Nusol for a conciliation attempt [11, 12, 126, 127, 132, 133].\n2024 (RDC 855/2024, art. 3º — electronic smoking devices): Separate ANVISA resolution prohibiting electronic smoking devices (e-cigarettes and HTPs) outright; outside the scope of STF Tema 1252 [136].",
+      "legal_notes_pt": "2026 (RDC 14/2012 — aditivos em produtos de tabaco): A RDC Anvisa nº 14/2012 permanece juridicamente válida e em vigor em âmbito nacional, mas liminares judiciais individuais permitem temporariamente que empresas litigantes comercializem produtos saborizados enquanto tramita o Tema 1252 / ARE 1348238 no STF. Após remessa ao Plenário Presencial em maio de 2026, em 16/12/2026 o Plenário suspendeu o julgamento por 90 dias e encaminhou o caso ao Nusol para tentativa de conciliação [11, 12, 126, 127, 132, 133].\n2024 (RDC 855/2024, art. 3º — dispositivos eletrônicos para fumar): Resolução autônoma da Anvisa que proíbe integralmente cigarros eletrônicos e tabaco aquecido, distinta e fora do escopo do Tema 1252 no STF [136].",
       "reference_ids": [
         11,
         12,
         126,
         127,
         132,
-        133
+        133,
+        136
       ],
-      "products_note_en": "RDC 14/2012 covers all tobacco products (under STF review); ANVISA RDC 855/2024 prohibits the manufacture, import, and sale of electronic smoking devices (e-cigarettes and HTPs) outright.",
-      "products_note_pt": "A RDC 14/2012 abrange todos os produtos fumígenos derivados do tabaco (em julgamento no STF); a RDC Anvisa nº 855/2024 proíbe integralmente a fabricação, importação e comercialização de dispositivos eletrônicos para fumar (cigarros eletrônicos e tabaco aquecido).",
+      "products_note_en": "ANVISA RDC 14/2012 covers all conventional tobacco products (in force nationally, with party-specific judicial injunctions pending STF Tema 1252 / ARE 1348238) [11, 12, 126, 127, 132, 133]. Separately, ANVISA RDC 855/2024, art. 3º prohibits the manufacture, import, commercialization, distribution, storage, transport, and advertising of electronic smoking devices (e-cigarettes and HTPs) outright and is NOT subject to the STF Tema 1252 litigation [136].",
+      "products_note_pt": "A RDC Anvisa nº 14/2012 abrange todos os produtos fumígenos derivados do tabaco (em vigor nacionalmente, com liminares judiciais específicas vinculadas ao Tema 1252 / ARE 1348238 no STF) [11, 12, 126, 127, 132, 133]. Separadamente, a RDC Anvisa nº 855/2024, art. 3º proíbe integralmente a fabricação, importação, comercialização, distribuição, armazenamento, transporte e propaganda de dispositivos eletrônicos para fumar (cigarros eletrônicos e tabaco aquecido), não sendo objeto do litígio do Tema 1252 no STF [136].",
       "coverage_scope": "all_tobacco",
       "product_matrix": {
         "additive_ban_in_force": [],
@@ -720,7 +1123,100 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-23",
+      "last_change_reason_en": "Linked ANVISA RDC 855/2024 art. 3º [136] for outright DEF ban, separated from RDC 14/2012 STF Tema 1252 90-day Nusol conciliation suspension (16 Dec 2026) [132, 133], and documented judicial injunction scope.",
+      "last_change_reason_pt": "Vinculada a RDC Anvisa nº 855/2024, art. 3º [136] para a proibição de DEF, separada do julgamento do STF (Tema 1252, suspensão de 90 dias para conciliação no Nusol em 16/12/2026) sobre a RDC 14/2012 [132, 133], com detalhamento do alcance das liminares.",
+      "regulatory_measures": [
+        {
+          "measure_id": "BRA-M1",
+          "jurisdiction_iso3": "BRA",
+          "governance_level": "national",
+          "legal_act_en": "ANVISA Collegiate Board Resolution (RDC) No. 14/2012",
+          "legal_act_pt": "Resolução da Diretoria Colegiada Anvisa (RDC) nº 14/2012",
+          "provision": "Arts. 6º–7º (prohibition of flavouring and palatability-enhancing additives)",
+          "substances": [
+            "all_flavour_and_aroma_additives",
+            "menthol",
+            "sweeteners",
+            "palatability_enhancers"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "herbal_smoking"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "import",
+            "commercialization"
+          ],
+          "exceptions_en": "Sugars strictly limited to replacing sugars lost during leaf curing; narrow technological processing aids; party-specific judicial injunctions temporarily suspend enforcement for covered litigants pending STF Tema 1252.",
+          "exceptions_pt": "Açúcares limitados à reposição da perda na cura da folha; adjuvantes tecnológicos restritos; liminares judiciais específicas suspendem parcialmente a aplicação para litigantes abrangidos enquanto tramita o Tema 1252 no STF.",
+          "period": {
+            "enacted_year": 2012,
+            "effective_from": "2012-03-16",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "partially_suspended_by_injunctions",
+          "litigation_status": "national_constitutional_review_injunctions",
+          "reference_ids": [
+            11,
+            12,
+            126,
+            127,
+            132,
+            133
+          ]
+        },
+        {
+          "measure_id": "BRA-M2",
+          "jurisdiction_iso3": "BRA",
+          "governance_level": "national",
+          "legal_act_en": "ANVISA Collegiate Board Resolution (RDC) No. 855/2024",
+          "legal_act_pt": "Resolução da Diretoria Colegiada Anvisa (RDC) nº 855/2024",
+          "provision": "Art. 3º (outright prohibition of electronic smoking devices)",
+          "substances": [
+            "device_category_outright"
+          ],
+          "menthol_treatment": "device_banned_outright",
+          "products": [
+            "e_cigarettes_nicotine",
+            "e_cigarettes_nicotine_free",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "import",
+            "commercialization",
+            "distribution",
+            "storage",
+            "transport",
+            "advertising"
+          ],
+          "exceptions_en": "None (not subject to STF Tema 1252 / ARE 1348238 litigation on RDC 14/2012).",
+          "exceptions_pt": "Nenhuma (não integra o litígio do Tema 1252 / ARE 1348238 no STF, restrito à RDC 14/2012).",
+          "period": {
+            "enacted_year": 2024,
+            "effective_from": "2024-05-02",
+            "effective_to": null
+          },
+          "rule_scope": "product_category_ban_outright",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            136
+          ]
+        }
+      ]
     },
     {
       "iso3": "BGR",
@@ -789,7 +1285,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "BGR-M1",
+          "jurisdiction_iso3": "BGR",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Bulgaria)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Bulgária)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "CPV",
@@ -848,7 +1388,47 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "CPV-M1",
+          "jurisdiction_iso3": "CPV",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Cabo Verde)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Cabo Verde)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "herbal_smoking"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol and all flavour/aroma-altering additives banned (Law No. 8/X/2022).",
+          "exceptions_pt": "Mentol e todos os aditivos que alteram sabor e aroma proibidos (Lei nº 8/X/2022).",
+          "period": {
+            "enacted_year": 2022,
+            "effective_from": "2022-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            13
+          ]
+        }
+      ]
     },
     {
       "iso3": "CAN",
@@ -878,8 +1458,8 @@
         "primary_category": "sales_and_design_functional"
       },
       "menthol_status": "banned",
-      "menthol_note_en": "Menthol banned federally (2017) in cigarettes, little cigars (<6 g) and blunt wraps; most provinces also ban flavoured vaping products.",
-      "menthol_note_pt": "Mentol proibido federalmente (2017) em cigarros, cigarrilhas (<6 g) e blunt wraps; diversas províncias também proíbem vapes saborizados.",
+      "menthol_note_en": "Menthol (including l-menthol) and menthone (including l-menthone) are prohibited federally under Tobacco and Vaping Products Act (TVPA) Sections 5.1–5.2 and Schedule 1, item 1.2 (since 2017) in covered tobacco products (cigarettes, little cigars, blunt wraps, and other Schedule 1 Column 2 tobacco products), excluding products manufactured or sold for export [14, 137–139]. Federal §§ 5.1–5.2 govern manufacture and sale by manufacturers; e-cigarette liquids are regulated separately (TVPA Schedules 2–3 federally, plus provincial/territorial retail flavour bans in 6 jurisdictions) [68, 97–100].",
+      "menthol_note_pt": "Mentol (incluindo l-mentol) e mentona (incluindo l-mentona) são proibidos federalmente pelo Tobacco and Vaping Products Act (TVPA), §§ 5.1–5.2 e Anexo 1, item 1.2 (desde 2017), nos produtos de tabaco abrangidos (cigarros, cigarrilhas, blunt wraps e demais produtos de tabaco da Coluna 2 do Anexo 1), ressalvados os produtos fabricados ou vendidos para exportação [14, 137–139]. Os §§ 5.1–5.2 regulam a fabricação e a venda pelo fabricante; líquidos de cigarros eletrônicos seguem regras distintas (Anexos 2–3 do TVPA na esfera federal e proibições provinciais/territoriais de venda no varejo em 6 jurisdições) [68, 97–100].",
       "products_covered": [
         "cigarettes",
         "cigars",
@@ -890,8 +1470,8 @@
         "national",
         "subnational"
       ],
-      "national_summary_en": "2009: Enacted functional ban on characterizing and palatability additives in cigarettes, little cigars, and blunt wraps.\n2017: Extended national prohibition to cover menthol in cigarettes, little cigars (<6 g), and blunt wraps.\n2018: Prohibited flavour illustrations and youth-appealing descriptors on vaping product packaging.\n2026–2028: Nationwide ban on flavours in vaping products remains under Health Canada regulatory consideration, while provincial/territorial restrictions cover most jurisdictions.",
-      "national_summary_pt": "2009: Promulgou proibição funcional de aditivos e aromatizantes em cigarros, cigarrilhas e papéis para enrolar (blunt wraps).\n2017: Estendeu a proibição nacional para incluir o mentol em cigarros, charutos (<6 g), cigarrilhas e blunt wraps.\n2018: Proibiu ilustrações e descritores de sabores nas embalagens de produtos de vaporização (vapes).\n2026–2028: Banimento federal de sabores em vapes segue em análise na Health Canada, enquanto leis provinciais e territoriais já restringem a maioria das jurisdições.",
+      "national_summary_en": "2009: Enacted functional ban on characterizing and palatability additives in cigarettes, little cigars, and blunt wraps.\n2017: Extended federal prohibition under TVPA Sections 5.1–5.2 and Schedule 1, item 1.2 to ban menthol (including l-menthol) and menthone (including l-menthone) in Schedule 1 Column 2 tobacco products (manufacture and sale by manufacturers), excluding tobacco products manufactured or sold for export [14, 137–139].\n2018: Regulated vaping liquids separately under TVPA Schedules 2–3 (prohibited health/function ingredients and youth-appealing flavour descriptors on packaging/promotion).\n2026–2028: Nationwide ban on flavours in vaping e-liquids remains under Health Canada Forward Regulatory Plan consideration, while provincial/territorial retail restrictions cover most jurisdictions [68, 97–100].",
+      "national_summary_pt": "2009: Promulgou proibição funcional de aditivos e aromatizantes em cigarros, cigarrilhas e papéis para enrolar (blunt wraps).\n2017: Estendeu a proibição federal pelos §§ 5.1–5.2 e Anexo 1, item 1.2 do TVPA para incluir mentol (incluindo l-mentol) e mentona (incluindo l-mentona) nos produtos de tabaco da Coluna 2 do Anexo 1 (fabricação e venda pelo fabricante), ressalvados os produtos fabricados ou vendidos para exportação [14, 137–139].\n2018: Regulou separadamente os líquidos de cigarros eletrônicos pelos Anexos 2–3 do TVPA (ingredientes proibidos e restrição a ilustrações/descritores de sabores atrativos a jovens nas embalagens).\n2026–2028: Banimento federal de sabores em líquidos de vapes segue em análise no Plano Regulatório da Health Canada, enquanto leis provinciais e territoriais restringem o varejo na maioria das jurisdições [68, 97–100].",
       "regional_baseline_en": "",
       "regional_baseline_pt": "",
       "subnational_entries": [
@@ -942,7 +1522,10 @@
         97,
         98,
         99,
-        100
+        100,
+        137,
+        138,
+        139
       ],
       "has_local_litigation": false,
       "coverage_scope": "specific_products",
@@ -958,7 +1541,128 @@
           "flavour_accessories_external"
         ],
         "explicitly_exempted": []
-      }
+      },
+      "products_note_en": "TVPA §§ 5.1–5.2 & Schedule 1 item 1.2 prohibit manufacturers from using or selling Schedule 1 Column 2 tobacco products containing menthol or menthone (excluding products manufactured or sold for export) [137–139]. Vaping e-liquids are governed separately (TVPA §§ 7.21–7.22 / Schedule 2 ingredients and § 30.48 / Schedule 3 flavour descriptors federally; retail non-tobacco flavour bans operate at provincial/territorial level) [68, 97–100].",
+      "products_note_pt": "Os §§ 5.1–5.2 e o Anexo 1, item 1.2 do TVPA proíbem fabricantes de utilizar ou vender produtos de tabaco da Coluna 2 do Anexo 1 contendo mentol ou mentona (ressalvados produtos fabricados ou vendidos para exportação) [137–139]. Líquidos de cigarros eletrônicos são regulados separadamente (§§ 7.21–7.22 / Anexo 2 para ingredientes e § 30.48 / Anexo 3 para descritores de sabor na esfera federal; proibições de sabores no varejo vigoram em nível provincial/territorial) [68, 97–100].",
+      "last_legal_review_date": "2026-12-23",
+      "last_change_reason_en": "Added primary TVPA §§ 5.1–5.2 and Schedule 1 item 1.2 (menthol and menthone, export exemption, manufacturer-level conduct) [137–139] and clarified federal vs provincial e-liquid rules.",
+      "last_change_reason_pt": "Adicionados os dispositivos primários do TVPA (§§ 5.1, 5.2 e Anexo 1, item 1.2 — mentol e mentona, ressalva de exportação e conduta do fabricante) [137–139] e distinção frente às regras para líquidos de cigarros eletrônicos.",
+      "regulatory_measures": [
+        {
+          "measure_id": "CAN-M1",
+          "jurisdiction_iso3": "CAN",
+          "governance_level": "national",
+          "legal_act_en": "Tobacco and Vaping Products Act (S.C. 1997, c. 13)",
+          "legal_act_pt": "Tobacco and Vaping Products Act (S.C. 1997, c. 13)",
+          "provision": "Sections 5.1, 5.2 & Schedule 1, Item 1.2",
+          "substances": [
+            "flavouring_additives",
+            "menthol_including_l_menthol",
+            "menthone_including_l_menthone"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "cigars",
+            "flavour_accessories_external"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "manufacturer_sale"
+          ],
+          "exceptions_en": "Excludes tobacco products manufactured or sold for export; federal §§ 5.1–5.2 apply to manufacturers (Schedule 1 Column 2 tobacco products).",
+          "exceptions_pt": "Ressalva produtos de tabaco fabricados ou vendidos para exportação; os §§ 5.1 e 5.2 aplicam-se à fabricação e venda pelo fabricante (produtos de tabaco da Coluna 2 do Anexo 1).",
+          "period": {
+            "enacted_year": 2009,
+            "effective_from": "2017-10-02",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            14,
+            15,
+            137,
+            138,
+            139
+          ]
+        },
+        {
+          "measure_id": "CAN-M2",
+          "jurisdiction_iso3": "CAN",
+          "governance_level": "national",
+          "legal_act_en": "Tobacco and Vaping Products Act (S.C. 1997, c. 13) — Vaping Provisions",
+          "legal_act_pt": "Tobacco and Vaping Products Act — Regras Federais para Líquidos de Vaporização",
+          "provision": "Sections 7.21–7.22 (Schedule 2 ingredients) & Section 30.48 (Schedule 3 flavour descriptors)",
+          "substances": [
+            "schedule_2_health_additives",
+            "confectionery_dessert_cannabis_softdrink_descriptors"
+          ],
+          "menthol_treatment": "permitted_specific",
+          "products": [
+            "e_cigarettes_nicotine",
+            "e_cigarettes_nicotine_free"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "packaging_labelling",
+            "promotion"
+          ],
+          "exceptions_en": "Federal vaping flavour prohibition remains under Health Canada 2026–2028 Forward Regulatory Plan (not yet in force); mint/menthol and other e-liquid flavours not banned federally.",
+          "exceptions_pt": "A proibição federal de sabores em líquidos de cigarros eletrônicos segue no Plano Regulatório 2026–2028 da Health Canada (ainda não vigente); mentol e outros sabores não são proibidos federalmente em e-líquidos.",
+          "period": {
+            "enacted_year": 2018,
+            "effective_from": "2018-05-23",
+            "effective_to": null
+          },
+          "rule_scope": "packaging_descriptor_restriction",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            14,
+            68
+          ]
+        },
+        {
+          "measure_id": "CAN-M3",
+          "jurisdiction_iso3": "CAN",
+          "governance_level": "subnational",
+          "legal_act_en": "Provincial & Territorial Vaping Flavour Bans and Specialty-Store Rules",
+          "legal_act_pt": "Leis Provinciais e Territoriais sobre Sabores em Vapes",
+          "provision": "QC, NS, NB, PE, NT, NU retail flavour bans; BC, ON, SK adult specialty-store limits",
+          "substances": [
+            "non_tobacco_vaping_flavours"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "e_cigarettes_nicotine",
+            "e_cigarettes_nicotine_free"
+          ],
+          "regulated_conduct": [
+            "retail_sale"
+          ],
+          "exceptions_en": "Applies in 6 provinces/territories (full non-tobacco ban: QC, NS, NB, PE, NT, NU); BC, ON, SK restrict flavours other than tobacco/menthol (and mint in ON) to adult-only specialty stores.",
+          "exceptions_pt": "Vigora em 6 províncias/territórios (proibição total de sabores diferentes de tabaco: QC, NS, NB, PE, NT, NU); BC, ON e SK restringem sabores além de tabaco/mentol (e menta em ON) a lojas especializadas para adultos.",
+          "period": {
+            "enacted_year": 2020,
+            "effective_from": "2020-04-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            97,
+            98,
+            99,
+            100
+          ]
+        }
+      ]
     },
     {
       "iso3": "CHN",
@@ -1020,7 +1724,82 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "CHN-M1",
+          "jurisdiction_iso3": "CHN",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (China)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (China)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "e_cigarettes_nicotine"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol and all non-tobacco characterizing flavours banned in e-cigarettes (2022 GB standard); conventional menthol cigarettes remain permitted on the mainland.",
+          "exceptions_pt": "Mentol e todos os sabores diferentes de tabaco proibidos em cigarros eletrônicos (norma GB de 2022); cigarros convencionais mentolados continuam permitidos na China continental.",
+          "period": {
+            "enacted_year": 2022,
+            "effective_from": "2022-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            25,
+            26
+          ]
+        },
+        {
+          "measure_id": "CHN-M2",
+          "jurisdiction_iso3": "CHN",
+          "governance_level": "national",
+          "legal_act_en": "Outright Product Category Prohibition (China)",
+          "legal_act_pt": "Proibição Integral de Categoria de Produto (China)",
+          "provision": "National product ban provision",
+          "substances": [
+            "device_category_outright"
+          ],
+          "menthol_treatment": "device_banned_outright",
+          "products": [
+            "e_cigarettes_nicotine_free"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "import",
+            "commercialization"
+          ],
+          "exceptions_en": "Total prohibition of covered product category irrespective of flavour.",
+          "exceptions_pt": "Proibição integral da categoria de produto abrangida, independentemente de sabor.",
+          "period": {
+            "enacted_year": 2022,
+            "effective_from": "2022-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "product_category_ban_outright",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            25,
+            26
+          ]
+        }
+      ]
     },
     {
       "iso3": "HKG",
@@ -1097,7 +1876,89 @@
         ],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-15",
+      "last_change_reason_en": "Updated Tobacco Control Legislation (Amendment) Ordinance 2025 phased implementation and linked TACO primary legislation reference [78].",
+      "last_change_reason_pt": "Atualizada a implementação escalonada da Tobacco Control Legislation (Amendment) Ordinance 2025 e vinculada a referência primária do TACO [78].",
+      "regulatory_measures": [
+        {
+          "measure_id": "HKG-M1",
+          "jurisdiction_iso3": "HKG",
+          "governance_level": "national",
+          "legal_act_en": "Outright Product Category Prohibition (China - Hong Kong)",
+          "legal_act_pt": "Proibição Integral de Categoria de Produto (China - Hong Kong)",
+          "provision": "National product ban provision",
+          "substances": [
+            "device_category_outright"
+          ],
+          "menthol_treatment": "device_banned_outright",
+          "products": [
+            "e_cigarettes_nicotine",
+            "e_cigarettes_nicotine_free",
+            "htp",
+            "herbal_smoking"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "import",
+            "commercialization"
+          ],
+          "exceptions_en": "Total prohibition of covered product category irrespective of flavour.",
+          "exceptions_pt": "Proibição integral da categoria de produto abrangida, independentemente de sabor.",
+          "period": {
+            "enacted_year": 2026,
+            "effective_from": "2026-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "product_category_ban_outright",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            27,
+            77,
+            78
+          ]
+        },
+        {
+          "measure_id": "HKG-M2",
+          "jurisdiction_iso3": "HKG",
+          "governance_level": "national",
+          "legal_act_en": "Enacted / Pending Flavour Measure (China - Hong Kong)",
+          "legal_act_pt": "Medida Promulgada / Pendente de Vigência (China - Hong Kong)",
+          "provision": "Scheduled / enabling statutory provision",
+          "substances": [
+            "characterizing_flavours"
+          ],
+          "menthol_treatment": "pending",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "shisha"
+          ],
+          "regulated_conduct": [
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Enacted or enabling powers; pending operative effective date.",
+          "exceptions_pt": "Promulgada ou com poder regulamentar; aguardando data de vigência.",
+          "period": {
+            "enacted_year": 2026,
+            "effective_from": null,
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "enacted_not_operative",
+          "enforcement_status": "pending_effective_date",
+          "litigation_status": "none",
+          "reference_ids": [
+            27,
+            77,
+            78
+          ]
+        }
+      ]
     },
     {
       "iso3": "COG",
@@ -1159,7 +2020,49 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "COG-M1",
+          "jurisdiction_iso3": "COG",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Congo)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (República do Congo)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "flavour_capsules",
+            "shisha"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol, characterizing flavours, flavour capsule cigarettes and shisha banned (2022).",
+          "exceptions_pt": "Mentol, sabores característicos, cigarros com cápsula de sabor e narguilé proibidos (2022).",
+          "period": {
+            "enacted_year": 2022,
+            "effective_from": "2022-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            28
+          ]
+        }
+      ]
     },
     {
       "iso3": "HRV",
@@ -1228,7 +2131,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "HRV-M1",
+          "jurisdiction_iso3": "HRV",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Croatia)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Croácia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "CYP",
@@ -1297,7 +2244,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "CYP-M1",
+          "jurisdiction_iso3": "CYP",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Cyprus)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Chipre)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "CZE",
@@ -1366,7 +2357,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "CZE-M1",
+          "jurisdiction_iso3": "CZE",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Czechia)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Tchéquia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "DNK",
@@ -1443,7 +2478,57 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "DNK-M1",
+          "jurisdiction_iso3": "DNK",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Denmark)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Dinamarca)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules",
+            "e_cigarettes_nicotine",
+            "nicotine_pouches"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes/HTP (EU TPD); tobacco and menthol remain the two allowed flavours in nicotine pouches (9 mg cap) in force 1 Apr 2026.",
+          "exceptions_pt": "Mentol proibido em cigarros/HTP (EUTPD); tabaco e mentol permanecem como únicos sabores permitidos em sachês de nicotina (teto de 9 mg) desde 01/04/2026.",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            71,
+            72,
+            92,
+            121,
+            122
+          ]
+        }
+      ]
     },
     {
       "iso3": "EST",
@@ -1512,7 +2597,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "EST-M1",
+          "jurisdiction_iso3": "EST",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Estonia)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Estônia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "ETH",
@@ -1568,7 +2697,53 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "ETH-M1",
+          "jurisdiction_iso3": "ETH",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Ethiopia)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Etiópia)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol and all characterizing flavours banned (2015).",
+          "exceptions_pt": "Mentol e todos os sabores característicos proibidos (2015).",
+          "period": {
+            "enacted_year": 2015,
+            "effective_from": "2015-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            32
+          ]
+        }
+      ]
     },
     {
       "iso3": "FIN",
@@ -1645,7 +2820,57 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "FIN-M1",
+          "jurisdiction_iso3": "FIN",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Finland)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Finlândia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules",
+            "e_cigarettes_nicotine",
+            "nicotine_pouches"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes/HTP (EU TPD) and non-tobacco e-liquids; mint and menthol permitted under the positive flavour list in nicotine pouches (16.6 mg/g limit).",
+          "exceptions_pt": "Mentol proibido em cigarros/HTP (EUTPD) e em e-líquidos; menta e mentol permitidos na lista positiva para sachês de nicotina (limite de 16,6 mg/g).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            36,
+            69,
+            70,
+            92,
+            123
+          ]
+        }
+      ]
     },
     {
       "iso3": "FRA",
@@ -1722,7 +2947,93 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "FRA-M1",
+          "jurisdiction_iso3": "FRA",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (France)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (França)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2009,
+            "effective_from": "2009-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            35,
+            92,
+            124,
+            125
+          ]
+        },
+        {
+          "measure_id": "FRA-M2",
+          "jurisdiction_iso3": "FRA",
+          "governance_level": "national",
+          "legal_act_en": "Outright Product Category Prohibition (France)",
+          "legal_act_pt": "Proibição Integral de Categoria de Produto (França)",
+          "provision": "National product ban provision",
+          "substances": [
+            "device_category_outright"
+          ],
+          "menthol_treatment": "device_banned_outright",
+          "products": [
+            "nicotine_pouches",
+            "other_oral_nicotine"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "import",
+            "commercialization"
+          ],
+          "exceptions_en": "Total prohibition of covered product category irrespective of flavour.",
+          "exceptions_pt": "Proibição integral da categoria de produto abrangida, independentemente de sabor.",
+          "period": {
+            "enacted_year": 2026,
+            "effective_from": "2026-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "product_category_ban_outright",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            35,
+            92,
+            124,
+            125
+          ]
+        }
+      ]
     },
     {
       "iso3": "DEU",
@@ -1794,7 +3105,54 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "DEU-M1",
+          "jurisdiction_iso3": "DEU",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Germany)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Alemanha)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 1977,
+            "effective_from": "1977-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            37,
+            38,
+            39,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "GRC",
@@ -1863,7 +3221,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "GRC-M1",
+          "jurisdiction_iso3": "GRC",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Greece)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Grécia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "HUN",
@@ -1932,7 +3334,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "HUN-M1",
+          "jurisdiction_iso3": "HUN",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Hungary)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Hungria)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "IRN",
@@ -1986,7 +3432,52 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "IRN-M1",
+          "jurisdiction_iso3": "IRN",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Iran (Islamic Republic of))",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Irã (República Islâmica do))",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "2015 flavour/taste restriction (under which menthol was exempted) was reversed in March 2022 (rule made not applicable to tobacco products).",
+          "exceptions_pt": "Restrição de sabores de 2015 (sob a qual o mentol era isento) foi revogada em março de 2022 (regra deixou de se aplicar a produtos de tabaco).",
+          "period": {
+            "enacted_year": 2015,
+            "effective_from": "2015-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "reversed",
+          "enforcement_status": "not_applicable",
+          "litigation_status": "none",
+          "reference_ids": [
+            43
+          ]
+        }
+      ]
     },
     {
       "iso3": "IRL",
@@ -2063,7 +3554,92 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "IRL-M1",
+          "jurisdiction_iso3": "IRL",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Ireland)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Irlanda)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD), HTPs (Directive 2022/2100), and prohibited in e-cigarettes under Act No. 38 of 2026 (only 'tobacco' and 'unflavoured' allowed; 12-month transition).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD), em HTP (Diretiva 2022/2100) e proibido em cigarros eletrônicos pela Lei nº 38/2026 (permitidos apenas 'tabaco' e 'sem sabor'; transição de 12 meses).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92,
+            110,
+            111,
+            112
+          ]
+        },
+        {
+          "measure_id": "IRL-M2",
+          "jurisdiction_iso3": "IRL",
+          "governance_level": "national",
+          "legal_act_en": "Enacted / Pending Flavour Measure (Ireland)",
+          "legal_act_pt": "Medida Promulgada / Pendente de Vigência (Irlanda)",
+          "provision": "Scheduled / enabling statutory provision",
+          "substances": [
+            "characterizing_flavours"
+          ],
+          "menthol_treatment": "pending",
+          "products": [
+            "e_cigarettes_nicotine",
+            "nicotine_pouches"
+          ],
+          "regulated_conduct": [
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Enacted or enabling powers; pending operative effective date.",
+          "exceptions_pt": "Promulgada ou com poder regulamentar; aguardando data de vigência.",
+          "period": {
+            "enacted_year": 2026,
+            "effective_from": null,
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "enacted_not_operative",
+          "enforcement_status": "pending_effective_date",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92,
+            110,
+            111,
+            112
+          ]
+        }
+      ]
     },
     {
       "iso3": "ITA",
@@ -2132,7 +3708,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "ITA-M1",
+          "jurisdiction_iso3": "ITA",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Italy)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Itália)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "KIR",
@@ -2188,7 +3808,52 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "KIR-M1",
+          "jurisdiction_iso3": "KIR",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Kiribati)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Kiribati)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Packaging and labelling regulation only; no ban on the use of flavours or additives inside products.",
+          "exceptions_pt": "Regulação apenas de embalagem e rotulagem; não há proibição do uso de sabores ou aditivos nos produtos.",
+          "period": {
+            "enacted_year": 2013,
+            "effective_from": "2013-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "packaging_descriptor_restriction",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            44
+          ]
+        }
+      ]
     },
     {
       "iso3": "KWT",
@@ -2243,7 +3908,52 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "KWT-M1",
+          "jurisdiction_iso3": "KWT",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Kuwait)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Kuwait)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol is not prohibited under GCC GSO 2390-2014.",
+          "exceptions_pt": "Mentol não é proibido pela norma GSO 2390-2014 do GCC.",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "health_hazard_additive_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            29
+          ]
+        }
+      ]
     },
     {
       "iso3": "LVA",
@@ -2320,7 +4030,57 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "LVA-M1",
+          "jurisdiction_iso3": "LVA",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Latvia)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Letônia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules",
+            "e_cigarettes_nicotine",
+            "nicotine_pouches"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD), HTPs (Directive 2022/2100), and prohibited as a non-tobacco flavour in e-cigarette liquids and tobacco substitutes since 1 Jan 2025 (upheld by the Constitutional Court on 24 Oct 2025).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD), em HTP (Diretiva 2022/2100) e proibido como sabor diferente de tabaco em e-líquidos e substitutos do tabaco desde 01/01/2025 (confirmado pelo Tribunal Constitucional em 24/10/2025).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            76,
+            92,
+            94,
+            117,
+            118
+          ]
+        }
+      ]
     },
     {
       "iso3": "LTU",
@@ -2390,7 +4150,52 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "LTU-M1",
+          "jurisdiction_iso3": "LTU",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Lithuania)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Lituânia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2009,
+            "effective_from": "2009-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            42,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "LUX",
@@ -2462,7 +4267,53 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "LUX-M1",
+          "jurisdiction_iso3": "LUX",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Luxembourg)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Luxemburgo)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules",
+            "nicotine_pouches"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            75,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "MLT",
@@ -2531,7 +4382,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "MLT-M1",
+          "jurisdiction_iso3": "MLT",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Malta)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Malta)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "MRT",
@@ -2587,7 +4482,53 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "MRT-M1",
+          "jurisdiction_iso3": "MRT",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Mauritania)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Mauritânia)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned; prohibits ingredients that improve taste or have colouring properties.",
+          "exceptions_pt": "Mentol proibido; veda ingredientes que melhoram o paladar ou tenham propriedades corantes.",
+          "period": {
+            "enacted_year": 2018,
+            "effective_from": "2018-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            45
+          ]
+        }
+      ]
     },
     {
       "iso3": "MUS",
@@ -2643,7 +4584,53 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "MUS-M1",
+          "jurisdiction_iso3": "MUS",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Mauritius)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Maurício)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol and characterizing flavours banned (2022).",
+          "exceptions_pt": "Mentol e sabores característicos proibidos (2022).",
+          "period": {
+            "enacted_year": 2022,
+            "effective_from": "2022-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            46
+          ]
+        }
+      ]
     },
     {
       "iso3": "MDA",
@@ -2699,7 +4686,53 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "MDA-M1",
+          "jurisdiction_iso3": "MDA",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Moldova)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Moldávia)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned alongside characterizing flavours, colouring ingredients and CMR additives.",
+          "exceptions_pt": "Mentol proibido juntamente com sabores característicos, corantes e aditivos CMR.",
+          "period": {
+            "enacted_year": 2015,
+            "effective_from": "2015-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            47
+          ]
+        }
+      ]
     },
     {
       "iso3": "MNE",
@@ -2758,7 +4791,47 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "MNE-M1",
+          "jurisdiction_iso3": "MNE",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Montenegro)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Montenegro)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned alongside characterizing aroma/taste, technical modification features and CMR additives.",
+          "exceptions_pt": "Mentol proibido juntamente com aroma/sabor característico, mecanismos técnicos de alteração e aditivos CMR.",
+          "period": {
+            "enacted_year": 2019,
+            "effective_from": "2019-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            48
+          ]
+        }
+      ]
     },
     {
       "iso3": "NLD",
@@ -2838,7 +4911,95 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-23",
+      "last_change_reason_en": "Clarified distinct edition dates for Staatscourant 2024 No. 7582 (14 March 2024 gazettal [41] vs 2025 operative commencement [74]).",
+      "last_change_reason_pt": "Documentadas as datas de edição distintas da Staatscourant 2024 nº 7582 (publicação em 14/03/2024 [41] vs vigência em 2025 [74]).",
+      "regulatory_measures": [
+        {
+          "measure_id": "NLD-M1",
+          "jurisdiction_iso3": "NLD",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Netherlands)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Países Baixos)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules",
+            "e_cigarettes_nicotine"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes/RYO (May 2020) and HTPs (EU TPD), and explicitly banned as a functional additive facilitating inhalation in combustibles since Apr 2025.",
+          "exceptions_pt": "Mentol proibido em cigarros/RYO (maio/2020) e HTP (EUTPD), e proibido explicitamente como aditivo funcional facilitador da inalação em combustíveis desde abr/2025.",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            40,
+            41,
+            74,
+            92,
+            128
+          ]
+        },
+        {
+          "measure_id": "NLD-M2",
+          "jurisdiction_iso3": "NLD",
+          "governance_level": "national",
+          "legal_act_en": "Enacted / Pending Flavour Measure (Netherlands)",
+          "legal_act_pt": "Medida Promulgada / Pendente de Vigência (Países Baixos)",
+          "provision": "Scheduled / enabling statutory provision",
+          "substances": [
+            "characterizing_flavours"
+          ],
+          "menthol_treatment": "pending",
+          "products": [
+            "nicotine_pouches",
+            "e_cigarettes_nicotine_free"
+          ],
+          "regulated_conduct": [
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Enacted or enabling powers; pending operative effective date.",
+          "exceptions_pt": "Promulgada ou com poder regulamentar; aguardando data de vigência.",
+          "period": {
+            "enacted_year": 2026,
+            "effective_from": null,
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "enacted_not_operative",
+          "enforcement_status": "pending_effective_date",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            40,
+            41,
+            74,
+            92,
+            128
+          ]
+        }
+      ]
     },
     {
       "iso3": "NER",
@@ -2896,7 +5057,46 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "NER-M1",
+          "jurisdiction_iso3": "NER",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Niger)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Níger)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol is allowed; sugars, sweeteners, mint/spearmint, spices, herbs and other flavours are banned in cigarettes.",
+          "exceptions_pt": "Mentol é permitido; açúcares, adoçantes, hortelã/menta, especiarias, ervas e outros sabores são proibidos em cigarros.",
+          "period": {
+            "enacted_year": 2017,
+            "effective_from": "2017-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            49
+          ]
+        }
+      ]
     },
     {
       "iso3": "NGA",
@@ -2954,7 +5154,47 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "NGA-M1",
+          "jurisdiction_iso3": "NGA",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Nigeria)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Nigéria)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol and characterizing flavours banned in cigarette manufacturing (2018).",
+          "exceptions_pt": "Mentol e sabores característicos proibidos na fabricação de cigarros (2018).",
+          "period": {
+            "enacted_year": 2018,
+            "effective_from": "2018-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            50
+          ]
+        }
+      ]
     },
     {
       "iso3": "NOR",
@@ -3014,7 +5254,46 @@
         ],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "NOR-M1",
+          "jurisdiction_iso3": "NOR",
+          "governance_level": "national",
+          "legal_act_en": "Enacted / Pending Flavour Measure (Norway)",
+          "legal_act_pt": "Medida Promulgada / Pendente de Vigência (Noruega)",
+          "provision": "Scheduled / enabling statutory provision",
+          "substances": [
+            "characterizing_flavours"
+          ],
+          "menthol_treatment": "pending",
+          "products": [
+            "cigarettes",
+            "ryo"
+          ],
+          "regulated_conduct": [
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Enacted or enabling powers; pending operative effective date.",
+          "exceptions_pt": "Promulgada ou com poder regulamentar; aguardando data de vigência.",
+          "period": {
+            "enacted_year": 2017,
+            "effective_from": null,
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "enacted_not_operative",
+          "enforcement_status": "pending_effective_date",
+          "litigation_status": "none",
+          "reference_ids": [
+            51
+          ]
+        }
+      ]
     },
     {
       "iso3": "OMN",
@@ -3069,7 +5348,52 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "OMN-M1",
+          "jurisdiction_iso3": "OMN",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Oman)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Omã)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol is not prohibited under GCC GSO 2390-2014.",
+          "exceptions_pt": "Mentol não é proibido pela norma GSO 2390-2014 do GCC.",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "health_hazard_additive_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            29
+          ]
+        }
+      ]
     },
     {
       "iso3": "PHL",
@@ -3131,7 +5455,48 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "PHL-M1",
+          "jurisdiction_iso3": "PHL",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Philippines)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Filipinas)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "e_cigarettes_nicotine",
+            "e_cigarettes_nicotine_free",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol and tobacco flavours are exempted in e-liquids; flavour descriptors and images are also banned on packaging.",
+          "exceptions_pt": "Sabores de mentol e tabaco são isentos em e-líquidos; descritores e imagens de sabor são proibidos nas embalagens.",
+          "period": {
+            "enacted_year": 2022,
+            "effective_from": "2022-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            52
+          ]
+        }
+      ]
     },
     {
       "iso3": "POL",
@@ -3201,7 +5566,52 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "POL-M1",
+          "jurisdiction_iso3": "POL",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Poland)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Polônia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            73,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "PRT",
@@ -3270,7 +5680,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "PRT-M1",
+          "jurisdiction_iso3": "PRT",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Portugal)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Portugal)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "QAT",
@@ -3325,7 +5779,52 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "QAT-M1",
+          "jurisdiction_iso3": "QAT",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Qatar)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Catar)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol is not prohibited under GCC GSO 2390-2014.",
+          "exceptions_pt": "Mentol não é proibido pela norma GSO 2390-2014 do GCC.",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "health_hazard_additive_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            29
+          ]
+        }
+      ]
     },
     {
       "iso3": "ROU",
@@ -3394,7 +5893,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "ROU-M1",
+          "jurisdiction_iso3": "ROU",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Romania)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Romênia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "SAU",
@@ -3455,7 +5998,48 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "SAU-M1",
+          "jurisdiction_iso3": "SAU",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Saudi Arabia)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Arábia Saudita)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "e_cigarettes_nicotine"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol is allowed (Saudi Arabia 2022 e-cig rule bans cocoa, vanilla, coffee, tea, spices, candy, gum, cola & alcohol, while allowing fruit and menthol).",
+          "exceptions_pt": "Mentol permitido (regra saudita de 2022 para cigarros eletrônicos proíbe cacau, baunilha, café, chá, especiarias, doces, chiclete, cola e álcool, mas permite frutas e mentol).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            29,
+            30,
+            31
+          ]
+        }
+      ]
     },
     {
       "iso3": "SEN",
@@ -3511,7 +6095,53 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "SEN-M1",
+          "jurisdiction_iso3": "SEN",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Senegal)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Senegal)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol and characterizing flavours banned (2016).",
+          "exceptions_pt": "Mentol e sabores característicos proibidos (2016).",
+          "period": {
+            "enacted_year": 2016,
+            "effective_from": "2016-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            53
+          ]
+        }
+      ]
     },
     {
       "iso3": "SLE",
@@ -3570,7 +6200,47 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "SLE-M1",
+          "jurisdiction_iso3": "SLE",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Sierra Leone)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Serra Leoa)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "e_cigarettes_nicotine"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol and characterizing flavours banned in tobacco and nicotine products.",
+          "exceptions_pt": "Mentol e sabores característicos proibidos em produtos de tabaco e nicotina.",
+          "period": {
+            "enacted_year": 2022,
+            "effective_from": "2022-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            54
+          ]
+        }
+      ]
     },
     {
       "iso3": "SVK",
@@ -3639,7 +6309,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "SVK-M1",
+          "jurisdiction_iso3": "SVK",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Slovakia)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Eslováquia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "SVN",
@@ -3708,7 +6422,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "SVN-M1",
+          "jurisdiction_iso3": "SVN",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Slovenia)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Eslovênia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "ESP",
@@ -3792,7 +6550,61 @@
           "shisha"
         ]
       },
-      "health_concerns_detail_pt": ""
+      "health_concerns_detail_pt": "",
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "ESP-M1",
+          "jurisdiction_iso3": "ESP",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Spain)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Espanha)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules",
+            "e_cigarettes_nicotine",
+            "e_cigarettes_nicotine_free",
+            "nicotine_pouches",
+            "heated_herbal"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (RD 579/2017 / EU TPD), in HTPs since 17 Apr 2024 (RD 47/2024 / Directive 2022/2100), and banned in e-cigarettes (with/without nicotine), nicotine pouches, and heated herbal products under RD 1044/2026 (in force 1 Dec 2026; retail sell-through until 1 Jun 2028).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (RD 579/2017 / EUTPD), em HTP desde 17/04/2024 (RD 47/2024 / Diretiva 2022/2100) e proibido em cigarros eletrônicos (com/sem nicotina), sachês de nicotina e produtos herbais aquecidos pelo RD 1044/2026 (vigência 01/12/2026; escoamento no varejo até 01/06/2028).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109
+          ]
+        }
+      ]
     },
     {
       "iso3": "LKA",
@@ -3855,7 +6667,82 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "LKA-M1",
+          "jurisdiction_iso3": "LKA",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Sri Lanka)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Sri Lanka)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned across flavoured/coloured/sweetened cigarettes, smokeless tobacco and e-cigarettes containing tobacco.",
+          "exceptions_pt": "Mentol proibido em cigarros saborizados/coloridos/adocicados, tabaco sem fumaça e cigarros eletrônicos com tabaco.",
+          "period": {
+            "enacted_year": 2016,
+            "effective_from": "2016-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            55
+          ]
+        },
+        {
+          "measure_id": "LKA-M2",
+          "jurisdiction_iso3": "LKA",
+          "governance_level": "national",
+          "legal_act_en": "Outright Product Category Prohibition (Sri Lanka)",
+          "legal_act_pt": "Proibição Integral de Categoria de Produto (Sri Lanka)",
+          "provision": "National product ban provision",
+          "substances": [
+            "device_category_outright"
+          ],
+          "menthol_treatment": "device_banned_outright",
+          "products": [
+            "smokeless_tobacco",
+            "e_cigarettes_nicotine"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "import",
+            "commercialization"
+          ],
+          "exceptions_en": "Total prohibition of covered product category irrespective of flavour.",
+          "exceptions_pt": "Proibição integral da categoria de produto abrangida, independentemente de sabor.",
+          "period": {
+            "enacted_year": 2016,
+            "effective_from": "2016-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "product_category_ban_outright",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            55
+          ]
+        }
+      ]
     },
     {
       "iso3": "SWE",
@@ -3924,7 +6811,51 @@
           "pipe_tobacco",
           "shisha"
         ]
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "SWE-M1",
+          "jurisdiction_iso3": "SWE",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "EU TPD 2014/40/EU & National Transposition (Sweden)",
+          "legal_act_pt": "Diretiva UE 2014/40/UE e Transposição Nacional (Suécia)",
+          "provision": "Art. 7(1), 7(6), 7(7), 7(12) & Delegated Directive (EU) 2022/2100",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "htp",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and RYO since May 2020 (EU TPD) and HTPs (Directive 2022/2100).",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020 (EUTPD) e em HTP (Diretiva 2022/2100).",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            33,
+            92
+          ]
+        }
+      ]
     },
     {
       "iso3": "TUR",
@@ -3984,7 +6915,48 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "TUR-M1",
+          "jurisdiction_iso3": "TUR",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Türkiye)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Turquia)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned alongside characterizing flavours, emission colourants, inhalation enhancers and CMR additives.",
+          "exceptions_pt": "Mentol proibido junto a sabores característicos, corantes de emissão, facilitadores de inalação e aditivos CMR.",
+          "period": {
+            "enacted_year": 2019,
+            "effective_from": "2019-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            56
+          ]
+        }
+      ]
     },
     {
       "iso3": "UGA",
@@ -4043,7 +7015,47 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "UGA-M1",
+          "jurisdiction_iso3": "UGA",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Uganda)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Uganda)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol and characterizing flavours banned, including technical flavour-release features and emission colourants.",
+          "exceptions_pt": "Mentol e sabores característicos proibidos, incluindo dispositivos técnicos de liberação de sabor e corantes de emissão.",
+          "period": {
+            "enacted_year": 2015,
+            "effective_from": "2015-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            58
+          ]
+        }
+      ]
     },
     {
       "iso3": "UKR",
@@ -4099,7 +7111,53 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "UKR-M1",
+          "jurisdiction_iso3": "UKR",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Ukraine)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Ucrânia)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned alongside characterizing smell/taste, emission colourants, CMR and nicotine-uptake additives.",
+          "exceptions_pt": "Mentol proibido junto a odor/sabor característico, corantes de emissão, aditivos CMR e facilitadores de absorção de nicotina.",
+          "period": {
+            "enacted_year": 2021,
+            "effective_from": "2021-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            57
+          ]
+        }
+      ]
     },
     {
       "iso3": "ARE",
@@ -4154,7 +7212,52 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "ARE-M1",
+          "jurisdiction_iso3": "ARE",
+          "governance_level": "regional_supranational",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (United Arab Emirates)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Emirados Árabes Unidos)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol is not prohibited under GCC GSO 2390-2014.",
+          "exceptions_pt": "Mentol não é proibido pela norma GSO 2390-2014 do GCC.",
+          "period": {
+            "enacted_year": 2014,
+            "effective_from": "2014-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "health_hazard_additive_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            29
+          ]
+        }
+      ]
     },
     {
       "iso3": "GBR",
@@ -4228,7 +7331,94 @@
         ],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "GBR-M1",
+          "jurisdiction_iso3": "GBR",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (United Kingdom)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Reino Unido)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours",
+            "menthol"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "flavour_capsules"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Menthol banned in cigarettes and hand-rolling tobacco since May 2020; Tobacco and Vapes Act 2026 (c. 18, s. 96) empowers secondary regulations extending substance and flavour restrictions to vapes and nicotine products.",
+          "exceptions_pt": "Mentol proibido em cigarros e tabaco de enrolar desde maio/2020; o Tobacco and Vapes Act 2026 (c. 18, Seção 96) autoriza regulamentos secundários para estender restrições de substâncias e sabores a vapes e produtos de nicotina.",
+          "period": {
+            "enacted_year": 2016,
+            "effective_from": "2016-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            59,
+            60,
+            113,
+            114,
+            115,
+            116
+          ]
+        },
+        {
+          "measure_id": "GBR-M2",
+          "jurisdiction_iso3": "GBR",
+          "governance_level": "national",
+          "legal_act_en": "Enacted / Pending Flavour Measure (United Kingdom)",
+          "legal_act_pt": "Medida Promulgada / Pendente de Vigência (Reino Unido)",
+          "provision": "Scheduled / enabling statutory provision",
+          "substances": [
+            "characterizing_flavours"
+          ],
+          "menthol_treatment": "pending",
+          "products": [
+            "e_cigarettes_nicotine",
+            "nicotine_pouches",
+            "flavour_accessories_external"
+          ],
+          "regulated_conduct": [
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Enacted or enabling powers; pending operative effective date.",
+          "exceptions_pt": "Promulgada ou com poder regulamentar; aguardando data de vigência.",
+          "period": {
+            "enacted_year": 2026,
+            "effective_from": null,
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "enacted_not_operative",
+          "enforcement_status": "pending_effective_date",
+          "litigation_status": "none",
+          "reference_ids": [
+            59,
+            60,
+            113,
+            114,
+            115,
+            116
+          ]
+        }
+      ]
     },
     {
       "iso3": "USA",
@@ -4245,8 +7435,8 @@
       "year_first_implemented": 2009,
       "last_update_year": 2026,
       "has_2025_2026_update": true,
-      "update_2025_2026_summary_en": "2025: In January 2025, the FDA withdrew its 2022 proposed product standards on menthol cigarettes and flavoured cigars; menthol cigarettes remain federally permitted.\n2026: Subnationally, the consolidated Truth Initiative (437 jurisdictions + 3 tribes), CTFK, and ANRF union spans 453 named entries across 19 states/DC + 3 tribal nations (including CA AB 3218/SB 1230 Unflavored Tobacco List & Denver 2026 ban); active local litigation remains pending at the Ohio Supreme Court (Columbus v. State, Case No. 2025-1057, oral argument 9 June 2026), while Oregon challenges resolved in May/Oct 2026.",
-      "update_2025_2026_summary_pt": "2025: Em janeiro de 2025, a FDA retirou as propostas de padrões federais de 2022 sobre cigarros mentolados e charutos aromatizados; cigarros mentolados seguem permitidos em nível federal.\n2026: Na esfera subnacional, a consolidação entre Truth Initiative (437 jurisdições + 3 tribos), CTFK e ANRF reúne 453 registros nominais em 19 estados/DC + 3 nações tribais (incluindo a Unflavored Tobacco List na CA e a proibição de Denver em 2026); litígio local segue ativo na Suprema Corte de Ohio (Columbus v. State, nº 2025-1057, sustentação oral em 09/06/2026), enquanto as ações no Oregon encerraram-se em maio/out de 2026.",
+      "update_2025_2026_summary_en": "2025: In January 2025, the FDA withdrew its 2022 proposed product standards on menthol cigarettes and flavoured cigars; menthol cigarettes remain federally permitted.\n2026: Subnationally, the consolidated Truth Initiative (437 jurisdictions + 3 tribes), CTFK, and ANRF (147 no-exception among 336 restricted) union spans 453 named entries across 19 states/DC + 3 tribal nations (including CA AB 3218/SB 1230 Unflavored Tobacco List & Denver 2026 ban). On 21 December 2026, the Supreme Court of Ohio (Columbus v. State, 2026-Ohio-5102) overruled State v. Canton and remanded the case to the trial court to examine whether R.C. 9.681 operates uniformly statewide; in Oregon, challenges closed in May/Oct 2026 with Multnomah County phasing in across 2027–2028.",
+      "update_2025_2026_summary_pt": "2025: Em janeiro de 2025, a FDA retirou as propostas de padrões federais de 2022 sobre cigarros mentolados e charutos aromatizados; cigarros mentolados seguem permitidos em nível federal.\n2026: Na esfera subnacional, a consolidação entre Truth Initiative (437 jurisdições + 3 tribos), CTFK e ANRF (147 sem exceções entre 336 com restrições) reúne 453 registros nominais em 19 estados/DC + 3 nações tribais (incluindo a Unflavored Tobacco List na CA e a proibição de Denver em 2026). Em 21/12/2026, a Suprema Corte de Ohio (Columbus v. State, 2026-Ohio-5102) superou State v. Canton e devolveu o processo à primeira instância para avaliar se a R.C. 9.681 opera uniformemente no estado; no Oregon, as ações encerraram-se em maio/out de 2026, com implementação escalonada em Multnomah entre 2027 e 2028.",
       "taxonomy_2024": {
         "packaging_labelling": false,
         "sales_ban": true,
@@ -4271,8 +7461,8 @@
         "national",
         "subnational"
       ],
-      "national_summary_en": "2009: Family Smoking Prevention and Tobacco Control Act banned cigarettes with characterizing flavours other than tobacco or menthol.\n2025: In January 2025, the FDA withdrew its 2022 proposed product standards on menthol cigarettes and flavoured cigars; menthol remains federally permitted.\n2026: Extensive subnational sales restrictions apply across 19 states/DC + 3 sovereign tribal nations (453 consolidated entries); active Home Rule preemption litigation continues before the Ohio Supreme Court (Columbus v. State).",
-      "national_summary_pt": "2009: A Lei Federal de Controle do Tabaco (TCA) proibiu cigarros com sabores característicos, exceto tabaco ou mentol.\n2025: Em janeiro de 2025, a FDA retirou as propostas de padrões federais de 2022 sobre cigarros mentolados e charutos aromatizados; o mentol permanece permitido em nível federal.\n2026: Amplas restrições subnacionais vigoram em 19 estados/DC + 3 nações tribais soberanas (453 registros consolidados); litígio ativo sobre preempção municipal segue pendente na Suprema Corte de Ohio (Columbus v. State).",
+      "national_summary_en": "2009: Family Smoking Prevention and Tobacco Control Act banned cigarettes with characterizing flavours other than tobacco or menthol.\n2025: In January 2025, the FDA withdrew its 2022 proposed product standards on menthol cigarettes and flavoured cigars; menthol remains federally permitted.\n2026: Extensive subnational sales restrictions apply across 19 states/DC + 3 sovereign tribal nations (453 consolidated entries); in Ohio, the Supreme Court's 21 Dec 2026 ruling (Columbus v. State, 2026-Ohio-5102) remanded R.C. 9.681 preemption to the trial court to examine uniform statewide operation.",
+      "national_summary_pt": "2009: A Lei Federal de Controle do Tabaco (TCA) proibiu cigarros com sabores característicos, exceto tabaco ou mentol.\n2025: Em janeiro de 2025, a FDA retirou as propostas de padrões federais de 2022 sobre cigarros mentolados e charutos aromatizados; o mentol permanece permitido em nível federal.\n2026: Amplas restrições subnacionais vigoram em 19 estados/DC + 3 nações tribais soberanas (453 registros consolidados); em Ohio, a decisão da Suprema Corte de 21/12/2026 (Columbus v. State, 2026-Ohio-5102) devolveu o exame da preempção R.C. 9.681 à primeira instância quanto à operação uniforme.",
       "regional_baseline_en": "",
       "regional_baseline_pt": "",
       "subnational_entries": [
@@ -4289,8 +7479,8 @@
         "New Jersey — Statewide ban on flavoured vaping products, without a blanket statewide ban on menthol cigarettes. Municipalities include Hanover Township, Jersey City, Paterson, Vineland, and Westfield, with varying product and buffer-zone exemptions (2026). [80, 82, 95]",
         "New York — Statewide restriction on flavoured e-cigarettes, exempting FDA marketing-authorized products; menthol cigarettes are not banned statewide. Localities include New York City, Babylon, Hempstead, Nassau County, and Yonkers, with additional school/park buffer-zone rules in several jurisdictions (2026). [80, 82, 95]",
         "North Dakota — Local restrictions reported in Cando and Linton; menthol cigarettes are generally exempted. No comprehensive statewide flavour ban (2026). [80, 82]",
-        "Ohio — Active municipal Home Rule litigation: City of Columbus et al. v. State of Ohio (Ohio Supreme Court Case No. 2025-1057). Lower courts issued permanent injunctions declaring state preemption R.C. 9.681 unconstitutional, keeping local bans operative; oral argument held 9 June 2026 (final decision pending Dec 2026). Coalition comprises 21 Ohio cities; 6 enforce local flavour/ENDS restrictions listed in appendix (Bexley, Columbus, Grandview Heights, Heath, Toledo, Worthington) (2026). [80–82, 87, 129]",
-        "Oregon — County bans litigation resolved in 2026: Washington County Ordinance 878 (comprehensive no-exemption ban) was upheld by the Oregon Supreme Court on 7 May 2026; Multnomah County Ordinance 1311 cleared remaining court challenges in October 2026 and is enacted (not yet in force until January 1, 2027, with automatic transition on 2027-01-01; merchant education starts Jan 2027 and enforcement mid-2027). Separately, 12 Clackamas County cities urged a countywide ban in Aug–Fall 2026. [80–82, 88, 89, 131, 134, 135]",
+        "Ohio — Municipal Home Rule litigation remanded to trial court: in City of Columbus et al. v. State of Ohio (2026-Ohio-5102, Case No. 2025-1057, decided 21 December 2026), the Supreme Court of Ohio overruled State v. Canton, reversed the Tenth District (2025-Ohio-2408), and remanded to the trial court to examine whether state preemption R.C. 9.681 operates uniformly across the state. Coalition comprises 21 Ohio cities; 6 municipalities with documented local ordinances remain listed in litigation_contested (Bexley, Columbus, Grandview Heights, Heath, Toledo, Worthington) (2026). [80–82, 87, 129]",
+        "Oregon — County bans litigation resolved in 2026: Washington County Ordinance 878 (comprehensive no-exemption ban) was upheld by the Oregon Supreme Court on 7 May 2026; Multnomah County Ordinance 1311 (original 1 Jan 2024 effective date stayed during litigation) cleared remaining court challenges in October 2026 and follows an official 3-phase rollout: retailer outreach/education on 1 Jan 2027, complaint-based inspections on 1 Jul 2027, and routine inspections on 1 Jan 2028. Separately, 12 Clackamas County cities urged a countywide ban in Aug–Fall 2026. [80–82, 88, 89, 131, 134, 135]",
         "Rhode Island — Statewide restriction on flavoured ENDS/vaping products generally exempts menthol from the characterizing-flavour definition and does not ban menthol cigarettes statewide. Local examples include Central Falls, Johnston, Providence, and Barrington, with venue-based exemptions (2026). [80, 82, 91]",
         "Utah — State-level restrictions target flavoured e-cigarette products with exemptions; menthol vapes and menthol cigarettes are not subject to a comprehensive statewide ban (2026). [80, 82, 95]",
         "Washington, DC — District of Columbia maintains broad flavoured-tobacco sales restrictions covering menthol, with a defined hookah-bar exception and geographically specific provisions (2026). [80, 82]",
@@ -4311,16 +7501,16 @@
         "Nova Jersey — Proibição estadual de produtos de vaporização (vapes) com sabor, sem proibição geral estadual de cigarros mentolados. Municípios incluem Hanover Township, Jersey City, Paterson, Vineland e Westfield, com escopos e exceções distintas (2026). [80, 82, 95]",
         "Nova York — Restrição estadual a cigarros eletrônicos com sabor, com exceção para produtos autorizados pela FDA; cigarros mentolados não são proibidos em nível estadual. Localidades incluem a cidade de Nova York, Babylon, Hempstead, Condado de Nassau e Yonkers, com regras adicionais em áreas próximas a escolas/parques (2026). [80, 82, 95]",
         "Dakota do Norte — Restrições locais registradas em Cando e Linton; cigarros mentolados geralmente isentos. Sem proibição estadual abrangente de sabores (2026). [80, 82]",
-        "Ohio — Litígio municipal ativo sob Home Rule constitucional: City of Columbus et al. v. State of Ohio (Suprema Corte de Ohio nº 2025-1057). Instâncias inferiores concederam liminar permanente declarando inconstitucional a preempção estadual R.C. 9.681; sustentação oral em 09/06/2026 (decisão final pendente em dez/2026). Coalizão reúne 21 municípios; 6 mantêm restrições locais listadas no apêndice (Bexley, Columbus, Grandview Heights, Heath, Toledo, Worthington) (2026). [80–82, 87, 129]",
-        "Oregon — Contencioso judicial encerrado em 2026 nos condados do Oregon: a Ordinance 878 do Condado de Washington (proibição abrangente sem exceções) foi confirmada pela Suprema Corte do Oregon em 07/05/2026; a Ordinance 1311 do Condado de Multnomah teve ações encerradas em out/2026 e segue promulgada, ainda não vigente até 01/01/2027 (transição automática em 01/01/2027; educação em jan/2027 e fiscalização em meados de 2027). Em ago–nov/2026, 12 cidades do Condado de Clackamas propuseram proibição condadal. [80–82, 88, 89, 131, 134, 135]",
+        "Ohio — Litígio municipal sob Home Rule devolvido à primeira instância: em City of Columbus et al. v. State of Ohio (2026-Ohio-5102, nº 2025-1057, decidido em 21/12/2026), a Suprema Corte de Ohio superou State v. Canton, reformou o acórdão do 10º Distrito (2025-Ohio-2408) e devolveu o processo à primeira instância para examinar se a preempção estadual R.C. 9.681 opera uniformemente em todo o estado. A coalizão reúne 21 municípios; 6 normas locais com escopos documentados seguem em litígio (Bexley, Columbus, Grandview Heights, Heath, Toledo, Worthington) (2026). [80–82, 87, 129]",
+        "Oregon — Contencioso judicial encerrado em 2026 nos condados do Oregon: a Ordinance 878 do Condado de Washington (proibição abrangente sem exceções) foi confirmada pela Suprema Corte do Oregon em 07/05/2026; a Ordinance 1311 do Condado de Multnomah (vigência original de 01/01/2024 suspensa durante o litígio) teve ações encerradas em out/2026 e segue cronograma oficial em 3 fases: orientação educativa em 01/01/2027, inspeções por denúncia em 01/07/2027 e inspeções de rotina em 01/01/2028. Em ago–nov/2026, 12 cidades do Condado de Clackamas propuseram proibição condadal. [80–82, 88, 89, 131, 134, 135]",
         "Rhode Island — Restrição estadual a cigarros eletrônicos/ENDS com sabor, em geral isentando o sabor mentol da definição estadual de sabor característico; não proíbe cigarros mentolados em nível estadual. Exemplos locais: Central Falls, Johnston, Providence e Barrington, com exceções por tipo de estabelecimento (2026). [80, 82, 91]",
         "Utah — Restrições estaduais direcionadas a cigarros eletrônicos com sabor, com exceções; produtos mentolados (vapes e cigarros) não estão sujeitos a proibição estadual abrangente (2026). [80, 82, 95]",
         "Washington, DC — O Distrito de Colúmbia possui restrições amplas à venda de produtos de tabaco com sabor, incluindo mentol, com exceção definida para bares de narguilé e regras geográficas específicas (2026). [80, 82]",
         "Wyoming — Restrição local a cigarros eletrônicos com sabor em Pinedale, WY (isenta cigarros eletrônicos sabor mentol) (2026).",
         "Nações Tribais (Soberanas) — Três nações tribais indígenas soberanas mantêm proibições de tabaco aromatizado ou de cigarros eletrônicos em seus territórios: Oglala Sioux Tribe (proíbe todos os cigarros eletrônicos), Saint Regis Mohawk Tribe e Turtle Mountain Band of Chippewa Indians Tribe (proíbe todos os cigarros eletrônicos) (2026)."
       ],
-      "legal_notes_en": "2025–2026: Active local Home Rule preemption litigation in Ohio (City of Columbus et al. v. State of Ohio, Supreme Court of Ohio Case No. 2025-1057; oral argument 9 June 2026, final ruling pending Dec 2026; lower-court permanent injunctions against R.C. 9.681 keep municipal bans in force) [87, 129].\n2026: In California (Rocky Patel v. Bonta), Unflavored Tobacco List (UTL) injunctions were denied (Dec 2025 / Jan 2026) and enforcement moved forward; in Oregon, Washington County was upheld (7 May 2026) and Multnomah County cleared remaining challenges (Oct 2026, rollout 2027) [88, 89, 130, 131].",
-      "legal_notes_pt": "2025–2026: Litígio municipal ativo em Ohio sob Home Rule constitucional (City of Columbus et al. v. State of Ohio, Suprema Corte de Ohio nº 2025-1057; sustentação oral em 09/06/2026, julgamento de mérito pendente em dez/2026; liminares permanentes mantêm as proibições municipais vigentes contra a preempção R.C. 9.681) [87, 129].\n2026: Na Califórnia (Rocky Patel v. Bonta), liminares contra a Unflavored Tobacco List (UTL) foram negadas (dez/2025 e jan/2026); no Oregon, o Condado de Washington foi confirmado (07/05/2026) e o de Multnomah teve ações encerradas (out/2026, vigência em 2027) [88, 89, 130, 131].",
+      "legal_notes_en": "2025–2026: In Ohio (City of Columbus et al. v. State of Ohio, Slip Opinion No. 2026-Ohio-5102, Case No. 2025-1057, decided 21 December 2026), the Supreme Court of Ohio overruled State v. Canton, reversed the Tenth District (2025-Ohio-2408), and remanded to the trial court to determine whether state preemption R.C. 9.681 operates uniformly across the state [87, 129].\n2026: In California (Rocky Patel v. Bonta), Unflavored Tobacco List (UTL) injunctions were denied (Dec 2025 / Jan 2026) and enforcement moved forward; in Oregon, Washington County was upheld (7 May 2026) and Multnomah County cleared remaining challenges (Oct 2026; 3-phase rollout: 1 Jan 2027 education, 1 Jul 2027 complaint-based inspections, 1 Jan 2028 routine inspections) [88, 89, 130, 131, 134, 135].",
+      "legal_notes_pt": "2025–2026: Em Ohio (City of Columbus et al. v. State of Ohio, 2026-Ohio-5102, nº 2025-1057, decidido em 21/12/2026), a Suprema Corte de Ohio superou State v. Canton, reformou o acórdão do 10º Distrito (2025-Ohio-2408) e devolveu o processo à primeira instância para examinar se a preempção estadual R.C. 9.681 opera uniformemente em todo o estado [87, 129].\n2026: Na Califórnia (Rocky Patel v. Bonta), liminares contra a Unflavored Tobacco List (UTL) foram negadas (dez/2025 e jan/2026); no Oregon, o Condado de Washington foi confirmado (07/05/2026) e o de Multnomah teve ações encerradas (out/2026; cronograma em 3 fases: educação em 01/01/2027, inspeções por denúncia em 01/07/2027 e rotina em 01/01/2028) [88, 89, 130, 131, 134, 135].",
       "reference_ids": [
         61,
         62,
@@ -4343,11 +7533,13 @@
         95,
         129,
         130,
-        131
+        131,
+        134,
+        135
       ],
       "has_local_litigation": true,
-      "local_litigation_note_en": "Active local Home Rule preemption litigation in Ohio (City of Columbus et al. v. State of Ohio, Supreme Court of Ohio Case No. 2025-1057; oral argument 9 June 2026, final ruling pending Dec 2026; lower-court permanent injunctions against R.C. 9.681 keep municipal bans in force). Separately, in California (Rocky Patel v. Bonta), UTL preliminary injunctions were denied (Dec 2025 / Jan 2026); in Oregon, Washington County was upheld (7 May 2026) and Multnomah County cleared remaining challenges (Oct 2026, rollout 2027).",
-      "local_litigation_note_pt": "Litígio municipal ativo em Ohio sob Home Rule constitucional (City of Columbus et al. v. State of Ohio, Suprema Corte de Ohio nº 2025-1057; sustentação oral em 09/06/2026, julgamento de mérito pendente em dez/2026; liminares permanentes mantêm as proibições municipais vigentes contra a preempção R.C. 9.681). Na Califórnia (Rocky Patel v. Bonta), liminares contra a UTL foram negadas (dez/2025 e jan/2026); no Oregon, o Condado de Washington foi confirmado (07/05/2026) e o de Multnomah teve ações encerradas (out/2026, vigência em 2027).",
+      "local_litigation_note_en": "Ohio Home Rule preemption remanded to trial court: in City of Columbus et al. v. State of Ohio (2026-Ohio-5102, Case No. 2025-1057, decided 21 Dec 2026), the Supreme Court of Ohio overruled State v. Canton, reversed the Tenth District, and remanded to the trial court to examine whether R.C. 9.681 operates uniformly across the state. Separately, in California (Rocky Patel v. Bonta), UTL preliminary injunctions were denied (Dec 2025 / Jan 2026); in Oregon, Washington County was upheld (7 May 2026) and Multnomah County cleared remaining challenges (Oct 2026; 3-phase rollout 2027–2028).",
+      "local_litigation_note_pt": "Preempção estadual de Ohio devolvida à primeira instância: em City of Columbus et al. v. State of Ohio (2026-Ohio-5102, nº 2025-1057, decidido em 21/12/2026), a Suprema Corte de Ohio superou State v. Canton, reformou o acórdão do 10º Distrito e devolveu o caso à primeira instância para examinar se a R.C. 9.681 opera uniformemente em todo o estado. Na Califórnia (Rocky Patel v. Bonta), liminares contra a UTL foram negadas (dez/2025 e jan/2026); no Oregon, Washington County foi confirmado (07/05/2026) e Multnomah encerrou ações (out/2026; implementação em 3 fases 2027–2028).",
       "coverage_scope": "specific_products",
       "product_matrix": {
         "additive_ban_in_force": [
@@ -4362,7 +7554,94 @@
           "smokeless_tobacco"
         ],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-23",
+      "last_change_reason_en": "Incorporated Supreme Court of Ohio decision Columbus v. State (2026-Ohio-5102, 21 Dec 2026 remand on uniform operation of R.C. 9.681) [129] and Multnomah County Ord. 1311 3-phase 2027–2028 rollout [131, 134, 135].",
+      "last_change_reason_pt": "Incorporada a decisão da Suprema Corte de Ohio em Columbus v. State (2026-Ohio-5102, devolução à 1ª instância em 21/12/2026 sobre operação uniforme da R.C. 9.681) [129] e o cronograma em 3 fases (2027–2028) da Ordinance 1311 de Multnomah [131, 134, 135].",
+      "regulatory_measures": [
+        {
+          "measure_id": "USA-M1",
+          "jurisdiction_iso3": "USA",
+          "governance_level": "national",
+          "legal_act_en": "Family Smoking Prevention and Tobacco Control Act (2009)",
+          "legal_act_pt": "Family Smoking Prevention and Tobacco Control Act (2009)",
+          "provision": "Section 907(a)(1)(A) (21 U.S.C. § 387g(a)(1)(A))",
+          "substances": [
+            "characterizing_flavours_other_than_tobacco_or_menthol"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "sale",
+            "distribution"
+          ],
+          "exceptions_en": "Menthol cigarettes explicitly exempted federally (2022 FDA proposed product standards on menthol cigarettes and flavoured cigars withdrawn Jan 2025).",
+          "exceptions_pt": "Cigarros mentolados expressamente isentos em nível federal (propostas da FDA de 2022 sobre mentol e charutos aromatizados retiradas em jan/2025).",
+          "period": {
+            "enacted_year": 2009,
+            "effective_from": "2009-09-22",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            61,
+            79
+          ]
+        },
+        {
+          "measure_id": "USA-M2",
+          "jurisdiction_iso3": "USA",
+          "governance_level": "subnational",
+          "legal_act_en": "US State, Local & Tribal Flavoured Tobacco Retail Sales Restrictions (453 entries)",
+          "legal_act_pt": "Restrições Estaduais, Locais e Tribais de Venda nos EUA (453 registros)",
+          "provision": "7 statewide laws (CA, MA, NJ, NY, RI, UT, DC) + 443 local ordinances + 3 tribal laws",
+          "substances": [
+            "characterizing_flavours",
+            "menthol_in_covered_subnational_laws"
+          ],
+          "menthol_treatment": "prohibited",
+          "products": [
+            "cigarettes",
+            "cigars",
+            "e_cigarettes_nicotine",
+            "smokeless_tobacco",
+            "nicotine_pouches"
+          ],
+          "regulated_conduct": [
+            "retail_sale"
+          ],
+          "exceptions_en": "Scope varies by state/municipality (147 ANRF no-exception municipalities; Ohio R.C. 9.681 preemption remanded 21 Dec 2026 in 2026-Ohio-5102; Multnomah County OR 3-phase rollout 2027–2028).",
+          "exceptions_pt": "Escopo varia por estado/município (147 municípios sem exceções na ANRF; preempção R.C. 9.681 de Ohio devolvida à 1ª instância em 21/12/2026 em 2026-Ohio-5102; Condado de Multnomah OR em 3 fases 2027–2028).",
+          "period": {
+            "enacted_year": 2019,
+            "effective_from": "2020-06-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "subnational_preemption_remanded",
+          "reference_ids": [
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            129,
+            130,
+            131,
+            134,
+            135
+          ]
+        }
+      ]
     },
     {
       "iso3": "URY",
@@ -4418,7 +7697,52 @@
         "enacted_pending": [],
         "subnational_only": [],
         "explicitly_exempted": []
-      }
+      },
+      "last_legal_review_date": "2026-12-02",
+      "last_change_reason_en": "Verified against December 2026 consolidated regulatory inventory and Oliveira da Silva & Bialous (2024) 1 July 2024 baseline.",
+      "last_change_reason_pt": "Verificado frente ao inventário regulatório consolidado de dezembro de 2026 e à linha de base de 01/07/2024 de Oliveira da Silva & Bialous (2024).",
+      "regulatory_measures": [
+        {
+          "measure_id": "URY-M1",
+          "jurisdiction_iso3": "URY",
+          "governance_level": "national",
+          "legal_act_en": "National Tobacco/Nicotine Additive Regulation (Uruguay)",
+          "legal_act_pt": "Regulação Nacional de Aditivos de Tabaco/Nicotina (Uruguai)",
+          "provision": "Primary national statute / technical regulation",
+          "substances": [
+            "characterizing_flavours_or_additives"
+          ],
+          "menthol_treatment": "exempted",
+          "products": [
+            "cigarettes",
+            "ryo",
+            "cigars",
+            "pipe_tobacco",
+            "shisha",
+            "smokeless_tobacco",
+            "htp"
+          ],
+          "regulated_conduct": [
+            "manufacture",
+            "placing_on_market",
+            "retail_sale"
+          ],
+          "exceptions_en": "Only ammonia is banned (2008); menthol and other flavour additives remain allowed.",
+          "exceptions_pt": "Apenas amônia é proibida (2008); mentol e outros aditivos/sabores permanecem permitidos.",
+          "period": {
+            "enacted_year": 2008,
+            "effective_from": "2008-01-01",
+            "effective_to": null
+          },
+          "rule_scope": "additive_flavour_ban",
+          "validity_status": "in_force",
+          "enforcement_status": "active_routine",
+          "litigation_status": "none",
+          "reference_ids": [
+            65
+          ]
+        }
+      ]
     }
   ]
 }

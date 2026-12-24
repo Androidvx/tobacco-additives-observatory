@@ -162,14 +162,16 @@
               <input type="checkbox" id="filter-include-broad-scope" checked />
               <span data-i18n="include_broad_scope">Include broad laws ("all tobacco products")</span>
             </label>
+            <div id="map-menthol-product-notice" class="menthol-product-notice mt-8" hidden></div>
           </div>
 
           <div class="filter-block">
             <label for="filter-status" class="filter-label" data-i18n="filter_status">Legal Status</label>
             <select id="filter-status" class="input-control">
               <option value="all" data-i18n="opt_status_all">All</option>
-              <option value="in_force" data-i18n="opt_status_in_force">In force</option>
-              <option value="in_force_litigation" data-i18n="opt_status_litigation">Litigation / Injunctions</option>
+              <option value="in_force" data-i18n="opt_status_in_force">In force (all active)</option>
+              <option value="in_force_uncontested" data-i18n="opt_status_in_force_uncontested">In force (without national litigation)</option>
+              <option value="in_force_litigation" data-i18n="opt_status_litigation">In force — Litigation / Injunctions</option>
               <option value="local_litigation" data-i18n="opt_status_local_litigation">Local Litigation / Injunctions</option>
               <option value="enacted_not_operative" data-i18n="opt_status_pending">Enacted (not yet in force)</option>
               <option value="reversed" data-i18n="opt_status_reversed">Reversed</option>
@@ -249,10 +251,18 @@
               <input type="checkbox" id="dir-include-broad-scope" checked />
               <span data-i18n="include_broad_scope_short">Include broad laws</span>
             </label>
+            <select id="dir-menthol-filter" class="input-control input-sm" data-i18n-aria="filter_menthol" aria-label="Menthol Status">
+              <option value="all" data-i18n="opt_dir_menthol_all">Menthol: All</option>
+              <option value="banned" data-i18n="opt_menthol_banned">Banned nationally</option>
+              <option value="partial_or_product_specific" data-i18n="opt_menthol_partial">Partial (e-cigarettes / subnational)</option>
+              <option value="exempted" data-i18n="opt_menthol_exempted">Exempted / Allowed</option>
+              <option value="not_applicable" data-i18n="opt_menthol_pending">Enacted (not yet in force)</option>
+            </select>
             <select id="dir-status-filter" class="input-control input-sm" data-i18n-aria="filter_status" aria-label="Legal Status">
               <option value="all" data-i18n="opt_dir_status_all">All legal statuses</option>
-              <option value="in_force" data-i18n="opt_status_in_force">In force</option>
-              <option value="in_force_litigation" data-i18n="opt_status_litigation">Litigation / Injunctions</option>
+              <option value="in_force" data-i18n="opt_status_in_force">In force (all active)</option>
+              <option value="in_force_uncontested" data-i18n="opt_status_in_force_uncontested">In force (without national litigation)</option>
+              <option value="in_force_litigation" data-i18n="opt_status_litigation">In force — Litigation / Injunctions</option>
               <option value="local_litigation" data-i18n="opt_status_local_litigation">Local Litigation / Injunctions</option>
               <option value="enacted_not_operative" data-i18n="opt_status_pending">Enacted (not yet in force)</option>
               <option value="reversed" data-i18n="opt_status_reversed">Reversed</option>
@@ -260,12 +270,17 @@
             <input id="dir-search" type="search" class="input-control input-sm" data-i18n-placeholder="dir_search_placeholder" placeholder="Filter table..." />
             <button id="btn-reset-dir-filters" class="btn-secondary" type="button" data-i18n="btn_dir_reset">Reset filters</button>
             <span id="dir-selected-count" class="dir-selected-pill" aria-live="polite"></span>
+            <select id="dir-export-target" class="input-control input-sm" aria-label="Export scope">
+              <option value="filtered">Export filtered results (0)</option>
+              <option value="selected" disabled>Export selected (0)</option>
+            </select>
             <button id="btn-export-pdf" class="btn-primary" type="button" data-i18n="btn_export_pdf">Export PDF</button>
             <button id="btn-export-csv" class="btn-secondary" type="button" data-i18n="btn_export_csv">Export CSV</button>
             <button id="btn-export-json" class="btn-secondary" type="button" data-i18n="btn_export_json">Export JSON</button>
           </div>
         </div>
         <div id="dir-product-chips" class="product-ms-chips product-ms-chips-dir" hidden></div>
+        <div id="dir-menthol-product-notice" class="menthol-product-notice mt-8" hidden></div>
         <div class="table-wrap">
           <table class="data-table" id="directory-table">
             <thead>
@@ -328,6 +343,7 @@
               <select id="usa-cat-filter" class="input-control input-sm">
                 <option value="all" data-i18n="opt_usa_cat_all">All categories</option>
                 <option value="comprehensive_no_exemption" data-i18n="opt_usa_cat_comp">Comprehensive / No exemptions</option>
+                <option value="phased_implementation" data-i18n="opt_usa_cat_phased">Phased rollout (education / partial enforcement)</option>
                 <option value="partial_exemptions" data-i18n="opt_usa_cat_partial">Partial / With exemptions</option>
                 <option value="enacted_not_operative" data-i18n="opt_usa_cat_pending">Enacted (not yet in force)</option>
                 <option value="litigation_contested" data-i18n="opt_usa_cat_lit">Litigation-contested</option>
@@ -416,6 +432,7 @@
         <p class="muted-note mt-8" data-i18n="fw_who_note">Coverage is calculated over WHO Member States only; Bermuda and Hong Kong SAR are mapped jurisdictions but not WHO Member States, so they are shown separately.</p>
 
         <div id="framework-acronyms-box" class="acronyms-box mt-24"></div>
+        <div id="framework-governance-box" class="mt-24"></div>
       </div>
     </section>
 
@@ -752,7 +769,7 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261221a"></script>
+  <script src="app.js?v=20261223a"></script>
   <script
     data-goatcounter="https://observatorio-aditivos.goatcounter.com/count"
     async

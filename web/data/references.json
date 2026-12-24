@@ -79,8 +79,8 @@
   },
   {
     "id": 14,
-    "citation": "Canada. Tobacco and Vaping Products Act (S.C. 1997, c. 13) [Internet]. Disponível em: http://laws-lois.justice.gc.ca/eng/acts/T-11.5/",
-    "url": "http://laws-lois.justice.gc.ca/eng/acts/T-11.5/",
+    "citation": "Canada. Tobacco and Vaping Products Act (S.C. 1997, c. 13) [Internet]. Disponível em: https://laws-lois.justice.gc.ca/eng/acts/T-11.5/",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/T-11.5/",
     "era": "2024_baseline"
   },
   {
@@ -243,7 +243,9 @@
     "id": 41,
     "citation": "Welzijn en Sport Ministerie van Volksgezondheid. Regeling van de Staatssecretaris van Volksgezondheid, Welzijn en Sport van 6 maart 2024, kenmerk 3770816-1061446-WJZ, houdende wijziging van de Tabaks- en rookwarenregeling in verband met vaststelling van een lijst met voor tabaksproducten en elektronische dampwaar verboden additieven [Internet]. Ministerie van Binnenlandse Zaken en Koninkrijksrelaties; mar 14, 2024. Disponível em: https://zoek.officielebekendmakingen.nl/stcrt-2024-7582.html",
     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2024-7582.html",
-    "era": "2024_baseline"
+    "era": "2024_baseline",
+    "edition_date": "2024-03-14",
+    "edition_note": "Original gazettal edition (Staatscourant 2024 No. 7582, 14 March 2024) as catalogued in the 1 July 2024 baseline."
   },
   {
     "id": 42,
@@ -373,9 +375,11 @@
   },
   {
     "id": 63,
-    "citation": "American Nonsmokers’ Rights Foundation (ANRF). Municipalities Prohibiting the Sale of Flavored Tobacco Products [Internet]. 2024. Disponível em: https://no-smoke.org/wp-content/uploads/pdf/flavored-tobacco-product-sales.pdf",
+    "citation": "American Nonsmokers’ Rights Foundation (ANRF). Municipalities Prohibiting the Sale of Flavored Tobacco Products [Internet]. July 2024 baseline edition (rolling canonical URL; see Ref. 81 for 1 July 2026 edition). Disponível em: https://no-smoke.org/wp-content/uploads/pdf/flavored-tobacco-product-sales.pdf",
     "url": "https://no-smoke.org/wp-content/uploads/pdf/flavored-tobacco-product-sales.pdf",
-    "era": "2024_baseline"
+    "era": "2024_baseline",
+    "edition_date": "2024-07-01",
+    "edition_note": "July 2024 baseline edition (rolling ANRF canonical PDF URL; see Ref. 81 for the 1 July 2026 edition)."
   },
   {
     "id": 64,
@@ -439,9 +443,11 @@
   },
   {
     "id": 74,
-    "citation": "Netherlands (2024; commenced 2025). Regulation establishing prohibited additives in tobacco products and electronic vaping goods. Staatscourant 2024 No. 7582. https://zoek.officielebekendmakingen.nl/stcrt-2024-7582.html",
+    "citation": "Netherlands (2024; operative commencement 2025). Regulation establishing prohibited additives in tobacco products and electronic vaping goods (Staatscourant 2024 No. 7582; 2025 commencement record — see Ref. 41 for 14 March 2024 gazettal). https://zoek.officielebekendmakingen.nl/stcrt-2024-7582.html",
     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2024-7582.html",
-    "era": "2025-2026_update"
+    "era": "2025-2026_update",
+    "edition_date": "2025-01-01",
+    "edition_note": "2025 operative commencement record of Staatscourant 2024 No. 7582 (see Ref. 41 for original 14 March 2024 gazettal)."
   },
   {
     "id": 75,
@@ -481,9 +487,11 @@
   },
   {
     "id": 81,
-    "citation": "American Nonsmokers’ Rights Foundation (2026). Municipalities Prohibiting the Sale of Flavored Tobacco Products. Enacted as of 1 July 2026; narrow no-exemptions criteria. https://no-smoke.org/wp-content/uploads/pdf/flavored-tobacco-product-sales.pdf",
+    "citation": "American Nonsmokers’ Rights Foundation (2026). Municipalities Prohibiting the Sale of Flavored Tobacco Products. Edition enacted as of 1 July 2026 (147 no-exception municipalities among 336 with restrictions; rolling canonical URL — see Ref. 63 for July 2024 baseline). https://no-smoke.org/wp-content/uploads/pdf/flavored-tobacco-product-sales.pdf",
     "url": "https://no-smoke.org/wp-content/uploads/pdf/flavored-tobacco-product-sales.pdf",
-    "era": "2025-2026_update"
+    "era": "2025-2026_update",
+    "edition_date": "2026-07-01",
+    "edition_note": "1 July 2026 edition (147 no-exception municipalities out of 336 total; rolling ANRF canonical PDF URL; see Ref. 63 for July 2024 baseline edition)."
   },
   {
     "id": 82,
@@ -523,9 +531,11 @@
   },
   {
     "id": 88,
-    "citation": "Multnomah County, Oregon (2026). Litigation concluded and flavored tobacco sales ban announced for 2027; notices of 17–19 November 2026. https://multco.us/news/flavored-tobacco-sales-ban-coming-2027-what-retailers-can-expect",
-    "url": "https://multco.us/news/flavored-tobacco-sales-ban-coming-2027-what-retailers-can-expect",
-    "era": "2025-2026_update"
+    "citation": "KATU News / Multnomah County, Oregon (19 Nov 2026). Multnomah County to start flavored tobacco, nicotine ban Jan. 1, 2027 (reporting October 2026 closure of court challenges; see Ref. 135 for County Health Dept. official retailer guidance of 17 Nov 2026). https://katu.com/news/local/multnomah-county-to-start-flavored-tobacco-nicotine-ban-jan-1-2027",
+    "url": "https://katu.com/news/local/multnomah-county-to-start-flavored-tobacco-nicotine-ban-jan-1-2027",
+    "era": "2025-2026_update",
+    "edition_date": "2026-11-19",
+    "edition_note": "Media report on Multnomah County judicial closure and 2027 rollout (19 November 2026; see Ref. 135 for County Health Dept. retailer guidance of 17 November 2026)."
   },
   {
     "id": 89,
@@ -571,50 +581,50 @@
   },
   {
     "id": 96,
-    "citation": "World Health Organization (WHO). WHO Study Group on Tobacco Product Regulation: report on the scientific basis of tobacco product regulation: tenth report (WHO Technical Report Series, No. 1066). Geneva: World Health Organization, 2025. ISBN 978-92-4-011748-8. https://www.who.int/publications/i/item/9789240117488",
+    "citation": "World Health Organization (2025). Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group (WHO Technical Report Series, No. 1066), including Chapter 3 (El-Hellani A et al., Tables 3.2 and 3.3 on global additive/flavour policy approaches). Geneva: WHO. Licence: CC BY-NC-SA 3.0 IGO. https://www.who.int/publications/i/item/9789240117488",
     "url": "https://www.who.int/publications/i/item/9789240117488",
     "era": "2025-2026_update"
   },
   {
     "id": 97,
-    "citation": "Government of Nunavut (2021; in force 31 May 2023). Tobacco and Smoking Act (Bill 57), Section 6 — Prohibited sales of flavoured tobacco and vapour products. https://www.gov.nu.ca/",
-    "url": "https://www.gov.nu.ca/",
+    "citation": "Government of Nunavut (2021; in force 31 May 2023). Tobacco and Smoking Act (S.Nu. 2021, c. 20 / Bill 57), Official Consolidated Law — prohibition on flavoured tobacco and vapour products. https://www.nunavutlegislation.ca/en/consolidated-law/tobacco-and-smoking-act",
+    "url": "https://www.nunavutlegislation.ca/en/consolidated-law/tobacco-and-smoking-act",
     "era": "2025-2026_update"
   },
   {
     "id": 98,
-    "citation": "Non-Smokers' Rights Association (NSRA / ADNF) (2025–2026). Provincial and Territorial Vaping Flavour Regulations in Canada (British Columbia, Ontario, Saskatchewan specialty-store restrictions, Manitoba Bill 54, Alberta Bill 208, and Newfoundland and Labrador Bill 35). https://nsra-adnf.ca/",
-    "url": "https://nsra-adnf.ca/",
+    "citation": "Non-Smokers' Rights Association (NSRA / ADNF) (2025–2026). Official Tobacco and Vaping Resources in Canada by Topic — Provincial and Territorial Vaping Flavour Regulations (BC, ON, SK specialty-store rules; QC, NS, NB, PE, NT, NU flavour bans; MB Bill 54; AB Bill 208; NL Bill 35). https://nsra-adnf.ca/resources",
+    "url": "https://nsra-adnf.ca/resources",
     "era": "2025-2026_update"
   },
   {
     "id": 99,
-    "citation": "Legislative Assembly of Alberta (2026). Bill 208: Tobacco, Smoking and Vaping Reduction Amendment Act, 2026 (proposed ban on non-tobacco flavours in disposable vaping products). https://www.assembly.ab.ca/",
-    "url": "https://www.assembly.ab.ca/",
+    "citation": "Legislative Assembly of Alberta (2025–2026). Bill 208: Tobacco, Smoking and Vaping Reduction Amendment Act (31st Legislature, 2nd Session — proposed ban on flavoured single-use vaping products). https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-208.pdf",
+    "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-208.pdf",
     "era": "2025-2026_update"
   },
   {
     "id": 100,
-    "citation": "Government of Newfoundland and Labrador (2026). Bill 35: An Act to Amend the Tobacco and Vapour Products Control Act (introduced and paused November 2026 for further consultation). https://www.gov.nl.ca/",
-    "url": "https://www.gov.nl.ca/",
+    "citation": "Government of Newfoundland and Labrador — Department of Health and Community Services (25 Nov 2026). Bill 35: An Act to Amend the Tobacco and Vapour Products Control Act (introduced and paused November 2026 for further consultation). https://www.gov.nl.ca/releases/2026/health/1125n09/",
+    "url": "https://www.gov.nl.ca/releases/2026/health/1125n09/",
     "era": "2025-2026_update"
   },
   {
     "id": 101,
-    "citation": "Cancer Council Victoria — Tobacco in Australia (2025–2026). Legislation on flavoured tobacco, menthol bans, and state/territory therapeutic vaping pharmacy rules (ACT, NSW, NT, QLD, SA, TAS, VIC, WA). https://www.tobaccoinaustralia.org.au/",
-    "url": "https://www.tobaccoinaustralia.org.au/",
+    "citation": "Cancer Council Victoria — Tobacco in Australia: Facts and Issues (2025–2026). Section 18.13: Regulation of vapes in Australia and state/territory therapeutic vaping pharmacy and tobacco flavour rules (ACT, NSW, NT, QLD, SA, TAS, VIC, WA). https://www.tobaccoinaustralia.org.au/chapter-18-e-cigarettes/18-13-regulation-of-vapes-in-australia",
+    "url": "https://www.tobaccoinaustralia.org.au/chapter-18-e-cigarettes/18-13-regulation-of-vapes-in-australia",
     "era": "2025-2026_update"
   },
   {
     "id": 102,
-    "citation": "Australian Capital Territory (ACT) Government (2025). Tobacco and Other Smoking Products Amendment Bill 2025 (illicit tobacco and vaping enforcement updates). https://www.act.gov.au/",
-    "url": "https://www.act.gov.au/",
+    "citation": "Australian Capital Territory (ACT) Government (2025). Stronger laws tackling illicit tobacco and vapes — Tobacco and Other Smoking Products Amendment Bill 2025 (enforcement and seizure powers). https://www.cmtedd.act.gov.au/open_government/inform/act_government_media_releases/cheyne/2025/stronger-laws-tackling-illicit-tobacco-and-vapes",
+    "url": "https://www.cmtedd.act.gov.au/open_government/inform/act_government_media_releases/cheyne/2025/stronger-laws-tackling-illicit-tobacco-and-vapes",
     "era": "2025-2026_update"
   },
   {
     "id": 103,
-    "citation": "Government of Western Australia — Department of Health (2026). 2026 tobacco and vaping legislative reforms: illicit trade penalties, premises closures, and vape-free public spaces. https://www.health.wa.gov.au/",
-    "url": "https://www.health.wa.gov.au/",
+    "citation": "Government of Western Australia — Department of Health (2026). New tobacco and vape laws now in effect — Tobacco Products Control Amendment Act 2026 (illicit trade penalties, store closure orders, and vape-free public spaces). https://www.health.wa.gov.au/News/2026/New-tobacco-and-vape-laws-now-in-effect",
+    "url": "https://www.health.wa.gov.au/News/2026/New-tobacco-and-vape-laws-now-in-effect",
     "era": "2025-2026_update"
   },
   {
@@ -769,8 +779,8 @@
   },
   {
     "id": 129,
-    "citation": "Supreme Court of Ohio (2026). City of Columbus, et al. v. State of Ohio, Case No. 2025-1057 (appealing 10th Dist. Case No. 24AP-333, 2025-Ohio-2408; Home Rule challenge to R.C. 9.681 state tobacco preemption; oral argument 9 June 2026; merits decision pending as of Dec 2026). https://www.supremecourt.ohio.gov/",
-    "url": "https://www.supremecourt.ohio.gov/",
+    "citation": "Supreme Court of Ohio (21 Dec 2026). City of Columbus, et al. v. State of Ohio, Slip Opinion No. 2026-Ohio-5102, Case No. 2025-1057 (reversing 10th Dist. 2025-Ohio-2408, overruling State v. Canton, and remanding to the trial court to determine whether state tobacco preemption R.C. 9.681 operates uniformly across the state). https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2026/2026-ohio-5102.pdf",
+    "url": "https://www.supremecourt.ohio.gov/rod/docs/pdf/0/2026/2026-ohio-5102.pdf",
     "era": "2025-2026_update"
   },
   {
@@ -781,8 +791,8 @@
   },
   {
     "id": 131,
-    "citation": "Multnomah County, Oregon (2026). Flavored Tobacco and Nicotine Products Sales Restriction (Ordinance 1311): remaining judicial challenges closed October 2026; phased rollout set for January 2027 (merchant education) and mid-2027 (enforcement). https://www.multco.us/",
-    "url": "https://www.multco.us/",
+    "citation": "Multnomah County, Oregon — Tobacco Retail License Program (2026). Flavored Tobacco and Nicotine Products Sales Restriction (Ordinance No. 1311, MCC §§ 21.560 & 21.563(B); court challenges closed Oct 2026; 3-phase rollout: 1 Jan 2027 retailer education, 1 Jul 2027 complaint-based inspections, 1 Jan 2028 routine inspections). https://multco.us/services/tobacco-retail-license",
+    "url": "https://multco.us/services/tobacco-retail-license",
     "era": "2025-2026_update"
   },
   {
@@ -805,8 +815,46 @@
   },
   {
     "id": 135,
-    "citation": "Multnomah County, Oregon (2026). Flavored tobacco sales ban coming 2027: What retailers can expect. https://multco.us/news/flavored-tobacco-sales-ban-coming-2027-what-retailers-can-expect",
+    "citation": "Multnomah County Health Department, Oregon (17 Nov 2026). Flavored Tobacco Sales Ban Coming in 2027: What Retailers Can Expect (official 3-phase rollout: 1 Jan 2027 retailer outreach/education; 1 Jul 2027 complaint-based inspections; 1 Jan 2028 routine inspections). https://multco.us/news/flavored-tobacco-sales-ban-coming-2027-what-retailers-can-expect",
     "url": "https://multco.us/news/flavored-tobacco-sales-ban-coming-2027-what-retailers-can-expect",
+    "era": "2025-2026_update",
+    "edition_date": "2026-11-17",
+    "edition_note": "Official Multnomah County Health Department retailer rollout schedule published 17 November 2026 (3 phases: Jan 1, 2027 education; Jul 1, 2027 complaint-based inspections; Jan 1, 2028 routine inspections)."
+  },
+  {
+    "id": 136,
+    "citation": "BRASIL, Agência Nacional de Vigilância Sanitária (ANVISA). Resolução da Diretoria Colegiada — RDC nº 855, de 23 de abril de 2024, art. 3º. Proíbe a fabricação, a importação, a comercialização, a distribuição, o armazenamento, o transporte e a propaganda de dispositivos eletrônicos para fumar (DEF). Diário Oficial da União, 24 abr. 2024. https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000855&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2024",
+    "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9431&cod_modulo=310&link=S&numeroAto=00000855&orgao=RDC%2FDC%2FANVISA%2FMS&seqAto=000&tipo=RDC&valorAno=2024",
+    "era": "2025-2026_update"
+  },
+  {
+    "id": 137,
+    "citation": "Canada. Tobacco and Vaping Products Act (S.C. 1997, c. 13), Section 5.1 — Prohibition on use of prohibited additives listed in Column 1 of Schedule 1 in manufacturing Column 2 tobacco products. Justice Laws Website. https://laws-lois.justice.gc.ca/eng/acts/T-11.5/section-5.1.html",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/T-11.5/section-5.1.html",
+    "era": "2025-2026_update"
+  },
+  {
+    "id": 138,
+    "citation": "Canada. Tobacco and Vaping Products Act (S.C. 1997, c. 13), Section 5.2 — Prohibition on sale by manufacturers of Column 2 tobacco products containing prohibited Schedule 1 additives. Justice Laws Website. https://laws-lois.justice.gc.ca/eng/acts/T-11.5/section-5.2.html",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/T-11.5/section-5.2.html",
+    "era": "2025-2026_update"
+  },
+  {
+    "id": 139,
+    "citation": "Canada. Tobacco and Vaping Products Act (S.C. 1997, c. 13), Schedule 1, Item 1.2 — Prohibited additives: Menthol, including l-menthol, and menthone, including l-menthone, in Column 2 tobacco products (excluding products manufactured or sold for export). Justice Laws Website. https://laws-lois.justice.gc.ca/eng/acts/T-11.5/section-sched450048.html?txthl=menthol",
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/T-11.5/section-sched450048.html?txthl=menthol",
+    "era": "2025-2026_update"
+  },
+  {
+    "id": 140,
+    "citation": "Australian Government — Department of Health and Aged Care (2025). Tobacco control legislation changes (Public Health (Tobacco and Other Products) Act 2023 and Regulations 2024: ban on menthol, synthetic coolants, flavourings, and flavour accessories in combustible tobacco products). https://www.health.gov.au/tobacco-changes",
+    "url": "https://www.health.gov.au/tobacco-changes",
+    "era": "2025-2026_update"
+  },
+  {
+    "id": 141,
+    "citation": "Australian Government — Therapeutic Goods Administration (TGA) (2024–2025). Product standards for therapeutic vapes (Therapeutic Goods (Standard for Therapeutic Vaping Goods) (TGO 110) Order: flavours restricted to mint, menthol, or tobacco for pharmacy-supplied therapeutic vaping goods). https://www.tga.gov.au/products/unapproved-therapeutic-goods/therapeutic-vaping-goods/vaping-hub/vapes-product-standards-therapeutic-vapes",
+    "url": "https://www.tga.gov.au/products/unapproved-therapeutic-goods/therapeutic-vaping-goods/vaping-hub/vapes-product-standards-therapeutic-vapes",
     "era": "2025-2026_update"
   }
 ]
