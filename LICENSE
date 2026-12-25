@@ -64,3 +64,28 @@ products additives policies. Tobacco Control. 2024 Oct 14:tc-2024-058622.
 doi:10.1136/tc-2024-058622. PMID: 39401890; PMCID: PMC12116206.
 
 Full CC BY 4.0 legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+================================================================================
+3. MATERIAL ADAPTED FROM WHO PUBLICATIONS — CC BY-NC-SA 3.0 IGO / 4.0
+   Localized exception: does NOT apply to the source code or original
+   Observatory datasets, regulatory profiles, or directory exports.
+================================================================================
+
+Where explicitly identified — specifically the comparative table (`table_3_3_comparison`
+in `web/data/policies.json`, rendered under Regulatory Framework as Table 3.3) —
+material adapted from WHO publications originates from:
+
+Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and
+nicotine products: new developments, implications and regulation. In: WHO Study
+Group on Tobacco Product Regulation. Report on the scientific basis of tobacco
+product regulation: tenth report of a WHO study group. Geneva: World Health
+Organization. 2025. WHO Technical Report Series No. 1066. Chapter 3, Table 3.3,
+p. 63–110. https://www.who.int/publications/i/item/9789240117488
+
+Original work licence: Creative Commons Attribution-NonCommercial-ShareAlike 3.0
+IGO (CC BY-NC-SA 3.0 IGO) — https://creativecommons.org/licenses/by-nc-sa/3.0/igo/
+Adaptation/translation licence: Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International (CC BY-NC-SA 4.0) — https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+WHO is not responsible for the content or accuracy of any adaptation or translation.
+No WHO logo is used, and no institutional endorsement is implied.

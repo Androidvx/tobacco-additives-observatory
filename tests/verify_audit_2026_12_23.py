@@ -407,7 +407,7 @@ def test_browser_bilingual_ui() -> None:
                 }""")
                 assert "855/2024" in dr_res["braTxt"] and "v2026.12.23" in dr_res["braTxt"] and "2026-12-23" in dr_res["braTxt"]
                 assert "TGO 110" in dr_res["ausTxt"] and "permitted_specific" in dr_res["ausTxt"]
-                assert "El-Hellani" in dr_res["govTxt"] and "CC BY-NC-SA 3.0 IGO" in dr_res["govTxt"] and "VNM" in dr_res["govTxt"]
+                assert "Davis et al." in dr_res["govTxt"] and "CC BY-NC-SA 3.0 IGO" in dr_res["govTxt"] and "VNM" in dr_res["govTxt"]
 
             browser.close()
     finally:

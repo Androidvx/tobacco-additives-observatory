@@ -91,8 +91,10 @@ const I18N = {
     about_dates_heading: 'Publicação e Atualizações',
     date_original_label: 'Publicação original',
     date_updated_label: 'Última atualização',
-    about_license_heading: 'Licença',
+    about_sci_bg_heading: 'Fundamentação científica e autoria',
+    about_license_heading: 'Licenciamento',
     license_label: 'Licença',
+    about_ref_back_link: 'Fundamentação científica ↑',
     about_methodology_heading: 'Base Metodológica',
     about_methodology_intro: 'Este mapa baseia-se nos dados, na nomenclatura e na classificação apresentados em:',
     btn_all_references: 'Referências',
@@ -273,7 +275,7 @@ const I18N = {
     fw_title: 'Estrutura de Classificação Regulatória',
     fw_sub: 'Taxonomia proposta por Oliveira da Silva & Bialous (Tobacco Control, 2024) e incorporada ao décimo relatório do Grupo de Estudos da OMS (2025) para subsidiar os Artigos 9 e 10 da CQCT.',
     fw_t33_title: 'Vantagens e Desvantagens por Tipo de Política',
-    fw_t33_note: 'Nota: políticas baseadas em Riscos à Saúde não constam da tabela original (El-Hellani et al., Cap. 3, Tabela 3.3, OMS Technical Report Series nº 1066, 2025; licença CC BY-NC-SA 3.0 IGO).',
+    fw_t33_note: 'Material adaptado de publicações da OMS: adaptado de Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation. Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group. Geneva: World Health Organization. 2025. WHO Technical Report Series No. 1066. Chapter 3, Table 3.3, p. 63–110 (licença da obra original: CC BY-NC-SA 3.0 IGO). Modificações realizadas: tradução para o português, reorganização em tabela interativa e nota indicando que políticas baseadas em Riscos à Saúde não constam da tabela original. Licença aplicável a esta adaptação: CC BY-NC-SA 4.0. A OMS não se responsabiliza pelo conteúdo ou exatidão desta adaptação ou tradução.',
     fw_who_note: 'A cobertura é calculada apenas sobre os Estados-Membros da OMS; Bermudas e Hong Kong (RAE) são jurisdições mapeadas, mas não são Estados-Membros, e por isso aparecem em separado.',
     th_policy_type: 'Tipo de Política',
     th_target_audience: 'Público-Alvo',
@@ -357,8 +359,10 @@ const I18N = {
     about_dates_heading: 'Publication & Updates',
     date_original_label: 'Original publication',
     date_updated_label: 'Last updated',
-    about_license_heading: 'License',
+    about_sci_bg_heading: 'Scientific background and authorship',
+    about_license_heading: 'Licensing',
     license_label: 'License',
+    about_ref_back_link: 'Scientific background ↑',
     about_methodology_heading: 'Methodological Basis',
     about_methodology_intro: 'This map is based on the data, nomenclature, and classification presented in:',
     btn_all_references: 'References',
@@ -539,7 +543,7 @@ const I18N = {
     fw_title: 'Regulatory Classification Framework',
     fw_sub: 'Taxonomy proposed by Oliveira da Silva & Bialous (Tobacco Control, 2024) and incorporated in the Tenth Report of the WHO Study Group (2025) to support WHO FCTC Articles 9 & 10.',
     fw_t33_title: 'Advantages & Disadvantages by Policy Type',
-    fw_t33_note: 'Note: Health Concerns-focused policies are not covered in the source table (El-Hellani et al., Ch. 3, Table 3.3, WHO Technical Report Series No. 1066, 2025; licence CC BY-NC-SA 3.0 IGO).',
+    fw_t33_note: 'Material adapted from WHO publications: adapted from Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation. Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group. Geneva: World Health Organization. 2025. WHO Technical Report Series No. 1066. Chapter 3, Table 3.3, p. 63–110 (original work licence: CC BY-NC-SA 3.0 IGO). Modifications made: reorganized for interactive display and noted that Health Concerns-focused policies are not covered in the original table. Licence applicable to this adaptation: CC BY-NC-SA 4.0. WHO is not responsible for the content or accuracy of this adaptation.',
     fw_who_note: 'Coverage is calculated over WHO Member States only; Bermuda and Hong Kong SAR are mapped jurisdictions but not WHO Member States, so they are shown separately.',
     th_policy_type: 'Policy Type',
     th_target_audience: 'Target Audience',
@@ -3201,8 +3205,8 @@ function buildExportPayload(rows) {
       last_updated_formatted: formatDateLong(legalReviewIso, lang),
       radar_updated_date: radarUpdatedDate,
       license: lang === 'pt'
-        ? 'Dados originais: CC BY 4.0 | Código-fonte: MIT | Tabelas 3.2/3.3 OMS TRS 1066 (El-Hellani et al., 2025): CC BY-NC-SA 3.0 IGO'
-        : 'Original data: CC BY 4.0 | Source code: MIT | WHO TRS 1066 Tables 3.2/3.3 (El-Hellani et al., 2025): CC BY-NC-SA 3.0 IGO',
+        ? 'Dados originais do Observatório: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | Código-fonte: MIT License | Nota: esta exportação contém apenas dados originais do Observatório e referências factuais, não incluindo material adaptado do WHO TRS 1066 (Tabela 3.3).'
+        : 'Original Observatory data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | Source code: MIT License | Note: this export contains only original Observatory data and factual references; it does not include adapted material from WHO TRS 1066 (Table 3.3).',
       update_recommendation: t('export_refresh_note'),
       export_scope: exportScope,
       jurisdictions_count: jurisdictions.length,
@@ -5547,6 +5551,9 @@ function formatDateLong(isoDate, lang) {
 const REPO_LICENSE_URL = 'https://github.com/Androidvx/tobacco-additives-observatory/blob/main/LICENSE';
 const CC_BY_URL = 'https://creativecommons.org/licenses/by/4.0/';
 const WHO_CC_BY_NC_SA_URL = 'https://creativecommons.org/licenses/by-nc-sa/3.0/igo/';
+const CC_BY_NC_SA_4_URL = 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
+const REF_2024_DOI_URL = 'https://doi.org/10.1136/tc-2024-058622';
+const WHO_TRS_1066_URL = 'https://www.who.int/publications/i/item/9789240117488';
 
 function renderSiteDates() {
   const origLabel = t('date_original_label');
@@ -5567,10 +5574,10 @@ function renderSiteDates() {
       <span class="site-footer-item"><strong>${escapeHtml(origLabel)}:</strong> ${escapeHtml(origFormatted)}</span>
       <span class="site-footer-item"><strong>${escapeHtml(reviewLbl)}:</strong> ${escapeHtml(reviewFormatted)}</span>
       <span class="site-footer-item"><strong>${escapeHtml(newsLbl)}:</strong> ${escapeHtml(newsFormatted)}</span>
-      <span class="site-footer-item"><strong>${escapeHtml(licLabel)}:</strong> ${
+      <span class="site-footer-item">${
         state.lang === 'pt'
-          ? `Dados <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> · Código <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a> · OMS TRS 1066 <a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a>`
-          : `Data <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> · Code <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a> · WHO TRS 1066 <a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a>`
+          ? `Conteúdo original: <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> · Código-fonte: <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a> · <a href="#about-licensing-section" data-open-licensing="true">Detalhes do licenciamento</a>`
+          : `Original content: <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> · Source code: <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a> · <a href="#about-licensing-section" data-open-licensing="true">Licensing details</a>`
       }</span>
     `;
   }
@@ -5585,18 +5592,35 @@ function renderSiteDates() {
     `;
   }
 
+  const aboutSciBgEl = document.getElementById('about-sci-bg-content');
+  if (aboutSciBgEl) {
+    aboutSciBgEl.innerHTML = state.lang === 'pt'
+      ? `
+        <p class="about-citation-intro">O Observatório fundamenta-se em pesquisas anteriores desenvolvidas por seu criador, André Luiz Oliveira da Silva, incluindo a revisão global das políticas sobre aditivos em produtos de tabaco e nicotina publicada na revista <em>Tobacco Control</em> (<a href="${REF_2024_DOI_URL}" target="_blank" rel="noopener">Oliveira da Silva e Bialous, 2024</a>) e sua contribuição como coautor do capítulo 3 do décimo relatório do Grupo de Estudos da OMS sobre Regulação de Produtos de Tabaco (<a href="${WHO_TRS_1066_URL}" target="_blank" rel="noopener">Davis et al., 2025</a>).</p>
+        <p class="about-citation-intro mt-6">O Observatório amplia essa linha de pesquisa por meio do monitoramento contínuo, da classificação e da atualização de informações regulatórias sobre aditivos em produtos de tabaco e nicotina em diferentes jurisdições.</p>
+        <p class="about-citation-intro mt-6">A plataforma transforma as abordagens regulatórias examinadas nessas publicações em um recurso interativo destinado a pesquisadores, formuladores de políticas públicas, autoridades reguladoras e profissionais de saúde pública.</p>
+        <p class="about-citation-intro mt-6">O Observatório é uma iniciativa independente. Seu conteúdo e suas atualizações posteriores não refletem necessariamente as opiniões ou posições da Organização Mundial da Saúde ou das instituições às quais seu criador está vinculado.</p>
+      `
+      : `
+        <p class="about-citation-intro">The Observatory builds upon previous research conducted by its creator, André Luiz Oliveira da Silva, including the global review of tobacco and nicotine product additive policies published in <em>Tobacco Control</em> (<a href="${REF_2024_DOI_URL}" target="_blank" rel="noopener">Oliveira da Silva and Bialous, 2024</a>) and his contribution as co-author of Chapter 3 of the tenth report of the WHO Study Group on Tobacco Product Regulation (<a href="${WHO_TRS_1066_URL}" target="_blank" rel="noopener">Davis et al., 2025</a>).</p>
+        <p class="about-citation-intro mt-6">The Observatory extends this research through the continuous monitoring, classification and updating of regulatory information on tobacco and nicotine product additives across jurisdictions.</p>
+        <p class="about-citation-intro mt-6">It translates the regulatory approaches examined in these publications into an interactive resource for researchers, policymakers, regulators and public health professionals.</p>
+        <p class="about-citation-intro mt-6">The Observatory is an independent initiative. Its content and subsequent updates do not necessarily reflect the views or positions of the World Health Organization or the institutions with which its creator is affiliated.</p>
+      `;
+  }
+
   const aboutLicenseEl = document.getElementById('about-license-list');
   if (aboutLicenseEl) {
     aboutLicenseEl.innerHTML = state.lang === 'pt'
       ? `
-        <li><strong>Dados originais, perfis regulatórios, textos e figuras:</strong> <a href="${CC_BY_URL}" target="_blank" rel="noopener">Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</a>, reprodução e adaptação permitidas mediante citação obrigatória da autoria.</li>
-        <li><strong>Código-fonte da plataforma e agentes:</strong> <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">Licença MIT</a> (Copyright &copy; 2026 André Luiz Oliveira da Silva).</li>
-        <li><strong>Conteúdo adaptado de terceiros (OMS TRS 1066, Tabelas 3.2 e 3.3, El-Hellani et al., 2025):</strong> sujeito à licença <a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a> da OMS. A OMS não se responsabiliza pelo conteúdo ou exatidão desta adaptação/tradução.</li>
+        <p class="about-citation-intro"><strong>Dados e conteúdo originais</strong><br>Os conjuntos de dados originais, perfis regulatórios e conteúdos analíticos desenvolvidos para o Observatório são disponibilizados sob a licença <a href="${CC_BY_URL}" target="_blank" rel="noopener">Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)</a>, salvo indicação em contrário.</p>
+        <p class="about-citation-intro mt-6"><strong>Código-fonte</strong><br>O código-fonte do Observatório é distribuído sob a <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">licença MIT</a> (Copyright &copy; 2026 André Luiz Oliveira da Silva).</p>
+        <p class="about-citation-intro mt-6"><strong>Material adaptado</strong><br>Quando expressamente identificado, o material adaptado de publicações da OMS — especificamente o capítulo 3 do <a href="${WHO_TRS_1066_URL}" target="_blank" rel="noopener">WHO Technical Report Series No. 1066 (Davis et al., 2025)</a>, que tem o criador do Observatório entre seus coautores — está sujeito aos requisitos de atribuição e licenciamento aplicáveis (<a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a> na obra original; adaptação sob <a href="${CC_BY_NC_SA_4_URL}" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>). A OMS não se responsabiliza pelo conteúdo ou exatidão desta adaptação ou tradução.</p>
       `
       : `
-        <li><strong>Original datasets, regulatory profiles, texts &amp; figures:</strong> <a href="${CC_BY_URL}" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>, free to share and adapt with required author attribution.</li>
-        <li><strong>Platform &amp; agent source code:</strong> <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT License</a> (Copyright &copy; 2026 André Luiz Oliveira da Silva).</li>
-        <li><strong>Third-party adapted content (WHO TRS 1066, Tables 3.2 &amp; 3.3, El-Hellani et al., 2025):</strong> subject to WHO's <a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a> licence. WHO is not responsible for the content or accuracy of this adaptation/translation.</li>
+        <p class="about-citation-intro"><strong>Original data and content</strong><br>Original datasets, regulatory profiles and analytical content developed for the Observatory are licensed under the <a href="${CC_BY_URL}" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International licence (CC BY 4.0)</a>, except where otherwise indicated.</p>
+        <p class="about-citation-intro mt-6"><strong>Source code</strong><br>The Observatory's source code is distributed under the <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT License</a> (Copyright &copy; 2026 André Luiz Oliveira da Silva).</p>
+        <p class="about-citation-intro mt-6"><strong>Adapted material</strong><br>Where explicitly identified, material adapted from WHO publications — specifically Chapter 3 of <a href="${WHO_TRS_1066_URL}" target="_blank" rel="noopener">WHO Technical Report Series No. 1066 (Davis et al., 2025)</a>, co-authored by the Observatory's creator — is subject to the applicable attribution and licensing requirements (<a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a> for the original work; adaptation under <a href="${CC_BY_NC_SA_4_URL}" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>). WHO is not responsible for the content or accuracy of this adaptation.</p>
       `;
   }
 
@@ -5609,8 +5633,8 @@ function renderSiteDates() {
       <span class="cite-date-pill"><strong>${escapeHtml(newsLbl)}:</strong> ${escapeHtml(newsFormatted)}</span>
       <span class="cite-date-pill"><strong>${escapeHtml(licLabel)}:</strong> ${
         state.lang === 'pt'
-          ? `<a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> (dados) · <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a> (código) · <a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a> (OMS TRS 1066)`
-          : `<a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> (data) · <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a> (code) · <a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a> (WHO TRS 1066)`
+          ? `Conteúdo original: <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> · Código-fonte: <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a>`
+          : `Original content: <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> · Source code: <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a>`
       }</span>
     `;
   }
@@ -6179,6 +6203,23 @@ function bindEvents() {
     }
   };
   document.getElementById('btn-authorship').addEventListener('click', openAuthorship);
+  document.addEventListener('click', (e) => {
+    const licTrigger = e.target.closest('[data-open-licensing]');
+    if (licTrigger) {
+      e.preventDefault();
+      openAuthorship();
+      requestAnimationFrame(() => {
+        document.getElementById('about-licensing-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      return;
+    }
+    const scrollTrigger = e.target.closest('[data-scroll-about]');
+    if (scrollTrigger) {
+      e.preventDefault();
+      const targetId = scrollTrigger.getAttribute('data-scroll-about');
+      document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
   document.getElementById('authorship-close').addEventListener('click', closeAuthorship);
   document.getElementById('btn-open-all-refs').addEventListener('click', () => {
     closeAuthorship();
@@ -6272,8 +6313,8 @@ function renderGovernanceSection() {
           <p class="mt-6"><strong>Cobertura:</strong> 61 Estados-Membros da OMS + 2 territórios não soberanos (Bermudas e Hong Kong, China) com políticas de aditivos/sabores/mentol, além do Explorador Subnacional (EUA, Canadá e Austrália). Países com proibição exclusiva de dispositivos sem regulação de aditivos em tabaco convencional (ex.: Vietnã) permanecem fora do inventário de aditivos.</p>
         </div>
         <div class="info-card">
-          <h4>Atribuição OMS TRS 1066 (El-Hellani et al.) e Licenças</h4>
-          <p>Dados originais e textos do observatório são licenciados sob <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a>; código-fonte sob <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a>. As comparações adaptadas das Tabelas 3.2 e 3.3 (<strong>El-Hellani et al.</strong>, Cap. 3 do <em>WHO Technical Report Series No. 1066</em>, 2025) permanecem sujeitas à licença <a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a> da OMS. A OMS não é responsável pelo conteúdo ou exatidão desta adaptação/tradução.</p>
+          <h4>Material adaptado de publicações da OMS e Licenças</h4>
+          <p>Dados originais e textos do observatório são licenciados sob <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a>; código-fonte sob <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a>. Quando expressamente identificado, o material adaptado de publicações da OMS — especificamente a Tabela 3.3 do Capítulo 3 (<a href="${WHO_TRS_1066_URL}" target="_blank" rel="noopener"><strong>Davis et al., 2025</strong></a>, <em>WHO Technical Report Series No. 1066</em>, p. 63–110) — está sujeito à licença <a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a> na obra original e à licença <a href="${CC_BY_NC_SA_4_URL}" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> nesta adaptação. A OMS não se responsabiliza pelo conteúdo ou exatidão desta adaptação ou tradução.</p>
         </div>
       </div>
       ${triageRows ? `
@@ -6307,8 +6348,8 @@ function renderGovernanceSection() {
           <p class="mt-6"><strong>Coverage:</strong> 61 WHO Member States + 2 non-sovereign territories (Bermuda; Hong Kong, China) with additive/flavour/menthol rules, plus Subnational Explorers (USA, Canada, Australia). Countries with outright device bans alone and no additive/flavour rules on conventional tobacco (e.g., Vietnam) are tracked on the watchlist rather than counted as additive policies.</p>
         </div>
         <div class="info-card">
-          <h4>WHO TRS 1066 (El-Hellani et al.) Attribution &amp; Licences</h4>
-          <p>Original observatory data and texts are licensed under <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a>; source code under <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a>. Comparative material adapted from Tables 3.2 and 3.3 (<strong>El-Hellani et al.</strong>, Ch. 3 in <em>WHO Technical Report Series No. 1066</em>, 2025) remains subject to WHO's <a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a> licence. WHO is not responsible for the content or accuracy of this adaptation/translation.</p>
+          <h4>Material adapted from WHO publications &amp; Licences</h4>
+          <p>Original observatory data and texts are licensed under <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a>; source code under <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a>. Where explicitly identified, material adapted from WHO publications — specifically Table 3.3 of Chapter 3 (<a href="${WHO_TRS_1066_URL}" target="_blank" rel="noopener"><strong>Davis et al., 2025</strong></a>, <em>WHO Technical Report Series No. 1066</em>, p. 63–110) — is subject to the original <a href="${WHO_CC_BY_NC_SA_URL}" target="_blank" rel="noopener">CC BY-NC-SA 3.0 IGO</a> licence and licensed as an adaptation under <a href="${CC_BY_NC_SA_4_URL}" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. WHO is not responsible for the content or accuracy of this adaptation.</p>
         </div>
       </div>
       ${triageRows ? `

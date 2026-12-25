@@ -413,7 +413,7 @@
             <tbody id="table-3-3-tbody"></tbody>
           </table>
         </div>
-        <p class="muted-note mt-8" data-i18n="fw_t33_note">Note: Health Concerns-focused policies are not covered in the source table (WHO Technical Report Series 1066, Table 3.3).</p>
+        <p class="muted-note mt-8" data-i18n="fw_t33_note">Material adapted from WHO publications: adapted from Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group. Geneva: World Health Organization; 2025. WHO Technical Report Series No. 1066, Chapter 3, Table 3.3, p. 63–110 (original licence: CC BY-NC-SA 3.0 IGO). Modifications: adapted for interactive web display; note that Health Concerns-focused policies are not included in the original table. This adaptation is licensed under CC BY-NC-SA 4.0. WHO is not responsible for the content or accuracy of this adaptation.</p>
 
         <h3 class="section-heading mt-24" data-i18n="fw_who_title">Coverage by WHO Region</h3>
         <div class="table-wrap">
@@ -592,21 +592,33 @@
           <h3 data-i18n="about_dates_heading">Publication &amp; Updates</h3>
           <ul id="about-dates-list" class="author-list"></ul>
         </div>
-        <div class="author-section">
-          <h3 data-i18n="about_license_heading">License</h3>
-          <ul id="about-license-list" class="author-list"></ul>
+        <div id="about-scientific-background" class="author-section">
+          <h3 data-i18n="about_sci_bg_heading">Scientific background and authorship</h3>
+          <div id="about-sci-bg-content"></div>
+        </div>
+        <div id="about-licensing-section" class="author-section">
+          <h3 data-i18n="about_license_heading">Licensing</h3>
+          <div id="about-license-list"></div>
         </div>
         <div class="author-section">
           <h3 data-i18n="about_methodology_heading">Methodological Basis</h3>
           <p class="about-citation-intro" data-i18n="about_methodology_intro">
             This map is based on the data, nomenclature, and classification presented in:
           </p>
-          <p class="about-citation-box">
-            Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies.
+          <p id="about-ref-2024" class="about-citation-box">
+            <strong>1.</strong> Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies.
             <em>Tob Control.</em> 2024 Oct 14:tc-2024-058622.
             doi: <a href="https://doi.org/10.1136/tc-2024-058622" target="_blank" rel="noopener">10.1136/tc-2024-058622</a>.
             PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/39401890/" target="_blank" rel="noopener">39401890</a>;
             PMCID: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12116206/" target="_blank" rel="noopener">PMC12116206</a>.
+            · <a href="#about-scientific-background" data-scroll-about="about-scientific-background" data-i18n="about_ref_back_link">Scientific background ↑</a>
+          </p>
+          <p id="about-ref-who2025" class="about-citation-box mt-8">
+            <strong>2.</strong> Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation.
+            In: WHO Study Group on Tobacco Product Regulation. <em>Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group.</em>
+            Geneva: World Health Organization. 2025. WHO Technical Report Series No. 1066. Chapter 3. p. 63–110.
+            <a href="https://www.who.int/publications/i/item/9789240117488" target="_blank" rel="noopener">WHO official publication ↗</a>
+            · <a href="#about-scientific-background" data-scroll-about="about-scientific-background" data-i18n="about_ref_back_link">Scientific background ↑</a>
           </p>
           <div class="about-actions mt-8">
             <button id="btn-open-all-refs" class="btn-secondary" type="button" data-i18n="btn_all_references">
@@ -769,7 +781,7 @@
     src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"
     crossorigin="anonymous"
   ></script>
-  <script src="app.js?v=20261223a"></script>
+  <script src="app.js?v=20261225a"></script>
   <script
     data-goatcounter="https://observatorio-aditivos.goatcounter.com/count"
     async

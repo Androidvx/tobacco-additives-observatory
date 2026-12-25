@@ -74,13 +74,14 @@ def update_references() -> list[dict]:
             "https://multco.us/news/flavored-tobacco-sales-ban-coming-2027-what-retailers-can-expect"
         )
 
-    # Update Ref 96: WHO TRS 1066 + El-Hellani et al. + CC BY-NC-SA 3.0 IGO
+    # Update Ref 96: WHO TRS 1066 Chapter 3 (Davis et al., 2025) + CC BY-NC-SA 3.0 IGO
     if 96 in by_id:
         by_id[96]["url"] = "https://www.who.int/publications/i/item/9789240117488"
         by_id[96]["citation"] = (
-            "World Health Organization (2025). Report on the scientific basis of tobacco product regulation: tenth "
-            "report of a WHO study group (WHO Technical Report Series, No. 1066), including Chapter 3 (El-Hellani A "
-            "et al., Tables 3.2 and 3.3 on global additive/flavour policy approaches). Geneva: WHO. Licence: "
+            "Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new "
+            "developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation. Report on "
+            "the scientific basis of tobacco product regulation: tenth report of a WHO study group. Geneva: World "
+            "Health Organization. 2025. WHO Technical Report Series No. 1066. Chapter 3. p. 63–110. Licence: "
             "CC BY-NC-SA 3.0 IGO. https://www.who.int/publications/i/item/9789240117488"
         )
 
@@ -790,8 +791,9 @@ def update_policies(refs_count: int) -> dict:
             )
         elif src.get("id") == "who_2025":
             src["title"] = (
-                "WHO Study Group on Tobacco Product Regulation, Tenth Report (WHO Technical Report Series No. 1066, "
-                "2025; Chapter 3 by El-Hellani A et al.; Licence: CC BY-NC-SA 3.0 IGO)"
+                "Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new "
+                "developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation, Tenth "
+                "Report (WHO Technical Report Series No. 1066, 2025, Chapter 3, p. 63–110; Licence: CC BY-NC-SA 3.0 IGO)"
             )
 
     ohio_sub_en = (

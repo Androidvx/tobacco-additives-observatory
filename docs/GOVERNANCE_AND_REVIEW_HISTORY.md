@@ -23,10 +23,11 @@
 ## 5. How to Report a Correction or Submit Legislation
 - Open an issue at <https://github.com/Androidvx/tobacco-additives-observatory/issues> or send an email to `andre.sp.ensp@gmail.com` including: (1) jurisdiction and governance level, (2) direct link to the primary official act or judicial decision, (3) specific legal provision and product scope, and (4) effective date.
 
-## 6. Licensing & Third-Party Attribution (WHO TRS 1066 / El-Hellani et al.)
-- **Original Observatory Data, Profiles & Texts:** Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+## 6. Licensing & Material Adapted from WHO Publications (WHO TRS 1066 / Davis et al., 2025)
+- **Original Observatory Data, Profiles & Texts:** Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except where otherwise indicated.
 - **Platform & Agent Source Code:** Licensed under the [MIT License](../LICENSE).
-- **WHO Technical Report Series, No. 1066 (2025) — Tables 3.2 & 3.3 (El-Hellani A et al.):** Comparative advantages/disadvantages adapted from Chapter 3, Table 3.3 (*Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group*, WHO TRS No. 1066, 2025; <https://www.who.int/publications/i/item/9789240117488>) remain subject to WHO's [CC BY-NC-SA 3.0 IGO](https://creativecommons.org/licenses/by-nc-sa/3.0/igo/) licence. WHO is not responsible for the content or accuracy of any adaptation or translation.
+- **Material Adapted from WHO Publications (WHO Technical Report Series No. 1066, 2025 — Chapter 3, Table 3.3, Davis et al., 2025):** Comparative advantages/disadvantages adapted from *Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation. Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group. Geneva: World Health Organization. 2025. WHO Technical Report Series No. 1066. Chapter 3. p. 63–110* (<https://www.who.int/publications/i/item/9789240117488>) remain subject to WHO's [CC BY-NC-SA 3.0 IGO](https://creativecommons.org/licenses/by-nc-sa/3.0/igo/) licence for the original work, and this adaptation/translation is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). WHO is not responsible for the content or accuracy of any adaptation or translation.
+- See full provenance analysis in [`docs/SCIENTIFIC_ATTRIBUTION_AND_LICENSING_AUDIT.md`](SCIENTIFIC_ATTRIBUTION_AND_LICENSING_AUDIT.md).
 
 ## 7. Revision Changelog & Stable Versions
 - **`2024-07-01` (Original Article Baseline):** Empirical table cutoff for Oliveira da Silva & Bialous, *Tobacco Control* (data collected Aug 2021 – 1 Jul 2024; published online `2024-10-14`, `doi:10.1136/tc-2024-058622`).
