@@ -354,22 +354,21 @@ def test_browser_bilingual_ui() -> None:
                     if expected is not None:
                         assert s_res["mapIsos"] == expected, f"[{lang}] Unexpected result for {q}: {s_res}"
 
-                # Item 10: Separated dates (bumping news date leaves legal review untouched)
+                # Item 10: Unified general last update date (no Inventory cutoff displayed)
                 d_res = page.evaluate("""() => {
-                    const beforeReview = getLastLegalReviewDateIso();
-                    const beforeCutoff = getInventoryCutoffDateIso();
+                    const beforeUpdated = getLastUpdatedDateIso();
                     const origGen = state.newsData.metadata.generated_at_utc;
                     state.newsData.metadata.generated_at_utc = '2026-12-30T12:00:00Z';
                     renderSiteDates();
-                    const afterReview = getLastLegalReviewDateIso();
-                    const afterCutoff = getInventoryCutoffDateIso();
+                    const afterUpdated = getLastUpdatedDateIso();
                     const footerText = document.getElementById('site-footer-dates').textContent;
                     state.newsData.metadata.generated_at_utc = origGen;
                     renderSiteDates();
-                    return { beforeReview, afterReview, beforeCutoff, afterCutoff, footerText };
+                    return { beforeUpdated, afterUpdated, footerText };
                 }""")
-                assert d_res["beforeReview"] == "2026-12-23" and d_res["afterReview"] == "2026-12-23"
-                assert d_res["beforeCutoff"] == "2026-12-02" and d_res["afterCutoff"] == "2026-12-02"
+                assert d_res["beforeUpdated"] == "2026-12-25", d_res
+                assert d_res["afterUpdated"] == "2026-12-30", d_res
+                assert "Inventory cutoff" not in d_res["footerText"] and "Corte do inventário" not in d_res["footerText"], d_res
 
                 # Item 16: Reproducible exports with broad_scope ON vs OFF
                 r16 = page.evaluate("""() => {
@@ -399,14 +398,16 @@ def test_browser_bilingual_ui() -> None:
                     const braTxt = document.getElementById('drawer-body').textContent;
                     openCountryDrawer('AUS');
                     const ausTxt = document.getElementById('drawer-body').textContent;
+                    const ausHasPermittedCode = Boolean(document.querySelector('#drawer-body [data-code="permitted_specific"]'));
                     closeCountryDrawer();
                     switchView('framework');
                     const govTxt = document.getElementById('framework-governance-box').textContent;
                     switchView('map');
-                    return { braTxt, ausTxt, govTxt };
+                    return { braTxt, ausTxt, ausHasPermittedCode, govTxt };
                 }""")
                 assert "855/2024" in dr_res["braTxt"] and "v2026.12.23" in dr_res["braTxt"] and "2026-12-23" in dr_res["braTxt"]
-                assert "TGO 110" in dr_res["ausTxt"] and "permitted_specific" in dr_res["ausTxt"]
+                assert "TGO 110" in dr_res["ausTxt"] and dr_res["ausHasPermittedCode"] is True
+                assert "permitted_specific" not in dr_res["ausTxt"]
                 assert "Davis et al." in dr_res["govTxt"] and "CC BY-NC-SA 3.0 IGO" in dr_res["govTxt"] and "VNM" in dr_res["govTxt"]
 
             browser.close()

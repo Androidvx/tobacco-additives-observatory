@@ -24,7 +24,7 @@ COUNTRY_PATTERNS: list[tuple[str, str, str, list[str]]] = [
     ("CAN", "Canada", "Canadá", ["canada", "canadá", "canadian", "health canada", "santé canada", "ontario", "quebec", "québec", "british columbia", "alberta", "nova scotia", "new brunswick", "newfoundland", "manitoba", "saskatchewan", "nunavut", "加拿大", "канада", "カナダ"]),
     ("GBR", "United Kingdom", "Reino Unido", ["united kingdom", "u.k.", "uk", "britain", "british", "england", "scotland", "wales", "westminster", "tobacco and vapes bill", "reino unido", "royaume-uni", "großbritannien", "великобритания", "イギリス", "영국"]),
     ("AUS", "Australia", "Austrália", ["australia", "australian", "tga", "queensland", "victoria", "tasmania", "new south wales", "австралия", "オーストラリア", "호주"]),
-    ("HKG", "Hong Kong, China", "Hong Kong, China", ["hong kong", "香港"]),
+    ("HKG", "China - Hong Kong", "China - Hong Kong", ["hong kong", "香港"]),
     ("TWN", "China - Taiwan", "China - Taiwan", ["taiwan", "台湾"]),
     ("CHN", "China", "China", ["china", "beijing", "中国", "国家烟草", "китай", "چین"]),
     ("ALB", "Albania", "Albânia", ["albania", "albânia", "shqipëria"]),

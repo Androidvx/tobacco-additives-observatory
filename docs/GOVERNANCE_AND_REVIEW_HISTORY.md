@@ -17,7 +17,7 @@
 
 ## 4. Category Overlap & Coverage Boundaries
 - The five Oliveira da Silva & Bialous (2024) categories (**Packaging & Labelling**, **Sales Ban**, **Product Design: Functional**, **Sensorial**, and **Health Concerns**) are complementary and non-mutually exclusive. Map colouring reflects the broadest active layer, while Country Drawers, Directory columns, and `regulatory_measures` detail each category and product-level rule individually.
-- **Coverage:** 61 WHO Member States (counted in the WHO regional breakdown) + 2 non-sovereign territories shown separately (**Bermuda** and **Hong Kong, China**) = **63 mapped additive-policy profiles**, plus Subnational Explorers for the USA (453 entries), Canada (13 provinces/territories), and Australia (8 states/territories).
+- **Coverage:** 61 WHO Member States (counted in the WHO regional breakdown) + 2 non-sovereign territories shown separately (**Bermuda** and **China - Hong Kong**) = **63 mapped additive-policy profiles**, plus Subnational Explorers for the USA (453 entries), Canada (13 provinces/territories), and Australia (8 states/territories).
 - **Exclusions:** Countries whose sole tobacco/nicotine restriction is an outright device/category ban with no additive, flavour, or menthol standard on permitted tobacco products (e.g., Vietnam's Resolution 173/2024/QH15 banning ENDS/HTPs) are documented on the watchlist/triage log rather than counted among additive-policy profiles.
 
 ## 5. How to Report a Correction or Submit Legislation
@@ -32,8 +32,8 @@
 ## 7. Revision Changelog & Stable Versions
 - **`2024-07-01` (Original Article Baseline):** Empirical table cutoff for Oliveira da Silva & Bialous, *Tobacco Control* (data collected Aug 2021 – 1 Jul 2024; published online `2024-10-14`, `doi:10.1136/tc-2024-058622`).
 - **`2026-11-27`:** Original public launch of the interactive Global Observatory.
-- **`2026-12-02`:** Consolidated global inventory cutoff (61 WHO Member States + 2 territories + 453 US subnational entries).
-- **`2026-12-15`:** Hong Kong, China Ordinance 2025 phased timeline & TACO primary source update.
+- **`2026-12-02`:** Consolidated global dataset baseline (61 WHO Member States + 2 territories + 453 US subnational entries).
+- **`2026-12-15`:** China - Hong Kong Ordinance 2025 phased timeline & TACO primary source update.
 - **`v2026.12.23` (`2026-12-23`):** Comprehensive 18-item methodological, legal, and UI audit:
   - Fixed ANRF PDF parser (`147` no-exception of `336` restricted municipalities as of 1 Jul 2026, with parse-error count preservation);
   - Incorporated Ohio Supreme Court `Columbus v. State` (`2026-Ohio-5102`, 21 Dec 2026 remand on uniform operation of R.C. 9.681);
@@ -41,4 +41,9 @@
   - Added structured per-product `regulatory_measures` across all 63 profiles and product-level Menthol+Product filtering/warnings (distinguishing Australia's combustible menthol ban from TGA TGO 110 therapeutic vape menthol allowance);
   - Harmonized `in_force` (`60` active = `59` uncontested + `1` under national litigation) across KPIs, Map, and Directory;
   - Updated Canada federal scope (`TVPA §§ 5.1–5.2` & `Schedule 1 item 1.2`, export carve-out, e-liquid distinction) and linked Brazil `ANVISA RDC 855/2024 art. 3º` separately from `RDC 14/2012` STF Tema 1252;
-  - Unified Map & Directory search, separated all 4 update dates, added explicit Export Selected vs Export Filtered selector + reproducible export manifests (JSON/CSV/PDF), fixed Radar crime-blotter filtering & verification badges, fixed US monitor PR forwarding (`agents/us_subnational_pr_sync.py`), fixed homepage reference links (`97–103, 129, 131`), documented distinct edition dates (`41/74, 63/81, 88/135`), and completed triage of all 15 proposals from PR #2 (`web/data/proposal_triage_2026.json`).
+  - Unified Map & Directory search, updated export manifests (JSON/CSV/PDF), fixed Radar crime-blotter filtering & verification badges, fixed US monitor PR forwarding (`agents/us_subnational_pr_sync.py`), fixed homepage reference links (`97–103, 129, 131`), documented distinct edition dates (`41/74, 63/81, 88/135`), and completed triage of all 15 proposals from PR #2 (`web/data/proposal_triage_2026.json`).
+- **`2026-12-25` (Scientific Attribution, Component Licensing & Textual Consistency Update):**
+  - Corrected Chapter 3 authorship of *WHO Technical Report Series No. 1066 (2025)* across the entire site, bibliography (`Ref. 96`), data scripts, and docs to **Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S** (`Davis et al., 2025`), replacing all incorrect `El-Hellani et al.` attributions;
+  - Added **Scientific background and authorship / Fundamentação científica e autoria** and component-based **Licensing / Licenciamento** sections (`CC BY 4.0`, `MIT License`, and localized WHO Table 3.3 `CC BY-NC-SA 3.0 IGO` → adaptation `CC BY-NC-SA 4.0`), simplified the site footer, and aligned Directory export metadata;
+  - Removed *Inventory cutoff / Corte do inventário* labels across drawers, modals, and exports, unifying site temporal display into a single general **Updated on / Atualizado em** indicator;
+  - Mapped raw `regulatory_measures` enum codes in Country Drawers to human-readable bilingual labels (EN & PT), standardized PT terminology for *Health Concerns* to **Preocupações com a Saúde**, standardized Hong Kong naming to **China - Hong Kong**, cleaned tracking parameters from Ref. `22`, clarified Australian Refs. `119`/`140`, removed redundant inline bracket citations from Multnomah County (*Scope & Notes*), and localized Further Reading labels and Radar watchlist buttons.

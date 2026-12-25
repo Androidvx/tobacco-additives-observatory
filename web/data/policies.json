@@ -16,7 +16,7 @@
         {
           "id": "docx_2026",
           "title": "Consolidated Global Nicotine and Tobacco Product Additive/Flavour Regulation (as of 2 Dec 2026)",
-          "role": "Primary authoritative policy inventory (61 WHO Member States + 2 non-sovereign territories [Bermuda; Hong Kong, China] = 63 mapped profiles + 453 US subnational entries, Refs 1–141)"
+          "role": "Primary authoritative policy inventory (61 WHO Member States + 2 non-sovereign territories [Bermuda; China - Hong Kong] = 63 mapped profiles + 453 US subnational entries, Refs 1–141)"
         },
         {
           "id": "paper_2024",
@@ -28,7 +28,7 @@
           "id": "who_2025",
           "title": "Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation, Tenth Report (WHO Technical Report Series No. 1066, 2025, Chapter 3, p. 63–110; Licence: CC BY-NC-SA 3.0 IGO)",
           "reference_id": 96,
-          "role": "Table 3.2 Country Matrix & Table 3.3 Advantages/Disadvantages of Additive Policy Approaches"
+          "role": "Chapter 3 scientific background & Table 3.3 Advantages/Disadvantages of Additive Policy Approaches (adapted in Regulatory Framework)"
         }
       ],
       "who_region_stats_2024_baseline": [
@@ -188,12 +188,11 @@
         }
       ]
     },
-    "content_updated": "2026-12-24",
+    "content_updated": "2026-12-25",
     "dataset_version": "v2026.12.23",
     "original_publication_date": "2026-11-27",
     "original_article_published_online": "2024-10-14",
-    "inventory_cutoff_date": "2026-12-02",
-    "last_legal_review_date": "2026-12-24",
+    "last_legal_review_date": "2026-12-25",
     "territories_count": 2,
     "references_count": 141,
     "in_force_uncontested_count": 59,

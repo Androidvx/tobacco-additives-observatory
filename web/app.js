@@ -90,11 +90,13 @@ const I18N = {
     authorship_lattes: 'Currículo Lattes (CNPq):',
     about_dates_heading: 'Publicação e Atualizações',
     date_original_label: 'Publicação original',
-    date_updated_label: 'Última atualização',
+    date_updated_label: 'Atualizado em',
     about_sci_bg_heading: 'Fundamentação científica e autoria',
     about_license_heading: 'Licenciamento',
     license_label: 'Licença',
     about_ref_back_link: 'Fundamentação científica ↑',
+    about_who_official_pub: 'Publicação oficial da OMS ↗',
+    dir_export_target_aria: 'Escopo da exportação',
     about_methodology_heading: 'Base Metodológica',
     about_methodology_intro: 'Este mapa baseia-se nos dados, na nomenclatura e na classificação apresentados em:',
     btn_all_references: 'Referências',
@@ -151,7 +153,7 @@ const I18N = {
     filter_taxonomy: 'Tipo de Regulação',
     cat_functional: 'Design — Funcional',
     cat_sensorial: 'Design — Sensorial',
-    cat_health: 'Design — Riscos à Saúde (Tóxicos/Nicotina)',
+    cat_health: 'Design — Preocupações com a Saúde (Tóxicos/Nicotina)',
     cat_sales: 'Proibição de Venda',
     cat_packaging: 'Embalagem e Rotulagem',
     filter_menthol: 'Status do Mentol',
@@ -244,7 +246,7 @@ const I18N = {
     th_sales: 'Venda',
     th_sensorial: 'Sensorial',
     th_functional: 'Funcional',
-    th_health: 'Riscos à Saúde',
+    th_health: 'Preocupações com a Saúde',
     th_menthol: 'Mentol',
     th_year: 'Última atualização',
     th_action: 'Ação',
@@ -275,8 +277,8 @@ const I18N = {
     fw_title: 'Estrutura de Classificação Regulatória',
     fw_sub: 'Taxonomia proposta por Oliveira da Silva & Bialous (Tobacco Control, 2024) e incorporada ao décimo relatório do Grupo de Estudos da OMS (2025) para subsidiar os Artigos 9 e 10 da CQCT.',
     fw_t33_title: 'Vantagens e Desvantagens por Tipo de Política',
-    fw_t33_note: 'Material adaptado de publicações da OMS: adaptado de Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation. Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group. Geneva: World Health Organization. 2025. WHO Technical Report Series No. 1066. Chapter 3, Table 3.3, p. 63–110 (licença da obra original: CC BY-NC-SA 3.0 IGO). Modificações realizadas: tradução para o português, reorganização em tabela interativa e nota indicando que políticas baseadas em Riscos à Saúde não constam da tabela original. Licença aplicável a esta adaptação: CC BY-NC-SA 4.0. A OMS não se responsabiliza pelo conteúdo ou exatidão desta adaptação ou tradução.',
-    fw_who_note: 'A cobertura é calculada apenas sobre os Estados-Membros da OMS; Bermudas e Hong Kong (RAE) são jurisdições mapeadas, mas não são Estados-Membros, e por isso aparecem em separado.',
+    fw_t33_note: 'Material adaptado de publicações da OMS: adaptado de Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation. Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group. Geneva: World Health Organization. 2025. WHO Technical Report Series No. 1066. Chapter 3, Table 3.3, p. 63–110 (licença da obra original: CC BY-NC-SA 3.0 IGO). Modificações realizadas: tradução para o português, reorganização em tabela interativa e nota indicando que políticas baseadas em Preocupações com a Saúde não constam da tabela original. Licença aplicável a esta adaptação: CC BY-NC-SA 4.0. A OMS não se responsabiliza pelo conteúdo ou exatidão desta adaptação ou tradução.',
+    fw_who_note: 'A cobertura é calculada apenas sobre os Estados-Membros da OMS; Bermudas e China - Hong Kong são jurisdições mapeadas, mas não são Estados-Membros, e por isso aparecem em separado.',
     th_policy_type: 'Tipo de Política',
     th_target_audience: 'Público-Alvo',
     th_pros: 'Vantagens',
@@ -292,9 +294,9 @@ const I18N = {
     radar_langs_heading: 'Monitoramento semanal do tema nos 20 idiomas mais falados e nas línguas das jurisdições listadas no mapa.',
     radar_watchlist_heading: 'Jurisdições em Monitoramento (Potenciais Novas Jurisdições e Mudanças Legislativas)',
     radar_watchlist_sub: 'Países ainda não listados no mapa e países já mapeados com sinais de possível alteração legislativa sobre aditivos (cada país contabilizado uma única vez).',
-    btn_jump_watchlist: 'Ir para Monitoring Watchlist ↓',
+    btn_jump_watchlist: 'Ir para Jurisdições em Monitoramento ↓',
     btn_back_multilingual: '↑ Voltar para Notícias (20 Idiomas)',
-    btn_watchlist_top: '↑ Início da Monitoring Watchlist',
+    btn_watchlist_top: '↑ Início de Jurisdições em Monitoramento',
     opt_wl_all: 'Todos os monitorados',
     opt_wl_new: 'Novas jurisdições (não listadas no mapa)',
     opt_wl_change: 'Possíveis mudanças legislativas (já no mapa)',
@@ -358,11 +360,13 @@ const I18N = {
     authorship_lattes: 'Lattes CV (CNPq):',
     about_dates_heading: 'Publication & Updates',
     date_original_label: 'Original publication',
-    date_updated_label: 'Last updated',
+    date_updated_label: 'Updated on',
     about_sci_bg_heading: 'Scientific background and authorship',
     about_license_heading: 'Licensing',
-    license_label: 'License',
+    license_label: 'Licence',
     about_ref_back_link: 'Scientific background ↑',
+    about_who_official_pub: 'WHO official publication ↗',
+    dir_export_target_aria: 'Export scope',
     about_methodology_heading: 'Methodological Basis',
     about_methodology_intro: 'This map is based on the data, nomenclature, and classification presented in:',
     btn_all_references: 'References',
@@ -544,7 +548,7 @@ const I18N = {
     fw_sub: 'Taxonomy proposed by Oliveira da Silva & Bialous (Tobacco Control, 2024) and incorporated in the Tenth Report of the WHO Study Group (2025) to support WHO FCTC Articles 9 & 10.',
     fw_t33_title: 'Advantages & Disadvantages by Policy Type',
     fw_t33_note: 'Material adapted from WHO publications: adapted from Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation. Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group. Geneva: World Health Organization. 2025. WHO Technical Report Series No. 1066. Chapter 3, Table 3.3, p. 63–110 (original work licence: CC BY-NC-SA 3.0 IGO). Modifications made: reorganized for interactive display and noted that Health Concerns-focused policies are not covered in the original table. Licence applicable to this adaptation: CC BY-NC-SA 4.0. WHO is not responsible for the content or accuracy of this adaptation.',
-    fw_who_note: 'Coverage is calculated over WHO Member States only; Bermuda and Hong Kong SAR are mapped jurisdictions but not WHO Member States, so they are shown separately.',
+    fw_who_note: 'Coverage is calculated over WHO Member States only; Bermuda and China - Hong Kong are mapped jurisdictions but not WHO Member States, so they are shown separately.',
     th_policy_type: 'Policy Type',
     th_target_audience: 'Target Audience',
     th_pros: 'Advantages',
@@ -1047,7 +1051,7 @@ const CATEGORY_SHORT_LABELS = {
   sales_ban: { pt: 'Proibição de venda', en: 'Sales ban' },
   design_sensorial: { pt: 'Sensorial', en: 'Sensorial' },
   design_functional: { pt: 'Funcional', en: 'Functional' },
-  design_health_concerns: { pt: 'Riscos à saúde', en: 'Health concerns' },
+  design_health_concerns: { pt: 'Preocupações com a saúde', en: 'Health concerns' },
 };
 
 const STAGE_LABELS = {
@@ -1072,9 +1076,9 @@ const LAYER_CONFIGS = {
     title_en: 'Regulatory Profile',
     categories: [
       { key: 'functional', color: '#0f766e', pt: 'Funcional', en: 'Functional' },
-      { key: 'sensorial_health', color: '#2563eb', pt: 'Sensorial e Riscos à Saúde', en: 'Sensorial and Health Concerns' },
+      { key: 'sensorial_health', color: '#2563eb', pt: 'Sensorial e Preocupações com a Saúde', en: 'Sensorial and Health Concerns' },
       { key: 'sensorial_sales', color: '#0284c7', pt: 'Sensorial ou Proibição de Venda', en: 'Sensorial or Sales Ban' },
-      { key: 'health_only', color: '#d97706', pt: 'Riscos à Saúde', en: 'Health Concerns' },
+      { key: 'health_only', color: '#d97706', pt: 'Preocupações com a Saúde', en: 'Health Concerns' },
       { key: 'packaging_only', color: '#ea580c', pt: 'Apenas Embalagem e Rotulagem', en: 'Packaging & Labelling Only' },
       { key: 'reversed', color: '#dc2626', pt: 'Política revogada', en: 'Reversed policy' },
     ],
@@ -2006,7 +2010,7 @@ function renderLegend() {
       ? 'Proíbe aditivos pela sua função no produto (ex.: aromatizar ou mascarar sabor), independentemente da concentração percebida.'
       : 'Bans additives by technological function (e.g., flavouring or palatability) regardless of whether taste is noticeable.',
     sensorial_health: state.lang === 'pt'
-      ? 'Combina proibição de sabores característicos perceptíveis (Sensorial) com restrições a substâncias tóxicas CMR ou que facilitam absorção de nicotina (Riscos à Saúde).'
+      ? 'Combina proibição de sabores característicos perceptíveis (Sensorial) com restrições a substâncias tóxicas CMR ou que facilitam absorção de nicotina (Preocupações com a Saúde).'
       : 'Combines bans on noticeable characterizing flavours (Sensorial) with limits on CMR toxicants or nicotine-uptake additives (Health Concerns).',
     sensorial_sales: state.lang === 'pt'
       ? 'Veda produtos com odor/sabor característico perceptível diferente de tabaco e/ou proíbe sua venda no varejo.'
@@ -2583,7 +2587,7 @@ function openCountryDrawer(iso) {
   const taxItems = [
     ['design_functional', state.lang === 'pt' ? 'Design Funcional' : 'Functional Design'],
     ['design_sensorial', state.lang === 'pt' ? 'Design Sensorial' : 'Sensorial Design'],
-    ['design_health_concerns', state.lang === 'pt' ? 'Riscos à Saúde' : 'Health Concerns'],
+    ['design_health_concerns', state.lang === 'pt' ? 'Preocupações com a Saúde' : 'Health Concerns'],
     ['sales_ban', state.lang === 'pt' ? 'Proibição de Venda' : 'Sales Ban'],
     ['packaging_labelling', state.lang === 'pt' ? 'Embalagem/Rotulagem' : 'Packaging/Labelling'],
   ];
@@ -2699,6 +2703,62 @@ function openCountryDrawer(iso) {
   const healthDetail = state.lang === 'pt' ? (tx.health_concerns_detail_pt || tx.health_concerns_detail) : tx.health_concerns_detail;
   const regionalBase = state.lang === 'pt' ? (j.regional_baseline_pt || j.regional_baseline_en) : j.regional_baseline_en;
 
+  const MEASURE_GOV_LABELS = {
+    national: { pt: 'Nacional', en: 'National' },
+    regional_supranational: { pt: 'Regional / Supranacional', en: 'Regional / Supranational' },
+    subnational: { pt: 'Subnacional', en: 'Subnational' },
+  };
+  const MEASURE_SCOPE_LABELS = {
+    additive_flavour_ban: { pt: 'Proibição de aditivos/sabores', en: 'Additive/flavour ban' },
+    health_hazard_additive_ban: { pt: 'Restrição de aditivos nocivos à saúde', en: 'Health-hazard additive ban' },
+    packaging_descriptor_restriction: { pt: 'Restrição de descritores na embalagem', en: 'Packaging descriptor restriction' },
+    partial_flavour_restriction_permitting_menthol: { pt: 'Restrição parcial de sabores (permite mentol)', en: 'Partial flavour restriction (permits menthol)' },
+    product_category_ban_outright: { pt: 'Proibição total da categoria de produto', en: 'Outright product category ban' },
+  };
+  const MEASURE_MENTHOL_LABELS = {
+    prohibited: { pt: 'Mentol proibido', en: 'Menthol prohibited' },
+    exempted: { pt: 'Mentol isento', en: 'Menthol exempted' },
+    permitted_specific: { pt: 'Mentol permitido (uso específico)', en: 'Menthol permitted (specific use)' },
+    pending: { pt: 'Mentol pendente (vigência futura)', en: 'Menthol pending (future effective date)' },
+    device_banned_outright: { pt: 'Dispositivo proibido integralmente', en: 'Device banned outright' },
+  };
+  const MEASURE_VALIDITY_LABELS = {
+    in_force: { pt: 'Em vigor', en: 'In force' },
+    enacted_not_operative: { pt: 'Promulgada (ainda não vigente)', en: 'Enacted (not yet in force)' },
+    reversed: { pt: 'Revogada', en: 'Reversed' },
+  };
+  const MEASURE_ENFORCEMENT_LABELS = {
+    active_routine: { pt: 'Fiscalização ativa de rotina', en: 'Active routine enforcement' },
+    not_applicable: { pt: 'Não aplicável', en: 'Not applicable' },
+    partially_suspended_by_injunctions: { pt: 'Parcialmente suspensa por liminares', en: 'Partially suspended by injunctions' },
+    pending_effective_date: { pt: 'Aguardando data de vigência', en: 'Pending effective date' },
+  };
+  const MEASURE_LITIGATION_LABELS = {
+    national_constitutional_review_injunctions: { pt: 'Revisão constitucional nacional / liminares', en: 'National constitutional review / injunctions' },
+    subnational_preemption_remanded: { pt: 'Preempção subnacional devolvida à 1ª instância', en: 'Subnational preemption remanded' },
+  };
+  const MEASURE_CONDUCT_LABELS = {
+    advertising: { pt: 'publicidade', en: 'advertising' },
+    commercial_retail_sale: { pt: 'venda comercial no varejo', en: 'commercial retail sale' },
+    commercialization: { pt: 'comercialização', en: 'commercialization' },
+    distribution: { pt: 'distribuição', en: 'distribution' },
+    import: { pt: 'importação', en: 'import' },
+    import_without_licence: { pt: 'importação sem licença', en: 'import without licence' },
+    manufacture: { pt: 'fabricação', en: 'manufacture' },
+    manufacturer_sale: { pt: 'venda pelo fabricante', en: 'manufacturer sale' },
+    packaging_labelling: { pt: 'embalagem e rotulagem', en: 'packaging & labelling' },
+    placing_on_market: { pt: 'colocação no mercado', en: 'placing on market' },
+    product_standard: { pt: 'padrão de produto', en: 'product standard' },
+    promotion: { pt: 'promoção', en: 'promotion' },
+    retail_sale: { pt: 'venda no varejo', en: 'retail sale' },
+    sale: { pt: 'venda', en: 'sale' },
+    storage: { pt: 'armazenamento', en: 'storage' },
+    supply_outside_pharmacy: { pt: 'fornecimento fora de farmácia', en: 'supply outside pharmacy' },
+    therapeutic_pharmacy_supply: { pt: 'fornecimento terapêutico em farmácia', en: 'therapeutic pharmacy supply' },
+    transport: { pt: 'transporte', en: 'transport' },
+  };
+  const mapMeasureLabel = (dict, code) => (code ? (dict[code]?.[state.lang] || String(code).replace(/_/g, ' ')) : '');
+
   const measuresList = Array.isArray(j.regulatory_measures) ? j.regulatory_measures : [];
   const measuresHtml = measuresList.length
     ? `
@@ -2719,14 +2779,22 @@ function openCountryDrawer(iso) {
                 const actTitle = state.lang === 'pt' ? (m.legal_act_pt || m.legal_act_en) : m.legal_act_en;
                 const excTxt = state.lang === 'pt' ? (m.exceptions_pt || m.exceptions_en) : m.exceptions_en;
                 const prodTxt = (m.products || []).map((pk) => PRODUCT_LABELS[pk]?.[state.lang] || pk).join(', ');
-                const condTxt = (m.regulated_conduct || []).join(', ');
+                const condTxt = (m.regulated_conduct || []).map((ck) => mapMeasureLabel(MEASURE_CONDUCT_LABELS, ck)).join(', ');
+                const govTxt = mapMeasureLabel(MEASURE_GOV_LABELS, m.governance_level);
+                const scopeTxt = mapMeasureLabel(MEASURE_SCOPE_LABELS, m.rule_scope);
+                const mentholTxt = mapMeasureLabel(MEASURE_MENTHOL_LABELS, m.menthol_treatment);
+                const validityTxt = mapMeasureLabel(MEASURE_VALIDITY_LABELS, m.validity_status);
+                const enfTxt = mapMeasureLabel(MEASURE_ENFORCEMENT_LABELS, m.enforcement_status);
+                const litTxt = m.litigation_status && m.litigation_status !== 'none'
+                  ? mapMeasureLabel(MEASURE_LITIGATION_LABELS, m.litigation_status)
+                  : '';
                 const perTxt = m.period?.effective_from || (m.period?.enacted_year ? String(m.period.enacted_year) : '—');
                 return `
                   <tr>
-                    <td><strong>${escapeHtml(actTitle)}</strong><br/><span class="muted-note">${escapeHtml(m.provision || '')} · ${escapeHtml(m.governance_level || '')} · ${escapeHtml(perTxt)}</span>${excTxt ? `<br/><span class="muted-note"><em>${state.lang === 'pt' ? 'Exceções:' : 'Exceptions:'}</em> ${escapeHtml(excTxt)}</span>` : ''}</td>
+                    <td><strong>${escapeHtml(actTitle)}</strong><br/><span class="muted-note">${escapeHtml(m.provision || '')} · ${escapeHtml(govTxt)} · ${escapeHtml(perTxt)}</span>${excTxt ? `<br/><span class="muted-note"><em>${state.lang === 'pt' ? 'Exceções:' : 'Exceptions:'}</em> ${escapeHtml(excTxt)}</span>` : ''}</td>
                     <td>${escapeHtml(prodTxt || '—')}${condTxt ? `<br/><span class="muted-note">${escapeHtml(condTxt)}</span>` : ''}</td>
-                    <td><span class="badge badge-blue">${escapeHtml(m.rule_scope)}</span><br/><span class="badge badge-slate mt-4">${escapeHtml(m.menthol_treatment)}</span></td>
-                    <td><span class="badge badge-green">${escapeHtml(m.validity_status)}</span><br/><span class="badge badge-amber mt-4">${escapeHtml(m.enforcement_status)}</span>${m.litigation_status && m.litigation_status !== 'none' ? `<br/><span class="badge badge-red mt-4">${escapeHtml(m.litigation_status)}</span>` : ''}</td>
+                    <td><span class="badge badge-blue" data-code="${escapeHtml(m.rule_scope || '')}">${escapeHtml(scopeTxt)}</span><br/><span class="badge badge-slate mt-4" data-code="${escapeHtml(m.menthol_treatment || '')}">${escapeHtml(mentholTxt)}</span></td>
+                    <td><span class="badge badge-green" data-code="${escapeHtml(m.validity_status || '')}">${escapeHtml(validityTxt)}</span><br/><span class="badge badge-amber mt-4" data-code="${escapeHtml(m.enforcement_status || '')}">${escapeHtml(enfTxt)}</span>${litTxt ? `<br/><span class="badge badge-red mt-4" data-code="${escapeHtml(m.litigation_status || '')}">${escapeHtml(litTxt)}</span>` : ''}</td>
                   </tr>
                 `;
               }).join('')}
@@ -2773,7 +2841,7 @@ function openCountryDrawer(iso) {
             .map(([k, lbl]) => `<div class="tax-pill ${tx[k] ? 'active' : ''}">${tx[k] ? '✓ ' : '— '}${escapeHtml(lbl)}</div>`)
             .join('')}
         </div>
-        ${healthDetail ? `<p class="muted-note mt-8"><strong>${state.lang === 'pt' ? 'Foco de Risco à Saúde:' : 'Health Concern Focus:'}</strong> ${escapeHtml(healthDetail)}</p>` : ''}
+        ${healthDetail ? `<p class="muted-note mt-8"><strong>${state.lang === 'pt' ? 'Foco de Preocupações com a Saúde:' : 'Health Concern Focus:'}</strong> ${escapeHtml(healthDetail)}</p>` : ''}
       </div>
 
       <div class="drawer-meta-stack">
@@ -3183,8 +3251,7 @@ function buildExportPayload(rows) {
     ? vancouverRaw.replace('[citado em data]', `[citado em ${formatVancouverDownloadDate(todayIso, 'pt')}]`)
     : vancouverRaw.replace('[cited date]', `[cited ${formatVancouverDownloadDate(todayIso, 'en')}]`);
 
-  const inventoryCutoffIso = getInventoryCutoffDateIso();
-  const legalReviewIso = getLastLegalReviewDateIso();
+  const updatedIso = getLastUpdatedDateIso();
   const datasetVersion = state.policies?.metadata?.dataset_version || 'v2026.12.23';
   const exportScope = state.dirExportTarget || 'filtered';
 
@@ -3199,11 +3266,8 @@ function buildExportPayload(rows) {
       downloaded_at_formatted: formatDateLong(todayIso, lang),
       original_publication_date: ORIGINAL_PUBLICATION_DATE,
       original_publication_formatted: formatDateLong(ORIGINAL_PUBLICATION_DATE, lang),
-      inventory_cutoff_date: inventoryCutoffIso,
-      last_legal_review_date: legalReviewIso,
-      last_updated_date: legalReviewIso,
-      last_updated_formatted: formatDateLong(legalReviewIso, lang),
-      radar_updated_date: radarUpdatedDate,
+      last_updated_date: updatedIso,
+      last_updated_formatted: formatDateLong(updatedIso, lang),
       license: lang === 'pt'
         ? 'Dados originais do Observatório: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | Código-fonte: MIT License | Nota: esta exportação contém apenas dados originais do Observatório e referências factuais, não incluindo material adaptado do WHO TRS 1066 (Tabela 3.3).'
         : 'Original Observatory data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | Source code: MIT License | Note: this export contains only original Observatory data and factual references; it does not include adapted material from WHO TRS 1066 (Table 3.3).',
@@ -3213,9 +3277,7 @@ function buildExportPayload(rows) {
       references_count: bibliography.length,
       reproducibility: {
         dataset_version: datasetVersion,
-        inventory_cutoff_date: inventoryCutoffIso,
-        last_legal_review_date: legalReviewIso,
-        radar_updated_date: radarUpdatedDate || null,
+        last_updated_date: updatedIso,
         exported_at_iso: todayIso,
         language: lang,
         export_scope: exportScope,
@@ -3303,7 +3365,7 @@ function buildPdfDocDefinition(payload) {
         metaTitle: 'Metadados da Exportação e Rastreabilidade Temporal',
         dlDate: 'Data do download',
         origDate: 'Publicação original',
-        updDate: 'Última atualização',
+        updDate: 'Atualizado em',
         jurCount: 'Jurisdições incluídas',
         refCount: 'Referências bibliográficas',
         sourceUrl: 'Endereço oficial',
@@ -3317,7 +3379,7 @@ function buildPdfDocDefinition(payload) {
         update2526: 'Atualização 2025–2026',
         govLevels: 'Níveis de Governança',
         taxonomy: 'Taxonomia (Oliveira da Silva & Bialous, 2024)',
-        healthFocus: 'Foco de Risco à Saúde',
+        healthFocus: 'Foco de Preocupações com a Saúde',
         menthol: 'Status do Mentol',
         nationalReg: 'Regulação Nacional',
         territoryReg: 'Regulação Territorial',
@@ -3335,7 +3397,7 @@ function buildPdfDocDefinition(payload) {
         metaTitle: 'Export Metadata & Temporal Traceability',
         dlDate: 'Download date',
         origDate: 'Original publication',
-        updDate: 'Last updated',
+        updDate: 'Updated on',
         jurCount: 'Included jurisdictions',
         refCount: 'Bibliographic references',
         sourceUrl: 'Official URL',
@@ -3428,7 +3490,7 @@ function buildPdfDocDefinition(payload) {
     const taxActive = [
       j.taxonomy_2024.design_functional ? (isPt ? 'Design Funcional' : 'Functional Design') : null,
       j.taxonomy_2024.design_sensorial ? (isPt ? 'Design Sensorial' : 'Sensorial Design') : null,
-      j.taxonomy_2024.design_health_concerns ? (isPt ? 'Riscos à Saúde' : 'Health Concerns') : null,
+      j.taxonomy_2024.design_health_concerns ? (isPt ? 'Preocupações com a Saúde' : 'Health Concerns') : null,
       j.taxonomy_2024.sales_ban ? (isPt ? 'Proibição de Venda' : 'Sales Ban') : null,
       j.taxonomy_2024.packaging_labelling ? (isPt ? 'Embalagem/Rotulagem' : 'Packaging/Labelling') : null,
     ].filter(Boolean);
@@ -3656,7 +3718,7 @@ function buildPdfDocDefinition(payload) {
     }),
     footer: (currentPage, pageCount) => ({
       columns: [
-        { text: `${lbl.dlDate}: ${m.downloaded_at_iso} · CC BY 4.0 (Data) / MIT (Code) · ${m.observatory_url}`, fontSize: 7.2, color: '#64748b' },
+        { text: `${lbl.dlDate}: ${m.downloaded_at_iso} · ${isPt ? 'CC BY 4.0 (Dados) / MIT (Código)' : 'CC BY 4.0 (Data) / MIT (Code)'} · ${m.observatory_url}`, fontSize: 7.2, color: '#64748b' },
         { text: `${lbl.pageWord} ${currentPage} / ${pageCount}`, fontSize: 7.5, color: '#64748b', alignment: 'right' },
       ],
       margin: [34, 10, 34, 0],
@@ -3680,7 +3742,7 @@ function buildPdfDocDefinition(payload) {
             ],
             [
               { text: [{ text: `${lbl.origDate}: `, bold: true }, m.original_publication_formatted], fontSize: 8.5, fillColor: '#f8fafc', margin: [6, 4, 6, 4] },
-              { text: [{ text: `${isPt ? 'Corte do inventário / Revisão jurídica' : 'Inventory cutoff / Legal review'}: `, bold: true }, `${m.inventory_cutoff_date || '2026-12-02'} / ${m.last_legal_review_date || m.last_updated_date}`], fontSize: 8.5, fillColor: '#f8fafc', margin: [6, 4, 6, 4] },
+              { text: [{ text: `${lbl.updDate}: `, bold: true }, `${m.last_updated_formatted} (${m.last_updated_date})`], fontSize: 8.5, fillColor: '#f8fafc', margin: [6, 4, 6, 4] },
             ],
             [
               {
@@ -3765,7 +3827,7 @@ function openPrintablePdfFallback(payload) {
       ${j.legal_note ? `<p><strong>${isPt ? 'Nota Jurídica:' : 'Legal Note:'}</strong> ${escapeHtml(j.legal_note)}</p>` : ''}
       ${j.local_litigation_note && j.local_litigation_note !== j.legal_note ? `<p><strong>${isPt ? 'Litígios / Liminares Locais:' : 'Local Litigation / Injunctions:'}</strong> ${escapeHtml(j.local_litigation_note)}</p>` : ''}
       ${j.update_2025_2026_summary ? `<p><strong>${isPt ? 'Atualização 2025–2026:' : '2025–2026 Update:'}</strong> ${escapeHtml(j.update_2025_2026_summary)}</p>` : ''}
-      ${j.taxonomy_2024.health_concerns_detail ? `<p><strong>${isPt ? 'Foco de Risco à Saúde:' : 'Health Concern Focus:'}</strong> ${escapeHtml(j.taxonomy_2024.health_concerns_detail)}</p>` : ''}
+      ${j.taxonomy_2024.health_concerns_detail ? `<p><strong>${isPt ? 'Foco de Preocupações com a Saúde:' : 'Health Concern Focus:'}</strong> ${escapeHtml(j.taxonomy_2024.health_concerns_detail)}</p>` : ''}
       <p><strong>${isPt ? 'Mentol:' : 'Menthol:'}</strong> ${escapeHtml(j.menthol_badge)} — ${escapeHtml(j.menthol_note)}</p>
       <p><strong>${isPt ? 'Produtos Abrangidos:' : 'Products Covered:'}</strong> ${escapeHtml(j.products_covered.join(' | ') || '—')}${j.products_note ? ` (${escapeHtml(j.products_note)})` : ''}</p>
       <p><strong>${isPt ? 'Regulação:' : 'Regulation:'}</strong> ${escapeHtml(j.national_summary)}</p>
@@ -3778,8 +3840,8 @@ function openPrintablePdfFallback(payload) {
   const refsHtml = payload.bibliography.map((r) => `<li><strong>[${r.id}]</strong> ${escapeHtml(r.citation)}</li>`).join('');
   const repMeta = m.reproducibility || {};
   const repPf = repMeta.product_filter || {};
-  const repLine = `${isPt ? 'Reprodutibilidade' : 'Reproducibility'}: version=${m.dataset_version || 'v2026.12.23'} | cutoff=${m.inventory_cutoff_date || '2026-12-02'} | legal_review=${m.last_legal_review_date || m.last_updated_date} | scope=${m.export_scope || 'filtered'} | lang=${m.language} | search="${repMeta.search_query || ''}" | status=${repMeta.legal_status_filter || 'all'} | menthol=${repMeta.menthol_filter || 'all'} | products=[${(repPf.products_keys || []).join(',')}] (${repPf.match_logic || 'all'}, ${repPf.measure_mode || 'all_regulated'}, broad=${repPf.include_broad_scope})`;
-  win.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>${escapeHtml(m.title)}</title></head><body style="font-family:sans-serif;padding:24px;"><h1>${escapeHtml(m.title)}</h1><p><strong>Download:</strong> ${escapeHtml(m.downloaded_at_formatted)} | <strong>${isPt ? 'Última revisão jurídica' : 'Last legal review'}:</strong> ${escapeHtml(m.last_updated_formatted)}</p><p style="font-size:12px;color:#334155;"><code>${escapeHtml(repLine)}</code></p><p><strong>Vancouver:</strong> ${escapeHtml(m.suggested_citation_vancouver)}</p><p style="background:#fffbeb;padding:8px;border:1px solid #f59e0b;">${escapeHtml(m.update_recommendation)}</p>${rowsHtml}<h2>${isPt ? 'Referências' : 'References'}</h2><ol>${refsHtml}</ol></body></html>`);
+  const repLine = `${isPt ? 'Reprodutibilidade' : 'Reproducibility'}: version=${m.dataset_version || 'v2026.12.23'} | updated_on=${m.last_updated_date} | scope=${m.export_scope || 'filtered'} | lang=${m.language} | search="${repMeta.search_query || ''}" | status=${repMeta.legal_status_filter || 'all'} | menthol=${repMeta.menthol_filter || 'all'} | products=[${(repPf.products_keys || []).join(',')}] (${repPf.match_logic || 'all'}, ${repPf.measure_mode || 'all_regulated'}, broad=${repPf.include_broad_scope})`;
+  win.document.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>${escapeHtml(m.title)}</title></head><body style="font-family:sans-serif;padding:24px;"><h1>${escapeHtml(m.title)}</h1><p><strong>Download:</strong> ${escapeHtml(m.downloaded_at_formatted)} | <strong>${isPt ? 'Atualizado em' : 'Updated on'}:</strong> ${escapeHtml(m.last_updated_formatted)}</p><p style="font-size:12px;color:#334155;"><code>${escapeHtml(repLine)}</code></p><p><strong>Vancouver:</strong> ${escapeHtml(m.suggested_citation_vancouver)}</p><p style="background:#fffbeb;padding:8px;border:1px solid #f59e0b;">${escapeHtml(m.update_recommendation)}</p>${rowsHtml}<h2>${isPt ? 'Referências' : 'References'}</h2><ol>${refsHtml}</ol></body></html>`);
   win.document.close();
   win.focus();
   win.print();
@@ -3825,7 +3887,7 @@ async function exportDirectory(format) {
       `# ${m.title} (${m.observatory_url})`,
       `# Dataset version: ${m.dataset_version || 'v2026.12.23'} | Language: ${m.language} | Export scope: ${m.export_scope || 'filtered'}`,
       `# Download date: ${m.downloaded_at_iso} (${m.downloaded_at_formatted})`,
-      `# Inventory cutoff: ${m.inventory_cutoff_date || '2026-12-02'} | Last legal review: ${m.last_legal_review_date || m.last_updated_date} | Radar news scan: ${m.radar_updated_date || 'n/a'} | Original publication: ${m.original_publication_date}`,
+      `# Updated on: ${m.last_updated_date} (${m.last_updated_formatted}) | Original publication: ${m.original_publication_date}`,
       `# Query reproducibility: search="${rep.search_query || ''}" | status=${rep.legal_status_filter || 'all'} | menthol=${rep.menthol_filter || 'all'} | strict_product_menthol=${rep.strict_product_menthol} | products=[${(pf.products_keys || []).join(';')}] | match_logic=${pf.match_logic || 'all'} | measure_mode=${pf.measure_mode || 'all_regulated'} | include_broad_scope=${pf.include_broad_scope}`,
       `# ${m.license}`,
       `# Citation (Vancouver): ${m.suggested_citation_vancouver}`,
@@ -4189,9 +4251,9 @@ function renderFramework() {
       desc_en: 'Prohibits clearly noticeable smell or taste other than tobacco.',
     },
     {
-      badge_pt: '3C · Design (Riscos à Saúde)',
+      badge_pt: '3C · Design (Preocupações com a Saúde)',
       badge_en: '3C · Product Design (Health)',
-      title_pt: 'Design do Produto — Riscos à Saúde',
+      title_pt: 'Design do Produto — Preocupações com a Saúde',
       title_en: 'Product Design — Health Concerns',
       desc_pt: 'Restringe compostos CMR, facilitadores da absorção de nicotina (como amônia), corantes de emissão e estimulantes.',
       desc_en: 'Restricts CMR additives, nicotine-uptake enhancers (such as ammonia), emission colourants, and stimulants.',
@@ -4496,7 +4558,7 @@ function buildFrameworkDeepGuideHtml(lang) {
         <p>O relatório <strong>WHO TobReg (2025)</strong> recomenda definições amplas o suficiente para acompanhar inovações tecnológicas, incluindo substâncias sintéticas e análogos que produzem efeitos sensoriais sem aroma ou sabor tradicional, e preconiza a <strong>proibição abrangente de sabores (exceto tabaco)</strong> em todos os produtos de tabaco, nicotina e relacionados, abrangendo acessórios aromatizantes. Em síntese, a regulação eficaz deve integrar três dimensões: <strong>atratividade</strong>, <strong>dependência</strong> e <strong>toxicidade</strong>, especialmente para prevenir a iniciação entre crianças e adolescentes.</p>
         <ol class="fw-refs-list">
           <li>Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies. <em>Tobacco Control</em>. 2024. <a href="https://doi.org/10.1136/tc-2024-058622" target="_blank" rel="noopener">doi:10.1136/tc-2024-058622</a> (pp. 2–4 e Tabela 3).</li>
-          <li>World Health Organization. <em>WHO study group on tobacco product regulation: tenth report (WHO Technical Report Series, No. 1066)</em>. Geneva: WHO; 2025. Chapter 3: Flavours in tobacco and nicotine products: new developments, implications and regulation (pp. 63–110, seções 3.4, 3.7, 3.8 e 3.10).</li>
+          <li>Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation. <em>Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group</em>. Geneva: World Health Organization; 2025. WHO Technical Report Series No. 1066. Chapter 3 (pp. 63–110, seções 3.4, 3.7, 3.8 e 3.10). <a href="https://www.who.int/publications/i/item/9789240117488" target="_blank" rel="noopener">Publicação oficial da OMS ↗</a></li>
         </ol>
       </div>
     `;
@@ -4655,7 +4717,7 @@ function buildFrameworkDeepGuideHtml(lang) {
       <p>The <strong>WHO TobReg (2025)</strong> report recommends adopting broad, future-proof legal definitions covering synthetic coolants and chemical analogues that create sensory sensations without traditional flavours, and advocates a <strong>comprehensive ban on all flavours (except tobacco)</strong> across tobacco, nicotine, and related products, including flavour accessories. Overall, additive regulation must address three core dimensions, <strong>attractiveness</strong>, <strong>addictiveness</strong>, and <strong>toxicity</strong>, particularly to prevent youth initiation.</p>
       <ol class="fw-refs-list">
         <li>Oliveira da Silva AL, Bialous S. Global landscape of nicotine and tobacco products additives policies. <em>Tobacco Control</em>. 2024. <a href="https://doi.org/10.1136/tc-2024-058622" target="_blank" rel="noopener">doi:10.1136/tc-2024-058622</a> (pp. 2–4 &amp; Table 3).</li>
-        <li>World Health Organization. <em>WHO study group on tobacco product regulation: tenth report (WHO Technical Report Series, No. 1066)</em>. Geneva: WHO; 2025. Chapter 3: Flavours in tobacco and nicotine products: new developments, implications and regulation (pp. 63–110, Sections 3.4, 3.7, 3.8 &amp; 3.10).</li>
+        <li>Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation. <em>Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group</em>. Geneva: World Health Organization; 2025. WHO Technical Report Series No. 1066. Chapter 3 (pp. 63–110, Sections 3.4, 3.7, 3.8 &amp; 3.10). <a href="https://www.who.int/publications/i/item/9789240117488" target="_blank" rel="noopener">WHO official publication ↗</a></li>
       </ol>
     </div>
   `;
@@ -4696,7 +4758,7 @@ function renderTaxonomyGuideModal() {
         </div>
         <div class="guide-quick-card" style="grid-column: 1 / -1;">
           <span class="badge badge-amber">3C · Design do Produto</span>
-          <h4>Riscos à Saúde</h4>
+          <h4>Preocupações com a Saúde</h4>
           <p>Restringe compostos <strong>carcinogênicos/mutagênicos/tóxicos à reprodução (CMR)</strong>, corantes de emissão, estimulantes ou aditivos que <strong>aumentam a absorção de nicotina</strong>.</p>
           <p class="guide-quick-q">Pergunta-chave: quais riscos tóxicos ou de dependência apresenta?</p>
         </div>
@@ -4713,7 +4775,7 @@ function renderTaxonomyGuideModal() {
     `
     : `
       <p class="guide-lead">
-        Quick guide of regulatory categories.
+        Quick guide to regulatory categories.
       </p>
       <div class="guide-quick-grid">
         <div class="guide-quick-card">
@@ -4750,7 +4812,7 @@ function renderTaxonomyGuideModal() {
         <strong>How to read the Map (“Regulatory Profile”):</strong> because countries frequently combine policies, each country is coloured on the map by its broadest active layer (e.g., <em>Functional</em> blocks even subliminal levels, whereas <em>Sensorial</em> targets noticeable flavours). Open any country drawer or the Directory to see all five categories individually.
       </div>
       <div class="guide-cta-bar">
-        <span class="muted-note">Need the full scientific explanation, comparison matrix, examples, pros/cons table &amp; citations and references?</span>
+        <span class="muted-note">Need the full scientific explanation, comparison matrix, examples, pros/cons table, citations, and references?</span>
         <button id="btn-go-full-framework" class="btn-primary" type="button" onclick="jumpToFullFramework()">
           ${escapeHtml(t('btn_open_full_framework'))}
         </button>
@@ -5410,6 +5472,7 @@ function applyLanguage() {
   renderFramework();
   renderRadar();
   renderAllReferencesModal();
+  renderFurtherReadingList();
   renderSiteDates();
   renderCiteModal();
   if (document.getElementById('taxonomy-guide-modal')?.classList.contains('open')) {
@@ -5504,19 +5567,35 @@ function citeText(r) {
       (m, mo, y) => `${PT_MONTHS_TO_EN[mo.toLowerCase()]} ${y}`);
 }
 
-function getInventoryCutoffDateIso() {
-  const d = (state.policies?.metadata?.inventory_cutoff_date || state.policies?.metadata?.baseline_date || '2026-12-02').slice(0, 10);
-  return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : '2026-12-02';
+function renderFurtherReadingList() {
+  const el = document.getElementById('references-further-list');
+  if (!el) return;
+  const isPt = state.lang === 'pt';
+  const cited = isPt ? '[citado em 27 nov. 2026]' : '[cited 2026 Nov 27]';
+  const avail = isPt ? 'Disponível em:' : 'Available from:';
+  const fullTxt = isPt ? 'Texto completo:' : 'Full text:';
+  el.innerHTML = `
+    <li>World Health Organization. Information sheet: the role of flavours in increasing the appeal of tobacco, nicotine and related products [Internet]. Geneva: World Health Organization; 2025 ${cited}. ${avail} <a href="https://www.who.int/publications/m/item/information-sheet--the-role-of-flavours-in-increasing-the-appeal-of-tobacco--nicotine-and-related-products" target="_blank" rel="noopener">https://www.who.int/publications/m/item/information-sheet--the-role-of-flavours-in-increasing-the-appeal-of-tobacco--nicotine-and-related-products</a></li>
+    <li>Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation. Report on the scientific basis of tobacco product regulation: tenth report of a WHO study group [Internet]. Geneva: World Health Organization; 2025 ${cited}. (WHO Technical Report Series; No. 1066). Chapter 3. p. 63–110. ${avail} <a href="https://www.who.int/publications/i/item/9789240117488" target="_blank" rel="noopener">https://www.who.int/publications/i/item/9789240117488</a></li>
+    <li>Huang LL, Baker HM, Meernik C, Ranney LM, Richardson A, Goldstein AO. Impact of non-menthol flavours in tobacco products on perceptions and use among youth, young adults and adults: a systematic review. <em>Tob Control.</em> 2017;26(6):709-19. doi: <a href="https://doi.org/10.1136/tobaccocontrol-2016-053196" target="_blank" rel="noopener">10.1136/tobaccocontrol-2016-053196</a> · PubMed: <a href="https://pubmed.ncbi.nlm.nih.gov/27872344/" target="_blank" rel="noopener">27872344</a></li>
+    <li>Rabinoff M, Caskey N, Rissling A, Park C. Pharmacological and chemical effects of cigarette additives. <em>Am J Public Health.</em> 2007 Nov;97(11):1981-91. doi: <a href="https://doi.org/10.2105/AJPH.2005.078014" target="_blank" rel="noopener">10.2105/AJPH.2005.078014</a>. Epub 2007 Jul 31. PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/17666709/" target="_blank" rel="noopener">17666709</a>; PMCID: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2040350/" target="_blank" rel="noopener">PMC2040350</a>.</li>
+    <li>Pepper JK, Ribisl KM, Brewer NT. Adolescents' interest in trying flavoured e-cigarettes. <em>Tob Control.</em> 2016;25(Suppl 2):ii62-6. doi: <a href="https://doi.org/10.1136/tobaccocontrol-2016-053174" target="_blank" rel="noopener">10.1136/tobaccocontrol-2016-053174</a> · ${fullTxt} <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5125087/" target="_blank" rel="noopener">PMC5125087</a></li>
+    <li>Oliveira da Silva AL, Lempert LK, Glantz SA. More than a "characterizing flavor": menthol at subliminal levels in tobacco products. <em>Drug Alcohol Depend.</em> 2024;261:111346. doi: <a href="https://doi.org/10.1016/j.drugalcdep.2024.111346" target="_blank" rel="noopener">10.1016/j.drugalcdep.2024.111346</a> · ${fullTxt} <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11251543/" target="_blank" rel="noopener">PMC11251543</a></li>
+    <li>Villanti AC, Collins LK, Niaura RS, Gagosian SY, Abrams DB. Menthol cigarettes and the public health standard: a systematic review. <em>BMC Public Health.</em> 2017;17(1):983. doi: <a href="https://doi.org/10.1186/s12889-017-4987-z" target="_blank" rel="noopener">10.1186/s12889-017-4987-z</a> · ${fullTxt} <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5747135/" target="_blank" rel="noopener">PMC5747135</a></li>
+    <li>Nonnemaker J, Hersey J, Homsi G, Busey A, Allen J, Vallone D. Initiation with menthol cigarettes and youth smoking uptake. <em>Addiction.</em> 2013;108(1):171-8. doi: <a href="https://doi.org/10.1111/j.1360-0443.2012.04045.x" target="_blank" rel="noopener">10.1111/j.1360-0443.2012.04045.x</a> · PubMed: <a href="https://pubmed.ncbi.nlm.nih.gov/22862154/" target="_blank" rel="noopener">22862154</a></li>
+    <li>Talhout R, Leventhal AM. Coolants, organic acids, flavourings and other additives that facilitate inhalation of tobacco and nicotine products: implications for regulation. <em>Tob Control.</em> 2026;35(1):110-6. doi: <a href="https://doi.org/10.1136/tc-2024-058738" target="_blank" rel="noopener">10.1136/tc-2024-058738</a> · ${fullTxt} <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12911559/" target="_blank" rel="noopener">PMC12911559</a></li>
+    <li>Havermans A, Pauwels CGGM, Bakker-'t Hart IME, Fayokun R, van Nierop LE, Hellmich IM, Talhout R. Across the world availability of flavour accessories for tobacco products. <em>Tob Control.</em> 2025 Jul 31;34(4):532-538. doi: <a href="https://doi.org/10.1136/tc-2023-058255" target="_blank" rel="noopener">10.1136/tc-2023-058255</a>. PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/38580443/" target="_blank" rel="noopener">38580443</a>; PMCID: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12322433/" target="_blank" rel="noopener">PMC12322433</a>.</li>
+  `;
 }
 
 function getLastLegalReviewDateIso() {
   const candidates = [
     (state.policies?.metadata?.last_legal_review_date || '').slice(0, 10),
     (state.policies?.metadata?.content_updated || '').slice(0, 10),
-    getInventoryCutoffDateIso(),
+    (state.policies?.metadata?.baseline_date || '2026-12-02').slice(0, 10),
   ].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d));
   candidates.sort();
-  return candidates[candidates.length - 1] || getInventoryCutoffDateIso();
+  return candidates[candidates.length - 1] || '2026-12-25';
 }
 
 function getLatestNewsScanDateIso() {
@@ -5525,7 +5604,12 @@ function getLatestNewsScanDateIso() {
 }
 
 function getLastUpdatedDateIso() {
-  return getLastLegalReviewDateIso();
+  const candidates = [
+    getLastLegalReviewDateIso(),
+    getLatestNewsScanDateIso(),
+  ].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d));
+  candidates.sort();
+  return candidates[candidates.length - 1] || '2026-12-25';
 }
 
 function formatDateLong(isoDate, lang) {
@@ -5557,23 +5641,16 @@ const WHO_TRS_1066_URL = 'https://www.who.int/publications/i/item/9789240117488'
 
 function renderSiteDates() {
   const origLabel = t('date_original_label');
+  const updatedLabel = t('date_updated_label');
   const licLabel = t('license_label');
   const origFormatted = formatDateLong(ORIGINAL_PUBLICATION_DATE, state.lang);
-  const cutoffFormatted = formatDateLong(getInventoryCutoffDateIso(), state.lang);
-  const reviewFormatted = formatDateLong(getLastLegalReviewDateIso(), state.lang);
-  const newsIso = getLatestNewsScanDateIso();
-  const newsFormatted = newsIso ? formatDateLong(newsIso, state.lang) : (state.lang === 'pt' ? 'n/d' : 'n/a');
-
-  const cutoffLbl = state.lang === 'pt' ? 'Corte do inventário' : 'Inventory cutoff';
-  const reviewLbl = state.lang === 'pt' ? 'Última revisão jurídica' : 'Last legal review';
-  const newsLbl = state.lang === 'pt' ? 'Coleta de notícias (Radar)' : 'News scan (Radar)';
+  const updatedFormatted = formatDateLong(getLastUpdatedDateIso(), state.lang);
 
   const footerEl = document.getElementById('site-footer-dates');
   if (footerEl) {
     footerEl.innerHTML = `
       <span class="site-footer-item"><strong>${escapeHtml(origLabel)}:</strong> ${escapeHtml(origFormatted)}</span>
-      <span class="site-footer-item"><strong>${escapeHtml(reviewLbl)}:</strong> ${escapeHtml(reviewFormatted)}</span>
-      <span class="site-footer-item"><strong>${escapeHtml(newsLbl)}:</strong> ${escapeHtml(newsFormatted)}</span>
+      <span class="site-footer-item"><strong>${escapeHtml(updatedLabel)}:</strong> ${escapeHtml(updatedFormatted)}</span>
       <span class="site-footer-item">${
         state.lang === 'pt'
           ? `Conteúdo original: <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> · Código-fonte: <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a> · <a href="#about-licensing-section" data-open-licensing="true">Detalhes do licenciamento</a>`
@@ -5586,9 +5663,7 @@ function renderSiteDates() {
   if (aboutListEl) {
     aboutListEl.innerHTML = `
       <li><strong>${escapeHtml(origLabel)}:</strong> ${escapeHtml(origFormatted)}</li>
-      <li><strong>${escapeHtml(cutoffLbl)}:</strong> ${escapeHtml(cutoffFormatted)}</li>
-      <li><strong>${escapeHtml(reviewLbl)}:</strong> ${escapeHtml(reviewFormatted)}</li>
-      <li><strong>${escapeHtml(newsLbl)}:</strong> ${escapeHtml(newsFormatted)}</li>
+      <li><strong>${escapeHtml(updatedLabel)}:</strong> ${escapeHtml(updatedFormatted)}</li>
     `;
   }
 
@@ -5628,9 +5703,7 @@ function renderSiteDates() {
   if (citeMetaEl) {
     citeMetaEl.innerHTML = `
       <span class="cite-date-pill"><strong>${escapeHtml(origLabel)}:</strong> ${escapeHtml(origFormatted)}</span>
-      <span class="cite-date-pill"><strong>${escapeHtml(cutoffLbl)}:</strong> ${escapeHtml(cutoffFormatted)}</span>
-      <span class="cite-date-pill"><strong>${escapeHtml(reviewLbl)}:</strong> ${escapeHtml(reviewFormatted)}</span>
-      <span class="cite-date-pill"><strong>${escapeHtml(newsLbl)}:</strong> ${escapeHtml(newsFormatted)}</span>
+      <span class="cite-date-pill"><strong>${escapeHtml(updatedLabel)}:</strong> ${escapeHtml(updatedFormatted)}</span>
       <span class="cite-date-pill"><strong>${escapeHtml(licLabel)}:</strong> ${
         state.lang === 'pt'
           ? `Conteúdo original: <a href="${CC_BY_URL}" target="_blank" rel="noopener">CC BY 4.0</a> · Código-fonte: <a href="${REPO_LICENSE_URL}" target="_blank" rel="noopener">MIT</a>`
@@ -6310,7 +6383,7 @@ function renderGovernanceSection() {
         <div class="info-card">
           <h4>Sobreposição de categorias e limites de cobertura</h4>
           <p>As 5 categorias de Oliveira da Silva &amp; Bialous (2024) são complementares e não mutuamente exclusivas. A cor do mapa destaca a camada mais abrangente, enquanto as gavetas e o Diretório detalham cada categoria e medida por produto.</p>
-          <p class="mt-6"><strong>Cobertura:</strong> 61 Estados-Membros da OMS + 2 territórios não soberanos (Bermudas e Hong Kong, China) com políticas de aditivos/sabores/mentol, além do Explorador Subnacional (EUA, Canadá e Austrália). Países com proibição exclusiva de dispositivos sem regulação de aditivos em tabaco convencional (ex.: Vietnã) permanecem fora do inventário de aditivos.</p>
+          <p class="mt-6"><strong>Cobertura:</strong> 61 Estados-Membros da OMS + 2 territórios não soberanos (Bermudas e China - Hong Kong) com políticas de aditivos/sabores/mentol, além do Explorador Subnacional (EUA, Canadá e Austrália). Países com proibição exclusiva de dispositivos sem regulação de aditivos em tabaco convencional (ex.: Vietnã) permanecem fora do inventário de aditivos.</p>
         </div>
         <div class="info-card">
           <h4>Material adaptado de publicações da OMS e Licenças</h4>
@@ -6345,7 +6418,7 @@ function renderGovernanceSection() {
         <div class="info-card">
           <h4>Category Overlap &amp; Coverage Boundaries</h4>
           <p>The 5 Oliveira da Silva &amp; Bialous (2024) categories are complementary and non-mutually exclusive. Map colours show the broadest active layer, while Country Drawers and the Directory display every active category and per-product measure.</p>
-          <p class="mt-6"><strong>Coverage:</strong> 61 WHO Member States + 2 non-sovereign territories (Bermuda; Hong Kong, China) with additive/flavour/menthol rules, plus Subnational Explorers (USA, Canada, Australia). Countries with outright device bans alone and no additive/flavour rules on conventional tobacco (e.g., Vietnam) are tracked on the watchlist rather than counted as additive policies.</p>
+          <p class="mt-6"><strong>Coverage:</strong> 61 WHO Member States + 2 non-sovereign territories (Bermuda; China - Hong Kong) with additive/flavour/menthol rules, plus Subnational Explorers (USA, Canada, Australia). Countries with outright device bans alone and no additive/flavour rules on conventional tobacco (e.g., Vietnam) are tracked on the watchlist rather than counted as additive policies.</p>
         </div>
         <div class="info-card">
           <h4>Material adapted from WHO publications &amp; Licences</h4>

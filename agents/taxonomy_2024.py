@@ -57,7 +57,7 @@ TAXONOMY_2024_CATEGORIES = {
     },
     "design_health_concerns": {
         "name_en": "Product Design — Health Concerns",
-        "name_pt": "Design do Produto — Riscos à Saúde",
+        "name_pt": "Design do Produto — Preocupações com a Saúde",
         "description_en": (
             "Restricts CMR additives (carcinogenic, mutagenic, reprotoxic), compounds increasing "
             "nicotine uptake/inhalation (e.g., ammonia), emission colourants, or stimulants (caffeine, taurine)."

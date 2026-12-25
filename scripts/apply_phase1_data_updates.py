@@ -776,10 +776,10 @@ def update_policies(refs_count: int) -> dict:
     meta["original_publication_date"] = "2026-11-27"
     meta["original_article_baseline"] = "2024-07-01"
     meta["original_article_published_online"] = "2024-10-14"
-    meta["inventory_cutoff_date"] = "2026-12-02"
+    meta.pop("inventory_cutoff_date", None)
     meta["baseline_date"] = "2026-12-02"
-    meta["last_legal_review_date"] = "2026-12-23"
-    meta["content_updated"] = "2026-12-23"
+    meta["last_legal_review_date"] = "2026-12-25"
+    meta["content_updated"] = "2026-12-25"
     meta["territories_count"] = 2
     meta["references_count"] = refs_count
 
@@ -787,13 +787,17 @@ def update_policies(refs_count: int) -> dict:
         if src.get("id") == "docx_2026":
             src["role"] = (
                 f"Primary authoritative policy inventory (61 WHO Member States + 2 non-sovereign territories "
-                f"[Bermuda; Hong Kong, China] = 63 mapped profiles + 453 US subnational entries, Refs 1–{refs_count})"
+                f"[Bermuda; China - Hong Kong] = 63 mapped profiles + 453 US subnational entries, Refs 1–{refs_count})"
             )
         elif src.get("id") == "who_2025":
             src["title"] = (
                 "Davis D, Li W, Oliveira da Silva AL, Krishnan-Sarin S. Flavours in tobacco and nicotine products: new "
                 "developments, implications and regulation. In: WHO Study Group on Tobacco Product Regulation, Tenth "
                 "Report (WHO Technical Report Series No. 1066, 2025, Chapter 3, p. 63–110; Licence: CC BY-NC-SA 3.0 IGO)"
+            )
+            src["role"] = (
+                "Chapter 3 scientific background & Table 3.3 Advantages/Disadvantages of Additive Policy Approaches "
+                "(adapted in Regulatory Framework)"
             )
 
     ohio_sub_en = (

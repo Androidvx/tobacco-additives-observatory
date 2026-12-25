@@ -127,8 +127,8 @@
   },
   {
     "id": 22,
-    "citation": "New Brunswick. T-6.1 - Tobacco and Electronic Cigarette Sales Act [Internet]. 2023 [citado 24 de janeiro de 2024]. Disponível em: https://laws.gnb.ca/en/document/cs/T-6.1?_gl=1*1w2xvii*_ga*MTMyMDEyMDQyOC4xNzA2MTIxODg4*_ga_F531P4D0XX*MTcwNjEyMTg4OC4xLjAuMTcwNjEyMTkzNy4wLjAuMA..",
-    "url": "https://laws.gnb.ca/en/document/cs/T-6.1?_gl=1*1w2xvii*_ga*MTMyMDEyMDQyOC4xNzA2MTIxODg4*_ga_F531P4D0XX*MTcwNjEyMTg4OC4xLjAuMTcwNjEyMTkzNy4wLjAuMA",
+    "citation": "New Brunswick. T-6.1 - Tobacco and Electronic Cigarette Sales Act [Internet]. 2023 [citado 24 de janeiro de 2024]. Disponível em: https://laws.gnb.ca/en/document/cs/T-6.1",
+    "url": "https://laws.gnb.ca/en/document/cs/T-6.1",
     "era": "2024_baseline"
   },
   {
@@ -719,9 +719,10 @@
   },
   {
     "id": 119,
-    "citation": "Australian Government — Department of Health and Aged Care (2025). Tobacco product changes under the Public Health (Tobacco and Other Products) Act 2023. https://www.health.gov.au/tobacco-changes",
+    "citation": "Australian Government — Department of Health and Aged Care (2025). Tobacco product changes under the Public Health (Tobacco and Other Products) Act 2023 (general legislative overview — see Ref. 140 for Regulations 2024 additive/flavour ban specifics). https://www.health.gov.au/tobacco-changes",
     "url": "https://www.health.gov.au/tobacco-changes",
-    "era": "2025-2026_update"
+    "era": "2025-2026_update",
+    "edition_note": "General overview of the Public Health (Tobacco and Other Products) Act 2023 reforms (canonical hub URL; see Ref. 140 for Regulations 2024 combustible menthol/flavouring ban details)."
   },
   {
     "id": 120,
@@ -847,9 +848,10 @@
   },
   {
     "id": 140,
-    "citation": "Australian Government — Department of Health and Aged Care (2025). Tobacco control legislation changes (Public Health (Tobacco and Other Products) Act 2023 and Regulations 2024: ban on menthol, synthetic coolants, flavourings, and flavour accessories in combustible tobacco products). https://www.health.gov.au/tobacco-changes",
+    "citation": "Australian Government — Department of Health and Aged Care (2025). Tobacco control legislation changes: Public Health (Tobacco and Other Products) Regulations 2024 — ban on menthol, synthetic coolants, flavourings, and flavour accessories in combustible tobacco products (see Ref. 119 for Act 2023 overview). https://www.health.gov.au/tobacco-changes",
     "url": "https://www.health.gov.au/tobacco-changes",
-    "era": "2025-2026_update"
+    "era": "2025-2026_update",
+    "edition_note": "Specific record for the Regulations 2024 combustible tobacco menthol/coolant/flavouring/accessory ban effective 1 April 2025 (canonical hub URL; see Ref. 119 for Act 2023 overview)."
   },
   {
     "id": 141,
