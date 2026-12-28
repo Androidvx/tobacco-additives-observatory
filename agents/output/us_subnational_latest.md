@@ -1,6 +1,6 @@
 # Agente Subnacional dos EUA — Relatório de Monitoramento
 
-- **Executado em (UTC):** `2026-12-28T12:33:39Z`
+- **Executado em (UTC):** `2026-12-28T19:24:52Z`
 - **Base local consolidada (`web/data/us_local.json`):** `453` registros estaduais, municipais e tribais
 - **Novas atualizações detectadas:** **Sim**
 
@@ -11,7 +11,7 @@
 | [Truth Initiative (Quarterly Flavored Policy Report)](https://truthinitiative.org/sites/default/files/media/files/2026/11/Flavored-Tobacco-Sales-Restrictions-Q2-2026.pdf) | `ok` | 437 jurisdictions (as of June 30, 2026) | Sem alteração |
 | [CTFK (Campaign for Tobacco-Free Kids)](https://cdn.tobaccofreekids.org/resourceFiles/Fact-Sheets/US/0398.pdf) | `ok` | Over 420 localities (ed. 5/13/26) | Sem alteração |
 | [ANRF (American Nonsmokers' Rights Foundation)](https://no-smoke.org/wp-content/uploads/pdf/flavored-tobacco-product-sales.pdf) | `ok` | 147 no-exception municipalities of 336 with some restriction (as of July 1, 2026) | Sem alteração |
-| [Public Health Law Center (PHLC)](https://www.publichealthlawcenter.org/sites/default/files/resources/US-sales-restrictions-flavored-tobacco-products.pdf) | `ok` | PDF tracker monitored (edition: n/d) | **ATUALIZADO** |
+| [Public Health Law Center (PHLC)](https://www.publichealthlawcenter.org/sites/default/files/resources/US-sales-restrictions-flavored-tobacco-products.pdf) | `ok` | PDF tracker monitored (edition: October 2026) | Sem alteração |
 
 ## 3. Novas Notícias de Litígios Subnacionais (OH / CA / OR / HI)
 
