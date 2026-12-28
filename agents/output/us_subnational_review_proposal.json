@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-12-28T12:33:39Z",
+  "has_tracker_changes": true,
+  "new_localities_detected": [],
+  "changed_trackers": [
+    {
+      "id": "phlc",
+      "name": "Public Health Law Center (PHLC)",
+      "url": "https://www.publichealthlawcenter.org/sites/default/files/resources/US-sales-restrictions-flavored-tobacco-products.pdf",
+      "status": "ok",
+      "changed": true,
+      "edition": null,
+      "summary": "PDF tracker monitored (edition: n/d)",
+      "sha256": "586322246bb3a71607ae39a61fcb8540223ffc379c40db4e702bbd23c0ebd88b"
+    }
+  ]
+}
