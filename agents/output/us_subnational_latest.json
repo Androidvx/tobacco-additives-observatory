@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-24T03:09:08Z",
+  "generated_at_utc": "2026-12-28T12:33:39Z",
   "lookback_days": 14,
   "baseline_entries_count": 453,
   "has_updates": true,
-  "has_tracker_changes": false,
+  "has_tracker_changes": true,
   "tracker_checks": [
     {
       "id": "truth_initiative",
@@ -43,24 +43,33 @@
       "name": "Public Health Law Center (PHLC)",
       "url": "https://www.publichealthlawcenter.org/sites/default/files/resources/US-sales-restrictions-flavored-tobacco-products.pdf",
       "status": "ok",
-      "changed": false,
-      "edition": "October 2026",
-      "summary": "PDF tracker monitored (edition: October 2026)",
-      "sha256": "e64a09706fe14b7a0c5d250cabc9c04b9c612ba96872ed6bb23027e83931778f"
+      "changed": true,
+      "edition": null,
+      "summary": "PDF tracker monitored (edition: n/d)",
+      "sha256": "586322246bb3a71607ae39a61fcb8540223ffc379c40db4e702bbd23c0ebd88b"
     }
   ],
   "new_localities_detected": [],
-  "new_litigation_items": [],
-  "new_ordinance_items": [
+  "new_litigation_items": [
     {
-      "topic": "statewide_policy",
-      "title": "Work continues to protect Maine kids from flavored tobacco | Letter",
-      "published_date": "2026-12-17",
-      "source": "The Portland Press Herald",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90b3dQOGFaODhrcDBGbVNDZVlTbG5jeVlCQ2NuNW1zVFY5eFNfeTZudHFKdVBBN0hNRmJSUmVQR0xIOU5OaGRJRzVKa2VQNGM?oc=5",
-      "snippet": "Work continues to protect Maine kids from flavored tobacco | Letter The Portland Press Herald"
+      "topic": "litigation",
+      "title": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+      "published_date": "2026-12-27",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDBrR1VtU0dxWXhhRE5wVi1tdzJNX0YzbHhkMG5lY2lVOFdNZEQ5ODBDMURkV1dqRGVHSkV0eWFhQmMyNFc0VXZPRzBVdFNENFd2RmRSeE5UTGFPcmdaZm1pNHIzdkNLc3lYc3doT0pZMDdMN0xaTndMd3NCOVQ0TElTM05WSDhSS05sS1NCVkpaLWhYVVNDamJpaVo3UDdSNDdRaWk3ZGJBQUIwdDVwdXduM3ZRMDdfa2RGVC1BRmVWdkEyRnFtdWJJeXZzcUMwUkNQaXJmNzg?oc=5",
+      "snippet": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute NewsBreak: Local News & Alerts"
     }
   ],
-  "total_scanned_news": 10,
+  "new_ordinance_items": [
+    {
+      "topic": "local_ordinance",
+      "title": "Crystal City Council advances update of tobacco restrictions with exemptions",
+      "published_date": "2026-12-16",
+      "source": "hometownsource.com",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOd1ktdTR0amhRS2lyeGRVd3ZUSUt5Q1phcnlHUkh4SFRiUTFvamJucTB0ZlpEQWhhcDRNUDFxR2NNSHBNRmJtcjdHd1lVY2lTamNZR1pEOHhhNHB1REJRMDBDM0dobFdOMXBEdjZyVXYxVXc1M3VnRE5IQlo1LW9jVFRmUnFXMml5SnQ4RkxFWnFmX3FkMzhkNndYQnd1cjYyV3hrNVpaS1JUZXFyTEwxUVpoUXBVWDA1SnByMFNRTllDT2JiY3gtSk5aTjI0aTM3anBzWGZvaUJUWF9kTzJsUmtCT1dXaURGdFhWQ2k0RmY0NF9MQTVBQV9YbmlFbDR1TW8tLXNSM0p5Vmx4S05IOFVmYnNPQXVKNENucy1BM0pqZw?oc=5",
+      "snippet": "Crystal City Council advances update of tobacco restrictions with exemptions hometownsource.com"
+    }
+  ],
+  "total_scanned_news": 8,
   "rss_errors": []
 }
