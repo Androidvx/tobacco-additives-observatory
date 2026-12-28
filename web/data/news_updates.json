@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-28T12:33:58Z",
+    "generated_at_utc": "2026-12-28T19:17:07Z",
     "min_date": "2025-01-01",
     "classifier_mode": "multilingual_lexicon",
     "taxonomy_basis": "Oliveira da Silva & Bialous, Tobacco Control 2024 (doi:10.1136/tc-2024-058622)",
@@ -10,22 +10,22 @@
     "country_scouts_run": 65,
     "mapped_jurisdictions_total": 63,
     "mapped_jurisdictions_with_news": 47,
-    "countries_with_5_alerts": 27,
+    "countries_with_5_alerts": 28,
     "country_coverage": {
       "CYP": 6,
+      "BRA": 7,
+      "USA": 17,
       "IRL": 10,
       "LVA": 6,
-      "USA": 18,
       "BEL": 9,
       "BHR": 4,
       "SWE": 6,
       "LKA": 10,
       "GBR": 7,
-      "BRA": 7,
       "DEU": 10,
       "ITA": 4,
       "CAN": 8,
-      "ESP": 4,
+      "ESP": 5,
       "CHN": 9,
       "ALB": 4,
       "FRA": 10,
@@ -36,14 +36,14 @@
       "MLT": 2,
       "SAU": 6,
       "POL": 6,
-      "UKR": 6,
+      "UKR": 7,
       "AUT": 5,
       "SEN": 6,
       "AUS": 10,
       "KWT": 3,
       "ETH": 1,
       "ROU": 1,
-      "EST": 2,
+      "EST": 3,
       "NLD": 5,
       "MDA": 3,
       "OMN": 2,
@@ -61,26 +61,26 @@
       "HRV": 1
     },
     "history_merged_items": 163,
-    "total_items": 356,
-    "monitoring_watchlist_count": 59,
-    "potential_new_jurisdictions_count": 16,
+    "total_items": 361,
+    "monitoring_watchlist_count": 60,
+    "potential_new_jurisdictions_count": 17,
     "potential_legislative_changes_count": 43,
-    "potential_new_articles_count": 65,
-    "known_jurisdiction_updates_count": 258,
+    "potential_new_articles_count": 66,
+    "known_jurisdiction_updates_count": 260,
     "category_counts": {
-      "design_sensorial": 325,
+      "design_sensorial": 331,
       "packaging_labelling": 6,
       "sales_ban": 25,
-      "design_functional": 10,
+      "design_functional": 9,
       "design_health_concerns": 2
     },
     "stage_counts": {
-      "enacted_in_force": 179,
-      "enacted_pending": 7,
-      "enforcement_update": 90,
+      "enacted_in_force": 180,
+      "enforcement_update": 94,
+      "product_launch": 13,
       "litigation_challenge": 14,
-      "product_launch": 12,
-      "proposed_bill": 51,
+      "enacted_pending": 7,
+      "proposed_bill": 50,
       "reversed_repealed": 3
     }
   },
@@ -109,7 +109,7 @@
       "who_regions": [
         "WPR"
       ],
-      "items_count": 17,
+      "items_count": 16,
       "status": "ok",
       "errors": []
     },
@@ -134,7 +134,7 @@
         "AMR",
         "EUR"
       ],
-      "items_count": 13,
+      "items_count": 14,
       "status": "ok",
       "errors": []
     },
@@ -199,9 +199,11 @@
       "who_regions": [
         "EUR"
       ],
-      "items_count": 14,
+      "items_count": 17,
       "status": "ok",
-      "errors": []
+      "errors": [
+        "запрет ароматизаторов вейпы элек: HTTPError"
+      ]
     },
     {
       "code": "ur",
@@ -237,7 +239,9 @@
       ],
       "items_count": 8,
       "status": "ok",
-      "errors": []
+      "errors": [
+        "pr:(lanciert OR Markteinfüh: HTTPError"
+      ]
     },
     {
       "code": "ja",
@@ -247,9 +251,11 @@
       "who_regions": [
         "WPR"
       ],
-      "items_count": 5,
+      "items_count": 6,
       "status": "ok",
-      "errors": []
+      "errors": [
+        "加熱式たばこ 電子タバコ 添加物 香料 禁止: HTTPError"
+      ]
     },
     {
       "code": "sw",
@@ -331,7 +337,7 @@
       "who_regions": [
         "SEAR"
       ],
-      "items_count": 5,
+      "items_count": 6,
       "status": "ok",
       "errors": []
     }
@@ -365,6 +371,43 @@
       "top_headline_original": "Cyprus nicotine pouches law: the rules importers are still waiting for",
       "top_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmhyQUNqNlRjcjJsVUZWMkpGZFFWaExuRm9vbHNPWDlkZnh5R04xTjZmcUFxQ1lqR0ZqYVFBb2J5dXZ3T3B2czdfdjRVbFJFZWhFcVliLXM2b1IxOVc4Y012WUJPOGVxVkxPdkhjQTB4eUk2RDFQeE9uamhDOHRMUGRYdngyTUt1bVlwaTYyN095N191cWlyMzdjQkQ1QU9oZmo2ek5WNA?oc=5",
       "top_source": "Cyprus Mail"
+    },
+    {
+      "iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "watch_type": "potential_legislative_change",
+      "articles_count": 11,
+      "languages": [
+        "en"
+      ],
+      "policy_categories": [
+        "design_sensorial",
+        "sales_ban"
+      ],
+      "products": [
+        "cigarettes",
+        "e_cigarettes_nicotine",
+        "cigars"
+      ],
+      "stages": [
+        "litigation_challenge",
+        "enacted_in_force",
+        "reversed_repealed",
+        "enforcement_update",
+        "proposed_bill",
+        "enacted_pending"
+      ],
+      "menthol_signals": [
+        "banned",
+        "mentioned"
+      ],
+      "latest_date": "2026-12-27",
+      "max_relevance_score": 90,
+      "top_headline_en": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+      "top_headline_original": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+      "top_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDBrR1VtU0dxWXhhRE5wVi1tdzJNX0YzbHhkMG5lY2lVOFdNZEQ5ODBDMURkV1dqRGVHSkV0eWFhQmMyNFc0VXZPRzBVdFNENFd2RmRSeE5UTGFPcmdaZm1pNHIzdkNLc3lYc3doT0pZMDdMN0xaTndMd3NCOVQ0TElTM05WSDhSS05sS1NCVkpaLWhYVVNDamJpaVo3UDdSNDdRaWk3ZGJBQUIwdDVwdXduM3ZRMDdfa2RGVC1BRmVWdkEyRnFtdWJJeXZzcUMwUkNQaXJmNzg?oc=5",
+      "top_source": "NewsBreak: Local News & Alerts"
     },
     {
       "iso3": "IRL",
@@ -426,44 +469,6 @@
       "top_headline_original": "В Латвии могут смягчить ограничения на ароматизаторы для вейпов. Сколько это принесет в бюджет?",
       "top_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXVGN0JfVHN6cjdlUXQ0bEliVHBPTVNXa0lVd2hpVjlRRWRYTGRpMjlGTXdYR2JfTEc5bVVJWXo5QmdMR1htNWhXQTRrQnE0bzFkVVZra3dzWm8waDA5cjhTUHhSdEJnTUFVWlE5dzRqaHp3Z3NVanlHU200MkRnVVB6WFN4ZzEza0xscmVEeDdqN0h1UDRybDB5VFNTYVQtS0dOV2V0ekRLM0dVSU5FbldnVTRaMzVFSG5jZ0lfbFB1SVE2bWpwUFprWGVYWU9lTjZVRUV3?oc=5",
       "top_source": "Otkrito.lv"
-    },
-    {
-      "iso3": "USA",
-      "country_name_en": "United States of America",
-      "country_name_pt": "Estados Unidos da América",
-      "watch_type": "potential_legislative_change",
-      "articles_count": 13,
-      "languages": [
-        "en",
-        "zh"
-      ],
-      "policy_categories": [
-        "design_sensorial",
-        "sales_ban"
-      ],
-      "products": [
-        "cigarettes",
-        "e_cigarettes_nicotine",
-        "cigars"
-      ],
-      "stages": [
-        "enacted_in_force",
-        "litigation_challenge",
-        "reversed_repealed",
-        "enforcement_update",
-        "proposed_bill",
-        "enacted_pending"
-      ],
-      "menthol_signals": [
-        "banned",
-        "mentioned"
-      ],
-      "latest_date": "2026-12-23",
-      "max_relevance_score": 90,
-      "top_headline_en": "Buffalo Menthol Ban Push Stalls in Council, Advocates Vow to Keep Fighting",
-      "top_headline_original": "Buffalo Menthol Ban Push Stalls in Council, Advocates Vow to Keep Fighting",
-      "top_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUR6SjV5TWFCdnpBYUFhSll0TFQzdVpXN3RLYkNTdlI0aTZqc0ZIMFBKRmFBVW1oR0w2dnBBbGV0T2F1VURzZlBKZ2tua1ozaWlSNURreTg4S2ktZHhubmdHT19vQ1BJc3V3VUNrdG1pTGJMbGswc1ZXbm1DZFA5eTJXVHJCOEFLZ0dzOHpncUxZSDhuQlliRk9WRlRFb093WkUzRXhn?oc=5",
-      "top_source": "Hoodline"
     },
     {
       "iso3": "BHR",
@@ -588,7 +593,7 @@
       "country_name_en": "Brazil",
       "country_name_pt": "Brasil",
       "watch_type": "potential_legislative_change",
-      "articles_count": 5,
+      "articles_count": 4,
       "languages": [
         "en",
         "pt"
@@ -810,7 +815,7 @@
       "country_name_en": "Spain",
       "country_name_pt": "Espanha",
       "watch_type": "potential_legislative_change",
-      "articles_count": 4,
+      "articles_count": 5,
       "languages": [
         "es",
         "zh"
@@ -1273,9 +1278,10 @@
       "country_name_en": "Ukraine",
       "country_name_pt": "Ucrânia",
       "watch_type": "potential_legislative_change",
-      "articles_count": 5,
+      "articles_count": 6,
       "languages": [
-        "en"
+        "en",
+        "ru"
       ],
       "policy_categories": [
         "design_sensorial"
@@ -1291,9 +1297,11 @@
         "enacted_in_force",
         "litigation_challenge"
       ],
-      "menthol_signals": [],
+      "menthol_signals": [
+        "mentioned"
+      ],
       "latest_date": "2026-10-29",
-      "max_relevance_score": 80,
+      "max_relevance_score": 90,
       "top_headline_en": "Advertising of nicotine products in Ukraine is prohibited: what you need to know about the restrictions",
       "top_headline_original": "Advertising of nicotine products in Ukraine is prohibited: what you need to know about the restrictions",
       "top_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXFxUE0xVDhDdTBEOFVtWU1RSlduS191SGtqcEcyX0F4WHZwLWlkaGZreE8xVWpjUW52dWFYeEttN2tkbE9iYUcwUk1qWDZNZ0EwWGpMaEs5QWtpNWxrQlpSSVB0bW5LWGhIa24yN29vZ2VBUWZVcEc5TjN0NV9hR3RYaXVSdWpwSU5jU2Zlc2dmMU9MUl9NQlJVeGFHeXduTlozQWN5dzA1QnY2SXlXeVJERDJtZ3RMVC0yUzdQOG5tZw?oc=5",
@@ -1537,7 +1545,7 @@
       "country_name_en": "Estonia",
       "country_name_pt": "Estônia",
       "watch_type": "potential_legislative_change",
-      "articles_count": 2,
+      "articles_count": 3,
       "languages": [
         "en",
         "ru"
@@ -1552,16 +1560,17 @@
         "htp"
       ],
       "stages": [
+        "enforcement_update",
         "litigation_challenge",
         "enacted_in_force"
       ],
       "menthol_signals": [],
-      "latest_date": "2026-07-22",
+      "latest_date": "2026-07-30",
       "max_relevance_score": 80,
-      "top_headline_en": "The State Court has put an end to the case of e-cigarette flavorings: violators face fines and confiscation of goods.",
-      "top_headline_original": "Госсуд поставил точку в деле ароматизаторов для э-сигарет: нарушителей ждут штрафы и изъятие товара",
-      "top_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdjdybUxrd1FKWW9pN2MzUmdKa1BhVzFOUE0xcXJkM093OU50Q1BtbXo0bjhUVDlsM0lOTnJBODhZcVJOMDB5c2tWekEtNmhZSTRUNzJLWER5M2Rway1FTnZQWXFULVV3SGJ6M1kyNUVNdURwRGJnMUVzNGtycGZtaFZMZ0JFVVktWXJpWk9yYUJIZzduNEY3YjdNVVVwaDUyZ3E4NWptdVVCOWMtbDV0SmxRUTFfNk5acVl0UEhwNy0xdnZLOXJuWXMwWHZ6YkpTUkFhM2hPZXI?oc=5",
-      "top_source": "Деловые ведомости"
+      "top_headline_en": "New Restrictions on Nicotine Products",
+      "top_headline_original": "Новые ограничения для никотиновой продукции",
+      "top_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWVQWFpuWVJaRUs4SXZlTWR3dGR2N0xrckMzN2h6NUVPMkhkMWdYZ3pQQVc0aXV1U2xwNENwbjQ5cGFqMDF4Nm81eUo3LXN5Nm95TnZjSHJJSnRlbE5NU0ktSEVnNDYwZ1lnd0pjRlpSN1VES3NkMlJuUElUOFhFMlpBRGlXNGduNlV5dEs1TldsV1pCVUZ6RE1CVQ?oc=5",
+      "top_source": "ERR"
     },
     {
       "iso3": "CRI",
@@ -2100,6 +2109,36 @@
       "top_headline_original": "Greece launches digital tools to enforce alcohol and tobacco sales ban",
       "top_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNjd5SXZtSk5qMVdEMXotdlJ2eUpCcktBMVBveUNSWW9PMFg2TkJRWG1GUEZsazJkck1PQlRfS2c1VzJMVWYwVXJuMzJ0OUppQjFTVWRXNTFkYUNXRDRRWmY4d2JsUHI2cTJMbEs5akZXY1dhV2VZNlRfSUEzZjNoTEVVMEZwZFJLc0VJMVRkaW1TUU9NY1NKdEkzbEx0Y2RJWFVpbjdvYmc4TUI1VEpISjlqWUlZNWJNTFlYaTdfZUFEUEhE?oc=5",
       "top_source": "Euronews.com"
+    },
+    {
+      "iso3": "ISR",
+      "country_name_en": "Israel",
+      "country_name_pt": "Israel",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 1,
+      "languages": [
+        "ru"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "cigars",
+        "shisha"
+      ],
+      "stages": [
+        "enacted_in_force"
+      ],
+      "menthol_signals": [
+        "banned"
+      ],
+      "latest_date": "2025-07-07",
+      "max_relevance_score": 90,
+      "top_headline_en": "From menthol cigarettes to hookahs: Israel is preparing a total ban on flavored tobacco.",
+      "top_headline_original": "От сигарет с ментолом до кальяна: в Израиле готовят тотальный запрет на табак с ароматом",
+      "top_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jV1pqb1dJeURGdzNyNWJGbkVLX0hHWTNjM2tlTEpXOUM0ZzExV1lScjdJWXZVdzZ1NjVHQWcyYmVtUTlOR2JzUFVfVHRkQnp6a1hITDdBbUtqOGs?oc=5",
+      "top_source": "Vesty.co.il"
     }
   ],
   "potential_new_jurisdictions": [
@@ -2581,6 +2620,36 @@
       "top_headline_original": "Azerbaycan'da sıvı elektronik sigara yasaklandı",
       "top_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DeE5Ra19iUWhOT2J4QjZ0ZHJ2eVdRNDJhcXQ2NFk2bGNKWlItU19yRnhxUFdaVGZQNFJCbzJhMjlEY3hkUDZ3THlnZ0RqSUVDZ19ELU5KYmVuLWlCWUJpczB1dzdLMjljQXdXaEZHdEduM24ybEVPYWlWZzM?oc=5",
       "top_source": "Diken"
+    },
+    {
+      "iso3": "ISR",
+      "country_name_en": "Israel",
+      "country_name_pt": "Israel",
+      "watch_type": "new_jurisdiction",
+      "articles_count": 1,
+      "languages": [
+        "ru"
+      ],
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "products": [
+        "cigarettes",
+        "cigars",
+        "shisha"
+      ],
+      "stages": [
+        "enacted_in_force"
+      ],
+      "menthol_signals": [
+        "banned"
+      ],
+      "latest_date": "2025-07-07",
+      "max_relevance_score": 90,
+      "top_headline_en": "From menthol cigarettes to hookahs: Israel is preparing a total ban on flavored tobacco.",
+      "top_headline_original": "От сигарет с ментолом до кальяна: в Израиле готовят тотальный запрет на табак с ароматом",
+      "top_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jV1pqb1dJeURGdzNyNWJGbkVLX0hHWTNjM2tlTEpXOUM0ZzExV1lScjdJWXZVdzZ1NjVHQWcyYmVtUTlOR2JzUFVfVHRkQnp6a1hITDdBbUtqOGs?oc=5",
+      "top_source": "Vesty.co.il"
     }
   ],
   "country_recent_alerts": {
@@ -2902,6 +2971,16 @@
     "BMU": [],
     "BRA": [
       {
+        "title_en": "Vape flavor can mask high doses of nicotine, says doctor",
+        "title_original": "Aroma de vape pode mascarar altas doses de nicotina, diz médico",
+        "language_code": "pt",
+        "published_date": "2026-12-28",
+        "source": "Rdnews",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZG1DWGsyQXI4eTd6QlBxTHNxdl83N0RqWWZZUzk4Z1p4S2FaRGVYOTdMTTItY3lKcmJIbEFfOHFEWGxucjcwVWlXVU1FOWVxRjlwN05wczdvQ0JTVjBjSHV1TkRwRVVxVmVNV2hTZkVyajhsSEFJYVBDRHktTEVxSVFaN01leDJpTXp6MEJ6b29PUS1kZzdZX0dPd2g0aS1nRVlka0hFRnQ?oc=5",
+        "regulatory_stage": "enforcement_update",
+        "relevance_score": 80
+      },
+      {
         "title_en": "The Attorney General's Office (AGU) defends an Anvisa resolution before the Federal Supreme Court (STF) that prohibits additives in cigarettes",
         "title_original": "AGU defende no STF resolução da Anvisa que proíbe aditivos em cigarros",
         "language_code": "pt",
@@ -2938,16 +3017,6 @@
         "published_date": "2026-09-23",
         "source": "Vaping Post",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTGtvalNOZDBGLVl5SjFBYzdlQVdXRUZrOERtb0VhOVpJTnJTdDlHX3Z1Qjd5RzZuRnktMFpmOU9KWF9VRDNOLWh3c0JhTWR0YUJZam5UM2RobTN0c2Fla0ttVG9sNHpmMkVDSVBUWnBJVmh5VTZOeU9xYmZaNW9RZzVoT2xMTk1sV3JIM0JJcThQeW56SXBuREtNUW9qb3U3eFhOeGFwNDhHaTljRHg3TGRfbmRqYzlmbVE?oc=5",
-        "regulatory_stage": "enforcement_update",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "Cheap cigarettes, flavors and easy sales expose new generation to nicotine, epidemiologist warns",
-        "title_original": "Cigarro barato, sabores e venda fácil expõem nova geração à nicotina, alerta epidemiologista",
-        "language_code": "pt",
-        "published_date": "2026-08-31",
-        "source": "O Joio e O Trigo",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU2t1YWVUQTFTRnBTWmVSaHJrQmsySk1yNzd1cjdaeXdkVGZIME51V2ZBRkVDcVR4RVBORGRyX0RKQnFVMlhwai1CaXlDMWRYQk1NbHlqVy1xUXZVTV9Cb0F3WWZmTlhQVURkNFpfTVlIMklaUDk0aURBVjd0MGo5bm95R3k4ODdPZXpEcTlCel94YjR1RE1GOUxSOGFUNW5sSVdpSmR4Y3UyVVFXV19XdXY2a0Vqa1JPbms1QW9IS1ZZeVVYMWc?oc=5",
         "regulatory_stage": "enforcement_update",
         "relevance_score": 80
       }
@@ -3235,9 +3304,29 @@
         "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVGVrRjRodEl3THZ2bWJtT0MydFk3SFRLd2RPSFBVOW1fTUJHYTlzQk45ckctX1BIMUVXbE4wa1cwbTE1WkU0d0FLeEFkdVpZWDZ4S1k5aTE3TzFURVRuT3kyY3k2YXNmd0h5MDlTV0RZT3NGQ3lyUEJyTWJiQml2VjR5LUFHYUZieEcwNzFkcEZSdjd3c1ZoMlZfbjRZS0RZbHBFQnJQdk9mWjBhRE9VaGhFRDRYc0VKSDM4VHFueGZpWmFncENtY3VfdHhqcHluOUI5VXc2a0pVS2p0ZnI0Q0hPbUpoVldsU3pJWFVsaGtJWTJTdGR1ZURfZmdETC1IbVVfbVZ0MGbSAZwCQVVfeXFMTVpHTU1tNFRPRF9NVU5xSjhPWnptQ3BVbkRXbXNPZDVrOWhoeUJ1eVRocmdXaGY3NGlxMDZ6ZlRGY0lKcVFTeDJYTUdRNDFDN2R0SEs1WUpJZWluVDRaSENvTV9qa0prZ1F4Q1VCVzFLM1BUV2phNTB3eHRyMWxnVlIwX0tGc1NQaFlCRC1uODlNSDRYZDdnRGZPd3RPNFRzeHp6eFlCSUFJX1pxYm9RU3JSQnZES001eS1nSEVFbnR4QkFubjVGUWltSkpPcm51UkpSUF92UzVobEdHT1FwMTgzam96RGFfbHlkdTk5Qm85QmtqMDVDbzJSRXFOU1Y2V0JXVUdzemZfaW9nc1ZNR2RqMlV4Z3hCUF9tcUg?oc=5",
         "regulatory_stage": "enacted_in_force",
         "relevance_score": 80
+      },
+      {
+        "title_en": "Goodbye to flavored vapes in Spain: The regulation banning fruity and sweet flavors comes into force...",
+        "title_original": "Adiós a los vapeadores de sabores en España: entra en vigor la norma que prohíbe los aromas frutales y dulc...",
+        "language_code": "es",
+        "published_date": "2026-12-03",
+        "source": "OkDiario",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWd2bzZlekVNWG1FQTF1STFwb1VBbi15eGxJSF9FVWVxTnRGWTZocVlEdHo2cGJoNnVPX3RwS1FZY0RWRUN4RUN2TFcyVk9fRVNzblRoaXhpMWstaWw3amQyY0VqX3RrWWo0VEp1R0k1QUFQNmtTQzRJQTRoWjdBS04xMUY1dzlzd3k1VlZsbjF3RXVnTnF6MG9fbWFqYmI4MWNGZlJsQTZFTDdlR1htQWY5UlJHcmxmMWVjc3E0dWXSAcYBQVVfeXFMTllhOERwMFkwWnFabnFHaWwxQ1BvaUFSeV8wd2s5cG5Cb1IwaXZ5Z01CbzNHcF9xSHcxaFVVNUk1X2xGU1B6RlFXcjE0WE1ERTFnMVJZdU94RVM5cGlCamFVdTlEcmJCYzRwel9JSDVXR21wbXUybWRiSVNHcHRFTENWWjB6UTZvVHpObjVCX29ua3ZYcE40azFodTE0NFNTd1pwaDEwTU94N1RuQWtZWXVqRG8xRnQwSUVTS1ZNaTRSeVlHRklB?oc=5",
+        "regulatory_stage": "enacted_in_force",
+        "relevance_score": 80
       }
     ],
     "EST": [
+      {
+        "title_en": "New Restrictions on Nicotine Products",
+        "title_original": "Новые ограничения для никотиновой продукции",
+        "language_code": "ru",
+        "published_date": "2026-07-30",
+        "source": "ERR",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWVQWFpuWVJaRUs4SXZlTWR3dGR2N0xrckMzN2h6NUVPMkhkMWdYZ3pQQVc0aXV1U2xwNENwbjQ5cGFqMDF4Nm81eUo3LXN5Nm95TnZjSHJJSnRlbE5NU0ktSEVnNDYwZ1lnd0pjRlpSN1VES3NkMlJuUElUOFhFMlpBRGlXNGduNlV5dEs1TldsV1pCVUZ6RE1CVQ?oc=5",
+        "regulatory_stage": "enforcement_update",
+        "relevance_score": 80
+      },
       {
         "title_en": "The State Court has put an end to the case of e-cigarette flavorings: violators face fines and confiscation of goods.",
         "title_original": "Госсуд поставил точку в деле ароматизаторов для э-сигарет: нарушителей ждут штрафы и изъятие товара",
@@ -4052,7 +4141,7 @@
         "title_en": "Poland to ban “characterising flavours” in heated tobacco sticks from Jan. 18, 2026",
         "title_original": "Poland to ban “characterising flavours” in heated tobacco sticks from Jan. 18, 2026",
         "language_code": "en",
-        "published_date": "2026-01-20",
+        "published_date": "2026-01-18",
         "source": "2Firsts",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNE10d0xpR1pJTGd4U2JuVllJU2o3enZvMWdmLTYzUGplczlvakdhOUk1NThhTEV6UXdvdHBMdGhHcnE2VS1vV1N0UDNfblY5SFRMcmhHb1YtOTY0ckVYeFFXTXN0V1lZUmNmbkdQbDdoOElKSU92X1RhM0Foc044VG9lajJFd21fakNIaUdmeXJKWkhZd1BSM0FhWGk3NzlVTGNZQTJhc0E5LVZZ?oc=5",
         "regulatory_stage": "enacted_in_force",
@@ -4310,7 +4399,7 @@
         "language_code": "en",
         "published_date": "2026-03-30",
         "source": "The Local Europe",
-        "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQdlctaVdiT1ZXNFNNTDBqclB6R1YyaUd2cUhPU0x1alRYNFZyMGZjaDVheDVEY3cxbVdMM1RHMEFfNDJTS1V1Y0VRdjZqazd4QTlSWGp6dElTRFVRa1g3eGc0MmhPenJiSVp4c2h3aHpLbF8wR2s2bWo5S3c0S3VHZ1V1VW1pU3F5OG16TVNsSkFUelFkeHJRYnQtTHRvRGVaTWpUV3RMdzUyREl6ak5GTWhmLWlRNlZrbnN6VTFQa0dSVzFqd3JNbXp5dzF2RTJ1Wm9kVHJlLTE0dXctaFQ1aGZvcEZ4UVFSZ3ZuYTI3NGZ0aG9MRlZwZENYOXpCcFZVdlhFQ2QyNlJEb3M4djNtTkloUnhsc2YyV0hTOURkREdOT3RXSEdGSWl5bDZNMTdEaHpwV2dHU2Zya0l1WXFYb0xlaVhsUTc5d0l3ZGJpZG5SR3ZFVWc2UjkxUHB6VGNxYnB6bWR6dXJEZjlIZ2tMMl82Q1liYUx1TUd6Q2tzTkdtdkYwcmRGOG9iYWNyLXFUMDlVN0FsVTBRY1JtTG5SZEZzbXRxVG8?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOQmFvUXVUSVYwYmR4ZTFJMktUQWVKaW52RFhqcnJON3Rueld6MC1iYUVTWTQ0ZmhINkNNVVk2bDdvajFhZFBZNmpnRUNLMjNZOHlQU0hIT21jYXZENlh5RTVRalFsWGQ1bXhRd1RmYlR5M2JYeGN6Um5YZWx3RjFxSGNYUV8xTzZveTRIM3pqcWlTdmFvWVJrYXgxaW1qc1F2eWR6UVA2bHZTbFZVVmNLTURoeXV3dmFJenRWSWtNdHVnM2JZck8tTFNUNjZzYmxtT2VyQ3ZGZENmbEhxYnVpZDgxQm5qd3ZnQ0FlZVJtNTJvT3Yyai1RcTFzNTE2RFRZSUMzNkpuSmhMaENTV3dnUXpUSUlTRVRBM3BOY1RLeXVzOVVCUFJOMmQyckljQUpvV0FWc1BxS1hDZ3hwdmt5THdVYTd1T2plRkdnemhaM3VNZkdnWkVxMjM2cHBYU3FRMGhHZ3IzRHNPejZfOHhjYVNRWWZrTUpDbFFCYzhySjlMWDZYWUFSVnBjakpsc3lhUzBmWnUtVVhtNjBXT25IOS1TZVhxeWs?oc=5",
         "regulatory_stage": "enacted_in_force",
         "relevance_score": 80
       }
@@ -4400,22 +4489,22 @@
         "relevance_score": 80
       },
       {
+        "title_en": "Which cigarettes will be the least harmful in 2026: the truth about light, menthol, and premium cigarettes",
+        "title_original": "Какие сигареты наименее вредные в 2026 году: правда о лёгких, ментоловых и премиум",
+        "language_code": "ru",
+        "published_date": "2026-04-26",
+        "source": "nfront.org.ua",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52X3ZVdzJucTFiejNUbkFXYkJiTXpYVmJ5MXpOZ1lTS2RvWHlNVVd5REhTWGFtZnZ3TF91MEtVcVJWZ2pmLVF6V1VtRFZaUzdGTTh2bERIMVBEQTJxeUFwWEFudVl3czZyc2c?oc=5",
+        "regulatory_stage": "enforcement_update",
+        "relevance_score": 90
+      },
+      {
         "title_en": "Ukraine Moves to Ban Nicotine Pouch Sales to Minors",
         "title_original": "Ukraine Moves to Ban Nicotine Pouch Sales to Minors",
         "language_code": "en",
         "published_date": "2026-04-07",
         "source": "Tobacco Reporter",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMUU0NEhPZ3JQcEFKRkJ5Mk1ybmFRY19oTk9JbG5lTFMyRnZDaWdhUWJ2aXNLYlc2S09pdTdPeWhhaXlJQkhvSTZmUHVjbG8tbE9BUXhsRTU0VjYzblBCdEpNUWdKTk45LXBMYUZ4QXRSc2dORWtyOC1BbWUxd0Z1VFRuZ0FIbkpmZU0ya1dySjFzQXhEaUE?oc=5",
-        "regulatory_stage": "enacted_in_force",
-        "relevance_score": 80
-      },
-      {
-        "title_en": "PMI Director: Ukraine’s Flavor Ban ‘Largely Ineffective’",
-        "title_original": "PMI Director: Ukraine’s Flavor Ban ‘Largely Ineffective’",
-        "language_code": "en",
-        "published_date": "2026-03-17",
-        "source": "Tobacco Reporter",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX2Y1U3JSOE9hc0FaSjh3cEQ0MmdydjR5TVktS1RLaUpEMDh1TUtoamdVNjZZcFdhWVRSSmY5bnhCVjFmMWdZTm9pVDlYbjhacG9DQk1mWmZRcENLdjU1Ym5EWm1QQUp1cTVoamhlYkxXRkQxQm8tZnJwampzLXowU1pVVHptaHhSVmNuNVV0d2drTWtkNU9B?oc=5",
         "regulatory_stage": "enacted_in_force",
         "relevance_score": 80
       }
@@ -4474,6 +4563,16 @@
     ],
     "USA": [
       {
+        "title_en": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+        "title_original": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+        "language_code": "en",
+        "published_date": "2026-12-27",
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDBrR1VtU0dxWXhhRE5wVi1tdzJNX0YzbHhkMG5lY2lVOFdNZEQ5ODBDMURkV1dqRGVHSkV0eWFhQmMyNFc0VXZPRzBVdFNENFd2RmRSeE5UTGFPcmdaZm1pNHIzdkNLc3lYc3doT0pZMDdMN0xaTndMd3NCOVQ0TElTM05WSDhSS05sS1NCVkpaLWhYVVNDamJpaVo3UDdSNDdRaWk3ZGJBQUIwdDVwdXduM3ZRMDdfa2RGVC1BRmVWdkEyRnFtdWJJeXZzcUMwUkNQaXJmNzg?oc=5",
+        "regulatory_stage": "litigation_challenge",
+        "relevance_score": 80
+      },
+      {
         "title_en": "Buffalo Menthol Ban Push Stalls in Council, Advocates Vow to Keep Fighting",
         "title_original": "Buffalo Menthol Ban Push Stalls in Council, Advocates Vow to Keep Fighting",
         "language_code": "en",
@@ -4482,16 +4581,6 @@
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUR6SjV5TWFCdnpBYUFhSll0TFQzdVpXN3RLYkNTdlI0aTZqc0ZIMFBKRmFBVW1oR0w2dnBBbGV0T2F1VURzZlBKZ2tua1ozaWlSNURreTg4S2ktZHhubmdHT19vQ1BJc3V3VUNrdG1pTGJMbGswc1ZXbm1DZFA5eTJXVHJCOEFLZ0dzOHpncUxZSDhuQlliRk9WRlRFb093WkUzRXhn?oc=5",
         "regulatory_stage": "enacted_in_force",
         "relevance_score": 90
-      },
-      {
-        "title_en": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case",
-        "title_original": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case",
-        "language_code": "en",
-        "published_date": "2026-12-23",
-        "source": "Ohio Capital Journal",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEJZVFRhZlRyN2JPbURtMWoyVEw4Y1kxVkdqT0RyV0hWa3dCZ1dvTHVyRzQwVzV3YUM5V3g0VUhRZmJaNThCUi13bEdzblRLSXVKUUczalJQNUVxeUxiY19QSlFKclVJUFdBZE1rZWRNX0JRZFM4aFdCeEZ6ZnNTNEt6TmNwbTZGOTRYdWNybW4talF2aV85REFPNkwzSndQYXhlRXpkNDhsSEFrRHRpUUptcUJKSWpSaTFvWXc3OA?oc=5",
-        "regulatory_stage": "litigation_challenge",
-        "relevance_score": 80
       },
       {
         "title_en": "No Menthol Buffalo-Niagara Movement continues fight to ban flavored tobacco in Buffalo",
@@ -4514,13 +4603,13 @@
         "relevance_score": 65
       },
       {
-        "title_en": "60 Minutes Transcript: Investigating the FDA's sharp reversal on flavored vape restrictions",
-        "title_original": "60 Minutes Transcript: Investigating the FDA's sharp reversal on flavored vape restrictions",
+        "title_en": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+        "title_original": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
         "language_code": "en",
         "published_date": "2026-12-21",
-        "source": "CBS News",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0tJNHIzWFEtd013RmJDU3NpNkVadWJEZll2RUtNQWZCcGtRNzZvLXdfNVNGZmR0WlpfRGZrR3d5RUxsNjdlajhzNEo2NW1HUHI1YzZvelZxSG5CVlNiQ2lwVEdoQldpT191cnA4RmhNZk5La19YZG1oTzVfNkRoMlpWUVRKS2M0T2VBSVNteHhod2tXYTJqcFZEYWRWM0Q3RVVYNzBsaUJvdk5KV1F1cjd2bUlEQQ?oc=5",
-        "regulatory_stage": "reversed_repealed",
+        "source": "WSYX",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ0hUMXE0NE9FSjF6c3ItZ1YtT2VKWVBxX2NtZm4wMjY5QWhNdW1wMW93SlpSVl9lWGJidm1JQUhQX0twWEVWZjFaSmhoeGxOWnFhanBTT2didWJ6RmpsR0dMYVhybmZVSGsya1A5eEZKdHNVZHNzQW5XRzVXajFaUmp0TG5VaFJvSDg1MGNrZ2NZaDVucjBjaUpBcHFuVk84c3dLam5sQThfelZCYkR4ZWZSVTIwb092c2MtQlR2dWQzWG5jV25LdFBselBfdzhMUld5WjRpX3JaZ0V2eG9HZE1WanlQVUZadWVpVkZSLXhOaC03bXhicU9zMlZaNXBj?oc=5",
+        "regulatory_stage": "litigation_challenge",
         "relevance_score": 80
       }
     ]
@@ -4565,6 +4654,124 @@
       "title_pt": "Cyprus nicotine pouches law: the rules importers are still waiting for",
       "summary_en": "Cyprus nicotine pouches law: the rules importers are still waiting for Cyprus Mail",
       "summary_pt": "Cyprus nicotine pouches law: the rules importers are still waiting for Cyprus Mail"
+    },
+    {
+      "language_code": "pt",
+      "language_name_en": "Portuguese",
+      "language_name_pt": "Português",
+      "language_native": "Português",
+      "who_regions": [
+        "AMR",
+        "EUR",
+        "AFR"
+      ],
+      "query_used": "(lança OR lançamento OR apresenta) (sabor OR sabores OR mentol OR aroma OR cápsula) (vape OR pod OR \"tabaco aquecido\" OR \"cigarro eletrônico\" OR \"sachê de nicotina\")",
+      "title_original": "Aroma de vape pode mascarar altas doses de nicotina, diz médico",
+      "snippet_original": "Aroma de vape pode mascarar altas doses de nicotina, diz médico Rdnews",
+      "source": "Rdnews",
+      "source_url": "https://www.rdnews.com.br",
+      "published_date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZG1DWGsyQXI4eTd6QlBxTHNxdl83N0RqWWZZUzk4Z1p4S2FaRGVYOTdMTTItY3lKcmJIbEFfOHFEWGxucjcwVWlXVU1FOWVxRjlwN05wczdvQ0JTVjBjSHV1TkRwRVVxVmVNV2hTZkVyajhsSEFJYVBDRHktTEVxSVFaN01leDJpTXp6MEJ6b29PUS1kZzdZX0dPd2g0aS1nRVlka0hFRnQ?oc=5",
+      "is_press_release_query": true,
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "BRA",
+      "country_name_en": "Brazil",
+      "country_name_pt": "Brasil",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "e_cigarettes_nicotine"
+      ],
+      "regulatory_stage": "enforcement_update",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Vape flavor can mask high doses of nicotine, says doctor",
+      "is_translated_en": true,
+      "title_pt": "Aroma de vape pode mascarar altas doses de nicotina, diz médico",
+      "summary_en": "Aroma de vape pode mascarar altas doses de nicotina, diz médico Rdnews",
+      "summary_pt": "Aroma de vape pode mascarar altas doses de nicotina, diz médico Rdnews"
+    },
+    {
+      "language_code": "ja",
+      "language_name_en": "Japanese",
+      "language_name_pt": "Japonês",
+      "language_native": "日本語",
+      "who_regions": [
+        "WPR"
+      ],
+      "query_used": "(新発売 OR 発売 OR 新フレーバー OR 新カプセル) (加熱式たばこ OR 電子タバコ OR メンソール OR IQOS OR Ploom OR glo)",
+      "title_original": "画像7 / 7>「ブラック」シリーズ初のカプセル搭載!「IQOS ILUMA」シリーズ専用たばこスティック「TEREA」から「テリア ブラック ミント パール」が発売",
+      "snippet_original": "画像7 / 7＞「ブラック」シリーズ初のカプセル搭載！「IQOS ILUMA」シリーズ専用たばこスティック「TEREA」から「テリア ブラック ミント パール」が発売 ウォーカープラス",
+      "source": "ウォーカープラス",
+      "source_url": "https://www.walkerplus.com",
+      "published_date": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LVExySWpJcjlyNVkxNWZmelVzMEUyVkRoR1NPX0t3bkM1NUo4Mzk4T3JaTllOV2JFQzFoaURPbjAtLW9fTUs3Sm1SaTBoNEpxcFo5SE1DODIzNFhmMHNsTmpVLTU2NVI2RVU0UTFn?oc=5",
+      "is_press_release_query": true,
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "JPN",
+      "country_name_en": "Japan",
+      "country_name_pt": "Japão",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes",
+        "htp",
+        "flavour_capsules"
+      ],
+      "regulatory_stage": "product_launch",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "Image 7/7> The first capsule in the \"Black\" series! \"TEREA Black Mint Pearl\" is now available from \"TEREA,\" the tobacco stick exclusively for the \"IQOS ILUMA\" series.",
+      "is_translated_en": true,
+      "title_pt": "画像7 / 7>「ブラック」シリーズ初のカプセル搭載!「IQOS ILUMA」シリーズ専用たばこスティック「TEREA」から「テリア ブラック ミント パール」が発売",
+      "summary_en": "画像7 / 7＞「ブラック」シリーズ初のカプセル搭載！「IQOS ILUMA」シリーズ専用たばこスティック「TEREA」から「テリア ブラック ミント パール」が発売 ウォーカープラス",
+      "summary_pt": "画像7 / 7＞「ブラック」シリーズ初のカプセル搭載！「IQOS ILUMA」シリーズ専用たばこスティック「TEREA」から「テリア ブラック ミント パール」が発売 ウォーカープラス"
+    },
+    {
+      "scout_type": "us_subnational",
+      "target_iso3": "USA",
+      "target_name_en": "United States of America",
+      "target_name_pt": "Estados Unidos da América",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR"
+      ],
+      "query_used": "us_subnational:litigation",
+      "title_original": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+      "snippet_original": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+      "source": "NewsBreak: Local News & Alerts",
+      "source_url": "",
+      "published_date": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDBrR1VtU0dxWXhhRE5wVi1tdzJNX0YzbHhkMG5lY2lVOFdNZEQ5ODBDMURkV1dqRGVHSkV0eWFhQmMyNFc0VXZPRzBVdFNENFd2RmRSeE5UTGFPcmdaZm1pNHIzdkNLc3lYc3doT0pZMDdMN0xaTndMd3NCOVQ0TElTM05WSDhSS05sS1NCVkpaLWhYVVNDamJpaVo3UDdSNDdRaWk3ZGJBQUIwdDVwdXduM3ZRMDdfa2RGVC1BRmVWdkEyRnFtdWJJeXZzcUMwUkNQaXJmNzg?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "litigation_challenge",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+      "is_translated_en": false,
+      "title_pt": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+      "summary_en": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+      "summary_pt": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute"
     },
     {
       "scout_type": "country_targeted",
@@ -4654,13 +4861,14 @@
       "who_regions": [
         "EUR"
       ],
-      "query_used": "запрет ароматизаторов вейпы электронные сигареты",
+      "query_used": "(выпустил OR новинка OR запуск) (вкус OR ароматизатор OR ментол) (вейп OR \"электронные сигареты\" OR никотин)",
       "title_original": "В Латвии могут смягчить ограничения на ароматизаторы для вейпов. Сколько это принесет в бюджет?",
       "snippet_original": "В Латвии могут смягчить ограничения на ароматизаторы для вейпов. Сколько это принесет в бюджет? Otkrito.lv",
       "source": "Otkrito.lv",
       "source_url": "https://rus.jauns.lv",
       "published_date": "2026-12-26",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXVGN0JfVHN6cjdlUXQ0bEliVHBPTVNXa0lVd2hpVjlRRWRYTGRpMjlGTXdYR2JfTEc5bVVJWXo5QmdMR1htNWhXQTRrQnE0bzFkVVZra3dzWm8waDA5cjhTUHhSdEJnTUFVWlE5dzRqaHp3Z3NVanlHU200MkRnVVB6WFN4ZzEza0xscmVEeDdqN0h1UDRybDB5VFNTYVQtS0dOV2V0ekRLM0dVSU5FbldnVTRaMzVFSG5jZ0lfbFB1SVE2bWpwUFprWGVYWU9lTjZVRUV3?oc=5",
+      "is_press_release_query": true,
       "is_relevant": true,
       "relevance_score": 80,
       "classification_mode": "multilingual_lexicon",
@@ -4721,47 +4929,6 @@
       "title_pt": "Buffalo Menthol Ban Push Stalls in Council, Advocates Vow to Keep Fighting",
       "summary_en": "Buffalo Menthol Ban Push Stalls in Council, Advocates Vow to Keep Fighting",
       "summary_pt": "Buffalo Menthol Ban Push Stalls in Council, Advocates Vow to Keep Fighting",
-      "verification_status": "unverified_media_signal"
-    },
-    {
-      "scout_type": "us_subnational",
-      "target_iso3": "USA",
-      "target_name_en": "United States of America",
-      "target_name_pt": "Estados Unidos da América",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "AMR"
-      ],
-      "query_used": "us_subnational:local_ordinance",
-      "title_original": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case",
-      "snippet_original": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case",
-      "source": "Ohio Capital Journal",
-      "source_url": "",
-      "published_date": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEJZVFRhZlRyN2JPbURtMWoyVEw4Y1kxVkdqT0RyV0hWa3dCZ1dvTHVyRzQwVzV3YUM5V3g0VUhRZmJaNThCUi13bEdzblRLSXVKUUczalJQNUVxeUxiY19QSlFKclVJUFdBZE1rZWRNX0JRZFM4aFdCeEZ6ZnNTNEt6TmNwbTZGOTRYdWNybW4talF2aV85REFPNkwzSndQYXhlRXpkNDhsSEFrRHRpUUptcUJKSWpSaTFvWXc3OA?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "USA",
-      "country_name_en": "United States of America",
-      "country_name_pt": "Estados Unidos da América",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "litigation_challenge",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case",
-      "is_translated_en": false,
-      "title_pt": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case",
-      "summary_en": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case",
-      "summary_pt": "Split Ohio Supreme Court overhauls home rule precedent in city tobacco ban case",
       "verification_status": "unverified_media_signal"
     },
     {
@@ -5041,6 +5208,46 @@
       "title_pt": "Bahraini MP Calls for Vape Ban",
       "summary_en": "Bahraini MP Calls for Vape Ban Tobacco Reporter",
       "summary_pt": "Bahraini MP Calls for Vape Ban Tobacco Reporter"
+    },
+    {
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR",
+        "EUR",
+        "WPR",
+        "AFR",
+        "SEAR"
+      ],
+      "query_used": "flavored tobacco OR menthol cigarette ban regulation",
+      "title_original": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+      "snippet_original": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus WSYX",
+      "source": "WSYX",
+      "source_url": "https://abc6onyourside.com",
+      "published_date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ0hUMXE0NE9FSjF6c3ItZ1YtT2VKWVBxX2NtZm4wMjY5QWhNdW1wMW93SlpSVl9lWGJidm1JQUhQX0twWEVWZjFaSmhoeGxOWnFhanBTT2didWJ6RmpsR0dMYVhybmZVSGsya1A5eEZKdHNVZHNzQW5XRzVXajFaUmp0TG5VaFJvSDg1MGNrZ2NZaDVucjBjaUpBcHFuVk84c3dLam5sQThfelZCYkR4ZWZSVTIwb092c2MtQlR2dWQzWG5jV25LdFBselBfdzhMUld5WjRpX3JaZ0V2eG9HZE1WanlQVUZadWVpVkZSLXhOaC03bXhicU9zMlZaNXBj?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "litigation_challenge",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+      "is_translated_en": false,
+      "title_pt": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+      "summary_en": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus WSYX",
+      "summary_pt": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus WSYX"
     },
     {
       "scout_type": "country_targeted",
@@ -5526,6 +5733,46 @@
       "verification_status": "unverified_media_signal"
     },
     {
+      "scout_type": "us_subnational",
+      "target_iso3": "USA",
+      "target_name_en": "United States of America",
+      "target_name_pt": "Estados Unidos da América",
+      "language_code": "en",
+      "language_name_en": "English",
+      "language_name_pt": "Inglês",
+      "language_native": "English",
+      "who_regions": [
+        "AMR"
+      ],
+      "query_used": "us_subnational:local_ordinance",
+      "title_original": "Crystal City Council advances update of tobacco restrictions with exemptions",
+      "snippet_original": "Crystal City Council advances update of tobacco restrictions with exemptions",
+      "source": "hometownsource.com",
+      "source_url": "",
+      "published_date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOd1ktdTR0amhRS2lyeGRVd3ZUSUt5Q1phcnlHUkh4SFRiUTFvamJucTB0ZlpEQWhhcDRNUDFxR2NNSHBNRmJtcjdHd1lVY2lTamNZR1pEOHhhNHB1REJRMDBDM0dobFdOMXBEdjZyVXYxVXc1M3VnRE5IQlo1LW9jVFRmUnFXMml5SnQ4RkxFWnFmX3FkMzhkNndYQnd1cjYyV3hrNVpaS1JUZXFyTEwxUVpoUXBVWDA1SnByMFNRTllDT2JiY3gtSk5aTjI0aTM3anBzWGZvaUJUWF9kTzJsUmtCT1dXaURGdFhWQ2k0RmY0NF9MQTVBQV9YbmlFbDR1TW8tLXNSM0p5Vmx4S05IOFVmYnNPQXVKNENucy1BM0pqZw?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "enforcement_update",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Crystal City Council advances update of tobacco restrictions with exemptions",
+      "is_translated_en": false,
+      "title_pt": "Crystal City Council advances update of tobacco restrictions with exemptions",
+      "summary_en": "Crystal City Council advances update of tobacco restrictions with exemptions",
+      "summary_pt": "Crystal City Council advances update of tobacco restrictions with exemptions"
+    },
+    {
       "scout_type": "country_targeted",
       "target_iso3": "LKA",
       "target_name_en": "Sri Lanka",
@@ -5564,47 +5811,6 @@
       "title_pt": "89.3% back proposed tobacco ban for next generation",
       "summary_en": "89.3% back proposed tobacco ban for next generation Daily Mirror - Sri Lanka",
       "summary_pt": "89.3% back proposed tobacco ban for next generation Daily Mirror - Sri Lanka",
-      "verification_status": "unverified_media_signal"
-    },
-    {
-      "scout_type": "us_subnational",
-      "target_iso3": "USA",
-      "target_name_en": "United States of America",
-      "target_name_pt": "Estados Unidos da América",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "AMR"
-      ],
-      "query_used": "us_subnational:local_ordinance",
-      "title_original": "Crystal City Council approves restrictions on flavored tobacco sales",
-      "snippet_original": "Crystal City Council approves restrictions on flavored tobacco sales",
-      "source": "kare11.com",
-      "source_url": "",
-      "published_date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnlmVWlVWXFzVXA0M2FTTlBzYmh6cS1qQnJuMmhvdlpqMFRFM2d1d2RfNEpLcmRnNVR2YUZZSmxNVUNJVDVGVDUxNjdhZ05GdElsY3dRaXZzMVh3MmNoTjJSaVFTNmtZUHdFd1hiOVFfOEljTGhNY3F1c1ctM1NZVjhacmVBcTA4THN6RUJ3ZXhwTWNsclZGTTVDOHBQQnd3dk1zV1h1TnI5WW9TZ19jSUxnMnk2cXpLdGpsTEdLMzc2QzVmVUxiN2RZd25uT3lkWm92UnFNaUtnVnpoTHJZeQ?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "USA",
-      "country_name_en": "United States of America",
-      "country_name_pt": "Estados Unidos da América",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enforcement_update",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Crystal City Council approves restrictions on flavored tobacco sales",
-      "is_translated_en": false,
-      "title_pt": "Crystal City Council approves restrictions on flavored tobacco sales",
-      "summary_en": "Crystal City Council approves restrictions on flavored tobacco sales",
-      "summary_pt": "Crystal City Council approves restrictions on flavored tobacco sales",
       "verification_status": "unverified_media_signal"
     },
     {
@@ -6765,7 +6971,7 @@
       ],
       "regulatory_stage": "product_launch",
       "baseline_delta": "regional_watch",
-      "title_en": "\"SENTIA Grapefruit Capsule\" from the \"SENTIA\" tobacco stick range, exclusively for the \"IQOS ILUMA\" series, will be released in phases starting Monday, December 7…",
+      "title_en": "\"SENTIA Grapefruit Capsule\" from the \"SENTIA\" tobacco stick range, exclusively for the \"IQOS ILUMA\" series, will be released in phases starting Monday, December 7...",
       "is_translated_en": true,
       "title_pt": "「IQOS ILUMA」シリーズ専用たばこスティック「SENTIA (センティア)」から 「センティア グレープフルーツ カプセル」を2026年12月7日(月)より順次発売",
       "summary_en": "「IQOS ILUMA」シリーズ専用たばこスティック「SENTIA (センティア)」から 「センティア グレープフルーツ カプセル」を2026年12月7日（月）より順次発売 PR TIMES",
@@ -7039,6 +7245,46 @@
       "summary_en": "Tobacco Bill sparks rebellion as traders warn of closure, layoffs The Star, Kenya",
       "summary_pt": "Tobacco Bill sparks rebellion as traders warn of closure, layoffs The Star, Kenya",
       "verification_status": "unverified_media_signal"
+    },
+    {
+      "scout_type": "country_targeted",
+      "target_iso3": "ESP",
+      "target_name_en": "Spain",
+      "target_name_pt": "Espanha",
+      "language_code": "es",
+      "language_name_en": "Spanish",
+      "language_name_pt": "Espanhol",
+      "language_native": "Español",
+      "who_regions": [
+        "EUR"
+      ],
+      "query_used": "(\"España\" OR \"Spain\") (tabaco OR vapeo OR sabores OR mentol OR aditivos) (prohibición OR ley OR decreto)",
+      "title_original": "Adiós a los vapeadores de sabores en España: entra en vigor la norma que prohíbe los aromas frutales y dulc...",
+      "snippet_original": "Adiós a los vapeadores de sabores en España: entra en vigor la norma que prohíbe los aromas frutales y dulc... OkDiario",
+      "source": "OkDiario",
+      "source_url": "https://okdiario.com",
+      "published_date": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWd2bzZlekVNWG1FQTF1STFwb1VBbi15eGxJSF9FVWVxTnRGWTZocVlEdHo2cGJoNnVPX3RwS1FZY0RWRUN4RUN2TFcyVk9fRVNzblRoaXhpMWstaWw3amQyY0VqX3RrWWo0VEp1R0k1QUFQNmtTQzRJQTRoWjdBS04xMUY1dzlzd3k1VlZsbjF3RXVnTnF6MG9fbWFqYmI4MWNGZlJsQTZFTDdlR1htQWY5UlJHcmxmMWVjc3E0dWXSAcYBQVVfeXFMTllhOERwMFkwWnFabnFHaWwxQ1BvaUFSeV8wd2s5cG5Cb1IwaXZ5Z01CbzNHcF9xSHcxaFVVNUk1X2xGU1B6RlFXcjE0WE1ERTFnMVJZdU94RVM5cGlCamFVdTlEcmJCYzRwel9JSDVXR21wbXUybWRiSVNHcHRFTENWWjB6UTZvVHpObjVCX29ua3ZYcE40azFodTE0NFNTd1pwaDEwTU94N1RuQWtZWXVqRG8xRnQwSUVTS1ZNaTRSeVlHRklB?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "ESP",
+      "country_name_en": "Spain",
+      "country_name_pt": "Espanha",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "e_cigarettes_nicotine"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Goodbye to flavored vapes in Spain: The regulation banning fruity and sweet flavors comes into force...",
+      "is_translated_en": true,
+      "title_pt": "Adiós a los vapeadores de sabores en España: entra en vigor la norma que prohíbe los aromas frutales y dulc...",
+      "summary_en": "Adiós a los vapeadores de sabores en España: entra en vigor la norma que prohíbe los aromas frutales y dulc... OkDiario",
+      "summary_pt": "Adiós a los vapeadores de sabores en España: entra en vigor la norma que prohíbe los aromas frutales y dulc... OkDiario"
     },
     {
       "language_code": "th",
@@ -7672,45 +7918,6 @@
       "summary_pt": "CVA Applauds Newfoundland and Labrador's Decision to Pause Bill 35 Flavour Ban GlobeNewswire"
     },
     {
-      "language_code": "zh",
-      "language_name_en": "Chinese",
-      "language_name_pt": "Chinês (Mandarim)",
-      "language_native": "中文",
-      "who_regions": [
-        "WPR"
-      ],
-      "query_used": "电子烟 口味 禁止 OR 加味卷烟 法规",
-      "title_original": "美国纽约州永久禁止两名电子烟店经营者从业;纽约市调查发现40%受访销售商提供违禁口味,市议会拟扩大门店查封权",
-      "snippet_original": "美国纽约州永久禁止两名电子烟店经营者从业；纽约市调查发现40%受访销售商提供违禁口味，市议会拟扩大门店查封权 cn.2firsts.com",
-      "source": "cn.2firsts.com",
-      "source_url": "https://cn.2firsts.com",
-      "published_date": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPUmlDUzlMbW9FQ1FteTYxMUNxTlhlaHgtVmV6ZTNXcTg1ckRaWE1xN1l6NzJfSzkxVVBvRmc2ZzExWXF3OURVVFNhcXZ3MWJzQ0diRGhHTHl5UDNDY2c3YUZQVnNRQTdfaXJ6Y05pQW8xaE1kT1BiTGNIMlpPaG1reVkxZ21iOGVGZHBnUE9Cb0pJZXhZUEtIU0MwNUZUXzFlbHFiNmp3SU1YcW9ZVkFoeFowYl9zTFRmSFB3M1ozeHRzbHFfUGp3aHZOd3lYZzg1VUlEc1NjOUpGcFRVb1RtSVdGZThmMXdWNHBPUlZXNU1ic2xKUFk0MkZjLUVKellUYlhRbWU0Rl9tMlpSTjVILURsUmhRdUY4UlR0ZlBHaGlVOHpyZzkxM0hDdnRyZVA4NGIwS2dRbl9RZGlySU5UVTZqWThsTTZ4d2JxU215SDlOaE9qUl9JV3Q0ck0?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "USA",
-      "country_name_en": "United States of America",
-      "country_name_pt": "Estados Unidos da América",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars",
-        "e_cigarettes_nicotine"
-      ],
-      "regulatory_stage": "proposed_bill",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Two e-cigarette shop operators permanently banned from practicing in New York State, USA; a New York City investigation found that 40% of surveyed vendors offered...",
-      "is_translated_en": true,
-      "title_pt": "美国纽约州永久禁止两名电子烟店经营者从业;纽约市调查发现40%受访销售商提供违禁口味,市议会拟扩大门店查封权",
-      "summary_en": "美国纽约州永久禁止两名电子烟店经营者从业；纽约市调查发现40%受访销售商提供违禁口味，市议会拟扩大门店查封权 cn.2firsts.com",
-      "summary_pt": "美国纽约州永久禁止两名电子烟店经营者从业；纽约市调查发现40%受访销售商提供违禁口味，市议会拟扩大门店查封权 cn.2firsts.com",
-      "verification_status": "unverified_media_signal"
-    },
-    {
       "language_code": "es",
       "language_name_en": "Spanish",
       "language_name_pt": "Espanhol",
@@ -8061,46 +8268,6 @@
       "title_pt": "Albanian health ministry proposes new curbs on tobacco, vaping products",
       "summary_en": "Albanian health ministry proposes new curbs on tobacco, vaping products SeeNews",
       "summary_pt": "Albanian health ministry proposes new curbs on tobacco, vaping products SeeNews"
-    },
-    {
-      "scout_type": "country_targeted",
-      "target_iso3": "USA",
-      "target_name_en": "United States of America",
-      "target_name_pt": "Estados Unidos da América",
-      "language_code": "en",
-      "language_name_en": "English",
-      "language_name_pt": "Inglês",
-      "language_native": "English",
-      "who_regions": [
-        "AMR"
-      ],
-      "query_used": "(\"FDA\" OR \"United States\" OR \"California\" OR \"Massachusetts\" OR \"Denver\" OR \"Truth Initiative\") (menthol OR flavored OR flavour) (tobacco OR cigarette OR vape OR \"nicotine pouch\") (ban OR regulation OR court)",
-      "title_original": "Denver Retailers Challenge Flavor Ban Over Unclear Rules",
-      "snippet_original": "Denver Retailers Challenge Flavor Ban Over Unclear Rules Tobacco Reporter",
-      "source": "Tobacco Reporter",
-      "source_url": "https://tobaccoreporter.com",
-      "published_date": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNzU3SHFmRWp4cEdNR29KdmEtR2VpVTVzQ3JuWG1oaEhOblJpRmNxX09jZjZfSkpyVlpocktvOXoxSUtHQTJNRjlRdFFUWGswYXRTVnlYa1Faa3BLRlJFTXZscFJjTkk5TWFULVRrWU1NSUFlbHpDcWs2QzE4QjFmcVVQc1B1Rno2bUpLYTBrYmhFaktkRlFzTUJFZmk?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "USA",
-      "country_name_en": "United States of America",
-      "country_name_pt": "Estados Unidos da América",
-      "policy_categories": [
-        "design_sensorial"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes"
-      ],
-      "regulatory_stage": "enacted_in_force",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Denver Retailers Challenge Flavor Ban Over Unclear Rules",
-      "is_translated_en": false,
-      "title_pt": "Denver Retailers Challenge Flavor Ban Over Unclear Rules",
-      "summary_en": "Denver Retailers Challenge Flavor Ban Over Unclear Rules Tobacco Reporter",
-      "summary_pt": "Denver Retailers Challenge Flavor Ban Over Unclear Rules Tobacco Reporter"
     },
     {
       "language_code": "tr",
@@ -11799,6 +11966,42 @@
       "verification_status": "unverified_media_signal"
     },
     {
+      "language_code": "ru",
+      "language_name_en": "Russian",
+      "language_name_pt": "Russo",
+      "language_native": "Русский",
+      "who_regions": [
+        "EUR"
+      ],
+      "query_used": "запрет ментоловых сигарет добавки табак закон",
+      "title_original": "Новые ограничения для никотиновой продукции",
+      "snippet_original": "Новые ограничения для никотиновой продукции ERR",
+      "source": "ERR",
+      "source_url": "https://eestiraadio.err.ee",
+      "published_date": "2026-07-30",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObWVQWFpuWVJaRUs4SXZlTWR3dGR2N0xrckMzN2h6NUVPMkhkMWdYZ3pQQVc0aXV1U2xwNENwbjQ5cGFqMDF4Nm81eUo3LXN5Nm95TnZjSHJJSnRlbE5NU0ktSEVnNDYwZ1lnd0pjRlpSN1VES3NkMlJuUElUOFhFMlpBRGlXNGduNlV5dEs1TldsV1pCVUZ6RE1CVQ?oc=5",
+      "is_relevant": true,
+      "relevance_score": 80,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "EST",
+      "country_name_en": "Estonia",
+      "country_name_pt": "Estônia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes"
+      ],
+      "regulatory_stage": "enforcement_update",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "New Restrictions on Nicotine Products",
+      "is_translated_en": true,
+      "title_pt": "Новые ограничения для никотиновой продукции",
+      "summary_en": "Новые ограничения для никотиновой продукции ERR",
+      "summary_pt": "Новые ограничения для никотиновой продукции ERR"
+    },
+    {
       "language_code": "id",
       "language_name_en": "Indonesian",
       "language_name_pt": "Indonésio",
@@ -14386,48 +14589,6 @@
     },
     {
       "scout_type": "country_targeted",
-      "target_iso3": "BRA",
-      "target_name_en": "Brazil",
-      "target_name_pt": "Brasil",
-      "language_code": "pt",
-      "language_name_en": "Portuguese",
-      "language_name_pt": "Português",
-      "language_native": "Português",
-      "who_regions": [
-        "AMR"
-      ],
-      "query_used": "(\"Brasil\" OR \"Brazil\" OR \"Anvisa\" OR \"STF\") (aditivos OR mentol OR sabor OR aroma) (cigarro OR tabaco OR \"cigarro eletrônico\" OR vape)",
-      "title_original": "STF vai reiniciar análise sobre proibição de cigarros com aditivos",
-      "snippet_original": "STF vai reiniciar análise sobre proibição de cigarros com aditivos Consultor Jurídico",
-      "source": "Consultor Jurídico",
-      "source_url": "https://conjur.com.br",
-      "published_date": "2026-05-01",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzhvdU1nc2VqakRYTFhmMEhIWWozc1c0anA3Wnd1VE8xNUZIQS1hakhBY3F6QXE5bDZDYjc2Y1lQNGVkT0JOVjBQNXF1SGdiSnJkMjR5elZQR0NoYlo4NU8ya0dmaUFLWGppekVQTHRkeWxrT2FfUWRfZW1HSkF0cTZFdjQ5Z3BvRTRlX1l0UG1wWjVIUjBJbVBiNjNwY0lUYUZMR2ZvVQ?oc=5",
-      "is_relevant": true,
-      "relevance_score": 80,
-      "classification_mode": "multilingual_lexicon",
-      "country_iso3": "BRA",
-      "country_name_en": "Brazil",
-      "country_name_pt": "Brasil",
-      "policy_categories": [
-        "design_functional"
-      ],
-      "menthol_signal": "none",
-      "products": [
-        "cigarettes",
-        "cigars"
-      ],
-      "regulatory_stage": "litigation_challenge",
-      "baseline_delta": "known_jurisdiction_update",
-      "title_en": "Supreme Court to resume review of ban on cigarettes with additives",
-      "is_translated_en": true,
-      "title_pt": "STF vai reiniciar análise sobre proibição de cigarros com aditivos",
-      "summary_en": "STF vai reiniciar análise sobre proibição de cigarros com aditivos Consultor Jurídico",
-      "summary_pt": "STF vai reiniciar análise sobre proibição de cigarros com aditivos Consultor Jurídico",
-      "verification_status": "unverified_media_signal"
-    },
-    {
-      "scout_type": "country_targeted",
       "target_iso3": "HKG",
       "target_name_en": "China - Hong Kong",
       "target_name_pt": "China - Hong Kong",
@@ -14505,6 +14666,43 @@
       "title_pt": "Ukrainian court opens bankruptcy case against former tobacco market monopolist Tedis Ukraine",
       "summary_en": "Ukrainian court opens bankruptcy case against former tobacco market monopolist Tedis Ukraine Interfax-Ukraine",
       "summary_pt": "Ukrainian court opens bankruptcy case against former tobacco market monopolist Tedis Ukraine Interfax-Ukraine"
+    },
+    {
+      "language_code": "ru",
+      "language_name_en": "Russian",
+      "language_name_pt": "Russo",
+      "language_native": "Русский",
+      "who_regions": [
+        "EUR"
+      ],
+      "query_used": "запрет ментоловых сигарет добавки табак закон",
+      "title_original": "Какие сигареты наименее вредные в 2026 году: правда о лёгких, ментоловых и премиум",
+      "snippet_original": "Какие сигареты наименее вредные в 2026 году: правда о лёгких, ментоловых и премиум nfront.org.ua",
+      "source": "nfront.org.ua",
+      "source_url": "https://nfront.org.ua",
+      "published_date": "2026-04-26",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52X3ZVdzJucTFiejNUbkFXYkJiTXpYVmJ5MXpOZ1lTS2RvWHlNVVd5REhTWGFtZnZ3TF91MEtVcVJWZ2pmLVF6V1VtRFZaUzdGTTh2bERIMVBEQTJxeUFwWEFudVl3czZyc2c?oc=5",
+      "is_relevant": true,
+      "relevance_score": 90,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "UKR",
+      "country_name_en": "Ukraine",
+      "country_name_pt": "Ucrânia",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "mentioned",
+      "products": [
+        "cigarettes",
+        "cigars"
+      ],
+      "regulatory_stage": "enforcement_update",
+      "baseline_delta": "known_jurisdiction_update",
+      "title_en": "Which cigarettes will be the least harmful in 2026: the truth about light, menthol, and premium cigarettes",
+      "is_translated_en": true,
+      "title_pt": "Какие сигареты наименее вредные в 2026 году: правда о лёгких, ментоловых и премиум",
+      "summary_en": "Какие сигареты наименее вредные в 2026 году: правда о лёгких, ментоловых и премиум nfront.org.ua",
+      "summary_pt": "Какие сигареты наименее вредные в 2026 году: правда о лёгких, ментоловых и премиум nfront.org.ua"
     },
     {
       "scout_type": "country_targeted",
@@ -15114,7 +15312,7 @@
       "source": "The Local Europe",
       "source_url": "https://www.thelocal.com",
       "published_date": "2026-03-30",
-      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQdlctaVdiT1ZXNFNNTDBqclB6R1YyaUd2cUhPU0x1alRYNFZyMGZjaDVheDVEY3cxbVdMM1RHMEFfNDJTS1V1Y0VRdjZqazd4QTlSWGp6dElTRFVRa1g3eGc0MmhPenJiSVp4c2h3aHpLbF8wR2s2bWo5S3c0S3VHZ1V1VW1pU3F5OG16TVNsSkFUelFkeHJRYnQtTHRvRGVaTWpUV3RMdzUyREl6ak5GTWhmLWlRNlZrbnN6VTFQa0dSVzFqd3JNbXp5dzF2RTJ1Wm9kVHJlLTE0dXctaFQ1aGZvcEZ4UVFSZ3ZuYTI3NGZ0aG9MRlZwZENYOXpCcFZVdlhFQ2QyNlJEb3M4djNtTkloUnhsc2YyV0hTOURkREdOT3RXSEdGSWl5bDZNMTdEaHpwV2dHU2Zya0l1WXFYb0xlaVhsUTc5d0l3ZGJpZG5SR3ZFVWc2UjkxUHB6VGNxYnB6bWR6dXJEZjlIZ2tMMl82Q1liYUx1TUd6Q2tzTkdtdkYwcmRGOG9iYWNyLXFUMDlVN0FsVTBRY1JtTG5SZEZzbXRxVG8?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOQmFvUXVUSVYwYmR4ZTFJMktUQWVKaW52RFhqcnJON3Rueld6MC1iYUVTWTQ0ZmhINkNNVVk2bDdvajFhZFBZNmpnRUNLMjNZOHlQU0hIT21jYXZENlh5RTVRalFsWGQ1bXhRd1RmYlR5M2JYeGN6Um5YZWx3RjFxSGNYUV8xTzZveTRIM3pqcWlTdmFvWVJrYXgxaW1qc1F2eWR6UVA2bHZTbFZVVmNLTURoeXV3dmFJenRWSWtNdHVnM2JZck8tTFNUNjZzYmxtT2VyQ3ZGZENmbEhxYnVpZDgxQm5qd3ZnQ0FlZVJtNTJvT3Yyai1RcTFzNTE2RFRZSUMzNkpuSmhMaENTV3dnUXpUSUlTRVRBM3BOY1RLeXVzOVVCUFJOMmQyckljQUpvV0FWc1BxS1hDZ3hwdmt5THdVYTd1T2plRkdnemhaM3VNZkdnWkVxMjM2cHBYU3FRMGhHZ3IzRHNPejZfOHhjYVNRWWZrTUpDbFFCYzhySjlMWDZYWUFSVnBjakpsc3lhUzBmWnUtVVhtNjBXT25IOS1TZVhxeWs?oc=5",
       "is_relevant": true,
       "relevance_score": 80,
       "classification_mode": "multilingual_lexicon",
@@ -15702,8 +15900,7 @@
       "is_translated_en": false,
       "title_pt": "Poland moves to ban disposable vapes",
       "summary_en": "Poland moves to ban disposable vapes polskieradio.pl",
-      "summary_pt": "Poland moves to ban disposable vapes polskieradio.pl",
-      "verification_status": "unverified_media_signal"
+      "summary_pt": "Poland moves to ban disposable vapes polskieradio.pl"
     },
     {
       "scout_type": "country_targeted",
@@ -15958,7 +16155,7 @@
       "snippet_original": "Poland to ban “characterising flavours” in heated tobacco sticks from Jan. 18, 2026 2Firsts",
       "source": "2Firsts",
       "source_url": "https://www.2firsts.com",
-      "published_date": "2026-01-20",
+      "published_date": "2026-01-18",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNE10d0xpR1pJTGd4U2JuVllJU2o3enZvMWdmLTYzUGplczlvakdhOUk1NThhTEV6UXdvdHBMdGhHcnE2VS1vV1N0UDNfblY5SFRMcmhHb1YtOTY0ckVYeFFXTXN0V1lZUmNmbkdQbDdoOElKSU92X1RhM0Foc044VG9lajJFd21fakNIaUdmeXJKWkhZd1BSM0FhWGk3NzlVTGNZQTJhc0E5LVZZ?oc=5",
       "is_relevant": true,
       "relevance_score": 80,
@@ -15979,8 +16176,7 @@
       "is_translated_en": false,
       "title_pt": "Poland to ban “characterising flavours” in heated tobacco sticks from Jan. 18, 2026",
       "summary_en": "Poland to ban “characterising flavours” in heated tobacco sticks from Jan. 18, 2026 2Firsts",
-      "summary_pt": "Poland to ban “characterising flavours” in heated tobacco sticks from Jan. 18, 2026 2Firsts",
-      "verification_status": "unverified_media_signal"
+      "summary_pt": "Poland to ban “characterising flavours” in heated tobacco sticks from Jan. 18, 2026 2Firsts"
     },
     {
       "language_code": "ru",
@@ -16260,8 +16456,7 @@
       "is_translated_en": false,
       "title_pt": "Polish Government Plans Ban on Flavoured Nicotine Pouches and Disposable E-Cigarettes",
       "summary_en": "Polish Government Plans Ban on Flavoured Nicotine Pouches and Disposable E-Cigarettes 2Firsts",
-      "summary_pt": "Polish Government Plans Ban on Flavoured Nicotine Pouches and Disposable E-Cigarettes 2Firsts",
-      "verification_status": "unverified_media_signal"
+      "summary_pt": "Polish Government Plans Ban on Flavoured Nicotine Pouches and Disposable E-Cigarettes 2Firsts"
     },
     {
       "scout_type": "country_targeted",
@@ -17180,8 +17375,7 @@
       "is_translated_en": false,
       "title_pt": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine",
       "summary_en": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine Génération sans tabac",
-      "summary_pt": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine Génération sans tabac",
-      "verification_status": "unverified_media_signal"
+      "summary_pt": "Hong Kong renforce sa législation sur le tabac et les produits à la nicotine Génération sans tabac"
     },
     {
       "language_code": "hi",
@@ -17217,8 +17411,7 @@
       "is_translated_en": true,
       "title_pt": "हरियाणा में गुटखा, पान मसाला और तंबाकू पर प्रतिबंध बढ़ा, उत्पाद किसी भी नाम से नहीं बेचे जा सकेंगे",
       "summary_en": "हरियाणा में गुटखा, पान मसाला और तंबाकू पर प्रतिबंध बढ़ा, उत्पाद किसी भी नाम से नहीं बेचे जा सकेंगे Jagran",
-      "summary_pt": "हरियाणा में गुटखा, पान मसाला और तंबाकू पर प्रतिबंध बढ़ा, उत्पाद किसी भी नाम से नहीं बेचे जा सकेंगे Jagran",
-      "verification_status": "unverified_media_signal"
+      "summary_pt": "हरियाणा में गुटखा, पान मसाला और तंबाकू पर प्रतिबंध बढ़ा, उत्पाद किसी भी नाम से नहीं बेचे जा सकेंगे Jagran"
     },
     {
       "language_code": "ja",
@@ -17370,6 +17563,44 @@
       "title_pt": "Wafungua kesi mahakamani wakitaka serikali idhibiti tumbaku kunusuru afya",
       "summary_en": "KATIKA hatua ya kihistoria ya kutetea afya za Watanzania na kulinda mazingira, kundi la wanaharakati wanne limefungua kesi ya kikatiba Mahakama Kuu Masjala Kuu ya Dodoma, likitaka serikali ichukue ...",
       "summary_pt": "KATIKA hatua ya kihistoria ya kutetea afya za Watanzania na kulinda mazingira, kundi la wanaharakati wanne limefungua kesi ya kikatiba Mahakama Kuu Masjala Kuu ya Dodoma, likitaka serikali ichukue ..."
+    },
+    {
+      "language_code": "th",
+      "language_name_en": "Thai",
+      "language_name_pt": "Tailandês",
+      "language_native": "ไทย",
+      "who_regions": [
+        "SEAR"
+      ],
+      "query_used": "บุหรี่ไฟฟ้า สารแต่งกลิ่น นิโคติน ควบคุม",
+      "title_original": "🚭ปัจจุบันคนจํานวนไม่น้อยยังมีความเข้าใจคลาดเคลื่อนว่าบุหรี่ไฟฟ้าไม่เป็นอันตราย โดยเชื่อว่า “ควัน”💨 หรือ ”ละอองไอ”…",
+      "snippet_original": "🚭ปัจจุบันคนจำนวนไม่น้อยยังมีความเข้าใจคลาดเคลื่อนว่าบุหรี่ไฟฟ้าไม่เป็นอันตราย โดยเชื่อว่า “ควัน”💨 หรือ ”ละอองไอ” จากบุหรี่ไฟฟ้าเป็นเพียงไอน้ำที่มีกลิ่นหอมจากสารปรุงแต่งเท่านั้น🍭 . 🚬แท้ที่จริงแล้ว ควันบุหรี่ และ ละอองไอจากบุหรี่ไฟฟ้า ยังมี “สารบิวตาไดอีน (Butadiene)” ซึ่งเกิดจากการเผาไหม้ของบุหรี่และการให้ความร้อนกับน้ำ",
+      "source": "Facebook",
+      "source_url": "https://www.facebook.com",
+      "published_date": "2025-07-25",
+      "url": "https://news.google.com/rss/articles/CBMiqAhBVV95cUxQYk9mNFFtY1lRakY1T1lOTjF2WGo5S2dQdUw5TWNiNWlySk5FMnhoV2x3WXVIY19rU09faEFGaE1CdnVtM1RsUjdONDMyWmx4SU5xVU5KTVFVQzNPZlhKWk9mcEF0UHlyUGlxc1ROekw0OWNvZzVIaVdNTVdpRHp5M2pxOHFWUnRjZkF4dGwxVlhzVjNIMHlxRGN6OXJmN0FCeS13WkNtbnd1c2RGZTVYaGZVVk1HMWZGLWtVZXhPdVlPVElOSkQyRENvM2NlcFBIQlFwQndJaV82Z2lxMU0xZklzYk8tVVQyTElQV1Zhd2VtU0MzSlFNTllkTlBXMWVIM28tdmRna3VJeFFfRTF4SWhvRTJFZmhYODJNaE1TWC1XSGVDY1lPX0QtSnZqQjVOM0Z0NWpBM2MyV204R1pTMFBtQVZiQTZSS1Z1VUFnaGYyLWRQaDItbTV2QURqZHZuUDZ0cjczaTdfSlZGZGtfZzl1TkdHX3hrcjhpdkFuaWcxc0R3R3JDQlQ4QnJtSGRLNXFTRy1OM3RQRUJ0UkVrbnRzMGtENVZWa0Z0YUlTSGJNUWh2QVZ2ckpmTUdKTmJtVnRHSER0QndOaUcyVnVkeGZQeG9GREN1dUhBZzlsZnFtX18yVXo5SlAtR0Q2RUVoWkRFM1RxdExQY0VjZ09DM0xJbENIQlRadTEzU01SbDlmNE5fbEZqUnRoazQ3WEc2aWxqVXdacXVHMG1RS013X3RTMHlFaTJRS0ctUHVnLW14N19RRFZ1LWtNX0RacVlHNTBLSGNWRGFaWHNRcExwWFhwbW94RTJ5ZHZNajRHYm12b1NpXy1PYURZQ0tQcFFJMjEyRFNLLTBYRlpHeTlGOFpBV0RhZVRNdngxYkVSZmRMTjRiZERlMFZqNGdzMjFVcTN0TVlpMDRPSnhTckxEUzBDbndBZndiTkRiNHdvdXFUbVQ2aDY2LVJ1Z21jTUxPZG9ZMURPS1NjQ3hpWG1OZExwRkpxT2xSRC1DMURxeG5KMENCNFY0RzBOVnhndUttZmNmdjF6bFF5dW5IYm5qeFVKTEhxdzlNUW16YVFfbmJpMTZyUHFCS1g1QVFNelFuZ0dLaE5tYzh5NTF1SnpUdlE5NlNnblhiTHBreENLZUVfWnVUNWVaQUkxRmlzbHV0c25PZndDZnN6OUZlUG5KNVBfRE5WWmRmenFxV0xTQWViMzZWSHVNRHV1RlNUZ1Nkd0x6ZlJCUFhpekRhX1dzZ1g3S0g4UG9wdC00a3hoZkhTVHV2UlI3SFNYc0VVRDUyS1FiZ3gyQ1FQeFZ5OG14RFZSUGlKTEx6NTZYV3R2NGJyYzhkTUFpdkwzdko3M2J3UXJPVUFfY2wtYkxBTmc2NWdkTGVxODJjZDc5ZmVXWDVLRkpXcGoyMg?oc=5",
+      "is_relevant": true,
+      "relevance_score": 70,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": null,
+      "country_name_en": "Global / Regional",
+      "country_name_pt": "Global / Regional",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "none",
+      "products": [
+        "cigarettes",
+        "cigars",
+        "e_cigarettes_nicotine"
+      ],
+      "regulatory_stage": "enforcement_update",
+      "baseline_delta": "regional_watch",
+      "title_en": "🚭Currently, a significant number of people still hold the misconception that e-cigarettes are harmless, believing that the \"smoke\"💨 or \"vapor\" from e-cigarettes is…",
+      "is_translated_en": true,
+      "title_pt": "🚭ปัจจุบันคนจํานวนไม่น้อยยังมีความเข้าใจคลาดเคลื่อนว่าบุหรี่ไฟฟ้าไม่เป็นอันตราย โดยเชื่อว่า “ควัน”💨 หรือ ”ละอองไอ”…",
+      "summary_en": "🚭ปัจจุบันคนจำนวนไม่น้อยยังมีความเข้าใจคลาดเคลื่อนว่าบุหรี่ไฟฟ้าไม่เป็นอันตราย โดยเชื่อว่า “ควัน”💨 หรือ ”ละอองไอ” จากบุหรี่ไฟฟ้าเป็นเพียงไอน้ำที่มีกลิ่นหอมจากสารปรุงแต่งเท่านั้น🍭 . 🚬แท้ที่จริงแล้ว ควันบุหรี่ และ ละอองไอจากบุหรี่ไฟฟ้า ยังมี “สารบิวตาไดอีน (Butadiene)” ซึ่งเกิดจากการเผาไหม้ของบุหรี่และการให้ความร้อนกับน้ำ",
+      "summary_pt": "🚭ปัจจุบันคนจำนวนไม่น้อยยังมีความเข้าใจคลาดเคลื่อนว่าบุหรี่ไฟฟ้าไม่เป็นอันตราย โดยเชื่อว่า “ควัน”💨 หรือ ”ละอองไอ” จากบุหรี่ไฟฟ้าเป็นเพียงไอน้ำที่มีกลิ่นหอมจากสารปรุงแต่งเท่านั้น🍭 . 🚬แท้ที่จริงแล้ว ควันบุหรี่ และ ละอองไอจากบุหรี่ไฟฟ้า ยังมี “สารบิวตาไดอีน (Butadiene)” ซึ่งเกิดจากการเผาไหม้ของบุหรี่และการให้ความร้อนกับน้ำ"
     },
     {
       "scout_type": "country_targeted",
@@ -17570,6 +17801,44 @@
       "summary_en": "Ароматизаторы для электронных сигарет собираются запретить с 2026 года | Новости ГАРАНТ",
       "summary_pt": "Ароматизаторы для электронных сигарет собираются запретить с 2026 года | Новости ГАРАНТ",
       "verification_status": "unverified_media_signal"
+    },
+    {
+      "language_code": "ru",
+      "language_name_en": "Russian",
+      "language_name_pt": "Russo",
+      "language_native": "Русский",
+      "who_regions": [
+        "EUR"
+      ],
+      "query_used": "запрет ментоловых сигарет добавки табак закон",
+      "title_original": "От сигарет с ментолом до кальяна: в Израиле готовят тотальный запрет на табак с ароматом",
+      "snippet_original": "От сигарет с ментолом до кальяна: в Израиле готовят тотальный запрет на табак с ароматом Vesty.co.il",
+      "source": "Vesty.co.il",
+      "source_url": "https://www.vesty.co.il",
+      "published_date": "2025-07-07",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jV1pqb1dJeURGdzNyNWJGbkVLX0hHWTNjM2tlTEpXOUM0ZzExV1lScjdJWXZVdzZ1NjVHQWcyYmVtUTlOR2JzUFVfVHRkQnp6a1hITDdBbUtqOGs?oc=5",
+      "is_relevant": true,
+      "relevance_score": 90,
+      "classification_mode": "multilingual_lexicon",
+      "country_iso3": "ISR",
+      "country_name_en": "Israel",
+      "country_name_pt": "Israel",
+      "policy_categories": [
+        "design_sensorial"
+      ],
+      "menthol_signal": "banned",
+      "products": [
+        "cigarettes",
+        "cigars",
+        "shisha"
+      ],
+      "regulatory_stage": "enacted_in_force",
+      "baseline_delta": "potential_new_jurisdiction",
+      "title_en": "From menthol cigarettes to hookahs: Israel is preparing a total ban on flavored tobacco.",
+      "is_translated_en": true,
+      "title_pt": "От сигарет с ментолом до кальяна: в Израиле готовят тотальный запрет на табак с ароматом",
+      "summary_en": "От сигарет с ментолом до кальяна: в Израиле готовят тотальный запрет на табак с ароматом Vesty.co.il",
+      "summary_pt": "От сигарет с ментолом до кальяна: в Израиле готовят тотальный запрет на табак с ароматом Vesty.co.il"
     },
     {
       "scout_type": "country_targeted",
