@@ -1,15 +1,1129 @@
 {
   "metadata": {
-    "generated_at_utc": "2026-12-02T00:00:27Z",
-    "baseline_date": "2026-12-01",
-    "since_date": "2026-12-01",
+    "generated_at_utc": "2026-12-28T19:29:34Z",
+    "baseline_date": "2026-12-02",
+    "since_date": "2026-12-02",
     "min_score": 65,
-    "llm_synthesis_used": false,
+    "llm_synthesis_used": true,
     "draft_applied_isos": [],
-    "proposals_count": 0,
-    "mapped_updates_count": 0,
-    "new_jurisdictions_count": 0,
-    "confidence_counts": {}
+    "proposals_count": 19,
+    "mapped_updates_count": 14,
+    "new_jurisdictions_count": 5,
+    "confidence_counts": {
+      "high": 7,
+      "medium": 6,
+      "low": 6
+    }
   },
-  "proposals": []
+  "proposals": [
+    {
+      "iso3": "USA",
+      "country_name_en": "United States of America",
+      "country_name_pt": "Estados Unidos da América",
+      "proposal_type": "mapped_update",
+      "confidence": "high",
+      "latest_evidence_date": "2026-12-27",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "partial_or_product_specific",
+        "last_update_year": 2026,
+        "has_2025_2026_update": true,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": true,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": false,
+          "health_concerns_detail": "",
+          "health_concerns_detail_pt": "",
+          "primary_category": "sales_and_design_sensorial"
+        }
+      },
+      "detected_stages": [
+        "litigation_challenge",
+        "enacted_in_force",
+        "reversed_repealed",
+        "enforcement_update",
+        "proposed_bill",
+        "enacted_pending"
+      ],
+      "detected_menthol_signals": [
+        "banned",
+        "mentioned"
+      ],
+      "detected_categories": [
+        "design_sensorial",
+        "sales_ban"
+      ],
+      "suggested_review_actions_en": [
+        "Check whether active ban was repealed, withdrawn, or modified.",
+        "Verify court injunction or constitutional challenge status.",
+        "Track bill progression or subnational adoption status.",
+        "Verify whether menthol status or exemptions changed."
+      ],
+      "suggested_review_actions_pt": [
+        "Verificar se a norma vigente foi revogada, retirada ou alterada.",
+        "Verificar eventual decisão judicial, liminar ou contestação ativa.",
+        "Acompanhar tramitação do projeto ou adoção subnacional.",
+        "Conferir se houve mudança no status ou nas exceções do mentol."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-27, NewsBreak: Local News & Alerts): Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-27, NewsBreak: Local News & Alerts): Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-27",
+          "language": "en",
+          "title_en": "Ohio Supreme Court Overhauls ‘Home Rule’ Precedent in Flavored Tobacco Dispute",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaDBrR1VtU0dxWXhhRE5wVi1tdzJNX0YzbHhkMG5lY2lVOFdNZEQ5ODBDMURkV1dqRGVHSkV0eWFhQmMyNFc0VXZPRzBVdFNENFd2RmRSeE5UTGFPcmdaZm1pNHIzdkNLc3lYc3doT0pZMDdMN0xaTndMd3NCOVQ0TElTM05WSDhSS05sS1NCVkpaLWhYVVNDamJpaVo3UDdSNDdRaWk3ZGJBQUIwdDVwdXduM3ZRMDdfa2RGVC1BRmVWdkEyRnFtdWJJeXZzcUMwUkNQaXJmNzg?oc=5",
+          "regulatory_stage": "litigation_challenge",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-23",
+          "language": "en",
+          "title_en": "Buffalo Menthol Ban Push Stalls in Council, Advocates Vow to Keep Fighting",
+          "source": "Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUR6SjV5TWFCdnpBYUFhSll0TFQzdVpXN3RLYkNTdlI0aTZqc0ZIMFBKRmFBVW1oR0w2dnBBbGV0T2F1VURzZlBKZ2tua1ozaWlSNURreTg4S2ktZHhubmdHT19vQ1BJc3V3VUNrdG1pTGJMbGswc1ZXbm1DZFA5eTJXVHJCOEFLZ0dzOHpncUxZSDhuQlliRk9WRlRFb093WkUzRXhn?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "banned",
+          "relevance_score": 90
+        },
+        {
+          "published_date": "2026-12-22",
+          "language": "en",
+          "title_en": "No Menthol Buffalo-Niagara Movement continues fight to ban flavored tobacco in Buffalo",
+          "source": "WKBW",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTF6Zy1mb1k1R29Zc3dGZWlsMW93R2ljWWxrYVR3R1BVTDBvbWRnQTM0NmIyQjRzczh5Z2ZkOWxjeWtfbUdYb0VaeENPZWZjaTVSYV9LNmprQ25JTGltVGcwMTdfeGo2VDFDcWVwSy1oaGhweFRZa2VMdmlrdVFWaFcxUER0aVFQUjBxY2ZzeE5Ydl91Q3Ewal94ckNUQzVhTnkzcXBENlQtQzFPR3M5cXc0NGRwRXpLOVhha1hxZ3NDSXcxeHNfM0dWOA?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "mentioned",
+          "relevance_score": 90
+        },
+        {
+          "published_date": "2026-12-21",
+          "language": "en",
+          "title_en": "What today's Ohio Supreme Court ruling means for the flavored tobacco ban in Columbus",
+          "source": "WSYX",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQ0hUMXE0NE9FSjF6c3ItZ1YtT2VKWVBxX2NtZm4wMjY5QWhNdW1wMW93SlpSVl9lWGJidm1JQUhQX0twWEVWZjFaSmhoeGxOWnFhanBTT2didWJ6RmpsR0dMYVhybmZVSGsya1A5eEZKdHNVZHNzQW5XRzVXajFaUmp0TG5VaFJvSDg1MGNrZ2NZaDVucjBjaUpBcHFuVk84c3dLam5sQThfelZCYkR4ZWZSVTIwb092c2MtQlR2dWQzWG5jV25LdFBselBfdzhMUld5WjRpX3JaZ0V2eG9HZE1WanlQVUZadWVpVkZSLXhOaC03bXhicU9zMlZaNXBj?oc=5",
+          "regulatory_stage": "litigation_challenge",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-21",
+          "language": "en",
+          "title_en": "60 Minutes Transcript: Investigating the FDA's sharp reversal on flavored vape restrictions",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0tJNHIzWFEtd013RmJDU3NpNkVadWJEZll2RUtNQWZCcGtRNzZvLXdfNVNGZmR0WlpfRGZrR3d5RUxsNjdlajhzNEo2NW1HUHI1YzZvelZxSG5CVlNiQ2lwVEdoQldpT191cnA4RmhNZk5La19YZG1oTzVfNkRoMlpWUVRKS2M0T2VBSVNteHhod2tXYTJqcFZEYWRWM0Q3RVVYNzBsaUJvdk5KV1F1cjd2bUlEQQ?oc=5",
+          "regulatory_stage": "reversed_repealed",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "IRL",
+      "country_name_en": "Ireland",
+      "country_name_pt": "Irlanda",
+      "proposal_type": "mapped_update",
+      "confidence": "high",
+      "latest_evidence_date": "2026-12-26",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2026,
+        "has_2025_2026_update": true,
+        "taxonomy_2024": {
+          "packaging_labelling": true,
+          "sales_ban": false,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR and nicotine uptake",
+          "health_concerns_detail_pt": "CMR e absorção de nicotina",
+          "primary_category": "design_sensorial_and_health"
+        }
+      },
+      "detected_stages": [
+        "enacted_pending",
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial",
+        "sales_ban"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-26, Ecigclick): Ireland to Ban Disposable Vapes in January 2027",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-26, Ecigclick): Ireland to Ban Disposable Vapes in January 2027",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-26",
+          "language": "en",
+          "title_en": "Ireland to Ban Disposable Vapes in January 2027",
+          "source": "Ecigclick",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd3lFNTZCc3VpcHBkZ003UF8yWE15N3NBUE9xVUdhalpBaFFrQXVnV3kwbi1kRFBVMkJyaG41NTc3OGs5amdlTFp3WjQ3Z2I5VGhTMUw2UktlUVViQVVJNEFTRzJTcTZyRWt5cEp2cEN3cDlHdDRKTTZNRUxoX09lWnNn?oc=5",
+          "regulatory_stage": "enacted_pending",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-22",
+          "language": "en",
+          "title_en": "Northern Ireland moves towards smoke-free generation with new tobacco sales ban",
+          "source": "www.armaghnow.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUm9VdFRSQ056Y0JoOUU3Y0JtYVJRSWNPdTNzTTgzbWY2cDBMcU0zYkZ2bWxvSnhuaExjckxNVVJlZjlDbUl3d1NhWTNRRXJWRnYtT3JOX2VPVDJvOVlUejRQUWhNeUp3NEFaekwtV2dPWV9wQlZZbUd3bUVXSXF3M2lBemdLNEZEQjBRT0FIU0hmNmJ2ek5vdTFEcnlLRkRM?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 65
+        },
+        {
+          "published_date": "2026-12-18",
+          "language": "en",
+          "title_en": "Ireland Bans Nicotine Sales to Under-18s",
+          "source": "Tobacco Reporter",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdW1zVGM5WjhJbmtCeTU5YVRMUE5GS19pT2o2NGdiUVdkckVyQXNSUS0xbk5DWkhYU29rV1RYSko4SjNJcmstQ0ptcUhJa3V5eGRIeGNNV29sNGwyRElzT25mRUNIQjV1ZXRFMlYyX0NVOGljRnROeEdyNGhoVl9majFYNF8zZDA?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "BHR",
+      "country_name_en": "Bahrain",
+      "country_name_pt": "Bahrein",
+      "proposal_type": "mapped_update",
+      "confidence": "high",
+      "latest_evidence_date": "2026-12-21",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "exempted",
+        "last_update_year": 2014,
+        "has_2025_2026_update": false,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": false,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR / toxic compounds (GSO 2390 positive list)",
+          "health_concerns_detail_pt": "Compostos CMR / tóxicos (lista positiva GSO 2390)",
+          "primary_category": "design_health_only"
+        }
+      },
+      "detected_stages": [
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-21, Tobacco Reporter): Bahraini MP Calls for Vape Ban",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-21, Tobacco Reporter): Bahraini MP Calls for Vape Ban",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-21",
+          "language": "en",
+          "title_en": "Bahraini MP Calls for Vape Ban",
+          "source": "Tobacco Reporter",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UNlIzWktoYXgxWl9tNnlQelc4dGJUMGJkNmVjRkNid2NCVS1zMi1EbjZDby1EWEpmblhWM0xLWmFnM0hyazZfN0tRdjRCUkltWUFsSmc1cEdxLWpOa25iZjVsLVlpSGVRWHVDTWYyQ05qTElJQUFrTmdn?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-20",
+          "language": "en",
+          "title_en": "Call for vape import ban after young man ends up in intensive care",
+          "source": "News of Bahrain",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ053clYxUF9JZEpLVW1aU0sxYU5LUGdrbGprMWVEeU51THJnRGlnb0JCQ09taFMzbEQ0YlBrOU5lNW1WaVdOR3VSQjB5NDFpUngwWHVlX3VnU3E0MTBpZHE0ZVlpOWU2QTQtb1JnREpvUTd6eEw1a2JUUjFDWGR1X1hkcGp2V0Y5NWZSbGt5YldSTkYxRzdSM0ZZcDM1TVdUWHN0enVUTVgtNm8?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "GBR",
+      "country_name_en": "United Kingdom",
+      "country_name_pt": "Reino Unido",
+      "proposal_type": "mapped_update",
+      "confidence": "high",
+      "latest_evidence_date": "2026-12-18",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2026,
+        "has_2025_2026_update": true,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR and nicotine uptake",
+          "health_concerns_detail_pt": "CMR e absorção de nicotina",
+          "primary_category": "design_sensorial_and_health"
+        }
+      },
+      "detected_stages": [
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-18, Tobacco Reporter): Vape Club Offers Retailer Guide as UK’s Generational Ban Nears",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-18, Tobacco Reporter): Vape Club Offers Retailer Guide as UK’s Generational Ban Nears",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-18",
+          "language": "en",
+          "title_en": "Vape Club Offers Retailer Guide as UK’s Generational Ban Nears",
+          "source": "Tobacco Reporter",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa29pMGh0b2hRZFlQNlFkMjV2QkVZZ0lQQjIwVkF3elR6U0wzbTk5aWEwbUNoanc0VTRTSWxzN2tsUUEwWDUzWVpOc3l5aUxZZ2VqT21fUjMtMWtmMzI3RDZKVTdSVGhVbTlsOFlqRGpIUDQ3R1VheTlVTUpxbzMyNnB3R3hoWnA1cy13MmNJNUItMllZRVE3NEFrRGZVcUZEaTk4?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-02",
+          "language": "en",
+          "title_en": "Big Tobacco ramps up UK nicotine pouch marketing ahead of ad ban",
+          "source": "Bermuda Broadcasting Company",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFFEZU1Jc0o0dkVubEo0TnRjVDQwRzJFUERtWV9nVEdkR0pZZzZMRHFYYlF5UnBIajRBTHlad2JaMEJyZjdYRk0ycTJVNmhlbHZoWms3ZFl3WVRRMjFJMlBtbnlweExDUUp5cFpNdFk4bFQ5enY2NjFhXy1oRUtubTBTZzJDdw?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "BRA",
+      "country_name_en": "Brazil",
+      "country_name_pt": "Brasil",
+      "proposal_type": "mapped_update",
+      "confidence": "high",
+      "latest_evidence_date": "2026-12-17",
+      "current_snapshot": {
+        "status": "in_force_litigation",
+        "menthol_status": "banned",
+        "last_update_year": 2026,
+        "has_2025_2026_update": true,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": false,
+          "design_functional": true,
+          "design_health_concerns": false,
+          "health_concerns_detail": "",
+          "health_concerns_detail_pt": "",
+          "primary_category": "design_functional"
+        }
+      },
+      "detected_stages": [
+        "litigation_challenge"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_functional",
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-17, O Cafezinho): The Attorney General's Office (AGU) defends an Anvisa resolution before the Federal Supreme Court (STF) that prohibits additives in cigarettes",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-17, O Cafezinho): The Attorney General's Office (AGU) defends an Anvisa resolution before the Federal Supreme Court (STF) that prohibits additives in cigarettes",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-17",
+          "language": "pt",
+          "title_en": "The Attorney General's Office (AGU) defends an Anvisa resolution before the Federal Supreme Court (STF) that prohibits additives in cigarettes",
+          "source": "O Cafezinho",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjc0a2NaNnpZVGtaelZHNGllZ215S1hOeHRpX19JdW9aZFZ0V2FndVU1am5LYnFSek1tejdicms2R3N3Q3A4VHUxV1dCQXdFcldnVVk4WV9qTkNRRnNzcTNmbVkwZGNRamtXdU42dnVfT0dEcXoyNU9Dc2Z6OWNCS3pJM2ZIUndEbG5EQWtMdjBZWFVLOXl6TnFudl9NcW1VbENmRGxGTk9qdnVsdkHSAbMBQVVfeXFMTVh3eTZrNVFjT1lCZ1d0eEI3dkptU0UwWmxIZWRNVFhMeFJlTzhHZFFEaS1HM3JhNmx1ckR3V1doeUgzenVWT20yRUM4SDlVUlNyUUd3UnVxV0N1akZSakExSm92dTNGbXNqT0lfWmo5RHdUOWl4M05OOEc4Y0Fzb2JwQjZ6Y3RVYl9pdlNZNEZUa1ljbGstazV2TUVlRGNhYjE3RjA5NjNLd3l6cHdheUN6bGM?oc=5",
+          "regulatory_stage": "litigation_challenge",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-16",
+          "language": "pt",
+          "title_en": "STF suspends judgment on cigarettes with additives for conciliation attempt",
+          "source": "Notícias STF",
+          "url": "https://noticias.stf.jus.br/postsnoticias/stf-suspende-julgamento-sobre-cigarros-com-aditivos-para-tentativa-de-conciliacao/",
+          "regulatory_stage": "litigation_challenge",
+          "menthol_signal": "none",
+          "relevance_score": 95
+        },
+        {
+          "published_date": "2026-12-16",
+          "language": "pt",
+          "title_en": "At the Supreme Court, a lawyer questions the settlement on cigarettes, and Toffoli responds: \"disloyalty\"",
+          "source": "Migalhas",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV2c3My1Gd1I4SzF2TVptM2VoUHZqRlZyS2xSSzhmSHBGeld1TU5nRTVEd013VzY2cjBWNW9TQktBSVp4ODlBcU1xdm9oU0NZb25BN0lGVVhFVEd6Z1ZyYk5zVDI0TnRfdzV3V3pTRzNON0NxdFN4cTdoTUc5TnU2X2pGS3dnY1QzQkJQeDZId2dkSGZNMjFqVXlTUm1jOTdtZl9vcEpOamlhSzdIbXU3dg?oc=5",
+          "regulatory_stage": "litigation_challenge",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "VNM",
+      "country_name_en": "Vietnam",
+      "country_name_pt": "Vietnã",
+      "proposal_type": "new_jurisdiction",
+      "confidence": "high",
+      "latest_evidence_date": "2026-12-14",
+      "current_snapshot": null,
+      "detected_stages": [
+        "enforcement_update",
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial",
+        "sales_ban"
+      ],
+      "suggested_review_actions_en": [
+        "Verify primary legislation text before adding jurisdiction to policies.json."
+      ],
+      "suggested_review_actions_pt": [
+        "Confirmar o texto legal primário antes de adicionar a jurisdição ao policies.json."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-14, Vietnam.vn): E-cigarettes: Which practices are strictly prohibited?",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-14, Vietnam.vn): E-cigarettes: Which practices are strictly prohibited?",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-14",
+          "language": "hi",
+          "title_en": "E-cigarettes: Which practices are strictly prohibited?",
+          "source": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtRDRLczVIMDJfTDg5OTViVzF3eUFEYWJkYTgybzdJYXhZbUdTMklyQXVWLXotNlRMREJFdzExR3UzV3hWdWowdWYwTGZBaGVwU2VXN3A3Mk9VTmN2bFNqbEExSFB5X2xTa0wwVFRhXzFTb00zYWotR05laWJRMHc?oc=5",
+          "regulatory_stage": "enforcement_update",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-07",
+          "language": "vi",
+          "title_en": "Tightening the management of tobacco products, banning the sale of tobacco in the online environment",
+          "source": "Báo Hànộimới",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ2xaaEpIRFhGcjJySXNmSTRqOFQtelRFQTRuREVWcTlqX3YxdU13QlVpeXdGdWZlb2ltdlNobzM0dGtaTkVFVHYybWxiMHJGWV94XzJJRVlZTXg0TnlWZXJNRnFvaGZ2NDdnMEJoYmszS2M3OXlSbVBBQ0t3d3BnRTZ2YUdPQzN0UVZqR2tjVW00dk9Ybmh3TjJIWnJiWnNoMGZiSDNFcGl2SEJn?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 65
+        }
+      ]
+    },
+    {
+      "iso3": "ESP",
+      "country_name_en": "Spain",
+      "country_name_pt": "Espanha",
+      "proposal_type": "mapped_update",
+      "confidence": "high",
+      "latest_evidence_date": "2026-12-10",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2026,
+        "has_2025_2026_update": true,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR (incl. heated products), nicotine uptake, caffeine, taurine, CBD; nicotine caps (4 mg/pouch; 5 mg/heated herbal unit; 20 mg/ml e-liquids)",
+          "health_concerns_detail_pt": "CMR (incl. produtos aquecidos), absorção de nicotina, cafeína, taurina, CBD; tetos de nicotina (4 mg/sachê; 5 mg/unidade de produtos herbais aquecidos; 20 mg/ml em e-líquidos)",
+          "primary_category": "design_sensorial_and_health"
+        }
+      },
+      "detected_stages": [
+        "enacted_in_force",
+        "enacted_pending"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial",
+        "sales_ban"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-10, Vaping360): Spain's flavor ban also applies to nicotine-free e-cigarettes.",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-10, Vaping360): Spain's flavor ban also applies to nicotine-free e-cigarettes.",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-10",
+          "language": "zh",
+          "title_en": "Spain's flavor ban also applies to nicotine-free e-cigarettes.",
+          "source": "Vaping360",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XSTIxY050WlVZbkV6WktNb1FWMDlXekZ2Ry1CT0ZBbi1yT3ZLSTloX2VERnA2NVFGNFBncmF2OW9Mdnlwd2Q2VzZfemJhU09SVU96UlE4V2ZhbXNhM1lKZHdIbFpiZGV1ZXhHWU5YUGJvaHpBemtJRHRaUDI?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-10",
+          "language": "es",
+          "title_en": "The ban on flavored vapes arrives in Spain to curb their use among teenagers",
+          "source": "Qué.es",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqYVFMTUVlbjlWZDRRQksyelFUT0F5dnN3ejcxRllmOUpWN3FyMFJDUjYzQWpEaXZlWkd0bnE5Ukdqa2hLZWZpcFAxdzZZdDhJNWlsMjhsUGFSaFdNN2ZyWEJka1hYTUtycmUyZVJpOHkzMFdybmpv?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-09",
+          "language": "es",
+          "title_en": "It's now official: The government is changing the rules and, starting in 2027, will ban the sale of flavored vapes throughout Spain.",
+          "source": "Mundo Deportivo",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY1RLUHQ1NXUxcTVlYk9KYnAxdTZPLUVPbm54NkQyT2JaTFZQWjREb1BGdjUtYVFNM05fN09LOFYxRjJ1bTZUUnlUel9FSkd6ckpGZzMzZkR3X083cFR4UTBrOFlMNmFaUmQweXBWWkV2dzJMeU8wVGdqNlJXRzFfR21QQVNQdGd3SHJ5ejdaS0NWSzNOeHd1cE1YSkNic3daTFhydEN2MEVQTVJzeDFrbE5iazlueHhVeFlYSXlzRHpoY1ZucDU2Y2IybTI2NGFrUDhzdTRfZVF4a1luNmJqMHB6cXJ5dnlPVGh2RHlLWXVtQdIB_wFBVV95cUxQd0ppZEwySEM5ZUVPcnNxcHhjbk9VSnZ6TkMxbTFKN24tYzk0Y3JHMnk5LW5MOFdDX0pkanEzRi1mU1VXUUt3VW5oOVRBZER6WURRcmhDYUNKa2owcURKTEoyUDEwdnVCbnZ5M21oRUM1OWpHU0lPWkl4NmVxa2xHdUtHVFBMOG9nZVY3NC1zeUJnN25QSDdwS2puMnYzajFNcndmTzBqX2hrRVZDTkZyb1A5SmVfQ0NWTzY1ZUNSLVZsYncyLWw4dU5YY2FUQnF4VkVWVGFpUEVwZWtOY0dSV2ExUU13eTEwbXRXN3NFa3pwOHhDMmFCZU80Q0Q4b00?oc=5",
+          "regulatory_stage": "enacted_pending",
+          "menthol_signal": "none",
+          "relevance_score": 90
+        },
+        {
+          "published_date": "2026-12-05",
+          "language": "es",
+          "title_en": "The ban on flavored vapes is worrying Córdoba's businesses: \"For other stores, it would mean closing down\"",
+          "source": "Cadena SER",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVGVrRjRodEl3THZ2bWJtT0MydFk3SFRLd2RPSFBVOW1fTUJHYTlzQk45ckctX1BIMUVXbE4wa1cwbTE1WkU0d0FLeEFkdVpZWDZ4S1k5aTE3TzFURVRuT3kyY3k2YXNmd0h5MDlTV0RZT3NGQ3lyUEJyTWJiQml2VjR5LUFHYUZieEcwNzFkcEZSdjd3c1ZoMlZfbjRZS0RZbHBFQnJQdk9mWjBhRE9VaGhFRDRYc0VKSDM4VHFueGZpWmFncENtY3VfdHhqcHluOUI5VXc2a0pVS2p0ZnI0Q0hPbUpoVldsU3pJWFVsaGtJWTJTdGR1ZURfZmdETC1IbVVfbVZ0MGbSAZwCQVVfeXFMTVpHTU1tNFRPRF9NVU5xSjhPWnptQ3BVbkRXbXNPZDVrOWhoeUJ1eVRocmdXaGY3NGlxMDZ6ZlRGY0lKcVFTeDJYTUdRNDFDN2R0SEs1WUpJZWluVDRaSENvTV9qa0prZ1F4Q1VCVzFLM1BUV2phNTB3eHRyMWxnVlIwX0tGc1NQaFlCRC1uODlNSDRYZDdnRGZPd3RPNFRzeHp6eFlCSUFJX1pxYm9RU3JSQnZES001eS1nSEVFbnR4QkFubjVGUWltSkpPcm51UkpSUF92UzVobEdHT1FwMTgzam96RGFfbHlkdTk5Qm85QmtqMDVDbzJSRXFOU1Y2V0JXVUdzemZfaW9nc1ZNR2RqMlV4Z3hCUF9tcUg?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-03",
+          "language": "es",
+          "title_en": "Goodbye to flavored vapes in Spain: The regulation banning fruity and sweet flavors comes into force...",
+          "source": "OkDiario",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWd2bzZlekVNWG1FQTF1STFwb1VBbi15eGxJSF9FVWVxTnRGWTZocVlEdHo2cGJoNnVPX3RwS1FZY0RWRUN4RUN2TFcyVk9fRVNzblRoaXhpMWstaWw3amQyY0VqX3RrWWo0VEp1R0k1QUFQNmtTQzRJQTRoWjdBS04xMUY1dzlzd3k1VlZsbjF3RXVnTnF6MG9fbWFqYmI4MWNGZlJsQTZFTDdlR1htQWY5UlJHcmxmMWVjc3E0dWXSAcYBQVVfeXFMTllhOERwMFkwWnFabnFHaWwxQ1BvaUFSeV8wd2s5cG5Cb1IwaXZ5Z01CbzNHcF9xSHcxaFVVNUk1X2xGU1B6RlFXcjE0WE1ERTFnMVJZdU94RVM5cGlCamFVdTlEcmJCYzRwel9JSDVXR21wbXUybWRiSVNHcHRFTENWWjB6UTZvVHpObjVCX29ua3ZYcE40azFodTE0NFNTd1pwaDEwTU94N1RuQWtZWXVqRG8xRnQwSUVTS1ZNaTRSeVlHRklB?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "CYP",
+      "country_name_en": "Cyprus",
+      "country_name_pt": "Chipre",
+      "proposal_type": "mapped_update",
+      "confidence": "medium",
+      "latest_evidence_date": "2026-12-28",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2022,
+        "has_2025_2026_update": false,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR and nicotine uptake",
+          "health_concerns_detail_pt": "CMR e absorção de nicotina",
+          "primary_category": "design_sensorial_and_health"
+        }
+      },
+      "detected_stages": [
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-28, Cyprus Mail): Cyprus nicotine pouches law: the rules importers are still waiting for",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-28, Cyprus Mail): Cyprus nicotine pouches law: the rules importers are still waiting for",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-28",
+          "language": "en",
+          "title_en": "Cyprus nicotine pouches law: the rules importers are still waiting for",
+          "source": "Cyprus Mail",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmhyQUNqNlRjcjJsVUZWMkpGZFFWaExuRm9vbHNPWDlkZnh5R04xTjZmcUFxQ1lqR0ZqYVFBb2J5dXZ3T3B2czdfdjRVbFJFZWhFcVliLXM2b1IxOVc4Y012WUJPOGVxVkxPdkhjQTB4eUk2RDFQeE9uamhDOHRMUGRYdngyTUt1bVlwaTYyN095N191cWlyMzdjQkQ1QU9oZmo2ek5WNA?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "SWE",
+      "country_name_en": "Sweden",
+      "country_name_pt": "Suécia",
+      "proposal_type": "mapped_update",
+      "confidence": "medium",
+      "latest_evidence_date": "2026-12-20",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2022,
+        "has_2025_2026_update": false,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR and nicotine uptake",
+          "health_concerns_detail_pt": "CMR e absorção de nicotina",
+          "primary_category": "design_sensorial_and_health"
+        }
+      },
+      "detected_stages": [
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [
+        "mentioned"
+      ],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-20, Tobaksfakta): JTI continued to sell menthol cigarettes despite the ban.",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-20, Tobaksfakta): JTI continued to sell menthol cigarettes despite the ban.",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-20",
+          "language": "ar",
+          "title_en": "JTI continued to sell menthol cigarettes despite the ban.",
+          "source": "Tobaksfakta",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWZWRWJBcHh1MmtZREFIdjJ2clI3NHBzZkJWcGVEby1vMnozSkVhZHp1czRzNmZ4aUNnZWt3OWhmY2RXNUNmWlljbm9XX3N5ajhXS0JMRmdCdUFDSXhQTV9hMVNLMmVPZk1FcHBOTTZ4aTF6TjQyVlA4RDVLSTFCNjhaMXB4QQ?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "mentioned",
+          "relevance_score": 90
+        }
+      ]
+    },
+    {
+      "iso3": "ITA",
+      "country_name_en": "Italy",
+      "country_name_pt": "Itália",
+      "proposal_type": "mapped_update",
+      "confidence": "medium",
+      "latest_evidence_date": "2026-12-14",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2022,
+        "has_2025_2026_update": false,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR and nicotine uptake",
+          "health_concerns_detail_pt": "CMR e absorção de nicotina",
+          "primary_category": "design_sensorial_and_health"
+        }
+      },
+      "detected_stages": [
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "sales_ban",
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-14, Change.org): Petition · No to the ban on the online sale of e-cigarette flavorings. - Italy",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-14, Change.org): Petition · No to the ban on the online sale of e-cigarette flavorings. - Italy",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-14",
+          "language": "it",
+          "title_en": "Petition · No to the ban on the online sale of e-cigarette flavorings. - Italy",
+          "source": "Change.org",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONXpKWWRqMFd2bmxWelIwVGM4RWg5Q2pqNDdUdDdDNXB0Y1cxQnJzQVgyb1ROMjRGOUdETU9Va3FQQmRIUUNELWZCY2RTUlJoNzFqckNBeGR0ZFRrM2lqbkNjOHJqNE1FRjgtUkxDZjItY3ZXTm1ocER1dHBhT0tlMl9qSEMtaTR1bkxtbzVPejNXVHV0M21veHRITQ?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 90
+        }
+      ]
+    },
+    {
+      "iso3": "CAN",
+      "country_name_en": "Canada",
+      "country_name_pt": "Canadá",
+      "proposal_type": "mapped_update",
+      "confidence": "medium",
+      "latest_evidence_date": "2026-12-12",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2026,
+        "has_2025_2026_update": true,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": true,
+          "design_sensorial": false,
+          "design_functional": true,
+          "design_health_concerns": false,
+          "health_concerns_detail": "",
+          "health_concerns_detail_pt": "",
+          "primary_category": "sales_and_design_functional"
+        }
+      },
+      "detected_stages": [
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-12, Bioengineer.org): Quebec Flavour Ban Shows No Significant Short-Term Vaping Differences",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-12, Bioengineer.org): Quebec Flavour Ban Shows No Significant Short-Term Vaping Differences",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-12",
+          "language": "en",
+          "title_en": "Quebec Flavour Ban Shows No Significant Short-Term Vaping Differences",
+          "source": "Bioengineer.org",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc1luLTBCdUtSWHhYeUxoM1hmT0VqOVhPWTA2YjhxblViNC10U1pfOVNwbC00OTA4MzJZZDBUZk5sNG41LWRLbFZFVDlEUThaYkdXSTZSUzlyTjA1a0lxLUxVcTJBb2JjNDlURFJJRkhuNXRJcXV3MnJhbldZNUhpV19YWUg3NXBaUGtfbXV2X3hmNE9aRkQyX2tR?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "ALB",
+      "country_name_en": "Albania",
+      "country_name_pt": "Albânia",
+      "proposal_type": "mapped_update",
+      "confidence": "medium",
+      "latest_evidence_date": "2026-12-08",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2019,
+        "has_2025_2026_update": false,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": false,
+          "health_concerns_detail": "",
+          "health_concerns_detail_pt": "",
+          "primary_category": "design_sensorial"
+        }
+      },
+      "detected_stages": [
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-08, Politiko.al): EU towards new rules on tobacco and nicotine: What awaits Albania?",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-08, Politiko.al): EU towards new rules on tobacco and nicotine: What awaits Albania?",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-08",
+          "language": "en",
+          "title_en": "EU towards new rules on tobacco and nicotine: What awaits Albania?",
+          "source": "Politiko.al",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUp6WHBXNjZKcGdrQUMwQjd4dTVrSEFVUmRsSkZuTDJHdFNaY055TkhEUjZfS1lkS1NFS1ZPcmdpUTRFUDk2Z3drY0Qta0Q4UUw0NGZkcndaUGdxeXZnWF9RYVBkOUJuRzA1ZmV2ak9QRng3RC01YUp5ZXktYWlleFhwR09XaVVVa3BlOFFxME5FUXlHbllVTG5scmZPX3NUUVBxZEhBd2lQeS1lWXF1TkxrRmJMdk0?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "IND",
+      "country_name_en": "India",
+      "country_name_pt": "Índia",
+      "proposal_type": "new_jurisdiction",
+      "confidence": "medium",
+      "latest_evidence_date": "2026-12-05",
+      "current_snapshot": null,
+      "detected_stages": [
+        "enacted_in_force"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Verify primary legislation text before adding jurisdiction to policies.json."
+      ],
+      "suggested_review_actions_pt": [
+        "Confirmar o texto legal primário antes de adicionar a jurisdição ao policies.json."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-05, Hindustan Times): Gutkha-Pan Masala: A major step! Gutkha is banned in this state, and pan masala containing tobacco cannot be sold | Hindustan Times Bangla",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-05, Hindustan Times): Gutkha-Pan Masala: A major step! Gutkha is banned in this state, and pan masala containing tobacco cannot be sold | Hindustan Times Bangla",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-05",
+          "language": "bn",
+          "title_en": "Gutkha-Pan Masala: A major step! Gutkha is banned in this state, and pan masala containing tobacco cannot be sold | Hindustan Times Bangla",
+          "source": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb3ZhNFM3SFJqaXBqOWI3ZDhEbjZTZHZVajNvbXZTZVFmdEZtajZoRXZpU0xjM1E3Vldtb1hpSlRCN1ZIeUJULXlRd2U2VnJkZVBTV3VFOVphMkFTM0ZBTE8yaHMta1drNWM0OUNfN1NJZzVTdUhGcnhsSlJ3ZENZQnZ0M1ZaOFd3U2ZORk80enNIc2w0bURTQ2lyeXAyTElScDBlZEY3bkhUMmNJaFpMUjdxQUwzSzZiQ3pmb3ZoTExfczVFbnVib2R1aDU3djV5YmhndXBLRHJiT0pIUlJoOGZTanjSAeoBQVVfeXFMUHRPOFAyWXU3bzc4Nk9iRkVTRDJkd0RaNU11OFVhOVBEU2RjcWRiNnhRWHJ5MmNqM1k5Q19BQTZwVFpRTVBnTDhGSGFkNUlES1FZNXdXaW1Sa0tlamlBV0MwSENMemhlSkgwc0ZnN3FPemF5b21QWXhveHVyMFVhQTVJaWN4Y0cxRTAwaldWaWNZLWRnSFUyaU5fRjQteTVsMkMyTldxUkNMcG5DSE51Ym9jM0hCM1JCSms2cjAyUkt0XzRwTDktTUh5amNHMUUxcXk3dVZfWktIenJfTHFPMm0xLVlWQTFSUjBB?oc=5",
+          "regulatory_stage": "enacted_in_force",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "LVA",
+      "country_name_en": "Latvia",
+      "country_name_pt": "Letônia",
+      "proposal_type": "mapped_update",
+      "confidence": "low",
+      "latest_evidence_date": "2026-12-26",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2025,
+        "has_2025_2026_update": true,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR and nicotine uptake",
+          "health_concerns_detail_pt": "CMR e absorção de nicotina",
+          "primary_category": "design_sensorial_and_health"
+        }
+      },
+      "detected_stages": [
+        "enforcement_update"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Review recent enforcement/regulatory update against 2026 baseline summary."
+      ],
+      "suggested_review_actions_pt": [
+        "Conferir atualização regulatória recente em comparação à base de 2026."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-26, Otkrito.lv): Latvia may ease restrictions on vape flavorings. How much will this contribute to the budget?",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-26, Otkrito.lv): Latvia may ease restrictions on vape flavorings. How much will this contribute to the budget?",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-26",
+          "language": "ru",
+          "title_en": "Latvia may ease restrictions on vape flavorings. How much will this contribute to the budget?",
+          "source": "Otkrito.lv",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOXVGN0JfVHN6cjdlUXQ0bEliVHBPTVNXa0lVd2hpVjlRRWRYTGRpMjlGTXdYR2JfTEc5bVVJWXo5QmdMR1htNWhXQTRrQnE0bzFkVVZra3dzWm8waDA5cjhTUHhSdEJnTUFVWlE5dzRqaHp3Z3NVanlHU200MkRnVVB6WFN4ZzEza0xscmVEeDdqN0h1UDRybDB5VFNTYVQtS0dOV2V0ekRLM0dVSU5FbldnVTRaMzVFSG5jZ0lfbFB1SVE2bWpwUFprWGVYWU9lTjZVRUV3?oc=5",
+          "regulatory_stage": "enforcement_update",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "LKA",
+      "country_name_en": "Sri Lanka",
+      "country_name_pt": "Sri Lanka",
+      "proposal_type": "mapped_update",
+      "confidence": "low",
+      "latest_evidence_date": "2026-12-20",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2016,
+        "has_2025_2026_update": false,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": false,
+          "health_concerns_detail": "",
+          "health_concerns_detail_pt": "",
+          "primary_category": "design_sensorial"
+        }
+      },
+      "detected_stages": [
+        "proposed_bill"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Track bill progression or subnational adoption status."
+      ],
+      "suggested_review_actions_pt": [
+        "Acompanhar tramitação do projeto ou adoção subnacional."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-20, The Sunday Times, Sri Lanka): Principle of cost reflectivity for electricity bills and fuel prices but not for economic consequences of tobacco and alcohol",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-20, The Sunday Times, Sri Lanka): Principle of cost reflectivity for electricity bills and fuel prices but not for economic consequences of tobacco and alcohol",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-20",
+          "language": "en",
+          "title_en": "Principle of cost reflectivity for electricity bills and fuel prices but not for economic consequences of tobacco and alcohol",
+          "source": "The Sunday Times, Sri Lanka",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY1J6MUtQNkJXMjZjeUZFbEd5bmtZbUlsZHpuV0thSlZlX3dwUTI5TzJaRTBwVjRkZFVjbG1YZE9HcDl5bEhIVi1BNUFfd3RIalY4eDBFWWZaSHkzTmttVk4tbnZWSmp1YVlsWmg1NllvRVZmSG43MXlnWUMzcXhjZjJpMVNwTHhHTDBBem1JVXlQbXQ5MmRqQWdLb1hNY1NKSGw5UF9mU21tYzR4dHpWV1BrQjRpbkFmNmVmX192Z3FYaVNscFBvdDVXWWViNUp2aVRELU1FME9ES0FGQXVMVklFaTd0TElUbXduc0dsd2lXWUhHRHJFemhweTlUQ0gxLXQ2dWMwZGJ2c2c?oc=5",
+          "regulatory_stage": "proposed_bill",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-16",
+          "language": "en",
+          "title_en": "89.3% back proposed tobacco ban for next generation",
+          "source": "Daily Mirror - Sri Lanka",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON1RfUnJMV2h0NnBJYmN1b2dFeVlMbW5DUWFlUlJFaFpSTDNIU1ItTkRkUDNJQlh3M21nS1VVSmd6VTRGRjNlcVJPS3JpNmE5Nm9EdkJNYzVPVWUxc3hDY2pqdnJCTmpyUWRXUHZ6d19wWVliLUtjMDhYOVpBWEdQY3F1alJLZzU0TVpzT0Jna1diMHR4NzB5bkhkcUQ5cHVrWHJPMg?oc=5",
+          "regulatory_stage": "proposed_bill",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-11",
+          "language": "en",
+          "title_en": "THE LEGAL CIGARETTE INDUSTRY CONTRIBUTES RS.74. BILLION TO SRI LANKA’S ECONOMY AND RS.181 BILLION IN TAX REVENUE, NEW OXFORD ECONOMICS STUDY FINDS",
+          "source": "Gossip Lanka News",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcTZkNWZxbEVOcE5jQ0hEa25lZ1hseVNzOTZJTFl3eHlVQWpSMXEzbUU1SmdDN2pGb3MyY0RHVVRkX3Z3TzhzeHdJUTBObVB6aDUtZWxSOTRlN1haUU5UNm9fQU9qVGxyY0ZvYmQ3aEZsMFhJZjlVd3dEN0xBZ3EwLTlFSQ?oc=5",
+          "regulatory_stage": "proposed_bill",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "DEU",
+      "country_name_en": "Germany",
+      "country_name_pt": "Alemanha",
+      "proposal_type": "mapped_update",
+      "confidence": "low",
+      "latest_evidence_date": "2026-12-16",
+      "current_snapshot": {
+        "status": "in_force",
+        "menthol_status": "banned",
+        "last_update_year": 2022,
+        "has_2025_2026_update": false,
+        "taxonomy_2024": {
+          "packaging_labelling": false,
+          "sales_ban": false,
+          "design_sensorial": true,
+          "design_functional": false,
+          "design_health_concerns": true,
+          "health_concerns_detail": "CMR and nicotine uptake",
+          "health_concerns_detail_pt": "CMR e absorção de nicotina",
+          "primary_category": "design_sensorial_and_health"
+        }
+      },
+      "detected_stages": [
+        "proposed_bill"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Track bill progression or subnational adoption status."
+      ],
+      "suggested_review_actions_pt": [
+        "Acompanhar tramitação do projeto ou adoção subnacional."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-16, Tobacco Reporter): Germany Has No Timetable for Proposed Disposable Vape Ban",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-16, Tobacco Reporter): Germany Has No Timetable for Proposed Disposable Vape Ban",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-16",
+          "language": "en",
+          "title_en": "Germany Has No Timetable for Proposed Disposable Vape Ban",
+          "source": "Tobacco Reporter",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQXZJaUVSSWNUdzVCTGx4MnJabXhGMlc5X01fbGg4UHp0TGgwYmM2bEhiOFp6TFdoX3cycWM5SUhoWGZZX042U2dzM2ZINmczTW5DTGRLMEg5V0YzTGNlSk5tTm9zRGNDRHVOeGUzRGhTQ25jTTNBWFdHWmZMQWJYTWI3UnZrVTFLOTNDSnUzQV96U0lBZ21PRHExc3F4QQ?oc=5",
+          "regulatory_stage": "proposed_bill",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "KOR",
+      "country_name_en": "South Korea",
+      "country_name_pt": "Coreia do Sul",
+      "proposal_type": "new_jurisdiction",
+      "confidence": "low",
+      "latest_evidence_date": "2026-12-15",
+      "current_snapshot": null,
+      "detected_stages": [
+        "enforcement_update"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_functional"
+      ],
+      "suggested_review_actions_en": [
+        "Verify primary legislation text before adding jurisdiction to policies.json."
+      ],
+      "suggested_review_actions_pt": [
+        "Confirmar o texto legal primário antes de adicionar a jurisdição ao policies.json."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-15, 서플 뉴스): Full-scale management of harmful substances in cigarettes... “Regulations should be expanded to include additives and new products”",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-15, 서플 뉴스): Full-scale management of harmful substances in cigarettes... “Regulations should be expanded to include additives and new products”",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-15",
+          "language": "ko",
+          "title_en": "Full-scale management of harmful substances in cigarettes... “Regulations should be expanded to include additives and new products”",
+          "source": "서플 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aR3MxUWgyamlxeTZqYXVvNm16ZFVCOTYyaXRnYVAwYUEzODBIZm1CNkZ5NDdGcFFvZTZpS0JaNWF4X1UyOVlYb25UX2IwNlk0SGhjN09WNW42Nmxl?oc=5",
+          "regulatory_stage": "enforcement_update",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "KEN",
+      "country_name_en": "Kenya",
+      "country_name_pt": "Quênia",
+      "proposal_type": "new_jurisdiction",
+      "confidence": "low",
+      "latest_evidence_date": "2026-12-09",
+      "current_snapshot": null,
+      "detected_stages": [
+        "proposed_bill"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Verify primary legislation text before adding jurisdiction to policies.json."
+      ],
+      "suggested_review_actions_pt": [
+        "Confirmar o texto legal primário antes de adicionar a jurisdição ao policies.json."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-09, Health Business): Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-09, Health Business): Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-09",
+          "language": "en",
+          "title_en": "Kenya Faces Public Health Test as Tobacco Giant Threatens Exit and Job Losses over Proposed Laws",
+          "source": "Health Business",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMzdYN050NGhWQnVIWWxOREUwWVZBRGpiTFluZ2tfUTVyNjVLRS12NTVOMzlUX3pXNE9FTWg1QTBTOUd4MmF1cVNTRk95YnpKTHRqTElOVEtoYzJQNU10dHhDbDZocy1VWXd5NnJZVFp6Q2hza2Q3YjNiaG1iR203dXhneFMtclZvc2hLWnBMdG44Z0pkZURZS0ZIMmtiMDMwTVlCY3BER0pVSC05S21SanBhTnFDVGFrakU5dEdjOW1ROWp0SUNpd1c0akE?oc=5",
+          "regulatory_stage": "proposed_bill",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-03",
+          "language": "en",
+          "title_en": "Tobacco Bill sparks rebellion as traders warn of closure, layoffs",
+          "source": "The Star, Kenya",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSzk4N0p4b1pSdi02NXdSQUt4WXY2SWUxZnRJNGF5dER0a01WWm52NkZ5TzlwOGNBeVNJZERvWTgwZjM1MjRZcVNheUQtdUZjRlp1azI0X2piR0R1ZzVGZURKbEI4ZU9TSTdkTzFTYXFrLUxHUUJWanY0eVl2Z3NUNTZTY3RwWU0yUHRNamwxUUU2bzNEeWxLTjZCdk42cEVqLXVFbHYtNTFQVWxjZGROSjhUdw?oc=5",
+          "regulatory_stage": "proposed_bill",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        },
+        {
+          "published_date": "2026-12-02",
+          "language": "en",
+          "title_en": "BAT Warns Tobacco Bill Could End 120 Years of Manufacturing",
+          "source": "The Kenyan Wallstreet",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVThwNWpiejRmNThudFVNZFMzcEl6SkNiX3AxMm9TTkJxNGptbDRMekxGQWh0MWgzd3FsMW42eEJyZjdpaGkteDU0QWJMYnVnekZIRXdiMVVxSjZYRmRjSWhDeUc1U3VjZDRzc04xdndvQTFPNmUxWUtKODhqb3J4NUd1enoyS1hjT0l0RExwQTFZOENiNm5aUy1ieFUxTFdyc09jQ09hRQ?oc=5",
+          "regulatory_stage": "proposed_bill",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    },
+    {
+      "iso3": "IDN",
+      "country_name_en": "Indonesia",
+      "country_name_pt": "Indonésia",
+      "proposal_type": "new_jurisdiction",
+      "confidence": "low",
+      "latest_evidence_date": "2026-12-05",
+      "current_snapshot": null,
+      "detected_stages": [
+        "proposed_bill"
+      ],
+      "detected_menthol_signals": [],
+      "detected_categories": [
+        "design_sensorial"
+      ],
+      "suggested_review_actions_en": [
+        "Verify primary legislation text before adding jurisdiction to policies.json."
+      ],
+      "suggested_review_actions_pt": [
+        "Confirmar o texto legal primário antes de adicionar a jurisdição ao policies.json."
+      ],
+      "proposed_summary_en": "Radar signal (2026-12-05, AyoJakarta.com): The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic…",
+      "proposed_summary_pt": "Sinal do Radar (2026-12-05, AyoJakarta.com): The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic…",
+      "evidence_articles": [
+        {
+          "published_date": "2026-12-05",
+          "language": "id",
+          "title_en": "The Number of Vape Users in Indonesia Has Surged Past 6 Million People, and the Ministry of Health is Considering a Total Ban on the Distribution of Electronic…",
+          "source": "AyoJakarta.com",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXBmbkVGODFLSjhZdWVObnFUYkxkcnZaeTZOQnNoQ243TVFZdHYyTzd0NllWbDh6ZE9NLUw1UEs2ZjFtY2FnNVRDMG5vbVVxMW9MMF9uM0c0NFhFNFZ1NXR1b1AycUJOTjM1SFVHSmJ6U1hrNnVYM1Q3b1ByWjl2c2laWXZWcWoyN3Zna3dWb0JUdXJsUl9oT0otSFRqMkVsX0MzYm43eGZiR0pubFJBY21RdWZMNjVWQUxBTEhXZ2swZHRad1JTX25yNWN0T0hjLU1LSlpjeWNFTVFBNzRQUGFR?oc=5",
+          "regulatory_stage": "proposed_bill",
+          "menthol_signal": "none",
+          "relevance_score": 80
+        }
+      ]
+    }
+  ]
 }
